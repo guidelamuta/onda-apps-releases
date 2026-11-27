@@ -7,7 +7,7 @@ Ferramentas de finalização da **Onda Finalização** para macOS.
 |---|---|
 | [DCP Tools](dcp-tools/) | Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13) e legendas .srt/.vtt em XML SMPTE. |
 | [DCP Validator](dcp-validator/) | Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF. |
-| [DCP-o-matic Patch Acessibilidade](dcpomatic-acessibilidade/) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. |
+| [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. |
 | [DVD Digitizer](dvd-digitizer/) | Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho. |
 | [XML Conformer](xml-conformer/) | Converte timelines do Premiere, Final Cut, Avid, Resolve e EDL num XML que o DaVinci Resolve importa sem errar escala, velocidade e transições. |
 
@@ -15,7 +15,7 @@ Ferramentas de finalização da **Onda Finalização** para macOS.
 |---|---|
 | [DCP Tools](dcp-tools/) | Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13) and .srt/.vtt subtitles as SMPTE XML. |
 | [DCP Validator](dcp-validator/) | Tests a finished DCP with more than 40 checks and writes a PDF report. |
-| [DCP-o-matic Patch Acessibilidade](dcpomatic-acessibilidade/) | Adds sign language and audio description to the DCP-o-matic 2 Player. |
+| [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/) | Adds sign language and audio description to the DCP-o-matic 2 Player. |
 | [DVD Digitizer](dvd-digitizer/) | Digitizes and archives DVDs: MP4 for viewing or a ProRes/FFV1 master, with NTSC/PAL and 3:2 detected automatically. |
 | [XML Conformer](xml-conformer/) | Converts Premiere, Final Cut, Avid, Resolve and EDL timelines into an XML that DaVinci Resolve imports without getting scale, speed and transitions wrong. |
 

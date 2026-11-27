@@ -1,4 +1,4 @@
-# DCP-o-matic Patch Acessibilidade
+# DCP-o-matic Player Patcher
 
 **Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player.**
 
