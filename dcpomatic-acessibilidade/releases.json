@@ -1,13 +1,13 @@
 [
   {
-    "name": "DCP-o-matic Patch Acessibilidade",
-    "version": "1.0",
-    "short": "1.0",
+    "name": "DCP-o-matic Player Patcher",
+    "version": "1.1",
+    "short": "1.1",
     "minos": "11.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.0/dcpomatic-acessibilidade-1.0.dmg",
-    "length": 2975629,
-    "signature": "tzBnr1lznx1HlVjT3zEeSDWrAaBebo7HwhxR5lFD/o5D2LRAyrjBnZq8zmvM+9mb8+vo5HQqnvW5ZfULrdI6Ag==",
-    "notes": "<p>Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player.</p>\n<ul>\n<li>Primeira versão online, com atualização automática (menu do app → Verificar atualizações…).</li>\n<li>O .dmg traz o app, o guia em português (LEIA-ME.md) e o guia em inglês (README-EN.md).</li>\n</ul>\n<p>Adds sign language and audio description to the DCP-o-matic 2 Player.</p>\n<ul>\n<li>First online version, with automatic updates (app menu → Check for Updates…).</li>\n<li>The .dmg contains the app, the Portuguese guide (LEIA-ME.md) and the English guide (README-EN.md).</li>\n</ul>",
-    "date": "Fri, 27 Nov 2026 11:21:52 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.1/dcpomatic-acessibilidade-1.1.dmg",
+    "length": 2769390,
+    "signature": "3g3zxjvXRzRyvhXkAvWn+7vaPyG+r0wyqt7e+Xqlw5yboJO+lkWvdLcfNkIS6gvB9y4TIt6LSfdbINgl4hs3BA==",
+    "notes": "<ul>\n<li>Novo nome: DCP-o-matic Player Patcher (antes &quot;DCP-o-matic Patch Acessibilidade&quot;).</li>\n<li>Plugin atualizado (o item de versão no menu Acessibilidade do Player mostra o nome novo): abra o app e clique em Instalar para atualizar só o plugin.</li>\n<li>Aviso quando o plugin do Player fica mais antigo que o do app; janela de download revisada.</li>\n</ul>\n<ul>\n<li>New name: DCP-o-matic Player Patcher (formerly &quot;DCP-o-matic Patch Acessibilidade&quot;).</li>\n<li>Updated plugin (the version item in the Player&#x27;s Accessibility menu shows the new name): open the app and click Install to update just the plugin.</li>\n<li>Notice when the Player&#x27;s plugin is older than the app&#x27;s; revised download window.</li>\n</ul>",
+    "date": "Fri, 27 Nov 2026 12:56:19 +0000"
   }
 ]

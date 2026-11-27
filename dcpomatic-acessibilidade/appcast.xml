@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>DCP-o-matic Patch Acessibilidade</title>
+    <title>DCP-o-matic Player Patcher</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP-o-matic Patch Acessibilidade 1.0</title>
-      <pubDate>Fri, 27 Nov 2026 11:21:52 +0000</pubDate>
-      <sparkle:version>1.0</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <title>DCP-o-matic Player Patcher 1.1</title>
+      <pubDate>Fri, 27 Nov 2026 12:56:19 +0000</pubDate>
+      <sparkle:version>1.1</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player.</p>
-<ul>
-<li>Primeira versão online, com atualização automática (menu do app → Verificar atualizações…).</li>
-<li>O .dmg traz o app, o guia em português (LEIA-ME.md) e o guia em inglês (README-EN.md).</li>
+      <description><![CDATA[<ul>
+<li>Novo nome: DCP-o-matic Player Patcher (antes &quot;DCP-o-matic Patch Acessibilidade&quot;).</li>
+<li>Plugin atualizado (o item de versão no menu Acessibilidade do Player mostra o nome novo): abra o app e clique em Instalar para atualizar só o plugin.</li>
+<li>Aviso quando o plugin do Player fica mais antigo que o do app; janela de download revisada.</li>
 </ul>
-<p>Adds sign language and audio description to the DCP-o-matic 2 Player.</p>
 <ul>
-<li>First online version, with automatic updates (app menu → Check for Updates…).</li>
-<li>The .dmg contains the app, the Portuguese guide (LEIA-ME.md) and the English guide (README-EN.md).</li>
+<li>New name: DCP-o-matic Player Patcher (formerly &quot;DCP-o-matic Patch Acessibilidade&quot;).</li>
+<li>Updated plugin (the version item in the Player&#x27;s Accessibility menu shows the new name): open the app and click Install to update just the plugin.</li>
+<li>Notice when the Player&#x27;s plugin is older than the app&#x27;s; revised download window.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.0/dcpomatic-acessibilidade-1.0.dmg" length="2975629" type="application/octet-stream"
-                 sparkle:edSignature="tzBnr1lznx1HlVjT3zEeSDWrAaBebo7HwhxR5lFD/o5D2LRAyrjBnZq8zmvM+9mb8+vo5HQqnvW5ZfULrdI6Ag=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.1/dcpomatic-acessibilidade-1.1.dmg" length="2769390" type="application/octet-stream"
+                 sparkle:edSignature="3g3zxjvXRzRyvhXkAvWn+7vaPyG+r0wyqt7e+Xqlw5yboJO+lkWvdLcfNkIS6gvB9y4TIt6LSfdbINgl4hs3BA=="/>
     </item>
   </channel>
 </rss>
