@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Validator",
-    "version": "1.2",
-    "short": "1.2",
+    "version": "1.3",
+    "short": "1.3",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.2/dcp-validator-1.2.dmg",
-    "length": 31495820,
-    "signature": "b25F7oJGanxCyaq95+cptZlLIsOe4SwQQuqa/yo/VzuyhhnG9xd1lUGLOnqstCwrYENFVNqxlvSgSjiBEHwPAQ==",
-    "notes": "<ul>\n<li>Janela de download do FFmpeg com textos revisados.</li>\n<li>Ajustes internos de privacidade no app publicado.</li>\n</ul>\n<ul>\n<li>Revised FFmpeg download window.</li>\n<li>Internal privacy clean-up in the published app.</li>\n</ul>",
-    "date": "Fri, 27 Nov 2026 12:38:44 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.3/dcp-validator-1.3.dmg",
+    "length": 31493032,
+    "signature": "3d/ZoX6oY207aFeVmLJUJL9A+fzQ5+4BMVpIqW+hw2TOwWH+QGYT76VUpsYdAJnMl1C+LawlLhm97uiqpWMiDw==",
+    "notes": "<ul>\n<li>FFmpeg novo (ffmpeg-9.1-onda1): compilado por nós a partir do código-fonte oficial, só com o que o app usa, menor (27 MB) e com o código-fonte publicado ao lado. Baixa uma vez só na primeira abertura depois da atualização.</li>\n</ul>\n<ul>\n<li>New FFmpeg (ffmpeg-9.1-onda1): built by us from the official source with only what the app uses, smaller (27 MB), with its source code published beside it. It downloads once, the first time the app opens after the update.</li>\n</ul>",
+    "date": "Fri, 27 Nov 2026 13:14:33 +0000"
   }
 ]
