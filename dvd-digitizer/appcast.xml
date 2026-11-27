@@ -4,25 +4,23 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 1.4</title>
-      <pubDate>Fri, 27 Nov 2026 16:31:48 +0000</pubDate>
-      <sparkle:version>1.4</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>DVD Digitizer 1.5</title>
+      <pubDate>Fri, 27 Nov 2026 18:23:27 +0000</pubDate>
+      <sparkle:version>1.5</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Predefinições novas, em três grupos: Arquivo sem perdas (FFV1), Master remasterizado 1080p, Para edição (ProRes 422) e uma para cada ampliação — Apple SR (natural), Real-ESRGAN geral, detalhe máximo (x4plus) e clássico (Lanczos, sem IA). Os valores de IA de cada uma foram medidos em filme de DVD: Apple SR 50%, Real-ESRGAN 45% (limpeza 20%), x4plus 35%.</li>
-<li>Detalhe da IA e Limpeza da IA: o valor pode ser digitado ao lado do controle; abaixo aparece o valor medido para o upscaler escolhido, com &quot;Usar&quot;.</li>
-<li>A prévia de um master FFV1 sai em ProRes HQ (o QuickTime não abre FFV1).</li>
+<li>Nome dos arquivos com o resumo do conteúdo, no estilo dos nomes de DCP: disco, título, padrão e processamento, cadência, filtro, tamanho e upscaler, codec, áudios, legendas e data (ex.: `OSalDaTerra_T01_NTSC-IVTC-2398p_VFM-QTGMC_1080-169-ASR50G_H264_PT51-EN20-AC3_SUB-PT-EN_20261127`). O formato simples continua em Saída › Nome dos arquivos, com a prévia do nome logo abaixo.</li>
+<li>Exportar também os áudios soltos: cada faixa num arquivo próprio ao lado do vídeo, alinhado com a imagem — original em .ac3/.dts/.mp2 (LPCM em .wav 24-bit), PCM em .wav, AAC em .m4a. Entram nos checksums e no registro.</li>
 </ul>
 <ul>
-<li>New presets, in three groups: Lossless archive (FFV1), Remastered 1080p master, For editing (ProRes 422) and one for each upscaler — Apple SR (natural), Real-ESRGAN general, max detail (x4plus) and classic (Lanczos, no AI). Each one&#x27;s AI values were measured on DVD film: Apple SR 50%, Real-ESRGAN 45% (20% denoise), x4plus 35%.</li>
-<li>AI detail and AI denoise: the value can be typed beside the control; below it, the value measured for the chosen upscaler is shown, with &quot;Use&quot;.</li>
-<li>The preview of an FFV1 master is made in ProRes HQ (QuickTime can&#x27;t open FFV1).</li>
+<li>File names with a summary of the contents, in the style of DCP names: disc, title, standard and processing, frame rate, filter, size and upscaler, codec, audio, subtitles and date (e.g. `OSalDaTerra_T01_NTSC-IVTC-2398p_VFM-QTGMC_1080-169-ASR50G_H264_PT51-EN20-AC3_SUB-PT-EN_20261127`). The simple form is still in Output › File names, with a preview of the name right below.</li>
+<li>Also export the audio tracks as separate files: each track in a file of its own next to the video, aligned with the picture — original as .ac3/.dts/.mp2 (LPCM as 24-bit .wav), PCM as .wav, AAC as .m4a. Included in the checksums and the record.</li>
 </ul>
 <p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>
 <p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.4/dvd-digitizer-1.4.dmg" length="2474781" type="application/octet-stream"
-                 sparkle:edSignature="nnAsBMbrq6f83+jWjEwUn/OV+IN6tB/dla4SG4wPBG1L9GGyZmnabuF8hxk8/4vLMT6uBtCstGQ1DsphMi2xBw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.5/dvd-digitizer-1.5.dmg" length="2506011" type="application/octet-stream"
+                 sparkle:edSignature="9EDj8lc+sIEQLSsWCe8OS+8r1T4TKchUD6hRoN7Cl4uqng6XZdTdbCAxHDpaWHUkzo2LqbAbe0EGtxR/EOzhAQ=="/>
     </item>
   </channel>
 </rss>
