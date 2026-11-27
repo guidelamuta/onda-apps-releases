@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>XML Conformer</title>
+    <language>pt-BR</language>
+    <item>
+      <title>XML Conformer 1.2</title>
+      <pubDate>Fri, 27 Nov 2026 12:39:03 +0000</pubDate>
+      <sparkle:version>1.2</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Janela de download do FFmpeg com textos revisados.</li>
+<li>Ajustes internos de privacidade no app publicado.</li>
+</ul>
+<ul>
+<li>Revised FFmpeg download window.</li>
+<li>Internal privacy clean-up in the published app.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.2/xml-conformer-1.2.dmg" length="16933811" type="application/octet-stream"
+                 sparkle:edSignature="eL+ypdjDzyDNo88fuM90HLAQFzcqGltoWRI5EEdzJQrFN4D5XXxFcKkLjvQ09fDYPQV/FfqEUhWgnpX3ToCsBA=="/>
+    </item>
+  </channel>
+</rss>

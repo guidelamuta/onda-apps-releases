@@ -1,0 +1,13 @@
+[
+  {
+    "name": "DCP Validator",
+    "version": "1.2",
+    "short": "1.2",
+    "minos": "13.0",
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.2/dcp-validator-1.2.dmg",
+    "length": 31495820,
+    "signature": "b25F7oJGanxCyaq95+cptZlLIsOe4SwQQuqa/yo/VzuyhhnG9xd1lUGLOnqstCwrYENFVNqxlvSgSjiBEHwPAQ==",
+    "notes": "<ul>\n<li>Janela de download do FFmpeg com textos revisados.</li>\n<li>Ajustes internos de privacidade no app publicado.</li>\n</ul>\n<ul>\n<li>Revised FFmpeg download window.</li>\n<li>Internal privacy clean-up in the published app.</li>\n</ul>",
+    "date": "Fri, 27 Nov 2026 12:38:44 +0000"
+  }
+]

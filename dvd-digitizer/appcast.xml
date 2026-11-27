@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>DVD Digitizer</title>
+    <language>pt-BR</language>
+    <item>
+      <title>DVD Digitizer 1.2</title>
+      <pubDate>Fri, 27 Nov 2026 12:38:53 +0000</pubDate>
+      <sparkle:version>1.2</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Motores de alta qualidade (QTGMC e Real-ESRGAN): pacote novo, menor (325 MB), baixado em Ajustes → Motores → Baixar motores…, com botão Cancelar.</li>
+<li>Com os motores baixados, o IVTC usa o VFM + QTGMC e o controle de qualidade roda sozinho.</li>
+<li>Ajustes internos de privacidade no app publicado.</li>
+</ul>
+<ul>
+<li>High-quality engines (QTGMC and Real-ESRGAN): new, smaller package (325 MB), downloaded in Settings → Engines → Download Engines…, with a Cancel button.</li>
+<li>With the engines downloaded, IVTC uses VFM + QTGMC and the quality check runs by itself.</li>
+<li>Internal privacy clean-up in the published app.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.2/dvd-digitizer-1.2.dmg" length="2458625" type="application/octet-stream"
+                 sparkle:edSignature="qJr/OrTmKoWHuinSZ756h5N73umUkbI8pj7djotV4J25xz9bYaQQ6M8IVOKGH/lUWflgLzBg+YZ03koVyuwWCQ=="/>
+    </item>
+  </channel>
+</rss>

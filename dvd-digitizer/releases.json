@@ -1,0 +1,13 @@
+[
+  {
+    "name": "DVD Digitizer",
+    "version": "1.2",
+    "short": "1.2",
+    "minos": "14.0",
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.2/dvd-digitizer-1.2.dmg",
+    "length": 2458625,
+    "signature": "qJr/OrTmKoWHuinSZ756h5N73umUkbI8pj7djotV4J25xz9bYaQQ6M8IVOKGH/lUWflgLzBg+YZ03koVyuwWCQ==",
+    "notes": "<ul>\n<li>Motores de alta qualidade (QTGMC e Real-ESRGAN): pacote novo, menor (325 MB), baixado em Ajustes → Motores → Baixar motores…, com botão Cancelar.</li>\n<li>Com os motores baixados, o IVTC usa o VFM + QTGMC e o controle de qualidade roda sozinho.</li>\n<li>Ajustes internos de privacidade no app publicado.</li>\n</ul>\n<ul>\n<li>High-quality engines (QTGMC and Real-ESRGAN): new, smaller package (325 MB), downloaded in Settings → Engines → Download Engines…, with a Cancel button.</li>\n<li>With the engines downloaded, IVTC uses VFM + QTGMC and the quality check runs by itself.</li>\n<li>Internal privacy clean-up in the published app.</li>\n</ul>",
+    "date": "Fri, 27 Nov 2026 12:38:53 +0000"
+  }
+]

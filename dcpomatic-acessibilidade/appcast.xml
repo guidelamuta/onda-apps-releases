@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>DCP-o-matic Patch Acessibilidade</title>
+    <language>pt-BR</language>
+    <item>
+      <title>DCP-o-matic Patch Acessibilidade 1.0</title>
+      <pubDate>Fri, 27 Nov 2026 11:21:52 +0000</pubDate>
+      <sparkle:version>1.0</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player.</p>
+<ul>
+<li>Primeira versão online, com atualização automática (menu do app → Verificar atualizações…).</li>
+<li>O .dmg traz o app, o guia em português (LEIA-ME.md) e o guia em inglês (README-EN.md).</li>
+</ul>
+<p>Adds sign language and audio description to the DCP-o-matic 2 Player.</p>
+<ul>
+<li>First online version, with automatic updates (app menu → Check for Updates…).</li>
+<li>The .dmg contains the app, the Portuguese guide (LEIA-ME.md) and the English guide (README-EN.md).</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.0/dcpomatic-acessibilidade-1.0.dmg" length="2975629" type="application/octet-stream"
+                 sparkle:edSignature="tzBnr1lznx1HlVjT3zEeSDWrAaBebo7HwhxR5lFD/o5D2LRAyrjBnZq8zmvM+9mb8+vo5HQqnvW5ZfULrdI6Ag=="/>
+    </item>
+  </channel>
+</rss>
