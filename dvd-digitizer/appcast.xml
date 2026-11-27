@@ -4,23 +4,19 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 1.2</title>
-      <pubDate>Fri, 27 Nov 2026 12:38:53 +0000</pubDate>
-      <sparkle:version>1.2</sparkle:version>
-      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <title>DVD Digitizer 1.3</title>
+      <pubDate>Fri, 27 Nov 2026 13:05:33 +0000</pubDate>
+      <sparkle:version>1.3</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Motores de alta qualidade (QTGMC e Real-ESRGAN): pacote novo, menor (325 MB), baixado em Ajustes → Motores → Baixar motores…, com botão Cancelar.</li>
-<li>Com os motores baixados, o IVTC usa o VFM + QTGMC e o controle de qualidade roda sozinho.</li>
-<li>Ajustes internos de privacidade no app publicado.</li>
+<li>Motores de alta qualidade: pacote novo (dvd-engines-3) com as licenças de cada parte dentro e o código-fonte das partes GPL/LGPL publicado ao lado (dvd-engines-3-sources.zip). Quem já tinha os motores baixa o pacote novo uma vez em Ajustes → Motores; o antigo é apagado sozinho.</li>
 </ul>
 <ul>
-<li>High-quality engines (QTGMC and Real-ESRGAN): new, smaller package (325 MB), downloaded in Settings → Engines → Download Engines…, with a Cancel button.</li>
-<li>With the engines downloaded, IVTC uses VFM + QTGMC and the quality check runs by itself.</li>
-<li>Internal privacy clean-up in the published app.</li>
+<li>High-quality engines: new package (dvd-engines-3) with each part&#x27;s licence inside and the source code of the GPL/LGPL parts published beside it (dvd-engines-3-sources.zip). If you already had the engines, download the new package once in Settings → Engines; the old one is deleted by itself.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.2/dvd-digitizer-1.2.dmg" length="2458625" type="application/octet-stream"
-                 sparkle:edSignature="qJr/OrTmKoWHuinSZ756h5N73umUkbI8pj7djotV4J25xz9bYaQQ6M8IVOKGH/lUWflgLzBg+YZ03koVyuwWCQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.3/dvd-digitizer-1.3.dmg" length="2460029" type="application/octet-stream"
+                 sparkle:edSignature="NirCRdRuqWfVRPkfhDNTswQNTyeB0hc+qng0UOn7U8Ul2iODtGORYiOx3t2UNerd+HBfG8QHLoL637YdckxHDw=="/>
     </item>
   </channel>
 </rss>
