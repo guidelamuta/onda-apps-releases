@@ -5,7 +5,7 @@
 *Digitizes and archives DVDs: MP4 for viewing or a ProRes/FFV1 master, with NTSC/PAL and 3:2 detected automatically.*
 
 - **Baixar / Download:** [última versão / latest release](https://github.com/guidelamuta/onda-apps-releases/releases?q=dvd-digitizer&expanded=true)
-- **Requisitos / Requirements:** Mac com chip Apple · macOS 14 ou mais novo / Apple silicon Mac · macOS 14 or later
+- **Requisitos / Requirements:** Mac com chip Apple · macOS 14 ou mais novo (motores opcionais: macOS 15; super-resolução da Apple: macOS 26) / Apple silicon Mac · macOS 14 or later (optional engines: macOS 15; Apple super resolution: macOS 26)
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
 
 O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e o guia em inglês (`README-EN.md`).

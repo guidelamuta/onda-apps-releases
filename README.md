@@ -3,21 +3,21 @@
 Ferramentas de finalização da **Onda Finalização** para macOS.
 *Post-production finishing tools by Onda Finalização, for macOS.*
 
-| App | O que faz |
-|---|---|
-| [DCP Tools](dcp-tools/) | Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13) e legendas .srt/.vtt em XML SMPTE. |
-| [DCP Validator](dcp-validator/) | Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF. |
-| [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. |
-| [DVD Digitizer](dvd-digitizer/) | Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho. |
-| [XML Conformer](xml-conformer/) | Converte timelines do Premiere, Final Cut, Avid, Resolve e EDL num XML que o DaVinci Resolve importa sem errar escala, velocidade e transições. |
+| App | O que faz | Requisitos |
+|---|---|---|
+| [DCP Tools](dcp-tools/) | Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13) e legendas .srt/.vtt em XML SMPTE. | Mac com chip Apple · macOS 13 ou mais novo |
+| [DCP Validator](dcp-validator/) | Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF. | Mac com chip Apple · macOS 13 ou mais novo |
+| [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. | Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) |
+| [DVD Digitizer](dvd-digitizer/) | Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho. | Mac com chip Apple · macOS 14 ou mais novo (motores opcionais: macOS 15; super-resolução da Apple: macOS 26) |
+| [XML Conformer](xml-conformer/) | Converte timelines do Premiere, Final Cut, Avid, Resolve e EDL num XML que o DaVinci Resolve importa sem errar escala, velocidade e transições. | Mac com chip Apple · macOS 14 ou mais novo |
 
-| App | What it does |
-|---|---|
-| [DCP Tools](dcp-tools/) | Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13) and .srt/.vtt subtitles as SMPTE XML. |
-| [DCP Validator](dcp-validator/) | Tests a finished DCP with more than 40 checks and writes a PDF report. |
-| [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/) | Adds sign language and audio description to the DCP-o-matic 2 Player. |
-| [DVD Digitizer](dvd-digitizer/) | Digitizes and archives DVDs: MP4 for viewing or a ProRes/FFV1 master, with NTSC/PAL and 3:2 detected automatically. |
-| [XML Conformer](xml-conformer/) | Converts Premiere, Final Cut, Avid, Resolve and EDL timelines into an XML that DaVinci Resolve imports without getting scale, speed and transitions wrong. |
+| App | What it does | Requirements |
+|---|---|---|
+| [DCP Tools](dcp-tools/) | Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13) and .srt/.vtt subtitles as SMPTE XML. | Apple silicon Mac · macOS 13 or later |
+| [DCP Validator](dcp-validator/) | Tests a finished DCP with more than 40 checks and writes a PDF report. | Apple silicon Mac · macOS 13 or later |
+| [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/) | Adds sign language and audio description to the DCP-o-matic 2 Player. | Apple silicon (macOS 11+) or Intel (macOS 13+) Mac |
+| [DVD Digitizer](dvd-digitizer/) | Digitizes and archives DVDs: MP4 for viewing or a ProRes/FFV1 master, with NTSC/PAL and 3:2 detected automatically. | Apple silicon Mac · macOS 14 or later (optional engines: macOS 15; Apple super resolution: macOS 26) |
+| [XML Conformer](xml-conformer/) | Converts Premiere, Final Cut, Avid, Resolve and EDL timelines into an XML that DaVinci Resolve imports without getting scale, speed and transitions wrong. | Apple silicon Mac · macOS 14 or later |
 
 ## Instalar / Install
 
