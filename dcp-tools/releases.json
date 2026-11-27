@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Tools",
-    "version": "1.2",
-    "short": "1.2",
+    "version": "1.3",
+    "short": "1.3",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.2/dcp-tools-1.2.dmg",
-    "length": 11524470,
-    "signature": "OEmGzSPXdBItD9QSULCFhjMLuqoduyqw+M4PU2/b55wmDEgLTYeUQZuZlw9VWXPfElSf0Dg/7gg8bXbLzs6ZAg==",
-    "notes": "<ul>\n<li>Janela de download do FFmpeg com textos revisados.</li>\n<li>Ajustes internos de privacidade no app publicado.</li>\n</ul>\n<ul>\n<li>Revised FFmpeg download window.</li>\n<li>Internal privacy clean-up in the published app.</li>\n</ul>",
-    "date": "Fri, 27 Nov 2026 12:38:32 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.3/dcp-tools-1.3.dmg",
+    "length": 11528117,
+    "signature": "bD7JVrCbeFu7tT3S7oYEQaYuuy+0c1t5qrxOXcycQVMdgCbG6QqUkzgoMaDGR/eUjYFBDcGjuBinegV01Lt4Dw==",
+    "notes": "<ul>\n<li>FFmpeg novo (ffmpeg-9.1-onda1): compilado por nós a partir do código-fonte oficial, só com o que o app usa, menor (27 MB) e com o código-fonte publicado ao lado. Baixa uma vez só na primeira abertura depois da atualização.</li>\n</ul>\n<ul>\n<li>New FFmpeg (ffmpeg-9.1-onda1): built by us from the official source with only what the app uses, smaller (27 MB), with its source code published beside it. It downloads once, the first time the app opens after the update.</li>\n</ul>",
+    "date": "Fri, 27 Nov 2026 13:14:18 +0000"
   }
 ]
