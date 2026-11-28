@@ -1,13 +1,13 @@
 [
   {
     "name": "DVD Digitizer",
-    "version": "1.5",
-    "short": "1.5",
+    "version": "1.6",
+    "short": "1.6",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.5/dvd-digitizer-1.5.dmg",
-    "length": 2506011,
-    "signature": "9EDj8lc+sIEQLSsWCe8OS+8r1T4TKchUD6hRoN7Cl4uqng6XZdTdbCAxHDpaWHUkzo2LqbAbe0EGtxR/EOzhAQ==",
-    "notes": "<ul>\n<li>Nome dos arquivos com o resumo do conteúdo, no estilo dos nomes de DCP: disco, título, padrão e processamento, cadência, filtro, tamanho e upscaler, codec, áudios, legendas e data (ex.: `OSalDaTerra_T01_NTSC-IVTC-2398p_VFM-QTGMC_1080-169-ASR50G_H264_PT51-EN20-AC3_SUB-PT-EN_20261127`). O formato simples continua em Saída › Nome dos arquivos, com a prévia do nome logo abaixo.</li>\n<li>Exportar também os áudios soltos: cada faixa num arquivo próprio ao lado do vídeo, alinhado com a imagem — original em .ac3/.dts/.mp2 (LPCM em .wav 24-bit), PCM em .wav, AAC em .m4a. Entram nos checksums e no registro.</li>\n</ul>\n<ul>\n<li>File names with a summary of the contents, in the style of DCP names: disc, title, standard and processing, frame rate, filter, size and upscaler, codec, audio, subtitles and date (e.g. `OSalDaTerra_T01_NTSC-IVTC-2398p_VFM-QTGMC_1080-169-ASR50G_H264_PT51-EN20-AC3_SUB-PT-EN_20261127`). The simple form is still in Output › File names, with a preview of the name right below.</li>\n<li>Also export the audio tracks as separate files: each track in a file of its own next to the video, aligned with the picture — original as .ac3/.dts/.mp2 (LPCM as 24-bit .wav), PCM as .wav, AAC as .m4a. Included in the checksums and the record.</li>\n</ul>\n<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>\n<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>",
-    "date": "Fri, 27 Nov 2026 18:23:27 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.6/dvd-digitizer-1.6.dmg",
+    "length": 2520820,
+    "signature": "WV7yWvv5vejU0GHloGnI2ATAoAa4PvH3kvMM73gA7JESyosme5bsX4jzbclxBKdSLcUnVijNbKQ+le2K45dqDg==",
+    "notes": "<ul>\n<li>Filme sem resto de entrelaçamento: depois do casamento de campos, um detector mais sensível procura o pente fraco que sobrava (fio de cabelo, borrão de movimento, compressão do DVD) e o remove com o vinverse só nesses quadros; os quadros limpos passam sem mudança.</li>\n<li>Áudios escolhidos faixa a faixa: cada trilha tem as caixas &quot;No arquivo&quot; e &quot;Separado&quot;.</li>\n<li>Análise: o botão agora diz só &quot;Rápida&quot;.</li>\n</ul>\n<ul>\n<li>Film without leftover interlacing: after field matching, a more sensitive detector looks for the faint combing that was left (fine hair, motion blur, the DVD&#x27;s compression) and removes it with vinverse on those frames only; clean frames pass unchanged.</li>\n<li>Audio tracks chosen one by one: each track has &quot;In the file&quot; and &quot;Separate&quot; boxes.</li>\n<li>Analysis: the button now just says &quot;Fast&quot;.</li>\n</ul>\n<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>\n<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>",
+    "date": "Sat, 28 Nov 2026 08:32:24 +0000"
   }
 ]
