@@ -4,7 +4,7 @@
 
 *Adds sign language and audio description to the DCP-o-matic 2 Player.*
 
-- **Baixar / Download:** [última versão / latest release](https://github.com/guidelamuta/onda-apps-releases/releases?q=dcpomatic-acessibilidade&expanded=true)
+- **Baixar / Download:** [versão 1.1 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.1/dcpomatic-acessibilidade-1.1.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/v-dcpomatic-acessibilidade-v1.1)
 - **Requisitos / Requirements:** Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) / Apple silicon (macOS 11+) or Intel (macOS 13+) Mac
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
 
