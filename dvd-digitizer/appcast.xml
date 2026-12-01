@@ -4,25 +4,23 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 1.7</title>
-      <pubDate>Sat, 28 Nov 2026 16:11:46 +0000</pubDate>
-      <sparkle:version>1.7</sparkle:version>
-      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <title>DVD Digitizer 1.8</title>
+      <pubDate>Tue, 01 Dec 2026 09:51:04 +0000</pubDate>
+      <sparkle:version>1.8</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Legendas escolhidas faixa a faixa, como o áudio: &quot;No arquivo&quot; (texto selecionável dentro do vídeo), &quot;Separado&quot; (.srt + as originais .idx/.sub) e &quot;Na imagem&quot; (gravada na imagem, uma por vez).</li>
-<li>&quot;No arquivo&quot; só é liberado onde o formato leva a faixa (conferido com o macOS): com o áudio Original, o MP4 não leva DTS nem MPEG e o MOV não leva DTS; a faixa ainda pode sair separada.</li>
-<li>Correções: as legendas dentro do MOV (ProRes) agora aparecem no QuickTime; faixas de áudio MPEG (comuns em DVDs PAL) não somem mais e os idiomas das outras faixas ficam certos.</li>
+<li>Filme restaurado sem resto de entrelaçamento: em todo quadro, só os pixels com pente e movimento (olho piscando, cabelo, roupa listrada se mexendo) são reconstruídos pelo QTGMC no mesmo instante; o que está parado fica intacto. Antes, um quadro com o pente só numa área pequena passava como limpo.</li>
+<li>A escolha do quadro repetido da 3:2 agora é medida no quadro original (os reparos não mudam mais qual quadro sai).</li>
 </ul>
 <ul>
-<li>Subtitles chosen track by track, like audio: &quot;In the file&quot; (selectable text inside the video), &quot;Separate&quot; (.srt + the original .idx/.sub) and &quot;In the picture&quot; (burned in, one at a time).</li>
-<li>&quot;In the file&quot; is only offered where the format can carry the track (checked with macOS): with Original audio, MP4 cannot carry DTS or MPEG and MOV cannot carry DTS; the track can still come out separate.</li>
-<li>Fixes: subtitles inside MOV (ProRes) now show in QuickTime; MPEG audio tracks (common on PAL DVDs) no longer vanish and the other tracks keep the right languages.</li>
+<li>Restored film with no leftover interlacing: on every frame, only the pixels that are combed and moving (a blinking eye, hair, a striped shirt in motion) are rebuilt by QTGMC at the same instant; still areas stay untouched. Before, a frame combed only in a small area passed as clean.</li>
+<li>The 3:2 repeated frame is now chosen on the original frames (the repairs no longer change which frame is dropped).</li>
 </ul>
 <p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>
 <p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.7/dvd-digitizer-1.7.dmg" length="2532256" type="application/octet-stream"
-                 sparkle:edSignature="dUPquV1pvSAFvQfaZBlgr5LcQipuhRDMXVH+wicnNwdwNZPrBRk281n+riVDQzhleXBq3Ajgkq+ViB0q0mGkCw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.8/dvd-digitizer-1.8.dmg" length="2533978" type="application/octet-stream"
+                 sparkle:edSignature="L8gNHPa3fqznGLvD0+nIfH9HuWl5YhTrANZQT4U1ls/eE9U1g7JYmXeWKhLw0iPzgMM1Y9qq8pnip28aAvHnDA=="/>
     </item>
   </channel>
 </rss>

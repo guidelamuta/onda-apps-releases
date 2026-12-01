@@ -1,13 +1,13 @@
 [
   {
     "name": "DVD Digitizer",
-    "version": "1.7",
-    "short": "1.7",
+    "version": "1.8",
+    "short": "1.8",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.7/dvd-digitizer-1.7.dmg",
-    "length": 2532256,
-    "signature": "dUPquV1pvSAFvQfaZBlgr5LcQipuhRDMXVH+wicnNwdwNZPrBRk281n+riVDQzhleXBq3Ajgkq+ViB0q0mGkCw==",
-    "notes": "<ul>\n<li>Legendas escolhidas faixa a faixa, como o áudio: &quot;No arquivo&quot; (texto selecionável dentro do vídeo), &quot;Separado&quot; (.srt + as originais .idx/.sub) e &quot;Na imagem&quot; (gravada na imagem, uma por vez).</li>\n<li>&quot;No arquivo&quot; só é liberado onde o formato leva a faixa (conferido com o macOS): com o áudio Original, o MP4 não leva DTS nem MPEG e o MOV não leva DTS; a faixa ainda pode sair separada.</li>\n<li>Correções: as legendas dentro do MOV (ProRes) agora aparecem no QuickTime; faixas de áudio MPEG (comuns em DVDs PAL) não somem mais e os idiomas das outras faixas ficam certos.</li>\n</ul>\n<ul>\n<li>Subtitles chosen track by track, like audio: &quot;In the file&quot; (selectable text inside the video), &quot;Separate&quot; (.srt + the original .idx/.sub) and &quot;In the picture&quot; (burned in, one at a time).</li>\n<li>&quot;In the file&quot; is only offered where the format can carry the track (checked with macOS): with Original audio, MP4 cannot carry DTS or MPEG and MOV cannot carry DTS; the track can still come out separate.</li>\n<li>Fixes: subtitles inside MOV (ProRes) now show in QuickTime; MPEG audio tracks (common on PAL DVDs) no longer vanish and the other tracks keep the right languages.</li>\n</ul>\n<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>\n<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>",
-    "date": "Sat, 28 Nov 2026 16:11:46 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.8/dvd-digitizer-1.8.dmg",
+    "length": 2533978,
+    "signature": "L8gNHPa3fqznGLvD0+nIfH9HuWl5YhTrANZQT4U1ls/eE9U1g7JYmXeWKhLw0iPzgMM1Y9qq8pnip28aAvHnDA==",
+    "notes": "<ul>\n<li>Filme restaurado sem resto de entrelaçamento: em todo quadro, só os pixels com pente e movimento (olho piscando, cabelo, roupa listrada se mexendo) são reconstruídos pelo QTGMC no mesmo instante; o que está parado fica intacto. Antes, um quadro com o pente só numa área pequena passava como limpo.</li>\n<li>A escolha do quadro repetido da 3:2 agora é medida no quadro original (os reparos não mudam mais qual quadro sai).</li>\n</ul>\n<ul>\n<li>Restored film with no leftover interlacing: on every frame, only the pixels that are combed and moving (a blinking eye, hair, a striped shirt in motion) are rebuilt by QTGMC at the same instant; still areas stay untouched. Before, a frame combed only in a small area passed as clean.</li>\n<li>The 3:2 repeated frame is now chosen on the original frames (the repairs no longer change which frame is dropped).</li>\n</ul>\n<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>\n<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>",
+    "date": "Tue, 01 Dec 2026 09:51:04 +0000"
   }
 ]
