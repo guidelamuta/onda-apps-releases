@@ -1,0 +1,252 @@
+# DVD Digitizer
+
+*Desenvolvido por Onda Finalização*
+
+**Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho.**
+
+*macOS 14 (Sonoma) ou mais novo · Mac com chip Apple · motores opcionais: macOS 15*
+
+Para DVDs caseiros ou não criptografados. Ele gera MP4 para assistir no dia a dia, ou um master
+remasterizado (ProRes ou FFV1) com o stream original do disco, checksums e um registro de tudo o
+que foi feito. Ele detecta sozinho NTSC ou PAL e o tipo real de imagem (filme com 3:2, vídeo
+entrelaçado, progressivo ou misto) e escolhe o tratamento certo para cada um.
+
+---
+
+## Instalar
+
+1. Abra o `.dmg` e arraste o **DVD Digitizer** para a pasta **Applications**. Se já houver uma
+   versão lá, escolha **Substituir**.
+2. Abra o app. Na primeira vez o macOS bloqueia, porque o app não tem assinatura paga da Apple:
+   vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+   No macOS 14 ou anterior, basta clicar com o botão direito no app → **Abrir** → **Abrir**.
+   Depois disso ele abre normal.
+
+   Ou, de uma vez, pelo Terminal:
+   ```
+   xattr -dr com.apple.quarantine "/Applications/DVD Digitizer.app"
+   ```
+
+## Atualizações
+
+O app procura uma versão nova uma vez por dia. Quando encontra, mostra o que mudou e pergunta se
+pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: menu
+**DVD Digitizer → Verificar atualizações…**. Para ligar ou desligar a procura automática:
+**DVD Digitizer → Ajustes…** (⌘,).
+
+---
+
+## Como usar
+
+1. Ponha o DVD no drive: ele aparece sozinho na barra lateral, uma página por disco. Também dá para
+   arrastar uma pasta VIDEO_TS para a janela ou para o ícone do Dock, ou usar
+   **Arquivo → Abrir pasta VIDEO_TS** (⌘O). Na primeira vez, o macOS pergunta se o app pode
+   acessar o DVD.
+2. Escolha o título à esquerda e clique em **Analisar** (⌘R). A análise diz que tipo de imagem é.
+3. Escolha a **Predefinição** (por exemplo **Master de arquivo**, ⌥⌘1) e clique em **Converter** (⌘↩),
+   ou em **Pôr na fila** (⌘K) para converter vários títulos e discos de uma vez.
+
+Toda opção tem um **ⓘ** explicando para que serve, e as avançadas ficam recolhidas. **Prévia**
+(⌘Y) converte 10 s do meio da seleção e abre no QuickTime Player. Durante o trabalho, o ícone do
+Dock mostra a porcentagem.
+
+## Predefinições
+
+No cabeçalho do título (e no menu **Ver**, ⌥⌘1 a ⌥⌘9), em três grupos. As que precisam de um motor
+que não está instalado aparecem em cinza.
+
+| Predefinição | Para quê |
+|---|---|
+| **Master de arquivo** | ProRes 422 HQ na resolução do DVD, áudio original, legendas, stream original e cópia MP4. |
+| **Arquivo sem perdas (FFV1)** | O mesmo conjunto em FFV1 (MKV), sem perda nenhuma: o padrão das cinematecas. |
+| **Master remasterizado 1080p** | Ampliação natural com IA em ProRes 422 HQ, áudio original, stream original e cópia MP4. |
+| **MP4 na melhor qualidade** | H.264 alto, pixels quadrados, todos os áudios em AAC. |
+| **Para edição (ProRes 422)** | Pixels quadrados e áudio PCM: corta em qualquer quadro no Premiere, Resolve ou Final Cut. |
+| **Pequeno e rápido** | H.265 no chip de mídia do Mac, arquivo pequeno. |
+| **1080p · Apple SR (natural)** | Super-resolução da Apple, detalhe da IA 50%, com o grão do disco: a mais natural. |
+| **1080p · Real-ESRGAN geral** | Detalhe da IA 45%, limpeza 20%, com o grão do disco. |
+| **1080p · detalhe máximo (x4plus)** | Detalhe da IA 35%; cerca de 1,5 quadro/s (horas por longa). |
+| **1080p · clássico (Lanczos, sem IA)** | Ampliação clássica: nada inventado. |
+
+Os valores das ampliações foram medidos em filme de DVD (rosto em close, folhagem e paisagem): é o
+ponto em que o ganho de detalhe já se vê (cerca de 1,3 a 1,4 vez uma ampliação Lanczos) sem perder a
+fidelidade ao disco, com o grão perto do original e sem tremulação a mais. Com 100%, todos os modelos
+deixavam a pele com cara de cera e a textura com cara de plástico.
+
+## O que ele detecta
+
+A análise (título inteiro, ou 24 trechos de 10 s no modo rápido) mede em cada quadro:
+
+1. **Cadência 3:2**: um campo repetido a cada 5 indica pulldown, ou seja, filme 24p dentro de
+   vídeo 29,97i.
+2. **Intra × inter**: se os dois campos do quadro são do mesmo instante, a imagem é progressiva,
+   mesmo que pareça "penteada".
+3. **Campos deslocados**: o caso PAL 2:2 gravado um campo fora.
+4. **Quadro inteiro repetido**: animação a 15 fps, slideshow.
+5. **Ordem de campos** (TFF/BFF).
+
+| Conteúdo | Saída |
+|---|---|
+| Filme com pulldown 3:2 (NTSC) | Inverse telecine → 23,976p |
+| Vídeo entrelaçado NTSC / PAL | Desentrelaçado em double rate → 59,94p / 50p |
+| Progressivo | Sem processamento (29,97 / 25) |
+| Progressivo com campos deslocados (PAL) | Campos casados → 25p |
+| Misto (filme, vídeo e progressivo) | Híbrido: cada trecho do seu jeito → 59,94p / 50p |
+
+O modo pode ser trocado à mão no cartão **Imagem**.
+
+**Análise inteira ou rápida.** *Título inteiro* mede todos os quadros e mostra uma linha do tempo
+com os trechos de filme, vídeo e progressivo (passe o mouse para ver cada ponto); leva mais ou
+menos 2 min a cada 20 min de vídeo, a velocidade do drive. *Rápida (24 × 10 s)* leva ~25 s. Só a
+análise inteira permite o modo híbrido.
+
+## Nome dos arquivos
+
+Por padrão, o nome diz o que tem dentro, no estilo dos nomes de DCP: campos separados por `_`, em
+maiúsculas, sem espaços nem acentos, com a data no fim. Exemplo:
+
+`OSalDaTerra_T01_NTSC-IVTC-2398p_VFM-QTGMC_1080-169-ASR50G_H264_PT20-EN20-AC3_SUB-PT-EN_20261127.mp4`
+
+| Campo | O que diz |
+|---|---|
+| `OSalDaTerra` | Nome do disco. |
+| `T01` | Título; `T01-C05-08` quando são só alguns capítulos. |
+| `NTSC-IVTC-2398p` | Padrão do disco, o que foi feito (`IVTC` filme reconstruído, `DEINT` desentrelaçado, `HYBRID` trecho a trecho, `FM` só casamento de campos, `ASIS` sem processamento) e a cadência de saída. |
+| `VFM-QTGMC` | Motor: `VFM-QTGMC`, `QTGMC`, `BWDIF` ou `FIELDMATCH`. |
+| `1080-169-ASR50G` | Linhas e proporção (`480ANA` = 720 de largura com a marca anamórfica). Na ampliação: `ASR` super-resolução da Apple, `RESR` Real-ESRGAN geral, `X4P` x4plus, com o detalhe da IA em %, `D` a limpeza em % e `G` o grão do filme; ou `LANCZOS`. |
+| `H264` | Codec de vídeo: `H264`, `H265`, `PRORESHQ`, `PRORES422` ou `FFV1`. |
+| `PT20-EN20-AC3` | Áudios: idioma e canais (`51`, `20`), e o formato (`AC3`, `DTS`, `PCM`, `AAC`, `ALAC`). |
+| `SUB-PT-EN` | Legendas extraídas (`BURN-PT` quando gravada na imagem). |
+| `20261127` | Data da conversão. |
+
+A cópia de acesso tem o próprio nome (com `H264`, pixels quadrados e `AAC`); os outros arquivos do
+conjunto usam o nome do master. Em **Saída › Nome dos arquivos** dá para escolher **Simples (disco
+e título)**, o formato antigo; logo abaixo aparece o nome que a conversão vai gerar.
+
+## Arquivamento (master remasterizado)
+
+A predefinição **Master de arquivo** gera um conjunto completo para guardar:
+
+| Arquivo | O que é |
+|---|---|
+| `… .mov` | **Master em ProRes 422 HQ** (10-bit 4:2:2): imagem remasterizada, na resolução nativa do DVD, com a proporção marcada. Áudio original, legendas em texto e capítulos. |
+| `… .mp4` | **Cópia de acesso** em H.264, feita na mesma passada do master. |
+| `… .original.mpg` | **Stream original do DVD**, cópia bit a bit do título, para reprocessar no futuro. |
+| `… .PT-51.ac3` … | **Áudios soltos** (as marcadas como "Separado" em Áudio e legendas): cada trilha num arquivo próprio. |
+| `… .xx.srt` / `… .idx/.sub` | Legendas em texto (reconhecidas pelo macOS) e as originais em imagem (VobSub). |
+| `… .record.json` | **Registro**: disco, título, capítulos, análise, o que foi feito, controle de qualidade e versões das ferramentas. |
+| `… .sha256` | **Checksums** de todos os arquivos. Para conferir anos depois: `shasum -a 256 -c "arquivo.sha256"`. |
+
+- **Codec**: *ProRes 422 HQ* (o padrão da pós-produção; ~33 GB para um longa de 1h30 a 23,976p),
+  *ProRes 422* (cerca de 2/3 do tamanho) ou *FFV1 em MKV* (sem perda nenhuma, o formato das
+  cinematecas).
+- **Áudio**: *Original do disco* (o AC-3/DTS sem recompressão), *PCM 24-bit* ou *AAC*.
+- A seção **Arquivo** mostra o tamanho estimado de cada arquivo e o espaço livre na pasta de saída.
+
+## Áudio e legendas
+
+- **Áudio**: cada trilha do DVD aparece numa linha, com o idioma lido do disco (por exemplo
+  "Português · AC-3 5.1") e duas caixas: **No arquivo** (vai dentro do vídeo) e **Separado** (sai
+  também num arquivo próprio). Dá para escolher uma a uma: por exemplo, só o português no vídeo e
+  o inglês só separado. Sem nenhuma marcada em "No arquivo", o vídeo sai sem som.
+- **O que cada formato aceita dentro do vídeo** (conferido com o macOS): com o áudio *Original*,
+  o MP4 (H.264/H.265) não leva DTS nem MPEG, e o MOV (ProRes) não leva DTS; nesses casos a caixa
+  **No arquivo** fica em cinza, com o motivo na dica, e a trilha ainda pode sair **Separada** (ou
+  use AAC/PCM). O MKV (FFV1) leva tudo. As legendas vão dentro de qualquer formato.
+- **Legendas** (as do DVD são imagens): cada trilha numa linha, com três caixas:
+  - **No arquivo**: vai dentro do vídeo como trilha de texto selecionável (lida pelo reconhecimento
+    de texto do macOS); no MKV também vai a original em imagem.
+  - **Separado**: sai ao lado do vídeo como `.srt` e as originais `.idx/.sub`.
+  - **Na imagem**: desenhada na própria imagem, com as cores do disco. Só uma por vez: marcar outra
+    desliga a anterior.
+  Os tempos foram conferidos contra o disco, com diferença menor que 1 quadro.
+- **Separado**: a trilha sai num arquivo próprio ao lado do vídeo,
+  alinhado com a imagem, no formato escolhido: *Original* em `.ac3`, `.dts` ou `.mp2` sem
+  recompressão (LPCM vira `.wav` 24-bit), *PCM* em `.wav` 24-bit, *AAC* em `.m4a`. O nome termina
+  com o idioma e os canais, por exemplo `… .PT-51.ac3` e `… .EN-20.ac3`. Entram nos checksums e no
+  registro.
+
+## Controle de qualidade
+
+Depois de cada conversão, o app varre todos os quadros e conta **quadros penteados** e **quadros
+duplicados com movimento em volta** (sinal de judder). A lista mostra os tempos de cada ocorrência,
+e **Ver quadros marcados** abre esses quadros para conferir a olho. Texturas finas horizontais
+(água, xadrez, texto) podem gerar alarme falso. O arquivo só é mantido se a imagem tiver a duração
+esperada e a mesma duração do som.
+
+## Motores de alta qualidade (opcionais)
+
+Sem eles, o app usa o FFmpeg. Com eles, a imagem fica melhor:
+
+- **QTGMC**: o desentrelaçador de referência, com compensação de movimento (mais ou menos tempo
+  real num Mac com chip M3 Ultra).
+- **Sem resto de entrelaçamento (restauro)**: no filme, além de reconstruir com o QTGMC os quadros
+  inteiros que saem penteados, o app monta em todo quadro uma máscara de "pente com movimento" e
+  reconstrói só esses pixels, no mesmo instante: um olho piscando ou uma cabeça virando ficam limpos
+  mesmo quando o resto do quadro casou perfeito, e o que está parado fica intacto. A escolha do quadro
+  repetido da 3:2 é medida no quadro original, e o vinverse ainda passa onde sobrar pente fraco.
+- **Real-ESRGAN**: ampliação por IA para 1080p, no GPU.
+- **Super-resolução da Apple** (macOS 26 ou mais novo): ampliação temporal, que mantém o detalhe
+  estável entre quadros. O modelo é baixado uma vez pelo próprio macOS, com o botão
+  **Baixar modelo**.
+- **Ampliação "Natural"**: a IA entra só como tempero sobre uma ampliação fiel; **Detalhe da IA**
+  controla quanto entra, e **Manter o grão do filme** devolve o grão do disco. O valor pode ser
+  arrastado no controle ou digitado no campo ao lado (o mesmo vale para a **Limpeza da IA**). Abaixo
+  do controle aparece o valor medido para o upscaler escolhido, com **Usar** para voltar a ele.
+
+Para baixar os motores: **DVD Digitizer → Ajustes… → Motores → Baixar motores…**. O app baixa tudo
+sozinho, num pacote só (cerca de 325 MB, uma vez), sem Homebrew nem Terminal. Precisa do macOS 15
+ou mais novo. Quem já tinha baixado os motores numa versão anterior do app baixa o pacote novo uma vez
+(o antigo é apagado sozinho).
+
+Os motores são programas livres (VapourSynth, plugins, FFmpeg, PyTorch e outros), cada um com a sua
+licença; a lista está no `LEIA-ME.md` e na pasta `LICENCAS/` do próprio pacote. O código-fonte das
+partes GPL/LGPL está publicado ao lado dele, na mesma página de downloads (`dvd-engines-3-sources.zip`).
+
+## Fila
+
+- **Pôr na fila** guarda o título, os capítulos e os ajustes; **Iniciar fila** (⇧⌘↩) processa
+  tudo. Um item com erro não para os outros.
+- A fila fica salva ao fechar o app. Itens de um disco que não está no drive aparecem como
+  "Coloque o disco · NOME" e voltam sozinhos quando o disco é inserido.
+- **Ao mesmo tempo (1, 2 ou 3)**: quantos itens são convertidos juntos. O disco é lido por um item
+  de cada vez.
+- A análise inteira grava uma cópia local do título; a conversão usa essa cópia, então o disco é
+  lido uma vez só e dá para trocar de disco com a fila andando.
+- **Exportar relatório…** salva um CSV com o que foi feito em cada arquivo.
+
+## Velocidade
+
+H.264/H.265 e ProRes usam o codificador de vídeo do próprio Mac, quase sem CPU, e a cópia de
+acesso sai na mesma passada do master. Num Mac com chip M3 Ultra, o ProRes HQ por hardware passa de
+390 quadros por segundo em SD.
+
+## Pelo Terminal
+
+```
+"/Applications/DVD Digitizer.app/Contents/MacOS/DVD Digitizer" --info "/Volumes/MEU_DVD"
+"/Applications/DVD Digitizer.app/Contents/MacOS/DVD Digitizer" --analyze "/Volumes/MEU_DVD" 1
+"/Applications/DVD Digitizer.app/Contents/MacOS/DVD Digitizer" --convert "/Volumes/MEU_DVD" 1 ~/Movies 60
+```
+
+No `--convert`, o último número limita a conversão a esse tanto de segundos.
+
+## Requisitos
+
+- Mac com chip Apple e macOS 14 (Sonoma) ou mais novo.
+- **Na primeira abertura**, o app baixa o FFmpeg (uma vez só, cerca de 27 MB; precisa de internet).
+  Ele fica numa pasta comum aos Onda Apps, então os outros apps já o encontram.
+- Motores opcionais: macOS 15 ou mais novo (o app baixa). Super-resolução da Apple: macOS 26 ou mais novo.
+- Só DVDs sem criptografia.
+
+## Licenças e privacidade
+
+O app inclui software de terceiros, cada um com a sua licença; a lista e os textos completos estão em **Ajuda → Licenças de terceiros**. O FFmpeg é baixado à parte, na primeira abertura, com a pasta de licenças; o código-fonte dele está publicado em https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
+
+Os motores de alta qualidade também são baixados à parte, com as licenças e o código-fonte publicados no mesmo lugar. O app só lê DVDs sem criptografia e não quebra proteção contra cópia: use-o só com discos que você tem o direito de copiar.
+
+O app não coleta nem envia dados pessoais nem os seus arquivos. Ele só se conecta à internet para procurar atualizações e baixar componentes no GitHub.
+
+## Apoie
+
+Gostou do app? Você pode apoiar o desenvolvimento com um café: https://buymeacoffee.com/guidelamuta (também em **Ajuda → Apoiar com um café**). É opcional: o app é e continua gratuito.

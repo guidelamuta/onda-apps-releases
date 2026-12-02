@@ -1,0 +1,31 @@
+# XML Conformer — histórico de versões / version history
+
+## 1.5 — 2026-12-02
+
+- Apoiar com um café (Buy Me a Coffee) no menu Ajuda e no Sobre.
+- *Support with a coffee (Buy Me a Coffee) in the Help menu and About.*
+
+## 1.4 — 2026-12-02
+
+- Ajuda → Licenças de terceiros; guias com requisitos de macOS e seção Licenças e privacidade.
+- *Help → Third-Party Licences; guides with macOS requirements and a Licences and privacy section.*
+
+## 1.3 — 2026-11-27
+
+- FFmpeg compilado pela Onda a partir do código-fonte oficial (publicado ao lado).
+- *FFmpeg built by Onda from the official source (published alongside).*
+
+## 1.2 — 2026-11-27
+
+- Janela de download revisada; ajustes de privacidade no app publicado.
+- *Revised download window; privacy clean-up in the published app.*
+
+## 1.1 — 2026-11-27
+
+- App menor: o FFmpeg é baixado uma vez, na primeira abertura.
+- *Smaller app: FFmpeg is downloaded once, on first launch.*
+
+## 1.0 — 2026-11-27
+
+- Primeira versão online, com atualização automática.
+- *First online version, with automatic updates.*

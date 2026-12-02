@@ -1,0 +1,202 @@
+# DCP Validator
+
+*Developed by Onda Finalização*
+
+**Tests a finished DCP with more than 40 checks and writes a PDF report.**
+
+*macOS 13 (Ventura) or later · Apple silicon Mac*
+
+Point it at a DCP folder and it checks integrity, digital signature, XML schemas, JPEG 2000 frame
+by frame, sound, subtitles, accessibility (sign language, audio description, closed captions) and
+ISDCF naming. The report comes out as PDF and, if you want, also HTML and JSON. The official
+SMPTE/Interop schemas are inside the app, and FFmpeg is downloaded by itself on first launch.
+
+The window and the report can each be in Portuguese or English, independently (for example, the
+window in Portuguese and the report in English for a foreign distributor).
+
+---
+
+## Install
+
+1. Open the `.dmg` and drag **DCP Validator** into the **Applications** folder. If a version is
+   already there, choose **Replace**.
+2. Open the app. The first time, macOS blocks it because the app has no paid Apple signature: go
+   to **System Settings → Privacy & Security** and click **Open Anyway**. On macOS 14 or earlier,
+   just right-click the app → **Open** → **Open**. After that it opens normally.
+
+   Or, once and for all, in Terminal:
+   ```
+   xattr -dr com.apple.quarantine "/Applications/DCP Validator.app"
+   ```
+
+## Updates
+
+The app looks for a new version once a day. When it finds one, it shows what changed and asks
+whether to install it; it updates itself and opens again. To check right away: menu
+**DCP Validator → Check for Updates…**. To turn automatic checking on or off:
+**DCP Validator → Settings…** (⌘,).
+
+---
+
+## How to use
+
+1. On the **Analyse DCP** page, drag the DCP folder (with the `ASSETMAP`, the PKL and the `.mxf`
+   files) onto the dashed card, or click it (⌘O). You can also drop the folder on the Dock icon.
+2. **Save in** empty = the report goes **next to** each DCP folder, never inside it.
+3. Choose the **Preset** (or the tests and formats) and click **Generate report** (⌘↩).
+
+The file name carries the result:
+`<DCP name> - DCP Validator (Passed).pdf` (or *With warnings* / *With errors*). In Portuguese:
+*(Aprovado)*, *(Com avisos)*, *(Com erros)*.
+
+Every option in the window has an **ⓘ** next to it: hover over it for an explanation. The window
+language is in **Settings…** (⌘,); the report language in **Report → Report language**.
+
+How long it takes: with everything on, practically **the time it takes to read the whole DCP from
+disk** (a 2 h 4K feature, 97 GB, about 3 minutes on a ~500 MB/s RAID). With *Hashes: small files
+only* (or on a VF), about 1 minute for the same film.
+
+## The tests
+
+Each test result is **OK**, **Warning**, **Error**, **Bv2.1** (a SMPTE-RDD-52 Bv2.1 profile
+rule), **N/A** (does not apply) or **Skipped**. The report is *Passed*, *With warnings* or *With
+errors* by the worst result. **Recommendations** are listed separately and do not change the result.
+
+| Group | Tests |
+|---|---|
+| Integrity | package files (missing, empty, extra), size against the PKL, **SHA-1 hash** of every file against the PKL and CPL, CPL × PKL |
+| Authenticity | **digital signature** of the CPL and PKL (digest and RSA), certificate chain, validity, dnQualifier |
+| Conformance | official **XML schema (XSD)**, XML format, **JPEG 2000** — header of every frame by the DCI rules (profile, tile, 12 bits, CPRL, levels, code-blocks, precincts, POC, TLM, tile-parts), frame decoding, bitrate against 250 Mbit/s, **audio buffers**, sound format |
+| Composition | CPL structure, durations and entry points, frame rate, markers (FFOC/LFOC/FFEC/FFMC), Bv2.1 metadata, **metadata extensions** from the ISDCF registry (RDD 52 profile, IAB profile, sign language, D-BOX, Dolby EDR, EPIQ) and **DCI HDR**, RFC 5646 languages, encryption |
+| Picture | DCI container size, 3D, HDR (ST 2084) |
+| Sound | declared × active channels, MCA labels CPL × MXF, **position of each channel** per ISDCF Doc 4 / RDD 52, even channel count (max. 16), MCA only in SMPTE, levels and clipping, loudness (informative) |
+| Subtitles | subtitles in every reel, language, Bv2.1 timing (start ≥ 4 s, ≥ 15 frames, gap ≥ 2 frames, nothing outside the reel), lines and characters, size (CC ≤ 256 KB), fonts and images, **characters present in the font** |
+| Accessibility | audio description (VI-N) with narration, HI track, **sign language (SLVS)** on channel 15 |
+| Name | ISDCF naming convention and **name × content** (resolution, aspect, audio, languages, CCAP, 3D, standard, OV/VF) |
+
+The **Choose tests…** button turns tests on and off one by one.
+
+**Standards checked:** SMPTE ST 429-2/-7/-8/-9/-16 (SMPTE DCP), SMPTE RDD 52:2020 (Bv2.1 profile,
+incorporating ISDCF Doc 4 and Doc 13), ISDCF Doc 4 (16-channel map), the ISDCF CPL extensions
+registry, DCI HDR Addendum 1.2.1, ISDCF naming and Interop. The **Completo** preset already turns
+on everything these standards ask for; **Máximo** only adds decoding every frame. Not checked: the
+sound descriptor's ChannelAssignment UL and the contents of IAB/Atmos streams.
+
+## Window options
+
+At the top, the **Preset** switches everything at once: *Completo* (recommended for checking a
+delivery), *Rápido* (under a minute, without reading the whole DCP), *Máximo* (decodes every frame)
+and *Só VF*. Changing any option makes it *Custom*. The ones marked ★ come with the app; *Save…*
+stores your own (test options only, never folder or language). Everything is remembered.
+
+**Tests card**
+
+- **Hashes**: all files, small files only (XML, subtitles, fonts) or no check.
+- **Disk**: RAID/SSD reads two files at a time; a plain or USB delivery drive, one at a time.
+- **XML**: signatures and certificates; XSD schemas.
+- **JPEG 2000**: header of every frame even without hashes; decode a sample (30 to 500 frames per
+  reel), every frame or none.
+- **Bv2.1**: *Require* (default), *Report only* (shown, but does not change the result — for
+  festivals and venues that don't ask for Bv2.1) or *Ignore*.
+- **Bitrate**: warn above 230 Mbit/s.
+- **Picture**: thumbnails (3 to 12 per reel), also at the markers, with the subtitle drawn on top.
+- **Sound**: channel levels and activity; loudness.
+- **Sign language**: look on channel 15 and how many frames to show.
+- **Subtitles**: fonts and characters.
+
+**Report section**
+
+- Formats (PDF, HTML, JSON), result in the file name and replacing the previous report.
+- **PDF theme**: *Light* (for printing) or *Dark* (for reading on screen). The HTML follows the
+  Mac's or the browser's light/dark mode.
+- *Problems only*: the table shows only errors and warnings. *Description of each test*: the
+  explanation under each name (by default it goes in a list at the end).
+- **Sections**: turns each part of the report on and off; *Essentials only* keeps the basics.
+- **Checked by** and **Comment**: shown in the general information.
+- **Report language**: *Português* or *English* — for the PDF, HTML, JSON and the file name.
+  Generating in another language does not delete the report in the previous one.
+
+**After finishing section**
+
+- Open the report, show in Finder, macOS notification and sound.
+- Keep the Mac awake during the analysis.
+- Batch summary as a spreadsheet (CSV), when the folder has several DCPs.
+- **Watched folder**: with it on and the window open, every new DCP that finishes copying into
+  that folder is analysed by itself.
+
+## Shortcuts
+
+- ⌘O chooses the DCP folder, ⌘↩ generates the report (or compares, on the other page), ⌘. cancels,
+  ⇧⌘O opens the last report, ⌘1/⌘2 switch pages.
+- **File → Open Recent** and the *DCP folder* field bring back the last folders analysed.
+- While it works, the Dock icon shows the percentage; with the app in the background, a “✓” says
+  it finished.
+- **Compare reports** (⌘2): choose the JSON report from before and from after a fix; you get an
+  HTML with only what changed. To get the JSON, tick *JSON* in Report → Formats.
+
+## VF (version file)
+
+A VF only carries what changed — usually subtitles, sometimes new sound — and uses an OV's picture
+and sound. By the standards, a VF's name and CPL describe the **whole composition**. So:
+
+- The app **finds the OV by itself** in the folders next to the VF (and one level down). If it is
+  somewhere else, point to it in the **OV (for VF)** field. Once found, what lives in the OV is
+  tested as part of the VF, and the report says which OV was used.
+- With the OV, it also checks that each VF track's **hash** matches the OV's PKL and that both use
+  the **same standard** (SMPTE × Interop).
+- Without the OV, whatever depends on it shows as “in the OV, which was not found” — never as an
+  error. With the **Só VF** preset, those tests leave the table.
+- In a batch with several VFs of the same OV, the OV is read **only once**.
+
+## Several DCPs at once
+
+When you point to a folder with several DCPs, the app shows the list and asks:
+
+- **One report per DCP** — each with its own PDF, next to each DCP folder.
+- **A single report with every DCP** — it starts with the **batch summary** (worst result, how
+  many passed, with warnings and with errors, with a link to each) and then has each DCP's full
+  report, each on a new page. Name: `DCP Validator batch report <date time> (Passed).pdf`.
+
+## What else is in the report
+
+- Composition: IDs, duration in TC and frames, reels, tracks, markers, decoded ISDCF name.
+- Picture: J2K code stream parameters, frame-by-frame bitrate with a chart and thumbnails with the
+  subtitle drawn on top.
+- Sound: channel map, peak/RMS, loudness and an activity map of each channel across the film.
+- Subtitles: fonts, first and last subtitle, frames with the subtitle on the picture.
+- Sign language: where the interpreter appears (timeline) and a few frames.
+- Integrity: hash table, signatures, certificates and schema validation.
+- File list and folder snapshot.
+
+Encrypted DCPs work: whatever needs a KDM shows as *N/A*, and the rest is tested normally.
+
+## Command line
+
+```
+"/Applications/DCP Validator.app/Contents/MacOS/DCP Validator" --cli "/path/to/DCP"
+```
+
+Accepts several folders (or a folder with several DCPs). Main options: `-o <folder>`, `--html`,
+`--json`, `--csv`, `--relatorio-unico` (single report), `--vf`, `--ov <folder>`,
+`--hash rapido|nao`, `--disco hd`, `--decodificar todos|nao`, `--amostra N`,
+`--bv21 informar|ignorar`, `--so-problemas`, `--pdf-escuro`, `--idioma en`,
+`--conferido-por "Name"`, `--pular <IDs>`, `--comparar BEFORE.json AFTER.json`,
+`--listar-testes`, `--ajuda`. The exit code is 1 if any DCP has an error.
+
+## Requirements
+
+- Mac with Apple silicon and macOS 13 (Ventura) or later.
+- **On first launch**, the app downloads FFmpeg (only once, about 27 MB; needs internet).
+  It goes into a folder shared by the Onda Apps, so the other apps find it too.
+
+## Licences and privacy
+
+The app includes third-party software, each under its own licence; the list and full texts are in **Help → Third-Party Licences**. FFmpeg is downloaded separately on first launch, with its licence folder; its source code is published at https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
+
+The XML schemas (XSD) used to validate packages are those published by SMPTE and for Interop, redistributed unmodified.
+
+The app does not collect or send personal data or your files. It only goes online to check for updates and download components from GitHub.
+
+## Support
+
+Like the app? You can support its development with a coffee: https://buymeacoffee.com/guidelamuta (also in **Help → Support with a coffee**). It is optional: the app is and stays free.

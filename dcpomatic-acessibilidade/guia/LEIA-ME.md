@@ -1,0 +1,83 @@
+# DCP-o-matic Player Patcher
+
+*Desenvolvido por Onda Finalização*
+
+**Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player.**
+
+*macOS 11 (Big Sur) ou mais novo no Mac com chip Apple · macOS 13 (Ventura) ou mais novo no Mac Intel*
+
+O app baixa o DCP-o-matic 2 Player do site oficial, aplica o plugin de acessibilidade e instala o
+Player pronto. No Player aparece o menu **Acessibilidade**, com a janela de Libras e a
+audiodescrição. O plugin é software livre (GPL), como o próprio DCP-o-matic.
+
+O app abre em português e fala os mesmos 23 idiomas do Player (**Ajustes…** (⌘,)).
+
+---
+
+## Instalar
+
+1. Abra o `.dmg` e arraste o **DCP-o-matic Player Patcher** para a pasta **Applications**.
+   Se já houver uma versão lá, escolha **Substituir**.
+2. Abra o app. Na primeira vez o macOS bloqueia, porque o app não tem assinatura paga da Apple:
+   vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+   No macOS 14 ou anterior, basta clicar com o botão direito no app → **Abrir** → **Abrir**.
+   Depois disso ele abre normal.
+
+   Ou, de uma vez, pelo Terminal:
+   ```
+   xattr -dr com.apple.quarantine "/Applications/DCP-o-matic Player Patcher.app"
+   ```
+
+## Atualizações
+
+O app procura uma versão nova uma vez por dia. Quando encontra, mostra o que mudou e pergunta se
+pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: menu
+**DCP-o-matic Player Patcher → Verificar atualizações…**. Para ligar ou desligar a procura
+automática: **DCP-o-matic Player Patcher → Ajustes…** (⌘,).
+
+Se a versão nova do app trouxer um plugin mais novo, a janela avisa que o plugin do Player ficou
+antigo; clique em **Instalar** para atualizar só o plugin.
+
+---
+
+## Como usar
+
+1. Abra o app, escolha a versão do Player (estável ou beta) e o destino, e clique em **Instalar**.
+   O app baixa o Player, aplica o patch e o instala.
+2. Também dá para soltar o `.dmg` do Player (baixado do site) na janela ou no ícone do app.
+3. Rode o app de novo sempre que sair uma versão nova do Player — ou marque **Avisar quando sair
+   uma versão nova do Player**, que verifica o site a cada 6 horas.
+
+Para voltar ao Player original, use **Restaurar o Player original**.
+
+## No Player
+
+No DCP-o-matic 2 Player, abra o menu **Acessibilidade**:
+
+- **Janela de Libras** (⌥⌘L);
+- **Opacidade** da janela de Libras (o tamanho e a posição ficam memorizados);
+- **Audiodescrição:** desligada (⌥⌘0), mixada ao som do filme (⌥⌘1) ou só a audiodescrição (⌥⌘2);
+- **Volume da audiodescrição** (−6 a +12 dB).
+
+O menu Acessibilidade segue o idioma do próprio Player. DCPs criptografados funcionam depois que a
+KDM é carregada no Player.
+
+## Requisitos
+
+- Mac com chip Apple e macOS 11 (Big Sur) ou mais novo, ou Mac Intel com macOS 13 (Ventura) ou
+  mais novo.
+- Internet para baixar o Player (ou o `.dmg` do Player já baixado).
+
+## Licenças e privacidade
+
+O app inclui software de terceiros (o Sparkle, para as atualizações); os textos estão em **Ajuda → Licenças de terceiros**.
+
+O plugin que o app instala dentro do Player é software livre, sob a GNU GPL versão 2 ou posterior (a mesma licença do DCP-o-matic), sem nenhuma garantia. O código-fonte completo dele vai publicado junto de cada versão, em https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-plugin-source.zip").
+
+O DCP-o-matic é software livre de Carl Hetherington (https://dcpomatic.com). Este app e o plugin não são afiliados ao projeto DCP-o-matic nem endossados por ele; o nome só indica o programa com que funcionam. O app baixa o Player do site oficial e o modifica no seu Mac; ele não redistribui o DCP-o-matic.
+
+O app não coleta nem envia dados pessoais nem os seus arquivos. Ele só se conecta à internet para procurar atualizações no GitHub e para consultar e baixar o Player no site do DCP-o-matic.
+
+## Apoie o DCP-o-matic
+
+O DCP-o-matic é gratuito e feito por voluntários. Para apoiar o autor, Carl Hetherington: https://dcpomatic.com/donate (também em **Ajuda → Apoiar o DCP-o-matic**).

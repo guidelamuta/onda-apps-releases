@@ -1,18 +1,29 @@
+<img src="../assets/dcp-validator-icone.png" width="96" align="right" alt="">
+
 # DCP Validator
 
 **Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF.**
 
-*Tests a finished DCP with more than 40 checks and writes a PDF report.*
+[English](README-EN.md) · [Guia completo](guia/LEIA-ME.md) · [Histórico de versões](CHANGELOG.md)
 
-- **Baixar / Download:** [versão 1.5 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.5/dcp-validator-1.5.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/x-dcp-validator-v1.5)
-- **Requisitos / Requirements:** Mac com chip Apple · macOS 13 ou mais novo / Apple silicon Mac · macOS 13 or later
-- **Primeira abertura / First launch:** o app não é verificado pela Apple: no macOS 15+, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/DCP Validator.app"`. [Passo a passo / step by step](../README.md#instalar--install)
-- **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
-- **Apoie / Support:** [um café pelo Buy Me a Coffee / a coffee via Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — opcional, o app continua gratuito / optional, the app stays free
+![DCP Validator](../assets/dcp-validator.png)
 
-O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e o guia em inglês (`README-EN.md`).
-The `.dmg` contains the app, the Applications shortcut, the Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`).
+## Recursos
 
-`appcast.xml` nesta pasta é o feed que o app consulta para se atualizar. / `appcast.xml` in this folder is the feed the app checks for updates.
+- Mais de 40 testes: hashes, assinatura digital, esquemas XML, JPEG 2000 quadro a quadro, som, legendas, Libras, audiodescrição e nome ISDCF
+- Relatório em PDF (e HTML/JSON), em português ou inglês, com o resultado no nome do arquivo
+- Vários DCPs de uma vez, VF conferido junto com o OV e comparação de relatórios antes × depois
+- Pasta vigiada e linha de comando para automatizar
 
-*Desenvolvido por Onda Finalização · Developed by Onda Finalização*
+## Baixar e instalar
+
+- **Baixar:** [versão 1.5 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.5/dcp-validator-1.5.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/x-dcp-validator-v1.5)
+- **Requisitos:** Mac com chip Apple · macOS 13 (Ventura) ou mais novo
+- **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/DCP Validator.app"`. [Passo a passo](../README.md#instalar)
+- **Atualizações:** automáticas, pelo menu do app → *Verificar atualizações…*
+- **Apoie:** gostou do app? [Um café pelo Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — opcional, o app continua gratuito
+
+O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e em inglês (`README-EN.md`).
+`appcast.xml` nesta pasta é o feed que o app consulta para se atualizar.
+
+*Desenvolvido por Onda Finalização*

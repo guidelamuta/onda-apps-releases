@@ -1,0 +1,22 @@
+name: Sugestão / Suggestion
+description: Uma ideia para um dos apps / An idea for one of the apps
+labels: ["sugestão"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - DCP Tools
+        - DCP Validator
+        - DCP-o-matic Player Patcher
+        - DVD Digitizer
+        - XML Conformer
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Sugestão / Suggestion
+    validations:
+      required: true

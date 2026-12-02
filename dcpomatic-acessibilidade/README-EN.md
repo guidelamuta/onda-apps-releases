@@ -1,0 +1,31 @@
+<img src="../assets/dcpomatic-acessibilidade-icone.png" width="96" align="right" alt="">
+
+# DCP-o-matic Player Patcher
+
+**Adds sign language and audio description to the DCP-o-matic 2 Player.**
+
+[Português](README.md) · [Full guide](guia/README-EN.md) · [Version history](CHANGELOG.md)
+
+![DCP-o-matic Player Patcher](../assets/dcpomatic-acessibilidade.png)
+
+## Features
+
+- Downloads the DCP-o-matic 2 Player from the official site, checks its signature and applies the accessibility plugin
+- In the Player: sign language window (channel 15) and audio description mixed in or on its own, with volume
+- Notifies you when a new Player version is out; restores the original Player in one click
+- 23 languages, the same as the Player
+
+## Download and install
+
+- **Download:** [version 1.3 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.3/dcpomatic-acessibilidade-1.3.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/v-dcpomatic-acessibilidade-v1.3)
+- **Requirements:** Apple silicon (macOS 11+) or Intel (macOS 13+) Mac
+- **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/DCP-o-matic Player Patcher.app"`. [Step by step](../README-EN.md#install)
+- **Updates:** automatic, from the app menu → *Check for Updates…*
+- **Support DCP-o-matic:** the Player is free and made by volunteers; donate to its author, Carl Hetherington: [dcpomatic.com/donate](https://dcpomatic.com/donate)
+
+The plugin installed in the Player is free software (GNU GPL 2.0 or later); its complete source ships with each release as `…-plugin-source.zip`. DCP-o-matic is free software by Carl Hetherington (https://dcpomatic.com); this app is not affiliated with or endorsed by the DCP-o-matic project.
+
+The `.dmg` contains the app, the Applications shortcut, the Portuguese (`LEIA-ME.md`) and English (`README-EN.md`) guides.
+`appcast.xml` in this folder is the feed the app checks for updates.
+
+*Developed by Onda Finalização*

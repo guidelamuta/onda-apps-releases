@@ -1,0 +1,21 @@
+# DCP-o-matic Player Patcher — histórico de versões / version history
+
+## 1.3 — 2026-12-02
+
+- Apoiar o DCP-o-matic (doação ao autor do Player) no fim do menu Ajuda e no Sobre.
+- *Support DCP-o-matic (donation to the Player's author) at the end of the Help menu and in About.*
+
+## 1.2 — 2026-12-02
+
+- Ajuda → Licenças de terceiros; código-fonte do plugin GPL publicado com cada versão; aviso de não afiliação ao DCP-o-matic.
+- *Help → Third-Party Licences; GPL plugin source published with each release; notice of non-affiliation with DCP-o-matic.*
+
+## 1.1 — 2026-11-27
+
+- Novo nome: DCP-o-matic Player Patcher (antes DCP-o-matic Patch Acessibilidade); aviso quando o plugin do Player fica antigo.
+- *New name: DCP-o-matic Player Patcher (formerly DCP-o-matic Patch Acessibilidade); notice when the Player's plugin is out of date.*
+
+## 1.0 — 2026-11-27
+
+- Primeira versão online, com atualização automática.
+- *First online version, with automatic updates.*
