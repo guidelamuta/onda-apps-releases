@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Tools",
-    "version": "1.5",
-    "short": "1.5",
+    "version": "1.6",
+    "short": "1.6",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.5/dcp-tools-1.5.dmg",
-    "length": 11573279,
-    "signature": "4z80LNOW81bBuT8p8J9f4grhQamxQNEUr4amaf1e7hJESH2YGk2Um29hmRRc3wqswA5XB3DzQsY0GKxNEYSEAg==",
-    "notes": "<ul>\n<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>\n<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>\n</ul>\n<ul>\n<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>\n<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>\n</ul>",
-    "date": "Wed, 02 Dec 2026 21:11:10 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.6/dcp-tools-1.6.dmg",
+    "length": 11578614,
+    "signature": "x+422yqcfOXsWnCjh+uhBY3a7ZvlXOshKTIH8zruY1Y78RI5BJhh3FuKusQ79An9C/HBud+f441lzOvpgQlKCw==",
+    "notes": "<ul>\n<li>Gostou do app? Agora dá para apoiar o desenvolvimento com um café: **Ajuda → Apoiar com um café (Buy Me a Coffee)**, ou https://buymeacoffee.com/guidelamuta. É opcional; o app continua gratuito.</li>\n</ul>\n<ul>\n<li>Like the app? You can now support its development with a coffee: **Help → Support with a coffee (Buy Me a Coffee)**, or https://buymeacoffee.com/guidelamuta. Optional; the app stays free.</li>\n</ul>",
+    "date": "Wed, 02 Dec 2026 21:33:12 +0000"
   }
 ]
