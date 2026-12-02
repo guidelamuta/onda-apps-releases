@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Tools",
-    "version": "1.4",
-    "short": "1.4",
+    "version": "1.5",
+    "short": "1.5",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.4/dcp-tools-1.4.dmg",
-    "length": 11557900,
-    "signature": "ZfUvFR5kcuGO5mo5KxJEor4EbJLvPEzSyS1QnbNNyiV3qACnIJTg+dVrU9/uUhU1kBKCtdkA4cLYSPZqVii6Cg==",
-    "notes": "<p>**Novo na 1.4**</p>\n<ul>\n<li>**Aba Conferir (⌘3):** assista, quadro a quadro, a um WAV de Libras (canal 15) ou a um vídeo VP9 já convertido. Um WAV aberto pelo Finder ou solto no ícone do Dock vai direto para ela.</li>\n<li>**Barra do player nova** na prévia e no Conferir: trilha larga para achar o ponto, tempo em minutos:segundos:quadros, um quadro para trás/frente e voltar ao início.</li>\n<li>Barra lateral: o andamento cabe numa linha (&quot;83 % concluído&quot;).</li>\n</ul>\n<p>**New in 1.4**</p>\n<ul>\n<li>**Check tab (⌘3):** watch a sign language WAV (channel 15) or an already converted VP9 video, frame by frame. A WAV opened from the Finder or dropped on the Dock icon goes straight to it.</li>\n<li>**New player bar** in the preview and in Check: a wide track to find the spot, time in minutes:seconds:frames, one frame back/forward and back to start.</li>\n<li>Sidebar: progress fits on one line (&quot;83% done&quot;).</li>\n</ul>",
-    "date": "Fri, 27 Nov 2026 17:53:43 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.5/dcp-tools-1.5.dmg",
+    "length": 11573279,
+    "signature": "4z80LNOW81bBuT8p8J9f4grhQamxQNEUr4amaf1e7hJESH2YGk2Um29hmRRc3wqswA5XB3DzQsY0GKxNEYSEAg==",
+    "notes": "<ul>\n<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>\n<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>\n</ul>\n<ul>\n<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>\n<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>\n</ul>",
+    "date": "Wed, 02 Dec 2026 21:11:10 +0000"
   }
 ]
