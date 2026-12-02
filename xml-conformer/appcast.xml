@@ -4,21 +4,19 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 1.4</title>
-      <pubDate>Wed, 02 Dec 2026 21:12:00 +0000</pubDate>
-      <sparkle:version>1.4</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>XML Conformer 1.5</title>
+      <pubDate>Wed, 02 Dec 2026 21:33:53 +0000</pubDate>
+      <sparkle:version>1.5</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>
-<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>
+<li>Gostou do app? Agora dá para apoiar o desenvolvimento com um café: **Ajuda → Apoiar com um café (Buy Me a Coffee)**, ou https://buymeacoffee.com/guidelamuta. É opcional; o app continua gratuito.</li>
 </ul>
 <ul>
-<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>
-<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>
+<li>Like the app? You can now support its development with a coffee: **Help → Support with a coffee (Buy Me a Coffee)**, or https://buymeacoffee.com/guidelamuta. Optional; the app stays free.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.4/xml-conformer-1.4.dmg" length="16981594" type="application/octet-stream"
-                 sparkle:edSignature="y/Sj2QY1fFGv1ElLrCV2iWYjH3aU4lSP5V6QuQGVKJclV/siNEBmfYxkUvjMDkqTlPfT6B3WGLXFO67ZN8GVBw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.5/xml-conformer-1.5.dmg" length="16982486" type="application/octet-stream"
+                 sparkle:edSignature="5l/MTGUREY8Le3UxkJokUnFzdDb5mjnJl5B4YpJH+foe1OCiXEge5XBuBcCrzGiKhMihsJZBPSvoc3onKPhCAA=="/>
     </item>
   </channel>
 </rss>

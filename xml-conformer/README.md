@@ -4,7 +4,7 @@
 
 *Converts Premiere, Final Cut, Avid, Resolve and EDL timelines into an XML that DaVinci Resolve imports without getting scale, speed and transitions wrong.*
 
-- **Baixar / Download:** [versão 1.4 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.4/xml-conformer-1.4.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/r-xml-conformer-v1.4)
+- **Baixar / Download:** [versão 1.5 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.5/xml-conformer-1.5.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/r-xml-conformer-v1.5)
 - **Requisitos / Requirements:** Mac com chip Apple · macOS 14 ou mais novo / Apple silicon Mac · macOS 14 or later
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
 
