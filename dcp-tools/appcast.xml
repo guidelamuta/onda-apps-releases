@@ -4,19 +4,19 @@
     <title>DCP Tools</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Tools 1.7</title>
-      <pubDate>Wed, 02 Dec 2026 23:39:53 +0000</pubDate>
-      <sparkle:version>1.7</sparkle:version>
-      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <title>DCP Tools 1.8</title>
+      <pubDate>Wed, 02 Dec 2026 23:51:09 +0000</pubDate>
+      <sparkle:version>1.8</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>No rodapé da barra lateral, o link para apoiar com um café (Buy Me a Coffee) no lugar do crédito; o Sobre não tem mais a linha de crédito.</li>
-<li>*The sidebar footer shows the Buy Me a Coffee link instead of the credit line; About no longer has the credit line.*</li>
+<li>O app não traz mais o crédito &quot;Desenvolvido por Onda Finalização&quot; nas informações do Finder (Obter Informações).</li>
+<li>*The app no longer carries the &quot;Developed by Onda Finalização&quot; credit in Finder info (Get Info).*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.7/dcp-tools-1.7.dmg" length="11580354" type="application/octet-stream"
-                 sparkle:edSignature="Fpjy8ceNIsqP20d3PvrLaa3AVlJoAcCqvPOKCQKk2tQZ7QV+veYLgTSBmrQpJmG1ks+yoy0fg62t1Q95J7kOBA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.8/dcp-tools-1.8.dmg" length="11581448" type="application/octet-stream"
+                 sparkle:edSignature="UDoCwt/er92rtpZY2oKOHAEfuBO5QBvzF/oN93bUIBdsg9E16xsN/HDp/GSqB54HfN1E2vsLON8UhgMujS+tAw=="/>
     </item>
   </channel>
 </rss>
