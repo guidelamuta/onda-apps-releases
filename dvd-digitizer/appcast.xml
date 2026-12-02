@@ -4,21 +4,19 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 1.9</title>
-      <pubDate>Wed, 02 Dec 2026 21:11:47 +0000</pubDate>
-      <sparkle:version>1.9</sparkle:version>
-      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+      <title>DVD Digitizer 2.0</title>
+      <pubDate>Wed, 02 Dec 2026 21:37:47 +0000</pubDate>
+      <sparkle:version>2.0</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>
-<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>
+<li>Gostou do app? Agora dá para apoiar o desenvolvimento com um café: **Ajuda → Apoiar com um café (Buy Me a Coffee)**, ou https://buymeacoffee.com/guidelamuta. É opcional; o app continua gratuito.</li>
 </ul>
 <ul>
-<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>
-<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>
+<li>Like the app? You can now support its development with a coffee: **Help → Support with a coffee (Buy Me a Coffee)**, or https://buymeacoffee.com/guidelamuta. Optional; the app stays free.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.9/dvd-digitizer-1.9.dmg" length="2544803" type="application/octet-stream"
-                 sparkle:edSignature="lfjYwVWujt/05d/JD6r28PeZQJg6HR9RHHrYLFkQR42no9OiFIS6AYz9N2ui/WhEwosZp2SYJZAze2D7jKfuBQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.0/dvd-digitizer-2.0.dmg" length="2551282" type="application/octet-stream"
+                 sparkle:edSignature="6JM+KgUFn9qcq1lj2s9NZ4mRcWK4iSI1xYk5F2dywGQeT6vKRcLapeGYP7Uw9/Bm7abrLBohwUdTBlNdG147Dg=="/>
     </item>
   </channel>
 </rss>
