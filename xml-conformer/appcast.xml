@@ -4,19 +4,21 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 1.3</title>
-      <pubDate>Fri, 27 Nov 2026 13:14:45 +0000</pubDate>
-      <sparkle:version>1.3</sparkle:version>
-      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <title>XML Conformer 1.4</title>
+      <pubDate>Wed, 02 Dec 2026 21:12:00 +0000</pubDate>
+      <sparkle:version>1.4</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>FFmpeg novo (ffmpeg-9.1-onda1): compilado por nós a partir do código-fonte oficial, só com o que o app usa, menor (27 MB) e com o código-fonte publicado ao lado. Baixa uma vez só na primeira abertura depois da atualização.</li>
+<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>
+<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>
 </ul>
 <ul>
-<li>New FFmpeg (ffmpeg-9.1-onda1): built by us from the official source with only what the app uses, smaller (27 MB), with its source code published beside it. It downloads once, the first time the app opens after the update.</li>
+<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>
+<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.3/xml-conformer-1.3.dmg" length="16933788" type="application/octet-stream"
-                 sparkle:edSignature="DcR4jrL/lhpoCFSire6T1wZLw8+dMKoN8xEzoHi3ryG382bTK97fgO/J9pAggy3EhtYxpL0x5kZnj5/Y82J2Cg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.4/xml-conformer-1.4.dmg" length="16981594" type="application/octet-stream"
+                 sparkle:edSignature="y/Sj2QY1fFGv1ElLrCV2iWYjH3aU4lSP5V6QuQGVKJclV/siNEBmfYxkUvjMDkqTlPfT6B3WGLXFO67ZN8GVBw=="/>
     </item>
   </channel>
 </rss>
