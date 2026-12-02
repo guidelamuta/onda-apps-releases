@@ -17,7 +17,7 @@
 
 ## Download and install
 
-- **Download:** [version 1.5 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.5/xml-conformer-1.5.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/r-xml-conformer-v1.5)
+- **Download:** [version 1.6 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.6/xml-conformer-1.6.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/r-xml-conformer-v1.6)
 - **Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/XML Conformer.app"`. [Step by step](../README-EN.md#install)
 - **Updates:** automatic, from the app menu → *Check for Updates…*
