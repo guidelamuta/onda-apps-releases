@@ -1,5 +1,10 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2.2 — 2026-12-02
+
+- O app não traz mais o crédito "Desenvolvido por Onda Finalização" nas informações do Finder (Obter Informações).
+- *The app no longer carries the "Developed by Onda Finalização" credit in Finder info (Get Info).*
+
 ## 2.1 — 2026-12-02
 
 - Desentrelaçamento mais fiel: o QTGMC reconstrói as linhas com o EEDI3 (diagonais limpas, sem "escadinha") e com o source match, que mantém as linhas originais do disco (fidelidade de 41 para 44 dB).
