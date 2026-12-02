@@ -1,5 +1,10 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 1.5 — 2026-12-02
+
+- O app não traz mais o crédito "Desenvolvido por Onda Finalização" nas informações do Finder (Obter Informações).
+- *The app no longer carries the "Developed by Onda Finalização" credit in Finder info (Get Info).*
+
 ## 1.4 — 2026-12-02
 
 - Na barra de baixo, o link para apoiar o DCP-o-matic (doação ao autor do Player) no lugar do crédito; o Sobre não tem mais a linha de crédito.
