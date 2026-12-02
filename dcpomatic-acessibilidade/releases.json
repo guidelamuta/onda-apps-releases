@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP-o-matic Player Patcher",
-    "version": "1.1",
-    "short": "1.1",
+    "version": "1.2",
+    "short": "1.2",
     "minos": "11.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.1/dcpomatic-acessibilidade-1.1.dmg",
-    "length": 2769390,
-    "signature": "3g3zxjvXRzRyvhXkAvWn+7vaPyG+r0wyqt7e+Xqlw5yboJO+lkWvdLcfNkIS6gvB9y4TIt6LSfdbINgl4hs3BA==",
-    "notes": "<ul>\n<li>Novo nome: DCP-o-matic Player Patcher (antes &quot;DCP-o-matic Patch Acessibilidade&quot;).</li>\n<li>Plugin atualizado (o item de versão no menu Acessibilidade do Player mostra o nome novo): abra o app e clique em Instalar para atualizar só o plugin.</li>\n<li>Aviso quando o plugin do Player fica mais antigo que o do app; janela de download revisada.</li>\n</ul>\n<ul>\n<li>New name: DCP-o-matic Player Patcher (formerly &quot;DCP-o-matic Patch Acessibilidade&quot;).</li>\n<li>Updated plugin (the version item in the Player&#x27;s Accessibility menu shows the new name): open the app and click Install to update just the plugin.</li>\n<li>Notice when the Player&#x27;s plugin is older than the app&#x27;s; revised download window.</li>\n</ul>",
-    "date": "Fri, 27 Nov 2026 12:56:19 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.2/dcpomatic-acessibilidade-1.2.dmg",
+    "length": 2772721,
+    "signature": "N1nQ4r+x5Ok0Uw15LQEfmTWCm4DUNWsuYUHMDEN/Rqp88OUbNCPM/JwnuA3M4YmMrOhrghOuilK/eWv4WL8YBg==",
+    "notes": "<ul>\n<li>Novo item no menu Ajuda: **Licenças de terceiros**.</li>\n<li>O plugin de acessibilidade é GPL 2.0 ou posterior: o código-fonte completo dele vai junto desta versão (dcpomatic-player-patcher-1.2-plugin-source.zip). O plugin não mudou; não é preciso reinstalá-lo.</li>\n<li>Aviso de que o app não é afiliado ao projeto DCP-o-matic.</li>\n</ul>\n<ul>\n<li>New Help menu item: **Third-Party Licences**.</li>\n<li>The accessibility plugin is GPL 2.0 or later: its complete source ships with this release (dcpomatic-player-patcher-1.2-plugin-source.zip). The plugin did not change; no need to reinstall it.</li>\n<li>Notice that the app is not affiliated with the DCP-o-matic project.</li>\n</ul>",
+    "date": "Wed, 02 Dec 2026 21:11:36 +0000"
   }
 ]
