@@ -7,6 +7,7 @@
 - **Baixar / Download:** [versão 1.3 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.3/dcpomatic-acessibilidade-1.3.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/v-dcpomatic-acessibilidade-v1.3)
 - **Requisitos / Requirements:** Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) / Apple silicon (macOS 11+) or Intel (macOS 13+) Mac
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
+- **Apoie o DCP-o-matic / Support DCP-o-matic:** [doação ao autor do Player, Carl Hetherington / donate to the Player's author, Carl Hetherington](https://dcpomatic.com/donate)
 
 O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e o guia em inglês (`README-EN.md`).
 The `.dmg` contains the app, the Applications shortcut, the Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`).

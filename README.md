@@ -38,6 +38,18 @@ assinatura da Onda. A pasta de cada app tem o `appcast.xml` que ele consulta.
 Check for Updates…). Every update is signed (EdDSA) and the app only installs what carries Onda's
 signature. Each app's folder holds the `appcast.xml` it checks.*
 
+## Apoie / Support
+
+Os apps são gratuitos. Se eles ajudam no seu trabalho, você pode apoiar o desenvolvimento com um café:
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer e
+XML Conformer). O DCP-o-matic Player Patcher funciona sobre o DCP-o-matic, que é gratuito e feito por
+voluntários: para ele, apoie o autor do Player em [dcpomatic.com/donate](https://dcpomatic.com/donate).
+
+*The apps are free. If they help your work, you can support their development with a coffee:
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer and
+XML Conformer). DCP-o-matic Player Patcher builds on DCP-o-matic, which is free and made by volunteers: for it,
+support the Player's author at [dcpomatic.com/donate](https://dcpomatic.com/donate).*
+
 ## Licenças / Licences
 
 Cada app traz, em **Ajuda → Licenças de terceiros**, os textos de licença do software de terceiros que vai

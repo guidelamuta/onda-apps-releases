@@ -7,6 +7,7 @@
 - **Baixar / Download:** [versão 1.6 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.6/dcp-tools-1.6.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/z-dcp-tools-v1.6)
 - **Requisitos / Requirements:** Mac com chip Apple · macOS 13 ou mais novo / Apple silicon Mac · macOS 13 or later
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
+- **Apoie / Support:** [um café pelo Buy Me a Coffee / a coffee via Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — opcional, o app continua gratuito / optional, the app stays free
 
 O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e o guia em inglês (`README-EN.md`).
 The `.dmg` contains the app, the Applications shortcut, the Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`).

@@ -7,6 +7,7 @@
 - **Baixar / Download:** [versão 2.0 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.0/dvd-digitizer-2.0.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/t-dvd-digitizer-v2.0)
 - **Requisitos / Requirements:** Mac com chip Apple · macOS 14 ou mais novo (motores opcionais: macOS 15; super-resolução da Apple: macOS 26) / Apple silicon Mac · macOS 14 or later (optional engines: macOS 15; Apple super resolution: macOS 26)
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
+- **Apoie / Support:** [um café pelo Buy Me a Coffee / a coffee via Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — opcional, o app continua gratuito / optional, the app stays free
 
 O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e o guia em inglês (`README-EN.md`).
 The `.dmg` contains the app, the Applications shortcut, the Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`).
