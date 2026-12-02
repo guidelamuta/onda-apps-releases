@@ -4,7 +4,7 @@
 
 *Tests a finished DCP with more than 40 checks and writes a PDF report.*
 
-- **Baixar / Download:** [versão 1.3 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.3/dcp-validator-1.3.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/x-dcp-validator-v1.3)
+- **Baixar / Download:** [versão 1.4 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.4/dcp-validator-1.4.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/x-dcp-validator-v1.4)
 - **Requisitos / Requirements:** Mac com chip Apple · macOS 13 ou mais novo / Apple silicon Mac · macOS 13 or later
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
 
