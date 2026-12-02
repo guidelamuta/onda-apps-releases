@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Validator",
-    "version": "1.4",
-    "short": "1.4",
+    "version": "1.5",
+    "short": "1.5",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.4/dcp-validator-1.4.dmg",
-    "length": 31526278,
-    "signature": "mliUIoqmUANA3OycyK8smsM/GBs/cl2gbAgMtc8fNx/6zNhMJvZE0ulx4JA1fzIRXrvir6A3peIx2VOynjq6Cg==",
-    "notes": "<ul>\n<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>\n<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>\n</ul>\n<ul>\n<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>\n<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>\n</ul>",
-    "date": "Wed, 02 Dec 2026 21:11:25 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.5/dcp-validator-1.5.dmg",
+    "length": 31526069,
+    "signature": "7KgqBEp9iVG0WWtxsozELRBV9jwis2QqY2qJbRr3Od1GBzICXSlZSnfMF+CD5uD6p080qXuQs6/htcT0ZlnwCw==",
+    "notes": "<ul>\n<li>Gostou do app? Agora dá para apoiar o desenvolvimento com um café: **Ajuda → Apoiar com um café (Buy Me a Coffee)**, ou https://buymeacoffee.com/guidelamuta. É opcional; o app continua gratuito.</li>\n</ul>\n<ul>\n<li>Like the app? You can now support its development with a coffee: **Help → Support with a coffee (Buy Me a Coffee)**, or https://buymeacoffee.com/guidelamuta. Optional; the app stays free.</li>\n</ul>",
+    "date": "Wed, 02 Dec 2026 21:33:28 +0000"
   }
 ]
