@@ -4,23 +4,21 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 1.8</title>
-      <pubDate>Tue, 01 Dec 2026 09:51:04 +0000</pubDate>
-      <sparkle:version>1.8</sparkle:version>
-      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <title>DVD Digitizer 1.9</title>
+      <pubDate>Wed, 02 Dec 2026 21:11:47 +0000</pubDate>
+      <sparkle:version>1.9</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Filme restaurado sem resto de entrelaçamento: em todo quadro, só os pixels com pente e movimento (olho piscando, cabelo, roupa listrada se mexendo) são reconstruídos pelo QTGMC no mesmo instante; o que está parado fica intacto. Antes, um quadro com o pente só numa área pequena passava como limpo.</li>
-<li>A escolha do quadro repetido da 3:2 agora é medida no quadro original (os reparos não mudam mais qual quadro sai).</li>
+<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>
+<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>
 </ul>
 <ul>
-<li>Restored film with no leftover interlacing: on every frame, only the pixels that are combed and moving (a blinking eye, hair, a striped shirt in motion) are rebuilt by QTGMC at the same instant; still areas stay untouched. Before, a frame combed only in a small area passed as clean.</li>
-<li>The 3:2 repeated frame is now chosen on the original frames (the repairs no longer change which frame is dropped).</li>
-</ul>
-<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>
-<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.8/dvd-digitizer-1.8.dmg" length="2533978" type="application/octet-stream"
-                 sparkle:edSignature="L8gNHPa3fqznGLvD0+nIfH9HuWl5YhTrANZQT4U1ls/eE9U1g7JYmXeWKhLw0iPzgMM1Y9qq8pnip28aAvHnDA=="/>
+<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>
+<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.9/dvd-digitizer-1.9.dmg" length="2544803" type="application/octet-stream"
+                 sparkle:edSignature="lfjYwVWujt/05d/JD6r28PeZQJg6HR9RHHrYLFkQR42no9OiFIS6AYz9N2ui/WhEwosZp2SYJZAze2D7jKfuBQ=="/>
     </item>
   </channel>
 </rss>

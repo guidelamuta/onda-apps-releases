@@ -1,13 +1,13 @@
 [
   {
     "name": "DVD Digitizer",
-    "version": "1.8",
-    "short": "1.8",
+    "version": "1.9",
+    "short": "1.9",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.8/dvd-digitizer-1.8.dmg",
-    "length": 2533978,
-    "signature": "L8gNHPa3fqznGLvD0+nIfH9HuWl5YhTrANZQT4U1ls/eE9U1g7JYmXeWKhLw0iPzgMM1Y9qq8pnip28aAvHnDA==",
-    "notes": "<ul>\n<li>Filme restaurado sem resto de entrelaçamento: em todo quadro, só os pixels com pente e movimento (olho piscando, cabelo, roupa listrada se mexendo) são reconstruídos pelo QTGMC no mesmo instante; o que está parado fica intacto. Antes, um quadro com o pente só numa área pequena passava como limpo.</li>\n<li>A escolha do quadro repetido da 3:2 agora é medida no quadro original (os reparos não mudam mais qual quadro sai).</li>\n</ul>\n<ul>\n<li>Restored film with no leftover interlacing: on every frame, only the pixels that are combed and moving (a blinking eye, hair, a striped shirt in motion) are rebuilt by QTGMC at the same instant; still areas stay untouched. Before, a frame combed only in a small area passed as clean.</li>\n<li>The 3:2 repeated frame is now chosen on the original frames (the repairs no longer change which frame is dropped).</li>\n</ul>\n<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>\n<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>",
-    "date": "Tue, 01 Dec 2026 09:51:04 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v1.9/dvd-digitizer-1.9.dmg",
+    "length": 2544803,
+    "signature": "lfjYwVWujt/05d/JD6r28PeZQJg6HR9RHHrYLFkQR42no9OiFIS6AYz9N2ui/WhEwosZp2SYJZAze2D7jKfuBQ==",
+    "notes": "<ul>\n<li>Novo item no menu Ajuda: **Licenças de terceiros**, com os textos de licença do software de terceiros que vai dentro do app.</li>\n<li>Guias com a seção &quot;Licenças e privacidade&quot; e os requisitos de macOS no topo.</li>\n</ul>\n<ul>\n<li>New Help menu item: **Third-Party Licences**, with the licence texts of the third-party software inside the app.</li>\n<li>Guides with a &quot;Licences and privacy&quot; section and the macOS requirements at the top.</li>\n</ul>",
+    "date": "Wed, 02 Dec 2026 21:11:47 +0000"
   }
 ]
