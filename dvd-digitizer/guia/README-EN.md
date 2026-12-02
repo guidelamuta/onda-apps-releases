@@ -59,8 +59,8 @@ engine that is not installed are greyed out.
 | **Best quality MP4** | High H.264, square pixels, every audio track in AAC. |
 | **For editing (ProRes 422)** | Square pixels and PCM audio: cuts on any frame in Premiere, Resolve or Final Cut. |
 | **Small and quick** | H.265 on the Mac's media engine, small file. |
-| **1080p · Apple SR (natural)** | Apple super resolution, 50% AI detail, with the disc's grain: the most natural. |
-| **1080p · Real-ESRGAN general** | 45% AI detail, 20% denoise, with the disc's grain. |
+| **1080p · Apple SR (natural)** | Apple super resolution, 50% AI detail, with fine film grain: the most natural. |
+| **1080p · Real-ESRGAN general** | 45% AI detail, 20% denoise, with fine film grain. |
 | **1080p · max detail (x4plus)** | 35% AI detail; about 1.5 frames/s (hours per feature). |
 | **1080p · classic (Lanczos, no AI)** | Classic enlargement: nothing invented. |
 
@@ -173,7 +173,14 @@ the same duration as the sound.
 
 Without them, the app uses FFmpeg. With them, the picture is better:
 
-- **QTGMC**: the reference deinterlacer, with motion compensation (about real time on an M3 Ultra Mac).
+- **QTGMC**: the reference deinterlacer, with motion compensation. The app uses EEDI3 to rebuild the
+  missing lines (clean diagonals, no staircase) and source matching, which keeps the disc's own lines
+  in the output instead of redrawing them (measured: 41 → 44 dB fidelity).
+- **Colour-only lines**: on film encoded as interlaced, each field keeps its own colour and fine
+  colour stripes appear on dark and saturated areas; the app removes them without touching brightness.
+- **Frames rescued by the cadence**: when field matching comes out combed but the surrounding 3:2
+  pattern points to another, clean match, the app uses that one: the frame keeps all its detail
+  instead of being rebuilt from one field.
 - **No leftover interlacing (restoration)**: on film, besides rebuilding with QTGMC the whole frames
   that come out combed, the app builds a "combed and moving" mask on every frame and rebuilds only
   those pixels, at the same instant: a blinking eye or a turning head comes out clean even when the
@@ -182,10 +189,13 @@ Without them, the app uses FFmpeg. With them, the picture is better:
 - **Real-ESRGAN**: AI upscaling to 1080p, on the GPU.
 - **Apple super resolution** (macOS 26 or later): temporal upscaling that keeps detail steady from
   frame to frame. The model is downloaded once by macOS itself, with the **Download Model** button.
-- **"Natural" upscale**: AI is used only as seasoning over a faithful enlargement; **AI detail**
-  sets how much goes in, and **Keep the film grain** puts the disc's grain back. The value can be
-  dragged or typed in the field beside it (the same for **AI denoise**). Below the control, the value
-  measured for the chosen upscaler is shown, with **Use** to go back to it.
+- **"Natural" upscale**: AI is used only as seasoning over a faithful enlargement, and only on
+  brightness (the colour stays that of the faithful enlargement, no colour smears); the detail is
+  soft-limited so it cannot make halos on edges. **AI detail** sets how much goes in, and **Keep the
+  film grain** adds fine film grain at the new size, as strong as the disc's own (instead of the DVD's
+  grain enlarged into soft blobs). The value can be dragged or typed in the field beside it (the same
+  for **AI denoise**). Below the control, the value measured for the chosen upscaler is shown, with
+  **Use** to go back to it.
 
 To get the engines: **DVD Digitizer → Settings… → Engines → Download Engines…**. The app downloads
 everything by itself, in one package (about 325 MB, once), with no Homebrew or Terminal. Needs

@@ -1,5 +1,18 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2.1 — 2026-12-02
+
+- Desentrelaçamento mais fiel: o QTGMC reconstrói as linhas com o EEDI3 (diagonais limpas, sem "escadinha") e com o source match, que mantém as linhas originais do disco (fidelidade de 41 para 44 dB).
+- Filme sem linhas na cor: listras finas de cor em áreas escuras e saturadas (de filme codificado como entrelaçado) são removidas sem tocar no brilho.
+- Quadros resgatados pela cadência 3:2: quando o casamento de campos sai penteado mas o padrão em volta indica um casamento limpo, o app usa esse e o quadro mantém todo o detalhe.
+- Ampliação com IA mais natural: a IA só mexe no brilho (sem manchas de cor), o detalhe tem limite suave (sem halos) e o grão é de filme fino no tamanho novo, na intensidade do grão do disco.
+- More faithful deinterlacing: QTGMC rebuilds the lines with EEDI3 (clean diagonals, no staircase) and source matching, which keeps the disc's own lines (fidelity from 41 to 44 dB).
+- Film without colour lines: fine colour stripes on dark and saturated areas (from film encoded as interlaced) are removed without touching brightness.
+- Frames rescued by the 3:2 cadence: when field matching comes out combed but the surrounding pattern points to a clean match, the app uses it and the frame keeps all its detail.
+- More natural AI upscaling: the AI only touches brightness (no colour smears), the detail is soft-limited (no halos) and the grain is fine film grain at the new size, as strong as the disc's own.
+- Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.
+- Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.
+
 ## 2.0 — 2026-12-02
 
 - Apoiar com um café (Buy Me a Coffee) no menu Ajuda e no Sobre.

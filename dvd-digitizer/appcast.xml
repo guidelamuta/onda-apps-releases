@@ -4,19 +4,29 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 2.0</title>
-      <pubDate>Wed, 02 Dec 2026 21:37:47 +0000</pubDate>
-      <sparkle:version>2.0</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <title>DVD Digitizer 2.1</title>
+      <pubDate>Wed, 02 Dec 2026 23:37:20 +0000</pubDate>
+      <sparkle:version>2.1</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Gostou do app? Agora dá para apoiar o desenvolvimento com um café: **Ajuda → Apoiar com um café (Buy Me a Coffee)**, ou https://buymeacoffee.com/guidelamuta. É opcional; o app continua gratuito.</li>
+<li>Desentrelaçamento mais fiel: o QTGMC reconstrói as linhas com o EEDI3 (diagonais limpas, sem &quot;escadinha&quot;) e com o source match, que mantém as linhas originais do disco (fidelidade de 41 para 44 dB).</li>
+<li>Filme sem linhas na cor: listras finas de cor em áreas escuras e saturadas (de filme codificado como entrelaçado) são removidas sem tocar no brilho.</li>
+<li>Quadros resgatados pela cadência 3:2: quando o casamento de campos sai penteado mas o padrão em volta indica um casamento limpo, o app usa esse e o quadro mantém todo o detalhe.</li>
+<li>Ampliação com IA mais natural: a IA só mexe no brilho (sem manchas de cor), o detalhe tem limite suave (sem halos) e o grão é de filme fino no tamanho novo, na intensidade do grão do disco.</li>
 </ul>
 <ul>
-<li>Like the app? You can now support its development with a coffee: **Help → Support with a coffee (Buy Me a Coffee)**, or https://buymeacoffee.com/guidelamuta. Optional; the app stays free.</li>
-</ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.0/dvd-digitizer-2.0.dmg" length="2551282" type="application/octet-stream"
-                 sparkle:edSignature="6JM+KgUFn9qcq1lj2s9NZ4mRcWK4iSI1xYk5F2dywGQeT6vKRcLapeGYP7Uw9/Bm7abrLBohwUdTBlNdG147Dg=="/>
+<li>More faithful deinterlacing: QTGMC rebuilds the lines with EEDI3 (clean diagonals, no staircase) and source matching, which keeps the disc&#x27;s own lines (fidelity from 41 to 44 dB).</li>
+<li>Film without colour lines: fine colour stripes on dark and saturated areas (from film encoded as interlaced) are removed without touching brightness.</li>
+<li>Frames rescued by the 3:2 cadence: when field matching comes out combed but the surrounding pattern points to a clean match, the app uses it and the frame keeps all its detail.</li>
+<li>More natural AI upscaling: the AI only touches brightness (no colour smears), the detail is soft-limited (no halos) and the grain is fine film grain at the new size, as strong as the disc&#x27;s own.</li>
+</ul>
+<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>
+<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>
+<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
+<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.1/dvd-digitizer-2.1.dmg" length="2556645" type="application/octet-stream"
+                 sparkle:edSignature="Dq/1VUQ90hPCxtqBeB/R6Q14dbN6tXQOGI9JaoeECp2hhktIk0rtaamMsDBf8LL7O3mcIjidHeb7o+dIAEZvBw=="/>
     </item>
   </channel>
 </rss>

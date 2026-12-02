@@ -61,8 +61,8 @@ que não está instalado aparecem em cinza.
 | **MP4 na melhor qualidade** | H.264 alto, pixels quadrados, todos os áudios em AAC. |
 | **Para edição (ProRes 422)** | Pixels quadrados e áudio PCM: corta em qualquer quadro no Premiere, Resolve ou Final Cut. |
 | **Pequeno e rápido** | H.265 no chip de mídia do Mac, arquivo pequeno. |
-| **1080p · Apple SR (natural)** | Super-resolução da Apple, detalhe da IA 50%, com o grão do disco: a mais natural. |
-| **1080p · Real-ESRGAN geral** | Detalhe da IA 45%, limpeza 20%, com o grão do disco. |
+| **1080p · Apple SR (natural)** | Super-resolução da Apple, detalhe da IA 50%, com grão de filme fino: a mais natural. |
+| **1080p · Real-ESRGAN geral** | Detalhe da IA 45%, limpeza 20%, com grão de filme fino. |
 | **1080p · detalhe máximo (x4plus)** | Detalhe da IA 35%; cerca de 1,5 quadro/s (horas por longa). |
 | **1080p · clássico (Lanczos, sem IA)** | Ampliação clássica: nada inventado. |
 
@@ -176,8 +176,14 @@ esperada e a mesma duração do som.
 
 Sem eles, o app usa o FFmpeg. Com eles, a imagem fica melhor:
 
-- **QTGMC**: o desentrelaçador de referência, com compensação de movimento (mais ou menos tempo
-  real num Mac com chip M3 Ultra).
+- **QTGMC**: o desentrelaçador de referência, com compensação de movimento. O app usa o EEDI3 para
+  reconstruir as linhas que faltam (diagonais limpas, sem "escadinha") e o *source match*, que mantém
+  as linhas originais do disco na saída em vez de redesenhá-las (medido: 41 → 44 dB de fidelidade).
+- **Linhas só na cor**: em filme codificado como entrelaçado, cada campo guarda a sua cor e aparecem
+  listras finas de cor em áreas escuras e saturadas; o app as remove sem tocar no brilho.
+- **Quadros resgatados pela cadência**: quando o casamento de campos sai penteado mas o padrão 3:2
+  em volta indica outro casamento limpo, o app usa esse: o quadro mantém todo o detalhe em vez de
+  ser reconstruído a partir de um campo só.
 - **Sem resto de entrelaçamento (restauro)**: no filme, além de reconstruir com o QTGMC os quadros
   inteiros que saem penteados, o app monta em todo quadro uma máscara de "pente com movimento" e
   reconstrói só esses pixels, no mesmo instante: um olho piscando ou uma cabeça virando ficam limpos
@@ -187,10 +193,13 @@ Sem eles, o app usa o FFmpeg. Com eles, a imagem fica melhor:
 - **Super-resolução da Apple** (macOS 26 ou mais novo): ampliação temporal, que mantém o detalhe
   estável entre quadros. O modelo é baixado uma vez pelo próprio macOS, com o botão
   **Baixar modelo**.
-- **Ampliação "Natural"**: a IA entra só como tempero sobre uma ampliação fiel; **Detalhe da IA**
-  controla quanto entra, e **Manter o grão do filme** devolve o grão do disco. O valor pode ser
-  arrastado no controle ou digitado no campo ao lado (o mesmo vale para a **Limpeza da IA**). Abaixo
-  do controle aparece o valor medido para o upscaler escolhido, com **Usar** para voltar a ele.
+- **Ampliação "Natural"**: a IA entra só como tempero sobre uma ampliação fiel, e só no brilho (a
+  cor continua a da ampliação fiel, sem manchas de cor); o detalhe tem um limite suave, para não
+  criar halos nas bordas. **Detalhe da IA** controla quanto entra, e **Manter o grão do filme** põe
+  um grão de filme fino no tamanho novo, na mesma intensidade do grão do disco (em vez do grão do DVD
+  ampliado, que vira bolhas borradas). O valor pode ser arrastado ou digitado no campo ao lado (o
+  mesmo vale para a **Limpeza da IA**). Abaixo do controle aparece o valor medido para o upscaler
+  escolhido, com **Usar** para voltar a ele.
 
 Para baixar os motores: **DVD Digitizer → Ajustes… → Motores → Baixar motores…**. O app baixa tudo
 sozinho, num pacote só (cerca de 325 MB, uma vez), sem Homebrew nem Terminal. Precisa do macOS 15
