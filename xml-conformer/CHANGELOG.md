@@ -1,5 +1,12 @@
 # XML Conformer — histórico de versões / version history
 
+## 1.7 — 2026-12-02
+
+- O app não traz mais o crédito "Desenvolvido por Onda Finalização" nas informações do Finder (Obter Informações).
+- Relatório (HTML e JSON) sem o crédito: o rodapé traz só o nome e a versão do app.
+- *The app no longer carries the "Developed by Onda Finalização" credit in Finder info (Get Info).*
+- *Report (HTML and JSON) without the credit: the footer shows just the app name and version.*
+
 ## 1.6 — 2026-12-02
 
 - No rodapé da barra lateral, o link para apoiar com um café (Buy Me a Coffee) no lugar do crédito; o Sobre não tem mais a linha de crédito.

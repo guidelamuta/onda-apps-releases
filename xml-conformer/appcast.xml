@@ -4,19 +4,21 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 1.6</title>
-      <pubDate>Wed, 02 Dec 2026 23:40:29 +0000</pubDate>
-      <sparkle:version>1.6</sparkle:version>
-      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <title>XML Conformer 1.7</title>
+      <pubDate>Wed, 02 Dec 2026 23:51:37 +0000</pubDate>
+      <sparkle:version>1.7</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>No rodapé da barra lateral, o link para apoiar com um café (Buy Me a Coffee) no lugar do crédito; o Sobre não tem mais a linha de crédito.</li>
-<li>*The sidebar footer shows the Buy Me a Coffee link instead of the credit line; About no longer has the credit line.*</li>
+<li>O app não traz mais o crédito &quot;Desenvolvido por Onda Finalização&quot; nas informações do Finder (Obter Informações).</li>
+<li>Relatório (HTML e JSON) sem o crédito: o rodapé traz só o nome e a versão do app.</li>
+<li>*The app no longer carries the &quot;Developed by Onda Finalização&quot; credit in Finder info (Get Info).*</li>
+<li>*Report (HTML and JSON) without the credit: the footer shows just the app name and version.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.6/xml-conformer-1.6.dmg" length="16985416" type="application/octet-stream"
-                 sparkle:edSignature="lGXhEE12mBC9xgLwDqBoZVbYqqtVznGcjxvHRaEXCGINPTs+5dIrEH6TC2/vtUZu9VM66VsnwYfH8yF1MV/NBg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.7/xml-conformer-1.7.dmg" length="16986077" type="application/octet-stream"
+                 sparkle:edSignature="CJXL5ilSj0uPjzsyiH1Sf+lyEK0dG4UEhmZJlyKQmlVEmcgGlDEFl07P/x6OuIwXjN5s1XqCH3SQi/8suW3nDw=="/>
     </item>
   </channel>
 </rss>
