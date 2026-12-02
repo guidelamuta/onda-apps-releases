@@ -6,6 +6,8 @@
 
 [Português](README.md) · [Full guide](guia/README-EN.md) · [Version history](CHANGELOG.md)
 
+![DVD Digitizer](../assets/dvd-digitizer.png)
+
 ## Features
 
 - Detects NTSC or PAL and the real kind of picture by itself: 3:2 film, interlaced video, progressive or mixed

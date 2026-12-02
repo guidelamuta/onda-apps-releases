@@ -6,6 +6,8 @@
 
 [English](README-EN.md) · [Guia completo](guia/LEIA-ME.md) · [Histórico de versões](CHANGELOG.md)
 
+![DVD Digitizer](../assets/dvd-digitizer.png)
+
 ## Recursos
 
 - Detecta sozinho NTSC ou PAL e o tipo real de imagem: filme com 3:2, vídeo entrelaçado, progressivo ou misto
