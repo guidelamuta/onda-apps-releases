@@ -6,6 +6,7 @@
 
 - **Baixar / Download:** [versão 1.3 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.3/dcpomatic-acessibilidade-1.3.dmg) · [página da versão / release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/v-dcpomatic-acessibilidade-v1.3)
 - **Requisitos / Requirements:** Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) / Apple silicon (macOS 11+) or Intel (macOS 13+) Mac
+- **Primeira abertura / First launch:** o app não é verificado pela Apple: no macOS 15+, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/DCP-o-matic Player Patcher.app"`. [Passo a passo / step by step](../README.md#instalar--install)
 - **Atualizações / Updates:** automáticas, pelo menu do app → *Verificar atualizações…* / automatic, from the app menu → *Check for Updates…*
 - **Apoie o DCP-o-matic / Support DCP-o-matic:** [doação ao autor do Player, Carl Hetherington / donate to the Player's author, Carl Hetherington](https://dcpomatic.com/donate)
 

@@ -21,12 +21,36 @@ Ferramentas de finalização da **Onda Finalização** para macOS.
 
 ## Instalar / Install
 
-Baixe o `.dmg` em [Releases](https://github.com/guidelamuta/onda-apps-releases/releases), abra e arraste o app para
-**Applications**. Cada `.dmg` traz o guia em português (`LEIA-ME.md`) e em inglês (`README-EN.md`).
+1. Baixe o `.dmg` em [Releases](https://github.com/guidelamuta/onda-apps-releases/releases), abra e arraste o app
+   para **Applications**. Cada `.dmg` traz o guia em português (`LEIA-ME.md`) e em inglês (`README-EN.md`).
+2. **Primeira abertura (app não verificado pela Apple).** Os apps não têm a assinatura paga da Apple, então na
+   primeira vez o macOS bloqueia com um aviso de que não pode verificar o desenvolvedor. Para liberar:
+   - **macOS 15 (Sequoia) ou mais novo:** tente abrir o app uma vez e feche o aviso. Vá em
+     **Ajustes do Sistema → Privacidade e Segurança**, role até o fim e clique em **Abrir Mesmo Assim** ao lado
+     do nome do app. Confirme com **Abrir** (e a senha do Mac, se pedir).
+   - **macOS 14 (Sonoma) ou anterior:** clique com o **botão direito** no app em Applications → **Abrir** →
+     **Abrir**.
+   - **Ou, de uma vez, pelo Terminal** (troque pelo nome do app):
+     ```
+     xattr -dr com.apple.quarantine "/Applications/DCP Tools.app"
+     ```
+   Isso só é preciso uma vez. Depois o app abre normal, e as atualizações chegam sem esse aviso. Cada
+   atualização é assinada e conferida pelo próprio app antes de instalar.
 
-*Download the `.dmg` from [Releases](https://github.com/guidelamuta/onda-apps-releases/releases), open it and drag the app
-into **Applications**. Each `.dmg` includes the Portuguese (`LEIA-ME.md`) and English
-(`README-EN.md`) guides.*
+*1. Download the `.dmg` from [Releases](https://github.com/guidelamuta/onda-apps-releases/releases), open it and
+drag the app into **Applications**. Each `.dmg` includes the Portuguese (`LEIA-ME.md`) and English (`README-EN.md`)
+guides.*
+
+*2. **First launch (app not verified by Apple).** The apps have no paid Apple signature, so the first time macOS
+blocks them, saying it cannot verify the developer. To allow it:*
+- ***macOS 15 (Sequoia) or later:** try to open the app once and close the warning. Go to **System Settings →
+  Privacy & Security**, scroll to the bottom and click **Open Anyway** next to the app's name. Confirm with
+  **Open** (and your Mac password, if asked).*
+- ***macOS 14 (Sonoma) or earlier:** right-click the app in Applications → **Open** → **Open**.*
+- ***Or, once and for all, in Terminal** (use the app's name):* `xattr -dr com.apple.quarantine "/Applications/DCP Tools.app"`
+
+*This is only needed once. After that the app opens normally and updates arrive without the warning; each update
+is signed and checked by the app before installing.*
 
 ## Atualizações / Updates
 
