@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP-o-matic Player Patcher",
-    "version": "1.2",
-    "short": "1.2",
+    "version": "1.3",
+    "short": "1.3",
     "minos": "11.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.2/dcpomatic-acessibilidade-1.2.dmg",
-    "length": 2772721,
-    "signature": "N1nQ4r+x5Ok0Uw15LQEfmTWCm4DUNWsuYUHMDEN/Rqp88OUbNCPM/JwnuA3M4YmMrOhrghOuilK/eWv4WL8YBg==",
-    "notes": "<ul>\n<li>Novo item no menu Ajuda: **Licenças de terceiros**.</li>\n<li>O plugin de acessibilidade é GPL 2.0 ou posterior: o código-fonte completo dele vai junto desta versão (dcpomatic-player-patcher-1.2-plugin-source.zip). O plugin não mudou; não é preciso reinstalá-lo.</li>\n<li>Aviso de que o app não é afiliado ao projeto DCP-o-matic.</li>\n</ul>\n<ul>\n<li>New Help menu item: **Third-Party Licences**.</li>\n<li>The accessibility plugin is GPL 2.0 or later: its complete source ships with this release (dcpomatic-player-patcher-1.2-plugin-source.zip). The plugin did not change; no need to reinstall it.</li>\n<li>Notice that the app is not affiliated with the DCP-o-matic project.</li>\n</ul>",
-    "date": "Wed, 02 Dec 2026 21:11:36 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.3/dcpomatic-acessibilidade-1.3.dmg",
+    "length": 2771220,
+    "signature": "rvesw6QneRZ5tzq9AuxJGTfM2M37GZuibdNMRJHDCGwW9SD4hKz/sMyTusbNNOoq+bCT+bTSi1ardNg/7eL+CA==",
+    "notes": "<ul>\n<li>O link para apoiar o DCP-o-matic (doação ao autor do Player, Carl Hetherington) passou para o fim do menu Ajuda e para a janela Sobre: https://dcpomatic.com/donate. O plugin não mudou.</li>\n</ul>\n<ul>\n<li>The link to support DCP-o-matic (a donation to the Player&#x27;s author, Carl Hetherington) moved to the end of the Help menu and to the About window: https://dcpomatic.com/donate. The plugin did not change.</li>\n</ul>",
+    "date": "Wed, 02 Dec 2026 21:33:40 +0000"
   }
 ]
