@@ -1,7 +1,5 @@
 # DVD Digitizer
 
-*Desenvolvido por Onda Finalização*
-
 **Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho.**
 
 *macOS 14 (Sonoma) ou mais novo · Mac com chip Apple · motores opcionais: macOS 15*

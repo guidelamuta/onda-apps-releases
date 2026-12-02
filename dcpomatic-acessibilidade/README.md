@@ -27,5 +27,3 @@ O plugin instalado no Player é software livre (GNU GPL 2.0 ou posterior); o có
 
 O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e em inglês (`README-EN.md`).
 `appcast.xml` nesta pasta é o feed que o app consulta para se atualizar.
-
-*Desenvolvido por Onda Finalização*

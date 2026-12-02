@@ -1,7 +1,5 @@
 # DCP-o-matic Player Patcher
 
-*Desenvolvido por Onda Finalização*
-
 **Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player.**
 
 *macOS 11 (Big Sur) ou mais novo no Mac com chip Apple · macOS 13 (Ventura) ou mais novo no Mac Intel*

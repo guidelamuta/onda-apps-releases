@@ -1,7 +1,5 @@
 # DVD Digitizer
 
-*Developed by Onda Finalização*
-
 **Digitizes and archives DVDs: MP4 for viewing or a ProRes/FFV1 master, with NTSC/PAL and 3:2 detected automatically.**
 
 *macOS 14 (Sonoma) or later · Apple silicon Mac · optional engines: macOS 15*

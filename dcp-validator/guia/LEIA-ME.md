@@ -1,7 +1,5 @@
 # DCP Validator
 
-*Desenvolvido por Onda Finalização*
-
 **Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF.**
 
 *macOS 13 (Ventura) ou mais novo · Mac com chip Apple*

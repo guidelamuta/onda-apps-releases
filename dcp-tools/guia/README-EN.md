@@ -1,7 +1,5 @@
 # DCP Tools
 
-*Developed by Onda Finalização*
-
 **Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13) and .srt/.vtt subtitles as SMPTE XML.**
 
 *macOS 13 (Ventura) or later · Apple silicon Mac*

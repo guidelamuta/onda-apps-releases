@@ -1,7 +1,5 @@
 # XML Conformer
 
-*Developed by Onda Finalização*
-
 **Converts Premiere, Final Cut, Avid, Resolve and EDL timelines into an XML that DaVinci Resolve imports without getting scale, speed and transitions wrong.**
 
 *macOS 14 (Sonoma) or later · Apple silicon Mac*

@@ -53,5 +53,3 @@ FFmpeg and the DVD Digitizer engines are downloaded separately with their licenc
 GPL/LGPL parts is published in the [componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes) release. The DCP-o-matic
 Player Patcher plugin is GPL 2.0 or later, with its source published with each release. The apps do not
 collect personal data. This repository has no app source code.
-
-*Developed by Onda Finalização*

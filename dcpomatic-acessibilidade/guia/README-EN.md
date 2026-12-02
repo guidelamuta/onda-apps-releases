@@ -1,7 +1,5 @@
 # DCP-o-matic Player Patcher
 
-*Developed by Onda Finalização*
-
 **Adds sign language and audio description to the DCP-o-matic 2 Player.**
 
 *macOS 11 (Big Sur) or later on Apple silicon · macOS 13 (Ventura) or later on Intel*

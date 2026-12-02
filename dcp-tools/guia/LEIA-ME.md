@@ -1,7 +1,5 @@
 # DCP Tools
 
-*Desenvolvido por Onda Finalização*
-
 **Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13) e legendas .srt/.vtt em XML SMPTE.**
 
 *macOS 13 (Ventura) ou mais novo · Mac com chip Apple*

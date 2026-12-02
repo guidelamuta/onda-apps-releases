@@ -27,5 +27,3 @@ The plugin installed in the Player is free software (GNU GPL 2.0 or later); its 
 
 The `.dmg` contains the app, the Applications shortcut, the Portuguese (`LEIA-ME.md`) and English (`README-EN.md`) guides.
 `appcast.xml` in this folder is the feed the app checks for updates.
-
-*Developed by Onda Finalização*
