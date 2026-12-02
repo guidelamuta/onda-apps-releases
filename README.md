@@ -38,4 +38,19 @@ assinatura da Onda. A pasta de cada app tem o `appcast.xml` que ele consulta.
 Check for Updates…). Every update is signed (EdDSA) and the app only installs what carries Onda's
 signature. Each app's folder holds the `appcast.xml` it checks.*
 
+## Licenças / Licences
+
+Cada app traz, em **Ajuda → Licenças de terceiros**, os textos de licença do software de terceiros que vai
+dentro dele (Sparkle, Python e bibliotecas). O FFmpeg e os motores do DVD Digitizer são baixados à parte,
+com as licenças, e o código-fonte das partes GPL/LGPL está publicado na Release
+[componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes). O plugin do
+DCP-o-matic Player Patcher é GPL 2.0 ou posterior, com o código-fonte publicado junto de cada versão. Os
+apps não coletam dados pessoais.
+
+*Each app lists, in **Help → Third-Party Licences**, the licence texts of the third-party software inside it.
+FFmpeg and the DVD Digitizer engines are downloaded separately with their licences, and the source of the
+GPL/LGPL parts is published in the [componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes)
+release. The DCP-o-matic Player Patcher plugin is GPL 2.0 or later, with its source published with each
+release. The apps do not collect personal data.*
+
 Este repositório não tem código-fonte. / *This repository has no source code.*
