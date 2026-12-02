@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Tools",
-    "version": "1.6",
-    "short": "1.6",
+    "version": "1.7",
+    "short": "1.7",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.6/dcp-tools-1.6.dmg",
-    "length": 11578614,
-    "signature": "x+422yqcfOXsWnCjh+uhBY3a7ZvlXOshKTIH8zruY1Y78RI5BJhh3FuKusQ79An9C/HBud+f441lzOvpgQlKCw==",
-    "notes": "<ul>\n<li>Gostou do app? Agora dá para apoiar o desenvolvimento com um café: **Ajuda → Apoiar com um café (Buy Me a Coffee)**, ou https://buymeacoffee.com/guidelamuta. É opcional; o app continua gratuito.</li>\n</ul>\n<ul>\n<li>Like the app? You can now support its development with a coffee: **Help → Support with a coffee (Buy Me a Coffee)**, or https://buymeacoffee.com/guidelamuta. Optional; the app stays free.</li>\n</ul>",
-    "date": "Wed, 02 Dec 2026 21:33:12 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.7/dcp-tools-1.7.dmg",
+    "length": 11580354,
+    "signature": "Fpjy8ceNIsqP20d3PvrLaa3AVlJoAcCqvPOKCQKk2tQZ7QV+veYLgTSBmrQpJmG1ks+yoy0fg62t1Q95J7kOBA==",
+    "notes": "<ul>\n<li>No rodapé da barra lateral, o link para apoiar com um café (Buy Me a Coffee) no lugar do crédito; o Sobre não tem mais a linha de crédito.</li>\n<li>*The sidebar footer shows the Buy Me a Coffee link instead of the credit line; About no longer has the credit line.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Wed, 02 Dec 2026 23:39:53 +0000"
   }
 ]

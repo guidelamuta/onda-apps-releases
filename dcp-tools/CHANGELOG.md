@@ -1,5 +1,10 @@
 # DCP Tools — histórico de versões / version history
 
+## 1.7 — 2026-12-02
+
+- No rodapé da barra lateral, o link para apoiar com um café (Buy Me a Coffee) no lugar do crédito; o Sobre não tem mais a linha de crédito.
+- *The sidebar footer shows the Buy Me a Coffee link instead of the credit line; About no longer has the credit line.*
+
 ## 1.6 — 2026-12-02
 
 - Apoiar com um café (Buy Me a Coffee) no menu Ajuda e no Sobre.
