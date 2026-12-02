@@ -1,5 +1,10 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 1.4 — 2026-12-02
+
+- Na barra de baixo, o link para apoiar o DCP-o-matic (doação ao autor do Player) no lugar do crédito; o Sobre não tem mais a linha de crédito.
+- *The bottom bar shows the link to support DCP-o-matic (a donation to the Player's author) instead of the credit line; About no longer has the credit line.*
+
 ## 1.3 — 2026-12-02
 
 - Apoiar o DCP-o-matic (doação ao autor do Player) no fim do menu Ajuda e no Sobre.

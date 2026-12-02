@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP-o-matic Player Patcher",
-    "version": "1.3",
-    "short": "1.3",
+    "version": "1.4",
+    "short": "1.4",
     "minos": "11.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.3/dcpomatic-acessibilidade-1.3.dmg",
-    "length": 2771220,
-    "signature": "rvesw6QneRZ5tzq9AuxJGTfM2M37GZuibdNMRJHDCGwW9SD4hKz/sMyTusbNNOoq+bCT+bTSi1ardNg/7eL+CA==",
-    "notes": "<ul>\n<li>O link para apoiar o DCP-o-matic (doação ao autor do Player, Carl Hetherington) passou para o fim do menu Ajuda e para a janela Sobre: https://dcpomatic.com/donate. O plugin não mudou.</li>\n</ul>\n<ul>\n<li>The link to support DCP-o-matic (a donation to the Player&#x27;s author, Carl Hetherington) moved to the end of the Help menu and to the About window: https://dcpomatic.com/donate. The plugin did not change.</li>\n</ul>",
-    "date": "Wed, 02 Dec 2026 21:33:40 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.4/dcpomatic-acessibilidade-1.4.dmg",
+    "length": 2776608,
+    "signature": "vG56s0mLiXa8S8Ks5Rx3ZBIWT7tl7urC1Mti+mrW4sb+ZujBl+HFp0Enkumhb+ilU0eFAHIcSK3cpcv7VyqYBA==",
+    "notes": "<ul>\n<li>Na barra de baixo, o link para apoiar o DCP-o-matic (doação ao autor do Player) no lugar do crédito; o Sobre não tem mais a linha de crédito.</li>\n<li>*The bottom bar shows the link to support DCP-o-matic (a donation to the Player&#x27;s author) instead of the credit line; About no longer has the credit line.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>",
+    "date": "Wed, 02 Dec 2026 23:40:42 +0000"
   }
 ]
