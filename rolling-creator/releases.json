@@ -1,13 +1,13 @@
 [
   {
     "name": "Rolling Creator",
-    "version": "1.0",
-    "short": "1.0",
+    "version": "1.0.1",
+    "short": "1.0.1",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v1.0/rolling-creator-1.0.dmg",
-    "length": 1991506,
-    "signature": "obxtyZ5tNZXkly+i0ZzfHmQNMQNLLNTlUs16l0Pxt5WHWfHvvL5XKlkBF4qjRVKGZDMMZpcaPRFlk8UmaUZ8CQ==",
-    "notes": "<ul>\n<li>Primeira versão. Transforma a arte dos créditos (uma imagem alta, em PNG, JPEG, TIFF ou PSD) num ProRes que já rola, sempre com um número inteiro de pixels por frame: o texto fica nítido e não treme.</li>\n<li>Batimento ideal: três sugestões prontas (Mais suave, Recomendado e Mais curto). Tempo fixo: digite a duração e escolha velocidade inteira com parada ou passos alternados.</li>\n<li>Prévia com a posição exata de cada frame. ProRes 422 HQ ou 4444 com alfa, em Rec. 709.</li>\n<li>Com o DaVinci Resolve Studio aberto, coloca o arquivo na timeline, no ponto da agulha, numa trilha nova.</li>\n<li>*First release. Turns the credits artwork (a tall PNG, JPEG, TIFF or PSD image) into a ProRes file that already rolls, always a whole number of pixels per frame: the text stays sharp and never judders.*</li>\n<li>*Ideal cadence: three ready choices (Smoothest, Recommended, Shortest). Fixed duration: type the length and choose a whole speed with a hold, or alternating steps.*</li>\n<li>*Preview with each frame&#x27;s exact position. ProRes 422 HQ or 4444 with alpha, in Rec. 709.*</li>\n<li>*With DaVinci Resolve Studio open, places the file on the timeline, at the playhead, on a new track.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 03 Dec 2026 21:17:43 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v1.0.1/rolling-creator-1.0.1.dmg",
+    "length": 2555122,
+    "signature": "rt6VYurashrM9xDlmtN78aPLj8AYxrfeEzXGbAK5de0ApYk6TO8ytEec0pNED7xrG/3mUAefnyCJ9tWJyy3IBA==",
+    "notes": "<ul>\n<li>Ícone novo, no estilo atual dos Onda Apps (violeta, para não confundir com o verde do DCP Validator).</li>\n<li>*New icon, in the current Onda Apps style (violet, so it isn&#x27;t confused with DCP Validator&#x27;s green).*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 03 Dec 2026 22:07:43 +0000"
   }
 ]

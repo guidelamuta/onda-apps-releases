@@ -1,5 +1,10 @@
 # Rolling Creator — histórico de versões / version history
 
+## 1.0.1 — 2026-12-03
+
+- Ícone novo, no estilo atual dos Onda Apps (violeta, para não confundir com o verde do DCP Validator).
+- *New icon, in the current Onda Apps style (violet, so it isn't confused with DCP Validator's green).*
+
 ## 1.0 — 2026-12-03
 
 - Primeira versão. Transforma a arte dos créditos (uma imagem alta, em PNG, JPEG, TIFF ou PSD) num ProRes que já rola, sempre com um número inteiro de pixels por frame: o texto fica nítido e não treme.

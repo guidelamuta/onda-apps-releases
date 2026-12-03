@@ -16,7 +16,7 @@ if you want, places the credits on the timeline open in DaVinci Resolve Studio.
 
 ## Install
 
-1. Open `Rolling Creator v1.0.dmg`.
+1. Open `Rolling Creator v1.0.1.dmg`.
 2. Drag **Rolling Creator** into the **Applications** folder.
 3. The first time, right-click the app and choose **Open** (macOS asks for this confirmation for apps
    downloaded outside the App Store).

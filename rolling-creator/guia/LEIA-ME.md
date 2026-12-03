@@ -16,7 +16,7 @@ e, se você quiser, já coloca os créditos na timeline aberta do DaVinci Resolv
 
 ## Instalar
 
-1. Abra o arquivo `Rolling Creator v1.0.dmg`.
+1. Abra o arquivo `Rolling Creator v1.0.1.dmg`.
 2. Arraste o **Rolling Creator** para a pasta **Aplicativos**.
 3. Na primeira vez, clique com o botão direito no app e escolha **Abrir** (o macOS pede essa
    confirmação para apps baixados fora da App Store).
