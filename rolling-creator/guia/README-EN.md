@@ -1,0 +1,123 @@
+# Rolling Creator
+
+**Rolling end credits with no judder, from a tall image.**
+
+*macOS 13 or newer · Apple Silicon Mac*
+
+Rolling Creator turns the credits artwork (a tall image, in PNG, JPEG, TIFF or PSD) into a ProRes file
+that already rolls, in the format and frame rate of the delivery. The roll always moves a whole number
+of pixels per frame: the text stays sharp and steady, unlike a regular keyframe, which resamples the
+image at fractional positions.
+
+The app suggests the best speeds for the chosen artwork or hits a fixed duration, shows a preview and,
+if you want, places the credits on the timeline open in DaVinci Resolve Studio.
+
+---
+
+## Install
+
+1. Open `Rolling Creator v1.0.dmg`.
+2. Drag **Rolling Creator** into the **Applications** folder.
+3. The first time, right-click the app and choose **Open** (macOS asks for this confirmation for apps
+   downloaded outside the App Store).
+
+On first launch, the app downloads the FFmpeg shared by the Onda Apps (once, about 27 MB).
+
+## Updates
+
+Rolling Creator checks for new versions by itself once a day and tells you when there is one. To check
+right away, use **Rolling Creator → Check for Updates…**. The version shows next to the name, at the top
+of the window.
+
+---
+
+## How to use
+
+The window has four pages in the sidebar (⌘1 to ⌘4), in working order:
+
+1. **Artwork:** drag the credits image onto the window (or click the dashed area). The app reads its
+   size and picks the format with the same width (for example, 4096 px → DCI 4K Scope).
+2. **Frame:** check the format, the frame rate and how the credits come in and go out.
+3. **Speed:** choose between **Ideal cadence** and **Fixed duration** (see below).
+4. **Output:** the file only, or the file and the Resolve timeline.
+
+Check the preview and click **Create**, at the bottom (the button is on every page).
+
+Hover any ⓘ to see what the option does.
+
+## Speed
+
+### Ideal cadence
+
+The length follows from the speed. The app shows three choices, all at whole speeds:
+
+- **Smoothest:** the slowest motion that still reads well (a line takes up to 16 s to cross the screen).
+- **Recommended ★:** comfortable reading (7 to 11 s to cross the screen) with the calmest motion.
+- **Shortest:** the shortest roll that still reads comfortably.
+
+**All speeds** lists the others, with the length and reading time of each.
+
+### Fixed duration
+
+Type the length the credits must have (`4:00`, `00:04:00:00` or `240s`). The app shows:
+
+- **Whole speed ★:** the perfect roll that fits the time; whatever is left over is held still (at the
+  end, at the start or half at each end);
+- **Alternating steps:** alternates two step sizes (for example, 6 and 7 px) to fill almost all the
+  time. Nearly smooth, but not quite as perfect as a whole speed.
+
+## Movement
+
+- **In and out:** starts on an empty screen and ends empty.
+- **In and stop:** starts empty and ends with the bottom of the artwork held on screen (good for ending
+  on the logo).
+- **Starts on screen:** the top of the artwork shows on the first frame and it ends on the last card.
+
+Under **Output → Advanced** you'll find the holds before and at the end, interlaced mode (even speeds only) and
+the file format.
+
+## The file
+
+- **ProRes 422 HQ** when the artwork has no transparency; **ProRes 4444 with alpha** when it does (the
+  credits go over the picture). You can choose under **Output → Advanced**.
+- Rec. 709 colour, at the exact frame size. The artwork is never resized.
+- The file goes next to the artwork, with the format in its name (for example,
+  `ROLLING-NE-03-12 - 4096x1716 24p.mov`), or in the folder chosen in **Settings**.
+
+## In DaVinci Resolve
+
+With **File and Resolve timeline**, the app creates the file and places it on the open timeline, at the
+playhead, on a new track called **Credits**. The file also goes into the Media Pool, in a **Rolling
+Creator** folder. Nothing is installed in Resolve.
+
+- **It works only with DaVinci Resolve Studio** (the free version does not allow external scripting),
+  open and with external scripting on: **Preferences → System → General → External scripting using:
+  Local**. With the free version, use **File only** and import the .mov.
+- **Use the Resolve timeline** reads the format and frame rate of the open timeline. If they don't match
+  the app's, it warns you before creating.
+
+Rolling Creator is not affiliated with Blackmagic Design or Apple. DaVinci Resolve is a trademark of Blackmagic
+Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
+
+## The artwork
+
+- Make the artwork **at the exact frame width** (for example, 4096 px for DCI 4K, 1920 px for HD). The
+  height can be whatever it takes.
+- A transparent background (PNG, TIFF or PSD) puts the credits over the picture; black, over black.
+- Prefer RGB. CMYK artwork is converted, but colours may shift.
+- PSD: the app uses the flattened image (save with "Maximize compatibility").
+
+## Requirements
+
+- macOS 13 or newer, Apple Silicon Mac.
+- To place in Resolve: DaVinci Resolve Studio with external scripting on.
+
+## Licenses and privacy
+
+Rolling Creator collects and sends no data. It only goes online to check for updates and download
+FFmpeg (from GitHub). The component licenses are under **Help → Third-party licenses**.
+
+## Support
+
+Rolling Creator is free. If it helped your work, you can support its development with a coffee:
+https://buymeacoffee.com/guidelamuta

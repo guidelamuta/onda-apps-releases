@@ -1,0 +1,13 @@
+# Rolling Creator — histórico de versões / version history
+
+## 1.0 — 2026-12-03
+
+- Primeira versão. Transforma a arte dos créditos (uma imagem alta, em PNG, JPEG, TIFF ou PSD) num ProRes que já rola, sempre com um número inteiro de pixels por frame: o texto fica nítido e não treme.
+- Batimento ideal: três sugestões prontas (Mais suave, Recomendado e Mais curto). Tempo fixo: digite a duração e escolha velocidade inteira com parada ou passos alternados.
+- Prévia com a posição exata de cada frame. ProRes 422 HQ ou 4444 com alfa, em Rec. 709.
+- Com o DaVinci Resolve Studio aberto, coloca o arquivo na timeline, no ponto da agulha, numa trilha nova.
+- *First release. Turns the credits artwork (a tall PNG, JPEG, TIFF or PSD image) into a ProRes file that already rolls, always a whole number of pixels per frame: the text stays sharp and never judders.*
+- *Ideal cadence: three ready choices (Smoothest, Recommended, Shortest). Fixed duration: type the length and choose a whole speed with a hold, or alternating steps.*
+- *Preview with each frame's exact position. ProRes 422 HQ or 4444 with alpha, in Rec. 709.*
+- *With DaVinci Resolve Studio open, places the file on the timeline, at the playhead, on a new track.*
+

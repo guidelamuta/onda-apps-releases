@@ -1,0 +1,124 @@
+# Rolling Creator
+
+**Créditos finais rolando sem tremer, a partir de uma imagem alta.**
+
+*macOS 13 ou mais novo · Mac com Apple Silicon*
+
+O Rolling Creator transforma a arte dos créditos (uma imagem alta, em PNG, JPEG, TIFF ou PSD) num
+arquivo ProRes já rolando, no formato e no frame rate da entrega. A rolagem anda sempre um número
+inteiro de pixels por frame: o texto fica nítido e não treme, ao contrário de um keyframe comum, que
+recalcula a imagem em posições fracionárias.
+
+O app sugere as melhores velocidades para a arte escolhida ou acerta um tempo fixo, mostra a prévia
+e, se você quiser, já coloca os créditos na timeline aberta do DaVinci Resolve Studio.
+
+---
+
+## Instalar
+
+1. Abra o arquivo `Rolling Creator v1.0.dmg`.
+2. Arraste o **Rolling Creator** para a pasta **Aplicativos**.
+3. Na primeira vez, clique com o botão direito no app e escolha **Abrir** (o macOS pede essa
+   confirmação para apps baixados fora da App Store).
+
+Na primeira abertura, o app baixa o FFmpeg comum dos Onda Apps (uma vez só, cerca de 27 MB).
+
+## Atualizações
+
+O Rolling Creator procura versões novas sozinho, uma vez por dia, e avisa quando houver uma. Para
+procurar na hora, use **Rolling Creator → Verificar atualizações…**. A versão aparece ao lado do nome,
+no alto da janela.
+
+---
+
+## Como usar
+
+A janela tem quatro páginas na barra lateral (⌘1 a ⌘4), na ordem do trabalho:
+
+1. **Arte:** arraste a imagem dos créditos para a janela (ou clique na área tracejada). O app lê o
+   tamanho e já escolhe o formato que tem a mesma largura (por exemplo, 4096 px → DCI 4K Scope).
+2. **Quadro:** confira o formato, o frame rate e como os créditos entram e saem.
+3. **Velocidade:** escolha entre **Batimento ideal** e **Tempo fixo** (veja abaixo).
+4. **Destino:** só o arquivo, ou o arquivo e a timeline do Resolve.
+
+Confira a prévia e clique em **Gerar**, no canto de baixo (o botão fica em todas as páginas).
+
+Passe o mouse sobre qualquer ⓘ para ver a explicação da opção.
+
+## Velocidade
+
+### Batimento ideal
+
+A duração sai da velocidade. O app mostra três opções, todas com velocidade inteira:
+
+- **Mais suave:** o movimento mais lento que ainda se lê bem (uma linha leva até 16 s para cruzar a
+  tela).
+- **Recomendado ★:** leitura confortável (de 7 a 11 s para cruzar a tela) com o movimento mais calmo.
+- **Mais curto:** a rolagem mais curta que ainda se lê com conforto.
+
+Em **Todas as velocidades** ficam as outras, com a duração e o tempo de leitura de cada uma.
+
+### Tempo fixo
+
+Digite a duração que os créditos precisam ter (`4:00`, `00:04:00:00` ou `240s`). O app mostra:
+
+- **Velocidade inteira ★:** a rolagem perfeita que cabe no tempo; o que sobrar fica parado (no fim,
+  no início ou metade em cada ponta);
+- **Passos alternados:** alterna dois passos (por exemplo, 6 e 7 px) para ocupar quase todo o tempo.
+  Fica quase liso, mas não tão perfeito quanto uma velocidade inteira.
+
+## Movimento
+
+- **Entra e sai:** começa com a tela vazia e termina vazia.
+- **Entra e para:** começa vazia e termina com o fim da arte parado na tela (bom para terminar no
+  logo).
+- **Começa na tela:** o topo da arte já aparece no primeiro frame e termina no último cartão.
+
+Em **Destino → Avançado** ficam as paradas antes e no fim, o modo para material entrelaçado (só velocidades
+pares) e o formato do arquivo.
+
+## O arquivo
+
+- **ProRes 422 HQ** quando a arte não tem transparência; **ProRes 4444 com alfa** quando tem (os
+  créditos ficam sobre o vídeo). Dá para escolher em **Destino → Avançado**.
+- Cor Rec. 709, no tamanho exato do quadro. A arte nunca é redimensionada.
+- O arquivo fica ao lado da arte, com o formato no nome (por exemplo,
+  `ROLLING-NE-03-12 - 4096x1716 24p.mov`), ou na pasta escolhida em **Ajustes**.
+
+## No DaVinci Resolve
+
+Com **Arquivo e timeline do Resolve**, o app gera o arquivo e o coloca na timeline aberta, no ponto da
+agulha, numa trilha nova chamada **Créditos**. O arquivo também entra no Media Pool, numa pasta
+**Rolling Creator**. Nada é instalado no Resolve.
+
+- **Só funciona com o DaVinci Resolve Studio** (a versão gratuita não aceita scripting externo), aberto e
+  com o scripting externo ligado: **Preferências → Sistema → Geral → Scripting externo: Local**. Com a
+  versão gratuita, use **Só o arquivo** e importe o .mov.
+- **Usar a timeline do Resolve** lê o formato e o frame rate da timeline aberta. Se não baterem com os
+  do app, ele avisa antes de gerar.
+
+O Rolling Creator não é afiliado à Blackmagic Design nem à Apple. DaVinci Resolve é marca da Blackmagic Design; ProRes é
+marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
+
+## A arte
+
+- Faça a arte **na largura exata do quadro** (por exemplo, 4096 px para DCI 4K, 1920 px para HD). A
+  altura pode ser a que for preciso.
+- Fundo transparente (PNG, TIFF ou PSD) deixa os créditos sobre o vídeo; fundo preto, sobre preto.
+- Prefira RGB. Arte em CMYK é convertida, mas as cores podem mudar.
+- PSD: o app usa a imagem achatada (salve com "Maximizar compatibilidade").
+
+## Requisitos
+
+- macOS 13 ou mais novo, Mac com Apple Silicon.
+- Para colocar no Resolve: DaVinci Resolve Studio com o scripting externo ligado.
+
+## Licenças e privacidade
+
+O Rolling Creator não coleta nem envia dados. Ele só acessa a internet para procurar atualizações e
+baixar o FFmpeg (no GitHub). As licenças dos componentes estão em **Ajuda → Licenças de terceiros**.
+
+## Apoie
+
+O Rolling Creator é gratuito. Se ele ajudou no seu trabalho, dá para apoiar o desenvolvimento com um
+café: https://buymeacoffee.com/guidelamuta
