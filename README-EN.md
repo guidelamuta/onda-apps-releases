@@ -1,6 +1,6 @@
 # Onda Apps
 
-Post-production finishing tools by **Onda Finalização** for macOS: DCP, accessibility, DVD, timeline
+Post-production finishing tools for macOS: DCP, accessibility, DVD, timeline
 conforming, delivery QC and rolling credits. Free, with automatic updates.
 
 [Português](README.md)

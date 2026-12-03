@@ -1,6 +1,6 @@
 # Onda Apps
 
-Ferramentas de finalização da **Onda Finalização** para macOS: DCP, acessibilidade, DVD, conformação de
+Ferramentas de finalização para macOS: DCP, acessibilidade, DVD, conformação de
 timelines, QC de entregas e créditos rolando. Gratuitas, com atualização automática.
 
 [English](README-EN.md)
