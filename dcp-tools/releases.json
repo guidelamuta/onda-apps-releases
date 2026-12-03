@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Tools",
-    "version": "1.8",
-    "short": "1.8",
+    "version": "1.9",
+    "short": "1.9",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.8/dcp-tools-1.8.dmg",
-    "length": 11581448,
-    "signature": "UDoCwt/er92rtpZY2oKOHAEfuBO5QBvzF/oN93bUIBdsg9E16xsN/HDp/GSqB54HfN1E2vsLON8UhgMujS+tAw==",
-    "notes": "<ul>\n<li>O app não traz mais o crédito &quot;Desenvolvido por Onda Finalização&quot; nas informações do Finder (Obter Informações).</li>\n<li>*The app no longer carries the &quot;Developed by Onda Finalização&quot; credit in Finder info (Get Info).*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Wed, 02 Dec 2026 23:51:09 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v1.9/dcp-tools-1.9.dmg",
+    "length": 12284407,
+    "signature": "wPreNRez+NiI8mi6iIhTKkCuBJWGLibHXePzDnbhq1frEVictNuW+DUAUQczHGQSor07YqlFbeFa6qs1ujHhCw==",
+    "notes": "<ul>\n<li>Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock. A mão agora faz o sinal de &quot;Eu te amo&quot; em Libras.</li>\n</ul>\n<ul>\n<li>*New icon in the macOS 27 Golden Gate style: glassy background and colors that are easier to tell apart in the Dock. The hand now makes the &quot;I love you&quot; sign in Libras (Brazilian Sign Language).*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 03 Dec 2026 22:04:04 +0000"
   }
 ]
