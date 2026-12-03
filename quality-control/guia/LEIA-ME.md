@@ -146,11 +146,24 @@ revisão no player.
 - Os códigos dos achados seguem a ideia do QC Vocabulary da MovieLabs; as descrições são nossas.
   Parte das verificações se inspira no catálogo de QC da EBU (QC.EBU.IO, CC-BY 4.0).
 - Nomes de empresas e produtos citados (Netflix, Disney, Dolby, DaVinci Resolve…) pertencem aos seus
-  donos e aparecem só como referência. A Onda Finalização não é afiliada a eles.
-- FFmpeg (GPL, baixado à parte, com o código-fonte publicado), Sparkle (MIT), ReportLab (BSD),
-  PyInstaller. As licenças vão dentro do app.
+  donos e aparecem só como referência. O Quality Control não é afiliado a eles.
 
 ## Requisitos
 
 - macOS 13 (Ventura) ou mais novo, Mac com chip Apple (M1 ou mais novo).
 - Internet só na primeira abertura (FFmpeg) e para as atualizações.
+
+## Licenças e privacidade
+
+O app inclui software de terceiros, cada um com a sua licença (Sparkle, ReportLab, PyInstaller, Python); a
+lista e os textos completos estão em **Ajuda → Licenças de terceiros**. O FFmpeg é baixado à parte, na
+primeira abertura, com a pasta de licenças; o código-fonte dele está publicado em
+https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
+
+O Quality Control não coleta nem envia dados pessoais nem os seus arquivos: a análise, o player e os
+relatórios rodam no seu Mac. Ele só se conecta à internet para procurar atualizações e baixar o FFmpeg
+(no GitHub).
+
+## Apoie
+
+Gostou do app? Você pode apoiar o desenvolvimento com um café: https://buymeacoffee.com/guidelamuta (também em **Ajuda → Apoiar com um café**). É opcional: o app é e continua gratuito.

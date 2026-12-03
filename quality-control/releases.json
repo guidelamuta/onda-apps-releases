@@ -1,13 +1,13 @@
 [
   {
     "name": "Quality Control",
-    "version": "1.4",
-    "short": "1.4",
+    "version": "1.5",
+    "short": "1.5",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.4/quality-control-1.4.dmg",
-    "length": 18654518,
-    "signature": "FhirJUnm2KF1RLCZoRGDBP83pqVv1m2msVxHWNLFI0qsEYOXlIQb/XhBvLSWO27qseljc//u7Zy+5uZma2PaDw==",
-    "notes": "<ul>\n<li>Novo: página Tags de cor, que padroniza arquivos SDR em 1-1-1 (Rec.709) sem recodificar — corrige o 1-2-1 que faz o QuickTime mostrar o gamma diferente. Funciona sozinha (solte arquivos MOV/MP4 ou pastas) ou a partir da entrega aberta; cópia ao lado com _709 ou no lugar do original (que vai para a Lixeira). Frames, som e TC são conferidos antes de valer.</li>\n<li>As páginas seguem a ordem do trabalho, com o Relatório por último.</li>\n<li>Ícone novo, no estilo atual dos Onda Apps.</li>\n<li>*New: Colour tags page, which sets SDR files to 1-1-1 (Rec.709) without re-encoding — fixing the 1-2-1 that makes QuickTime show a different gamma. Works on its own (drop MOV/MP4 files or folders) or from the open delivery; a copy next to it with _709 or in place of the original (which goes to the Trash). Frames, sound and TC are checked before it counts.*</li>\n<li>*Pages follow the order of the work, with Report last.*</li>\n<li>*New icon, in the current Onda Apps style.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 03 Dec 2026 21:55:06 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.5/quality-control-1.5.dmg",
+    "length": 18658797,
+    "signature": "kzrlF8AnzNUJo6CJka/zbwOm34NHqXb//WTF+jEoJtmezZHOhH+TkgvpV7418nMutaSK61mFcrvZdpsdN/ysBA==",
+    "notes": "<ul>\n<li>Guias (LEIA-ME e README-EN) com as seções Licenças e privacidade e Apoie, no padrão dos Onda Apps.</li>\n<li>O aviso de não afiliação fala em nome do Quality Control.</li>\n<li>*Guides (LEIA-ME and README-EN) with the Licences and privacy and Support sections, following the Onda Apps standard.*</li>\n<li>*The non-affiliation notice is now in Quality Control&#x27;s name.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 03 Dec 2026 22:28:15 +0000"
   }
 ]

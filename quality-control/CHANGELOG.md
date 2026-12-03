@@ -1,5 +1,12 @@
 # Quality Control — histórico de versões / version history
 
+## 1.5 — 2026-12-03
+
+- Guias (LEIA-ME e README-EN) com as seções Licenças e privacidade e Apoie, no padrão dos Onda Apps.
+- O aviso de não afiliação fala em nome do Quality Control.
+- *Guides (LEIA-ME and README-EN) with the Licences and privacy and Support sections, following the Onda Apps standard.*
+- *The non-affiliation notice is now in Quality Control's name.*
+
 ## 1.4 — 2026-12-03
 
 - Novo: página Tags de cor, que padroniza arquivos SDR em 1-1-1 (Rec.709) sem recodificar — corrige o 1-2-1 que faz o QuickTime mostrar o gamma diferente. Funciona sozinha (solte arquivos MOV/MP4 ou pastas) ou a partir da entrega aberta; cópia ao lado com _709 ou no lugar do original (que vai para a Lixeira). Frames, som e TC são conferidos antes de valer.
