@@ -1,7 +1,7 @@
 # Onda Apps
 
-Post-production finishing tools by **Onda Finalização** for macOS: DCP, accessibility, DVD and timeline
-conforming. Free, with automatic updates.
+Post-production finishing tools by **Onda Finalização** for macOS: DCP, accessibility, DVD, timeline
+conforming and delivery QC. Free, with automatic updates.
 
 [Português](README.md)
 
@@ -11,6 +11,7 @@ conforming. Free, with automatic updates.
 | <img src="assets/dcp-validator-icone.png" width="40" alt=""> | [DCP Validator](dcp-validator/README-EN.md) | Tests a finished DCP with more than 40 checks and writes a PDF report. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/dcpomatic-acessibilidade-icone.png" width="40" alt=""> | [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/README-EN.md) | Adds sign language and audio description to the DCP-o-matic 2 Player. | Apple silicon (macOS 11+) or Intel (macOS 13+) Mac |
 | <img src="assets/dvd-digitizer-icone.png" width="40" alt=""> | [DVD Digitizer](dvd-digitizer/README-EN.md) | Digitizes and archives DVDs: MP4 for viewing or a ProRes/FFV1 master, with NTSC/PAL and 3:2 detected automatically. | Apple silicon Mac · macOS 14 (Sonoma) or later (optional engines: macOS 15) |
+| <img src="assets/delivery-qc-icone.png" width="40" alt=""> | [Quality Control](delivery-qc/README-EN.md) | Checks film and TV deliveries, flags errors and attention points and produces the report and the validation certificate as PDF. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/xml-conformer-icone.png" width="40" alt=""> | [XML Conformer](xml-conformer/README-EN.md) | Converts Premiere, Final Cut, Avid, Resolve and EDL timelines into an XML that DaVinci Resolve imports without getting scale, speed and transitions wrong. | Apple silicon Mac · macOS 14 (Sonoma) or later |
 
 ## Install
@@ -38,7 +39,7 @@ folder holds the `appcast.xml` it checks and the version history.
 ## Support
 
 The apps are free. If they help your work, you can support their development with a coffee:
-[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer and XML Conformer).
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, Quality Control and XML Conformer).
 DCP-o-matic Player Patcher builds on DCP-o-matic, which is free and made by volunteers: for it, support the
 Player's author at [dcpomatic.com/donate](https://dcpomatic.com/donate).
 
