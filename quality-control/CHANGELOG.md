@@ -1,5 +1,12 @@
 # Quality Control — histórico de versões / version history
 
+## 1.3 — 2026-12-03
+
+- Novo: DCP, MXF e MKV tocam direto no player, sem esperar uma prévia. O DCP 4K toca em meia resolução (2K; em 2× e 4×, 1K) e o frame das notas sai do original, em resolução cheia.
+- Novo: em vídeo, som e legenda que não são DCP, o app sugere trocar QBP (código ISDCF do português do Brasil, feito para nome de DCP) por PT no nome, com um botão para copiar o nome sugerido. QBP passa a contar como PT também no idioma do áudio.
+- *New: DCP, MXF and MKV play straight in the player, without waiting for a preview. 4K DCPs play at half resolution (2K; at 2× and 4×, 1K) and note frames come from the original, at full resolution.*
+- *New: in video, sound and subtitle files that are not DCPs, the app suggests replacing QBP (the ISDCF code for Brazilian Portuguese, meant for DCP names) with PT in the name, with a button to copy the suggested name. QBP now also counts as PT in the audio language.*
+
 ## 1.2 — 2026-12-03
 
 - Novo: o som entregue em arquivo separado (WAV) é comparado com a faixa do master que tem os mesmos canais: ganho, nível por canal e sync. Pega, por exemplo, um 5.1 em WAV com ganho diferente do 5.1 embutido no master.

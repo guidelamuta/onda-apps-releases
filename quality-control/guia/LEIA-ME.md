@@ -67,9 +67,10 @@ notas, cabeçalho), `checksums.md5`, `frames/` e `relatorios/`. Se a entrega est
 neste Mac** no cartão *Projeto de QC* da página Entrega: o projeto vai para a pasta de suporte do app
 (`~/Library/Application Support/Quality Control/Projetos/`), e o que já existia é movido.
 
-As prévias que o player precisa (DCP, MXF) ficam no cache do Mac, fora da entrega. O app começa a
-fazê-las sozinho, uma por vez, logo depois da análise. A análise lê até dois arquivos por disco ao
-mesmo tempo, e versões em discos diferentes são lidas juntas.
+O player toca direto do arquivo, sem prévia: ProRes e H.264/HEVC pelo próprio macOS, e DCP, MXF e MKV
+decodificados enquanto tocam (o DCP 4K em meia resolução, 2K; em 2× e 4×, em 1K). O frame das notas sai
+sempre do original, em resolução cheia. A análise lê até dois arquivos por disco ao mesmo tempo, e
+versões em discos diferentes são lidas juntas.
 
 ### Teclas da Revisão
 
@@ -132,4 +133,3 @@ revisão no player.
 
 - macOS 13 (Ventura) ou mais novo, Mac com chip Apple (M1 ou mais novo).
 - Internet só na primeira abertura (FFmpeg) e para as atualizações.
-- Espaço no cache do Mac para as prévias de DCP/MXF (~11 GB por hora de filme).

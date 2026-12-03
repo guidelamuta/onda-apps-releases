@@ -1,13 +1,13 @@
 [
   {
     "name": "Quality Control",
-    "version": "1.2",
-    "short": "1.2",
+    "version": "1.3",
+    "short": "1.3",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.2/quality-control-1.2.dmg",
-    "length": 17957977,
-    "signature": "TAPljrNfX3cCdjmGFi2/s3eWmDq2yLWvPUCrzQ/6Opns9MhVMNi0HJe77P1Azrz4J6h6AwrDKjIyX9fPQLWaCQ==",
-    "notes": "<ul>\n<li>Novo: o som entregue em arquivo separado (WAV) é comparado com a faixa do master que tem os mesmos canais: ganho, nível por canal e sync. Pega, por exemplo, um 5.1 em WAV com ganho diferente do 5.1 embutido no master.</li>\n<li>True peak de 0,0 dBTP passa a contar como clipping; quando o arquivo tem várias faixas, o achado diz qual.</li>\n<li>O inventário ignora as pastas de metadados de NAS (como @eaDir do Synology) e as lixeiras.</li>\n<li>*New: sound delivered in a separate file (WAV) is compared with the master track that has the same channels: gain, per-channel level and sync. It catches, for example, a 5.1 WAV with a different gain from the 5.1 embedded in the master.*</li>\n<li>*A true peak of 0.0 dBTP now counts as clipping; when the file has several tracks, the finding says which one.*</li>\n<li>*The inventory ignores NAS metadata folders (such as Synology&#x27;s @eaDir) and recycle bins.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 03 Dec 2026 04:15:13 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.3/quality-control-1.3.dmg",
+    "length": 17972522,
+    "signature": "LqKP1cHdlCgIO+sJIhXbz50HZ426BHWYmnAdaSQEuBQu5+6CoTWmK+Ffnqjpz6KP1uiqYkZSNYcTsY5V/FjaAw==",
+    "notes": "<ul>\n<li>Novo: DCP, MXF e MKV tocam direto no player, sem esperar uma prévia. O DCP 4K toca em meia resolução (2K; em 2× e 4×, 1K) e o frame das notas sai do original, em resolução cheia.</li>\n<li>Novo: em vídeo, som e legenda que não são DCP, o app sugere trocar QBP (código ISDCF do português do Brasil, feito para nome de DCP) por PT no nome, com um botão para copiar o nome sugerido. QBP passa a contar como PT também no idioma do áudio.</li>\n<li>*New: DCP, MXF and MKV play straight in the player, without waiting for a preview. 4K DCPs play at half resolution (2K; at 2× and 4×, 1K) and note frames come from the original, at full resolution.*</li>\n<li>*New: in video, sound and subtitle files that are not DCPs, the app suggests replacing QBP (the ISDCF code for Brazilian Portuguese, meant for DCP names) with PT in the name, with a button to copy the suggested name. QBP now also counts as PT in the audio language.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 03 Dec 2026 05:38:09 +0000"
   }
 ]

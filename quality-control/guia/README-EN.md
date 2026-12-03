@@ -67,9 +67,10 @@ folder (Dropbox, iCloud), `_QC/` syncs with it. For clients who forbid cloud sto
 QC on this Mac only** in the *QC project* card on the Delivery page: the project moves to the app's support
 folder (`~/Library/Application Support/Quality Control/Projetos/`), and what already existed is moved.
 
-The previews the player needs (DCP, MXF) stay in the Mac's cache, outside the delivery. The app starts
-making them on its own, one at a time, right after the analysis. The analysis reads up to two files per
-drive at once, and versions on different drives are read together.
+The player plays straight from the file, with no preview: ProRes and H.264/HEVC through macOS itself, and
+DCP, MXF and MKV decoded while playing (4K DCP at half resolution, 2K; at 2× and 4×, at 1K). Note frames
+always come from the original, at full resolution. The analysis reads up to two files per drive at once,
+and versions on different drives are read together.
 
 ### Review keys
 
@@ -131,4 +132,3 @@ review in the player.
 
 - macOS 13 (Ventura) or newer, Mac with Apple silicon (M1 or newer).
 - Internet only on first launch (FFmpeg) and for updates.
-- Space in the Mac's cache for DCP/MXF previews (~11 GB per hour of film).
