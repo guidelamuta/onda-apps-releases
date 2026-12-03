@@ -16,10 +16,16 @@ if you want, places the credits on the timeline open in DaVinci Resolve Studio.
 
 ## Install
 
-1. Open `Rolling Creator v1.0.1.dmg`.
-2. Drag **Rolling Creator** into the **Applications** folder.
-3. The first time, right-click the app and choose **Open** (macOS asks for this confirmation for apps
-   downloaded outside the App Store).
+1. Open the `.dmg` and drag **Rolling Creator** into the **Applications** folder. If a version is
+   already there, choose **Replace**.
+2. Open the app. The first time, macOS blocks it because the app has no paid Apple signature: go
+   to **System Settings → Privacy & Security** and click **Open Anyway**. On macOS 14 or earlier,
+   just right-click the app → **Open** → **Open**. After that it opens normally.
+
+   Or, once and for all, in Terminal:
+   ```
+   xattr -dr com.apple.quarantine "/Applications/Rolling Creator.app"
+   ```
 
 On first launch, the app downloads the FFmpeg shared by the Onda Apps (once, about 27 MB).
 
@@ -112,12 +118,11 @@ Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
 - macOS 13 or newer, Apple Silicon Mac.
 - To place in Resolve: DaVinci Resolve Studio with external scripting on.
 
-## Licenses and privacy
+## Licences and privacy
 
 Rolling Creator collects and sends no data. It only goes online to check for updates and download
-FFmpeg (from GitHub). The component licenses are under **Help → Third-party licenses**.
+FFmpeg (from GitHub). The component licences are under **Help → Third-Party Licences**.
 
 ## Support
 
-Rolling Creator is free. If it helped your work, you can support its development with a coffee:
-https://buymeacoffee.com/guidelamuta
+Like the app? You can support its development with a coffee: https://buymeacoffee.com/guidelamuta (also in **Help → Support with a coffee**). It is optional: the app is and stays free.

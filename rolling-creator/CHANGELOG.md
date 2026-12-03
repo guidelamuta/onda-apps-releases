@@ -1,5 +1,10 @@
 # Rolling Creator — histórico de versões / version history
 
+## 1.1 — 2026-12-03
+
+- Guia atualizado: como abrir o app na primeira vez no macOS 15 ou mais novo (Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim) e onde fica o apoio no menu Ajuda.
+- *Updated guide: how to open the app the first time on macOS 15 or later (System Settings → Privacy & Security → Open Anyway) and where support is in the Help menu.*
+
 ## 1.0.1 — 2026-12-03
 
 - Ícone novo, no estilo atual dos Onda Apps (violeta, para não confundir com o verde do DCP Validator).

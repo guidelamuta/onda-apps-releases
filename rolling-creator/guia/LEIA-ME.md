@@ -16,10 +16,17 @@ e, se você quiser, já coloca os créditos na timeline aberta do DaVinci Resolv
 
 ## Instalar
 
-1. Abra o arquivo `Rolling Creator v1.0.1.dmg`.
-2. Arraste o **Rolling Creator** para a pasta **Aplicativos**.
-3. Na primeira vez, clique com o botão direito no app e escolha **Abrir** (o macOS pede essa
-   confirmação para apps baixados fora da App Store).
+1. Abra o `.dmg` e arraste o **Rolling Creator** para a pasta **Applications**. Se já houver uma
+   versão lá, escolha **Substituir**.
+2. Abra o app. Na primeira vez o macOS bloqueia, porque o app não tem assinatura paga da Apple:
+   vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+   No macOS 14 ou anterior, basta clicar com o botão direito no app → **Abrir** → **Abrir**.
+   Depois disso ele abre normal.
+
+   Ou, de uma vez, pelo Terminal:
+   ```
+   xattr -dr com.apple.quarantine "/Applications/Rolling Creator.app"
+   ```
 
 Na primeira abertura, o app baixa o FFmpeg comum dos Onda Apps (uma vez só, cerca de 27 MB).
 
@@ -120,5 +127,4 @@ baixar o FFmpeg (no GitHub). As licenças dos componentes estão em **Ajuda → 
 
 ## Apoie
 
-O Rolling Creator é gratuito. Se ele ajudou no seu trabalho, dá para apoiar o desenvolvimento com um
-café: https://buymeacoffee.com/guidelamuta
+Gostou do app? Você pode apoiar o desenvolvimento com um café: https://buymeacoffee.com/guidelamuta (também em **Ajuda → Apoiar com um café**). É opcional: o app é e continua gratuito.

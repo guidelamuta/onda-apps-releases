@@ -4,19 +4,19 @@
     <title>Rolling Creator</title>
     <language>pt-BR</language>
     <item>
-      <title>Rolling Creator 1.0.1</title>
-      <pubDate>Thu, 03 Dec 2026 22:07:43 +0000</pubDate>
-      <sparkle:version>1.0.1</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Rolling Creator 1.1</title>
+      <pubDate>Thu, 03 Dec 2026 22:16:29 +0000</pubDate>
+      <sparkle:version>1.1</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Ícone novo, no estilo atual dos Onda Apps (violeta, para não confundir com o verde do DCP Validator).</li>
-<li>*New icon, in the current Onda Apps style (violet, so it isn&#x27;t confused with DCP Validator&#x27;s green).*</li>
+<li>Guia atualizado: como abrir o app na primeira vez no macOS 15 ou mais novo (Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim) e onde fica o apoio no menu Ajuda.</li>
+<li>*Updated guide: how to open the app the first time on macOS 15 or later (System Settings → Privacy &amp; Security → Open Anyway) and where support is in the Help menu.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v1.0.1/rolling-creator-1.0.1.dmg" length="2555122" type="application/octet-stream"
-                 sparkle:edSignature="rt6VYurashrM9xDlmtN78aPLj8AYxrfeEzXGbAK5de0ApYk6TO8ytEec0pNED7xrG/3mUAefnyCJ9tWJyy3IBA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v1.1/rolling-creator-1.1.dmg" length="2556095" type="application/octet-stream"
+                 sparkle:edSignature="T1s/3c7FohIshZt8iezPXo8t1SjA3BmlXU8u+K5t0jJ/I9a1FkeWMbSdB88PiqBGPid8fAKKzM358rF6IPBkCw=="/>
     </item>
   </channel>
 </rss>
