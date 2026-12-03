@@ -1,7 +1,7 @@
 # Onda Apps
 
 Ferramentas de finalização da **Onda Finalização** para macOS: DCP, acessibilidade, DVD, conformação de
-timelines e QC de entregas. Gratuitas, com atualização automática.
+timelines, QC de entregas e créditos rolando. Gratuitas, com atualização automática.
 
 [English](README-EN.md)
 
@@ -12,6 +12,7 @@ timelines e QC de entregas. Gratuitas, com atualização automática.
 | <img src="assets/dcpomatic-acessibilidade-icone.png" width="40" alt=""> | [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/README.md) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. | Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) |
 | <img src="assets/dvd-digitizer-icone.png" width="40" alt=""> | [DVD Digitizer](dvd-digitizer/README.md) | Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho. | Mac com chip Apple · macOS 14 (Sonoma) ou mais novo (motores opcionais: macOS 15) |
 | <img src="assets/quality-control-icone.png" width="40" alt=""> | [Quality Control](quality-control/README.md) | Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
+| <img src="assets/rolling-creator-icone.png" width="40" alt=""> | [Rolling Creator](rolling-creator/README.md) | Créditos finais rolando sem tremer a partir de uma imagem alta: sugere as velocidades com menos batimento ou acerta um tempo fixo e gera o ProRes. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/xml-conformer-icone.png" width="40" alt=""> | [XML Conformer](xml-conformer/README.md) | Converte timelines do Premiere, Final Cut, Avid, Resolve e EDL num XML que o DaVinci Resolve importa sem errar escala, velocidade e transições. | Mac com chip Apple · macOS 14 (Sonoma) ou mais novo |
 
 ## Instalar
@@ -39,7 +40,7 @@ da Onda. A pasta de cada app tem o `appcast.xml` que ele consulta e o histórico
 ## Apoie
 
 Os apps são gratuitos. Se eles ajudam no seu trabalho, você pode apoiar o desenvolvimento com um café:
-[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, Quality Control e XML Conformer). O DCP-o-matic
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, Quality Control, Rolling Creator e XML Conformer). O DCP-o-matic
 Player Patcher funciona sobre o DCP-o-matic, que é gratuito e feito por voluntários: para ele, apoie o autor do
 Player em [dcpomatic.com/donate](https://dcpomatic.com/donate).
 
