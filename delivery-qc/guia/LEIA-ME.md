@@ -1,0 +1,130 @@
+# Quality Control
+
+**Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF.**
+
+*macOS 13 (Ventura) ou mais novo · Mac com chip Apple*
+
+Você solta a pasta da entrega (master, versões, DCPs, som, legendas). O app reconhece cada arquivo,
+escolhe o master e compara tudo com ele e entre si: duração, frame rate, timecode, cor, canais,
+preto, congelamento, flash frame, níveis, loudness, true peak, fase, sync, ganho, legenda queimada e
+arquivos de legenda. Ele não prende a entrega a um padrão rígido: aponta **erros** e **pontos de
+atenção**, e você decide cada um (arrumar, informar ao cliente ou intencional). Quando não sobra nada
+aberto, a entrega está **validada** e o certificado é liberado.
+
+Tudo roda no seu Mac: nenhum arquivo é enviado para fora. A única conexão é a procura de atualizações.
+
+---
+
+## Instalar
+
+1. Abra o `.dmg` e arraste o **Quality Control** para a pasta **Applications**. Se já houver uma
+   versão lá, escolha **Substituir**.
+2. Abra o app. Na primeira vez o macOS bloqueia, porque o app não tem assinatura paga da Apple:
+   vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+   No macOS 14 ou anterior, basta clicar com o botão direito no app → **Abrir** → **Abrir**.
+   Depois disso ele abre normal.
+
+   Ou, de uma vez, pelo Terminal:
+   ```
+   xattr -dr com.apple.quarantine "/Applications/Quality Control.app"
+   ```
+
+Na primeira abertura o app baixa o FFmpeg comum dos apps da Onda (uma vez só por Mac).
+
+## Atualizações
+
+O app procura uma versão nova uma vez por dia. Quando encontra, mostra o que mudou e pergunta se
+pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: menu
+**Quality Control → Verificar atualizações…**. Para ligar ou desligar a procura automática:
+**Quality Control → Ajustes…** (⌘,).
+
+---
+
+## Como usar
+
+1. **Ajustes (⌘,), uma vez só:** o nome e a logo da sua empresa, quem revisa e os ambientes de imagem
+   e de som. Eles vão no cabeçalho de todos os relatórios.
+2. **Entrega (⌘1):** arraste a pasta da entrega para o cartão tracejado (ou ⌘O). Confira o
+   inventário: a ★ marca o master, referência das comparações, e cada arquivo tem um papel (versão,
+   DCP, Libras, som, legenda…) que dá para mudar. Se o cliente mandou uma especificação fechada,
+   escolha um **alvo** (Netflix, EBU, TV aberta BR…); sem alvo, os padrões de mercado são só
+   referência. Clique em **Analisar** (⌘↩).
+3. **Achados (⌘2):** cada achado tem nível (**Erro**, **Atenção**, **Info**), arquivo, TC, o que é e
+   por que importa. Decida: **Arrumar**, **Informar** (ao cliente) ou **Intencional**, com uma nota
+   se quiser. O ▶︎ abre o achado no player.
+4. **Revisão (⌘3):** o player abre no arquivo e no TC do achado, com 2 s antes e o trecho em laço.
+   Revise, decida e passe ao próximo com ⌥→. Aperte **M** para anotar o que só o olho e o ouvido
+   pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
+5. Arrumou alguma coisa? **Reanalisar**. O app só lê de novo o que mudou, mostra o que foi
+   **corrigido** e o que é **novo**, e mantém as decisões.
+6. **Relatório (⌘4):** escolha o que gerar e clique em **Gerar relatórios**.
+
+### Onde fica o projeto de QC
+
+Na própria pasta da entrega, em `_QC/`: `analise.json` (medições e achados), `qc.json` (decisões,
+notas, cabeçalho), `checksums.md5`, `frames/` e `relatorios/`. As prévias que o player precisa
+(DCP, MXF) ficam no cache do Mac, fora da entrega. Se a entrega está numa pasta sincronizada
+(Dropbox, iCloud), o `_QC/` sincroniza junto.
+
+### Teclas da Revisão
+
+| Tecla | Faz |
+|---|---|
+| Espaço | toca / pausa |
+| J · K · L | volta · pausa · avança (cada toque acelera) |
+| ← → | um frame |
+| ⇧← ⇧→ | um segundo |
+| ⌥← ⌥→ | achado anterior / próximo |
+| I · O | marca entrada / saída |
+| M | nova nota no TC |
+| Esc | limpa entrada, saída e laço |
+
+## Relatórios
+
+Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do idioma da janela):
+
+- **Relatório de erros** (PDF): os pontos abertos primeiro, depois os informados ao cliente e os
+  intencionais, com TC, nível, descrição, nota e frame de evidência. Junto saem um **CSV** e
+  **marcadores para o DaVinci Resolve** (um EDL por arquivo: *Timeline › Importar › Marcadores da
+  timeline*).
+- **Certificado de validação técnica** (PDF): só quando a entrega está validada. Lista os arquivos
+  com MD5, as observações informadas ao cliente, o que foi conferido e o que ficou de fora.
+- **Anexos**: ficha técnica e loudness (com as referências de mercado como comparação).
+
+O certificado diz o que o app conferiu e não substitui o QC da plataforma de destino nem laudos
+exigidos por norma.
+
+## O que o app confere
+
+| Área | Verificações |
+|---|---|
+| Inventário | arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias) |
+| Formato | duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
+| Imagem | preto e congelamento de 2 s ou mais, flash frame, níveis fora da faixa legal, área ativa |
+| Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio |
+| Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (faltando ou numa versão sem legenda), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
+| Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração) |
+| DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente ou mais antigo |
+| Acessibilidade | Libras e audiodescrição com duração ou frame rate diferentes do master, Libras com alpha |
+
+Pretos, congelamentos e silêncios que já estão no master no mesmo ponto são do filme: o app aponta
+só no master e, nas versões, só o que for diferente.
+
+**O que fica de fora:** o laudo de PSE (flashes e padrões) exige ferramenta homologada; a validação
+do pacote DCP é feita no DCP Validator; ortografia, tradução e conteúdo editorial ficam para a
+revisão no player.
+
+## Créditos e avisos
+
+- Os códigos dos achados seguem a ideia do QC Vocabulary da MovieLabs; as descrições são nossas.
+  Parte das verificações se inspira no catálogo de QC da EBU (QC.EBU.IO, CC-BY 4.0).
+- Nomes de empresas e produtos citados (Netflix, Disney, Dolby, DaVinci Resolve…) pertencem aos seus
+  donos e aparecem só como referência. A Onda Finalização não é afiliada a eles.
+- FFmpeg (GPL, baixado à parte, com o código-fonte publicado), Sparkle (MIT), ReportLab (BSD),
+  PyInstaller. As licenças vão dentro do app.
+
+## Requisitos
+
+- macOS 13 (Ventura) ou mais novo, Mac com chip Apple (M1 ou mais novo).
+- Internet só na primeira abertura (FFmpeg) e para as atualizações.
+- Espaço no cache do Mac para as prévias de DCP/MXF (~11 GB por hora de filme).

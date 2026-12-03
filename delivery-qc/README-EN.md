@@ -1,0 +1,29 @@
+<img src="../assets/delivery-qc-icone.png" width="96" align="right" alt="">
+
+# Quality Control
+
+**Checks film and TV deliveries, flags errors and attention points and produces the report and the validation certificate as PDF.**
+
+[Português](README.md) · [Full guide](guia/README-EN.md) · [Version history](CHANGELOG.md)
+
+![Quality Control](../assets/delivery-qc.png)
+
+## Features
+
+- Drop the delivery folder: the app recognises the master, versions, DCPs, sound and subtitles and compares everything with the master
+- Format, picture and sound measured on every file: duration, frame rate, TC, colour, black, freeze, flash frames, loudness, true peak, phase
+- Comparison with the master: frames added or missing, different picture, burned-in subtitles, sync, gain and channels
+- No rigid standard: you decide on each finding (fix, tell the client or intentional) until the delivery is validated
+- Player with real timecode: each finding opens at the right TC, and the M key adds notes with the frame
+- Error report (PDF, CSV and DaVinci Resolve markers) and validation certificate, with your company's name and logo
+
+## Download and install
+
+- **Download:** [version 1.0 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-delivery-qc-v1.0/delivery-qc-1.0.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-delivery-qc-v1.0)
+- **Requirements:** Apple silicon Mac · macOS 13 (Ventura) or later
+- **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Quality Control.app"`. [Step by step](../README-EN.md#install)
+- **Updates:** automatic, from the app menu → *Check for Updates…*
+- **Support:** like the app? [A coffee via Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — optional, the app stays free
+
+The `.dmg` contains the app, the Applications shortcut, the Portuguese (`LEIA-ME.md`) and English (`README-EN.md`) guides.
+`appcast.xml` in this folder is the feed the app checks for updates.

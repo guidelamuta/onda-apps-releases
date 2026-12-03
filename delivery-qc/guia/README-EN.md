@@ -1,0 +1,129 @@
+# Quality Control
+
+**Checks film and TV deliveries, flags errors and attention points and produces the report and the validation certificate as PDF.**
+
+*macOS 13 (Ventura) or newer · Mac with Apple silicon*
+
+You drop the delivery folder (master, versions, DCPs, sound, subtitles). The app recognises each
+file, picks the master and compares everything with it and with each other: duration, frame rate,
+timecode, colour, channels, black, freeze, flash frames, levels, loudness, true peak, phase, sync,
+gain, burned-in subtitles and subtitle files. It doesn't tie the delivery to a rigid standard: it
+flags **errors** and **attention points**, and you decide on each one (fix, tell the client or
+intentional). When nothing is left open, the delivery is **validated** and the certificate is unlocked.
+
+Everything runs on your Mac: no file is sent anywhere. The only connection is the update check.
+
+---
+
+## Install
+
+1. Open the `.dmg` and drag **Quality Control** to the **Applications** folder. If there's already
+   a version there, choose **Replace**.
+2. Open the app. The first time, macOS blocks it because the app has no paid Apple signature:
+   go to **System Settings → Privacy & Security** and click **Open Anyway**.
+   On macOS 14 or earlier, just right-click the app → **Open** → **Open**.
+   After that it opens normally.
+
+   Or, in one go, in Terminal:
+   ```
+   xattr -dr com.apple.quarantine "/Applications/Quality Control.app"
+   ```
+
+On first launch the app downloads the FFmpeg shared by the Onda apps (once per Mac).
+
+## Updates
+
+The app checks for a new version once a day. When it finds one, it shows what changed and asks
+whether to install; it updates itself and reopens. To check right away: **Quality Control → Check
+for Updates…**. To turn automatic checking on or off: **Quality Control → Settings…** (⌘,).
+
+---
+
+## How to use
+
+1. **Settings (⌘,), once:** your company's name and logo, the reviewer and the picture and sound
+   environments. They go in the header of every report.
+2. **Delivery (⌘1):** drag the delivery folder onto the dashed card (or ⌘O). Check the inventory: the
+   ★ marks the master, the reference for comparisons, and each file has a role (version, DCP, sign
+   language, sound, subtitle…) you can change. If the client sent a fixed specification, choose a
+   **target** (Netflix, EBU, Brazil free-to-air TV…); without a target, market standards are only a
+   reference. Click **Analyse** (⌘↩).
+3. **Findings (⌘2):** each finding has a level (**Error**, **Attention**, **Info**), file, TC, what it
+   is and why it matters. Decide: **Fix**, **Tell client** or **Intentional**, with a note if you
+   like. The ▶︎ opens the finding in the player.
+4. **Review (⌘3):** the player opens at the finding's file and TC, 2 s early, looping the section.
+   Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
+   the note is tied to the TC (or to the section between I and O), with the frame, and joins the
+   findings list.
+5. Fixed something? **Re-analyse**. The app only reads again what changed, shows what was **fixed**
+   and what is **new**, and keeps your decisions.
+6. **Report (⌘4):** choose what to generate and click **Generate reports**.
+
+### Where the QC project lives
+
+In the delivery folder itself, in `_QC/`: `analise.json` (measurements and findings), `qc.json`
+(decisions, notes, header), `checksums.md5`, `frames/` and `relatorios/`. The previews the player
+needs (DCP, MXF) stay in the Mac's cache, outside the delivery. If the delivery is in a synced
+folder (Dropbox, iCloud), `_QC/` syncs with it.
+
+### Review keys
+
+| Key | Does |
+|---|---|
+| Space | play / pause |
+| J · K · L | back · pause · forward (each press speeds up) |
+| ← → | one frame |
+| ⇧← ⇧→ | one second |
+| ⌥← ⌥→ | previous / next finding |
+| I · O | mark in / out |
+| M | new note at the TC |
+| Esc | clear in, out and loop |
+
+## Reports
+
+Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of the window language):
+
+- **Error report** (PDF): open points first, then those reported to the client and the intentional
+  ones, with TC, level, description, note and evidence frame. It comes with a **CSV** and **DaVinci
+  Resolve markers** (one EDL per file: *Timeline › Import › Timeline Markers from EDL*).
+- **Technical validation certificate** (PDF): only when the delivery is validated. Lists the files
+  with MD5, the notes reported to the client, what was checked and what was not.
+- **Annexes**: technical sheet and loudness (with market references for comparison).
+
+The certificate states what the app checked and does not replace the destination platform's QC or
+certifications required by regulation.
+
+## What the app checks
+
+| Area | Checks |
+|---|---|
+| Inventory | empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies) |
+| Format | duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
+| Picture | black and freeze of 2 s or more, flash frames, levels outside legal range, active area |
+| Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence |
+| Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (missing, or in a version without subtitles), sync, gain, swapped channels, loudness different between sibling versions, different active area |
+| Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration) |
+| DCP | Interop, encryption, non-DCI container, DCP Validator report missing or older |
+| Accessibility | sign language and audio description with duration or frame rate different from the master, sign language with alpha |
+
+Black, freezes and silences that are already in the master at the same point belong to the film:
+the app flags them only in the master and, in the versions, only what differs.
+
+**Not covered:** PSE (flash and pattern) certification requires an approved tool; DCP package
+validation is done in DCP Validator; spelling, translation and editorial content are left to the
+review in the player.
+
+## Credits and notices
+
+- Finding codes follow the idea of the MovieLabs QC Vocabulary; the descriptions are our own. Some
+  checks are inspired by the EBU QC catalogue (QC.EBU.IO, CC-BY 4.0).
+- Company and product names mentioned (Netflix, Disney, Dolby, DaVinci Resolve…) belong to their
+  owners and appear only as references. Onda Finalização is not affiliated with them.
+- FFmpeg (GPL, downloaded separately, with source code published), Sparkle (MIT), ReportLab (BSD),
+  PyInstaller. The licences are included in the app.
+
+## Requirements
+
+- macOS 13 (Ventura) or newer, Mac with Apple silicon (M1 or newer).
+- Internet only on first launch (FFmpeg) and for updates.
+- Space in the Mac's cache for DCP/MXF previews (~11 GB per hour of film).
