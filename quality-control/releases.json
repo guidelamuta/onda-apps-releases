@@ -1,13 +1,13 @@
 [
   {
     "name": "Quality Control",
-    "version": "1.0",
-    "short": "1.0",
+    "version": "1.1",
+    "short": "1.1",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.0/quality-control-1.0.dmg",
-    "length": 17947914,
-    "signature": "9YDqdtLmlv/6JN8DyGA31y4upeNiUwMt9XvuLNPu+K0fX1tJaG5gFdPyxSHl5MY8IKDOTnRRUejMQk/DTOdrAQ==",
-    "notes": "<ul>\n<li>Primeira versão: confere entregas de cinema e TV (master, versões, DCP, som e legendas), aponta erros e pontos de atenção e gera o relatório de erros e o certificado de validação em PDF.</li>\n<li>Player com timecode real: cada achado abre no TC certo e a tecla M cria notas com o frame.</li>\n<li>Relatórios com o nome e a logo da sua empresa (Ajustes), em português ou inglês, com CSV e marcadores do DaVinci Resolve.</li>\n<li>*First version: checks film and TV deliveries (master, versions, DCP, sound and subtitles), flags errors and attention points and produces the error report and the validation certificate as PDF.*</li>\n<li>*Player with real timecode: each finding opens at the right TC and the M key adds notes with the frame.*</li>\n<li>*Reports with your company&#x27;s name and logo (Settings), in Portuguese or English, with CSV and DaVinci Resolve markers.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 03 Dec 2026 00:18:39 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.1/quality-control-1.1.dmg",
+    "length": 17955016,
+    "signature": "OzkIoTABZl/wHZV5gT1BtidNNE8oXCrlKOeksianD0Zpwcrryxt7CMP+JZ/6H2ArPIbDkCGPEufaq8+waJMqDw==",
+    "notes": "<ul>\n<li>Novo: &quot;Guardar o QC só neste Mac&quot; (página Entrega, cartão Projeto de QC), para clientes que proíbem nuvem: o projeto sai da pasta da entrega e fica na pasta de suporte do app.</li>\n<li>Novo: aponta TC inválido, TCs diferentes entre as trilhas do mesmo arquivo e TC não contínuo.</li>\n<li>As prévias de DCP/MXF para o player são feitas em segundo plano logo depois da análise.</li>\n<li>A análise lê versões em discos diferentes ao mesmo tempo.</li>\n<li>Corrigido: &quot;versão faltando&quot; falsa quando o master é um DCP.</li>\n<li>Ícone novo (amarelo) e a lista &quot;O que ainda falta&quot; (menu Ajuda) organizada por dificuldade.</li>\n<li>*New: &quot;Keep the QC on this Mac only&quot; (Delivery page, QC project card), for clients who forbid cloud storage: the project leaves the delivery folder and stays in the app&#x27;s support folder.*</li>\n<li>*New: flags invalid TC, different TCs between tracks of the same file and non-continuous TC.*</li>\n<li>*DCP/MXF previews for the player are made in the background right after the analysis.*</li>\n<li>*The analysis reads versions on different drives at the same time.*</li>\n<li>*Fixed: false &quot;missing version&quot; when the master is a DCP.*</li>\n<li>*New icon (yellow) and the &quot;What&#x27;s still missing&quot; list (Help menu) organised by difficulty.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 03 Dec 2026 01:30:16 +0000"
   }
 ]

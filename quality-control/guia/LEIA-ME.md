@@ -62,9 +62,14 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
 ### Onde fica o projeto de QC
 
 Na própria pasta da entrega, em `_QC/`: `analise.json` (medições e achados), `qc.json` (decisões,
-notas, cabeçalho), `checksums.md5`, `frames/` e `relatorios/`. As prévias que o player precisa
-(DCP, MXF) ficam no cache do Mac, fora da entrega. Se a entrega está numa pasta sincronizada
-(Dropbox, iCloud), o `_QC/` sincroniza junto.
+notas, cabeçalho), `checksums.md5`, `frames/` e `relatorios/`. Se a entrega está numa pasta sincronizada
+(Dropbox, iCloud), o `_QC/` sincroniza junto. Para clientes que proíbem nuvem, ligue **Guardar o QC só
+neste Mac** no cartão *Projeto de QC* da página Entrega: o projeto vai para a pasta de suporte do app
+(`~/Library/Application Support/Quality Control/Projetos/`), e o que já existia é movido.
+
+As prévias que o player precisa (DCP, MXF) ficam no cache do Mac, fora da entrega. O app começa a
+fazê-las sozinho, uma por vez, logo depois da análise. A análise lê até dois arquivos por disco ao
+mesmo tempo, e versões em discos diferentes são lidas juntas.
 
 ### Teclas da Revisão
 
@@ -99,7 +104,7 @@ exigidos por norma.
 | Área | Verificações |
 |---|---|
 | Inventário | arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias) |
-| Formato | duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
+| Formato | duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
 | Imagem | preto e congelamento de 2 s ou mais, flash frame, níveis fora da faixa legal, área ativa |
 | Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio |
 | Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (faltando ou numa versão sem legenda), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |

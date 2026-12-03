@@ -62,9 +62,14 @@ for Updates…**. To turn automatic checking on or off: **Quality Control → Se
 ### Where the QC project lives
 
 In the delivery folder itself, in `_QC/`: `analise.json` (measurements and findings), `qc.json`
-(decisions, notes, header), `checksums.md5`, `frames/` and `relatorios/`. The previews the player
-needs (DCP, MXF) stay in the Mac's cache, outside the delivery. If the delivery is in a synced
-folder (Dropbox, iCloud), `_QC/` syncs with it.
+(decisions, notes, header), `checksums.md5`, `frames/` and `relatorios/`. If the delivery is in a synced
+folder (Dropbox, iCloud), `_QC/` syncs with it. For clients who forbid cloud storage, turn on **Keep the
+QC on this Mac only** in the *QC project* card on the Delivery page: the project moves to the app's support
+folder (`~/Library/Application Support/Quality Control/Projetos/`), and what already existed is moved.
+
+The previews the player needs (DCP, MXF) stay in the Mac's cache, outside the delivery. The app starts
+making them on its own, one at a time, right after the analysis. The analysis reads up to two files per
+drive at once, and versions on different drives are read together.
 
 ### Review keys
 
@@ -98,7 +103,7 @@ certifications required by regulation.
 | Area | Checks |
 |---|---|
 | Inventory | empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies) |
-| Format | duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
+| Format | duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
 | Picture | black and freeze of 2 s or more, flash frames, levels outside legal range, active area |
 | Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence |
 | Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (missing, or in a version without subtitles), sync, gain, swapped channels, loudness different between sibling versions, different active area |
