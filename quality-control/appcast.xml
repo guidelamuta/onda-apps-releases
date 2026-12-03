@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Quality Control</title>
+    <language>pt-BR</language>
+    <item>
+      <title>Quality Control 1.0</title>
+      <pubDate>Thu, 03 Dec 2026 00:18:39 +0000</pubDate>
+      <sparkle:version>1.0</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Primeira versão: confere entregas de cinema e TV (master, versões, DCP, som e legendas), aponta erros e pontos de atenção e gera o relatório de erros e o certificado de validação em PDF.</li>
+<li>Player com timecode real: cada achado abre no TC certo e a tecla M cria notas com o frame.</li>
+<li>Relatórios com o nome e a logo da sua empresa (Ajustes), em português ou inglês, com CSV e marcadores do DaVinci Resolve.</li>
+<li>*First version: checks film and TV deliveries (master, versions, DCP, sound and subtitles), flags errors and attention points and produces the error report and the validation certificate as PDF.*</li>
+<li>*Player with real timecode: each finding opens at the right TC and the M key adds notes with the frame.*</li>
+<li>*Reports with your company&#x27;s name and logo (Settings), in Portuguese or English, with CSV and DaVinci Resolve markers.*</li>
+</ul>
+<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
+<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.0/quality-control-1.0.dmg" length="17947914" type="application/octet-stream"
+                 sparkle:edSignature="9YDqdtLmlv/6JN8DyGA31y4upeNiUwMt9XvuLNPu+K0fX1tJaG5gFdPyxSHl5MY8IKDOTnRRUejMQk/DTOdrAQ=="/>
+    </item>
+  </channel>
+</rss>
