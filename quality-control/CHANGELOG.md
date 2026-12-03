@@ -1,5 +1,14 @@
 # Quality Control — histórico de versões / version history
 
+## 1.2 — 2026-12-03
+
+- Novo: o som entregue em arquivo separado (WAV) é comparado com a faixa do master que tem os mesmos canais: ganho, nível por canal e sync. Pega, por exemplo, um 5.1 em WAV com ganho diferente do 5.1 embutido no master.
+- True peak de 0,0 dBTP passa a contar como clipping; quando o arquivo tem várias faixas, o achado diz qual.
+- O inventário ignora as pastas de metadados de NAS (como @eaDir do Synology) e as lixeiras.
+- *New: sound delivered in a separate file (WAV) is compared with the master track that has the same channels: gain, per-channel level and sync. It catches, for example, a 5.1 WAV with a different gain from the 5.1 embedded in the master.*
+- *A true peak of 0.0 dBTP now counts as clipping; when the file has several tracks, the finding says which one.*
+- *The inventory ignores NAS metadata folders (such as Synology's @eaDir) and recycle bins.*
+
 ## 1.1 — 2026-12-02
 
 - Novo: "Guardar o QC só neste Mac" (página Entrega, cartão Projeto de QC), para clientes que proíbem nuvem: o projeto sai da pasta da entrega e fica na pasta de suporte do app.

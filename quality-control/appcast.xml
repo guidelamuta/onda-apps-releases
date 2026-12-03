@@ -4,29 +4,23 @@
     <title>Quality Control</title>
     <language>pt-BR</language>
     <item>
-      <title>Quality Control 1.1</title>
-      <pubDate>Thu, 03 Dec 2026 01:30:16 +0000</pubDate>
-      <sparkle:version>1.1</sparkle:version>
-      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <title>Quality Control 1.2</title>
+      <pubDate>Thu, 03 Dec 2026 04:15:13 +0000</pubDate>
+      <sparkle:version>1.2</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Novo: &quot;Guardar o QC só neste Mac&quot; (página Entrega, cartão Projeto de QC), para clientes que proíbem nuvem: o projeto sai da pasta da entrega e fica na pasta de suporte do app.</li>
-<li>Novo: aponta TC inválido, TCs diferentes entre as trilhas do mesmo arquivo e TC não contínuo.</li>
-<li>As prévias de DCP/MXF para o player são feitas em segundo plano logo depois da análise.</li>
-<li>A análise lê versões em discos diferentes ao mesmo tempo.</li>
-<li>Corrigido: &quot;versão faltando&quot; falsa quando o master é um DCP.</li>
-<li>Ícone novo (amarelo) e a lista &quot;O que ainda falta&quot; (menu Ajuda) organizada por dificuldade.</li>
-<li>*New: &quot;Keep the QC on this Mac only&quot; (Delivery page, QC project card), for clients who forbid cloud storage: the project leaves the delivery folder and stays in the app&#x27;s support folder.*</li>
-<li>*New: flags invalid TC, different TCs between tracks of the same file and non-continuous TC.*</li>
-<li>*DCP/MXF previews for the player are made in the background right after the analysis.*</li>
-<li>*The analysis reads versions on different drives at the same time.*</li>
-<li>*Fixed: false &quot;missing version&quot; when the master is a DCP.*</li>
-<li>*New icon (yellow) and the &quot;What&#x27;s still missing&quot; list (Help menu) organised by difficulty.*</li>
+<li>Novo: o som entregue em arquivo separado (WAV) é comparado com a faixa do master que tem os mesmos canais: ganho, nível por canal e sync. Pega, por exemplo, um 5.1 em WAV com ganho diferente do 5.1 embutido no master.</li>
+<li>True peak de 0,0 dBTP passa a contar como clipping; quando o arquivo tem várias faixas, o achado diz qual.</li>
+<li>O inventário ignora as pastas de metadados de NAS (como @eaDir do Synology) e as lixeiras.</li>
+<li>*New: sound delivered in a separate file (WAV) is compared with the master track that has the same channels: gain, per-channel level and sync. It catches, for example, a 5.1 WAV with a different gain from the 5.1 embedded in the master.*</li>
+<li>*A true peak of 0.0 dBTP now counts as clipping; when the file has several tracks, the finding says which one.*</li>
+<li>*The inventory ignores NAS metadata folders (such as Synology&#x27;s @eaDir) and recycle bins.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.1/quality-control-1.1.dmg" length="17955016" type="application/octet-stream"
-                 sparkle:edSignature="OzkIoTABZl/wHZV5gT1BtidNNE8oXCrlKOeksianD0Zpwcrryxt7CMP+JZ/6H2ArPIbDkCGPEufaq8+waJMqDw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.2/quality-control-1.2.dmg" length="17957977" type="application/octet-stream"
+                 sparkle:edSignature="TAPljrNfX3cCdjmGFi2/s3eWmDq2yLWvPUCrzQ/6Opns9MhVMNi0HJe77P1Azrz4J6h6AwrDKjIyX9fPQLWaCQ=="/>
     </item>
   </channel>
 </rss>

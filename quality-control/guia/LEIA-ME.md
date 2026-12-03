@@ -106,7 +106,7 @@ exigidos por norma.
 | Inventário | arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias) |
 | Formato | duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
 | Imagem | preto e congelamento de 2 s ou mais, flash frame, níveis fora da faixa legal, área ativa |
-| Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio |
+| Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio; som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais e sync |
 | Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (faltando ou numa versão sem legenda), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
 | Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração) |
 | DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente ou mais antigo |

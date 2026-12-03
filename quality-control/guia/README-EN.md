@@ -105,7 +105,7 @@ certifications required by regulation.
 | Inventory | empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies) |
 | Format | duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
 | Picture | black and freeze of 2 s or more, flash frames, levels outside legal range, active area |
-| Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence |
+| Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence; sound in a separate file (WAV) vs the master track with the same channels: gain, channels and sync |
 | Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (missing, or in a version without subtitles), sync, gain, swapped channels, loudness different between sibling versions, different active area |
 | Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration) |
 | DCP | Interop, encryption, non-DCI container, DCP Validator report missing or older |
