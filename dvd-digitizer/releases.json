@@ -1,13 +1,13 @@
 [
   {
     "name": "DVD Digitizer",
-    "version": "2.2",
-    "short": "2.2",
+    "version": "2.3",
+    "short": "2.3",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.2/dvd-digitizer-2.2.dmg",
-    "length": 2555953,
-    "signature": "4h1ZUdb/rnss5qcsNHITUormPmeYExyTAbFggK1vFI3sL0Ci3Gnv7RM8aDLGcvkIGdL7pWpY1VSG70iyV1xEBg==",
-    "notes": "<ul>\n<li>O app não traz mais o crédito &quot;Desenvolvido por Onda Finalização&quot; nas informações do Finder (Obter Informações).</li>\n<li>*The app no longer carries the &quot;Developed by Onda Finalização&quot; credit in Finder info (Get Info).*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Wed, 02 Dec 2026 23:52:01 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.3/dvd-digitizer-2.3.dmg",
+    "length": 3179285,
+    "signature": "qvLi8SQpJOyJXpf/q9P5V/36JmJ4lypYb1HtmaavcJ68DgVqfpae3s51mITPt+pnJ3sbrLq+z/3KJaPm+v5nDQ==",
+    "notes": "<ul>\n<li>Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock.</li>\n</ul>\n<ul>\n<li>*New icon in the macOS 27 Golden Gate style: glassy background and colors that are easier to tell apart in the Dock.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 03 Dec 2026 22:04:37 +0000"
   }
 ]
