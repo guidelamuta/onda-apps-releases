@@ -11,7 +11,7 @@ timelines e QC de entregas. Gratuitas, com atualização automática.
 | <img src="assets/dcp-validator-icone.png" width="40" alt=""> | [DCP Validator](dcp-validator/README.md) | Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/dcpomatic-acessibilidade-icone.png" width="40" alt=""> | [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/README.md) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. | Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) |
 | <img src="assets/dvd-digitizer-icone.png" width="40" alt=""> | [DVD Digitizer](dvd-digitizer/README.md) | Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho. | Mac com chip Apple · macOS 14 (Sonoma) ou mais novo (motores opcionais: macOS 15) |
-| <img src="assets/delivery-qc-icone.png" width="40" alt=""> | [Quality Control](delivery-qc/README.md) | Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
+| <img src="assets/quality-control-icone.png" width="40" alt=""> | [Quality Control](quality-control/README.md) | Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/xml-conformer-icone.png" width="40" alt=""> | [XML Conformer](xml-conformer/README.md) | Converte timelines do Premiere, Final Cut, Avid, Resolve e EDL num XML que o DaVinci Resolve importa sem errar escala, velocidade e transições. | Mac com chip Apple · macOS 14 (Sonoma) ou mais novo |
 
 ## Instalar

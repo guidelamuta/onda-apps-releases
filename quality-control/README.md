@@ -1,4 +1,4 @@
-<img src="../assets/delivery-qc-icone.png" width="96" align="right" alt="">
+<img src="../assets/quality-control-icone.png" width="96" align="right" alt="">
 
 # Quality Control
 
@@ -6,7 +6,7 @@
 
 [English](README-EN.md) · [Guia completo](guia/LEIA-ME.md) · [Histórico de versões](CHANGELOG.md)
 
-![Quality Control](../assets/delivery-qc.png)
+![Quality Control](../assets/quality-control.png)
 
 ## Recursos
 
@@ -19,7 +19,7 @@
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 1.0 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-delivery-qc-v1.0/delivery-qc-1.0.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-delivery-qc-v1.0)
+- **Baixar:** (versão em publicação)
 - **Requisitos:** Mac com chip Apple · macOS 13 (Ventura) ou mais novo
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Quality Control.app"`. [Passo a passo](../README.md#instalar)
 - **Atualizações:** automáticas, pelo menu do app → *Verificar atualizações…*
