@@ -1,5 +1,10 @@
 # DCP Validator — histórico de versões / version history
 
+## 1.8 — 2026-12-03
+
+- Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock.
+- *New icon in the macOS 27 Golden Gate style: glassy background and colors that are easier to tell apart in the Dock.*
+
 ## 1.7 — 2026-12-02
 
 - O app não traz mais o crédito "Desenvolvido por Onda Finalização" nas informações do Finder (Obter Informações).
