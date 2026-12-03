@@ -4,19 +4,21 @@
     <title>DCP-o-matic Player Patcher</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP-o-matic Player Patcher 1.5</title>
-      <pubDate>Wed, 02 Dec 2026 23:51:49 +0000</pubDate>
-      <sparkle:version>1.5</sparkle:version>
-      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <title>DCP-o-matic Player Patcher 1.6</title>
+      <pubDate>Thu, 03 Dec 2026 22:05:38 +0000</pubDate>
+      <sparkle:version>1.6</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>O app não traz mais o crédito &quot;Desenvolvido por Onda Finalização&quot; nas informações do Finder (Obter Informações).</li>
-<li>*The app no longer carries the &quot;Developed by Onda Finalização&quot; credit in Finder info (Get Info).*</li>
+<li>Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock. O plugin não mudou.</li>
+</ul>
+<ul>
+<li>*New icon in the macOS 27 Golden Gate style: glassy background and colors that are easier to tell apart in the Dock. The plugin did not change.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.5/dcpomatic-acessibilidade-1.5.dmg" length="2777138" type="application/octet-stream"
-                 sparkle:edSignature="lUFLlv1AHjP+9pOwPI7gGLdsl8EamWobmrcd32wsTWbBeiHVIZhDL33ml/LjQZvceSJ+NhWS8AqzgnsHyN2ZBQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.6/dcpomatic-acessibilidade-1.6.dmg" length="3190192" type="application/octet-stream"
+                 sparkle:edSignature="P870IemgwXolWOOmRc5lafXhUIrt2p8Jmfudx9U3/aVetT/nB+0IC0GcwQUZf7xa/BE6jkAGresNtSdbz6+EAg=="/>
     </item>
   </channel>
 </rss>

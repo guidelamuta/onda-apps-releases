@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP-o-matic Player Patcher",
-    "version": "1.5",
-    "short": "1.5",
+    "version": "1.6",
+    "short": "1.6",
     "minos": "11.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.5/dcpomatic-acessibilidade-1.5.dmg",
-    "length": 2777138,
-    "signature": "lUFLlv1AHjP+9pOwPI7gGLdsl8EamWobmrcd32wsTWbBeiHVIZhDL33ml/LjQZvceSJ+NhWS8AqzgnsHyN2ZBQ==",
-    "notes": "<ul>\n<li>O app não traz mais o crédito &quot;Desenvolvido por Onda Finalização&quot; nas informações do Finder (Obter Informações).</li>\n<li>*The app no longer carries the &quot;Developed by Onda Finalização&quot; credit in Finder info (Get Info).*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>",
-    "date": "Wed, 02 Dec 2026 23:51:49 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v1.6/dcpomatic-acessibilidade-1.6.dmg",
+    "length": 3190192,
+    "signature": "P870IemgwXolWOOmRc5lafXhUIrt2p8Jmfudx9U3/aVetT/nB+0IC0GcwQUZf7xa/BE6jkAGresNtSdbz6+EAg==",
+    "notes": "<ul>\n<li>Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock. O plugin não mudou.</li>\n</ul>\n<ul>\n<li>*New icon in the macOS 27 Golden Gate style: glassy background and colors that are easier to tell apart in the Dock. The plugin did not change.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>",
+    "date": "Thu, 03 Dec 2026 22:05:38 +0000"
   }
 ]
