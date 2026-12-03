@@ -1,5 +1,14 @@
 # Quality Control — histórico de versões / version history
 
+## 1.4 — 2026-12-03
+
+- Novo: página Tags de cor, que padroniza arquivos SDR em 1-1-1 (Rec.709) sem recodificar — corrige o 1-2-1 que faz o QuickTime mostrar o gamma diferente. Funciona sozinha (solte arquivos MOV/MP4 ou pastas) ou a partir da entrega aberta; cópia ao lado com _709 ou no lugar do original (que vai para a Lixeira). Frames, som e TC são conferidos antes de valer.
+- As páginas seguem a ordem do trabalho, com o Relatório por último.
+- Ícone novo, no estilo atual dos Onda Apps.
+- *New: Colour tags page, which sets SDR files to 1-1-1 (Rec.709) without re-encoding — fixing the 1-2-1 that makes QuickTime show a different gamma. Works on its own (drop MOV/MP4 files or folders) or from the open delivery; a copy next to it with _709 or in place of the original (which goes to the Trash). Frames, sound and TC are checked before it counts.*
+- *Pages follow the order of the work, with Report last.*
+- *New icon, in the current Onda Apps style.*
+
 ## 1.3 — 2026-12-03
 
 - Novo: DCP, MXF e MKV tocam direto no player, sem esperar uma prévia. O DCP 4K toca em meia resolução (2K; em 2× e 4×, 1K) e o frame das notas sai do original, em resolução cheia.

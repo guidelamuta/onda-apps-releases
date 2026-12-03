@@ -57,7 +57,9 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
 5. Arrumou alguma coisa? **Reanalisar**. O app só lê de novo o que mudou, mostra o que foi
    **corrigido** e o que é **novo**, e mantém as decisões.
-6. **Relatório (⌘4):** escolha o que gerar e clique em **Gerar relatórios**.
+6. **Tags de cor (⌘4):** arquivos SDR com a tag errada (por exemplo 1-2-1) são padronizados em 1-1-1 sem
+   recodificar. Também funciona sozinha, sem entrega nem análise (veja abaixo).
+7. **Relatório (⌘5):** escolha o que gerar e clique em **Gerar relatórios**.
 
 ### Onde fica o projeto de QC
 
@@ -84,6 +86,25 @@ versões em discos diferentes são lidas juntas.
 | I · O | marca entrada / saída |
 | M | nova nota no TC |
 | Esc | limpa entrada, saída e laço |
+
+## Tags de cor (1-1-1)
+
+As tags de cor dizem aos players como mostrar a imagem: primárias, transferência e matriz, no formato
+"1-1-1" (Rec.709). Um arquivo **1-2-1** tem a transferência sem tag, e o QuickTime e outros players o
+mostram com o gamma diferente (mais claro ou mais lavado).
+
+A página **Tags de cor** lê a tag de cada MOV/MP4 que você soltar (arquivos ou pastas, com ou sem
+entrega aberta) e padroniza os SDR em 1-1-1:
+
+- **Sem recodificar:** a imagem não muda (os frames continuam idênticos). A tag é trocada no vídeo
+  (H.264, HEVC, ProRes) e no contêiner (caixa `colr` do MOV/MP4).
+- **Conferido:** antes de valer, o app confere frames, faixas de som e TC, e lê de volta o 1-1-1. Se algo
+  não bater, nada muda.
+- **Onde fica:** uma cópia ao lado, com o sufixo `_709`, ou no lugar do original, que vai para a Lixeira.
+- Arquivos HDR ficam de fora (1-1-1 é só para SDR).
+
+Na página Entrega, o cartão *Tags de cor* e o botão nos achados de tag de cor fazem o mesmo para os arquivos
+da entrega.
 
 ## Relatórios
 

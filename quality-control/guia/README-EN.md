@@ -57,7 +57,9 @@ for Updates…**. To turn automatic checking on or off: **Quality Control → Se
    findings list.
 5. Fixed something? **Re-analyse**. The app only reads again what changed, shows what was **fixed**
    and what is **new**, and keeps your decisions.
-6. **Report (⌘4):** choose what to generate and click **Generate reports**.
+6. **Colour tags (⌘4):** SDR files with the wrong tag (for example 1-2-1) are set to 1-1-1 without
+   re-encoding. It also works on its own, with no delivery or analysis (see below).
+7. **Report (⌘5):** choose what to generate and click **Generate reports**.
 
 ### Where the QC project lives
 
@@ -84,6 +86,26 @@ and versions on different drives are read together.
 | I · O | mark in / out |
 | M | new note at the TC |
 | Esc | clear in, out and loop |
+
+## Colour tags (1-1-1)
+
+Colour tags tell players how to show the picture: primaries, transfer and matrix, written as "1-1-1"
+(Rec.709). A **1-2-1** file has an untagged transfer, and QuickTime and other players show it with a
+different gamma (lighter or more washed out).
+
+The **Colour tags** page reads the tag of every MOV/MP4 you drop (files or folders, with or without an open
+delivery) and sets the SDR ones to 1-1-1:
+
+- **No re-encoding:** the picture doesn't change (the frames stay identical). The tag is changed in the video
+  (H.264, HEVC, ProRes) and in the container (the MOV/MP4 `colr` box).
+- **Checked:** before it counts, the app checks frames, audio tracks and TC, and reads the 1-1-1 back. If
+  anything doesn't match, nothing changes.
+- **Where it goes:** a copy next to the original, with the `_709` suffix, or in place of the original, which
+  goes to the Trash.
+- HDR files are left out (1-1-1 is for SDR only).
+
+On the Delivery page, the *Colour tags* card and the button on colour-tag findings do the same for the
+delivery's files.
 
 ## Reports
 
