@@ -22,6 +22,7 @@
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/DCP-o-matic Player Patcher.app"`. [Passo a passo](../README.md#instalar)
 - **Atualizações:** automáticas, pelo menu do app → *Verificar atualizações…*
 - **Apoie o DCP-o-matic:** o Player é gratuito e feito por voluntários; doe ao autor, Carl Hetherington: [dcpomatic.com/donate](https://dcpomatic.com/donate)
+- **Termos:** gratuito e fornecido como está, sem garantia; não afiliado ao projeto DCP-o-matic, e as marcas citadas são dos seus donos. [Termos de uso e marcas](../README.md#termos-de-uso-e-marcas)
 
 O plugin instalado no Player é software livre (GNU GPL 2.0 ou posterior); o código-fonte completo vai junto de cada versão, como `…-plugin-source.zip`. O DCP-o-matic é software livre de Carl Hetherington (https://dcpomatic.com); este app não é afiliado ao projeto DCP-o-matic nem endossado por ele.
 

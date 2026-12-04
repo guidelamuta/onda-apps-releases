@@ -54,4 +54,19 @@ Each app lists, in **Help → Third-Party Licences**, the licence texts of the t
 FFmpeg and the DVD Digitizer engines are downloaded separately with their licences, and the source of the
 GPL/LGPL parts is published in the [componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes) release. The DCP-o-matic
 Player Patcher plugin is GPL 2.0 or later, with its source published with each release. The apps do not
-collect personal data. This repository has no app source code.
+collect personal data; downloads and update checks go to GitHub, under its privacy policy. This repository has no app source code.
+
+## Terms of use and trademarks
+
+The apps are free and provided as is, without warranty of any kind, express or implied; you use them at your
+own risk. Reports, validations and certificates produced by the apps are supporting technical checks: they
+do not replace the destination platform's QC, the deliverer's own review or certifications required by
+regulation, and the final check of each delivery is the responsibility of whoever makes it. The rights to
+the films, discs and files you process belong to their owners: use the apps only with material you have the
+right to use.
+
+DaVinci Resolve is a trademark of Blackmagic Design; Premiere Pro, of Adobe; Final Cut Pro, Mac, macOS and
+ProRes, of Apple; Avid and Media Composer, of Avid Technology; DVD, Netflix, Dolby and the other company,
+product and format names mentioned belong to their owners and appear only to say what the apps work with.
+The apps are independent projects, not affiliated with, certified or endorsed by those owners or by the
+DCP-o-matic project.
