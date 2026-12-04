@@ -50,7 +50,9 @@ for Updates…**. To turn automatic checking on or off: **Quality Control → Se
    reference. Click **Analyse** (⌘↩).
 3. **Findings (⌘2):** each finding has a level (**Error**, **Attention**, **Info**), file, TC, what it
    is and why it matters. Decide: **Fix**, **Tell client** or **Intentional**, with a note if you
-   like. The ▶︎ opens the finding in the player.
+   like. The ▶︎ opens the finding in the player. A decision you repeat on every delivery (say, the DCP
+   3 dB lower on purpose)? Mark it Intentional and click the bookmark: it becomes a **house rule** and,
+   in later analyses, that kind of finding comes in already marked Intentional. The list is in Settings.
 4. **Review (⌘3):** the player opens at the finding's file and TC, 2 s early, looping the section.
    Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
    the note is tied to the TC (or to the section between I and O), with the frame, and joins the
@@ -117,6 +119,9 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
 - **Technical validation certificate** (PDF): only when the delivery is validated. Lists the files
   with MD5, the notes reported to the client, what was checked and what was not.
 - **Annexes**: technical sheet and loudness (with market references for comparison).
+- **.md5 files** (optional): an md5sum-format `.md5` next to each video, sound and subtitle file, as
+  funding calls and archives ask for. For a DCP, one `.md5` next to the folder, listing the MXF and
+  XML (nothing is written inside the DCP). It is the only item written outside `_QC`.
 
 The certificate states what the app checked and does not replace the destination platform's QC or
 certifications required by regulation.
@@ -127,11 +132,11 @@ certifications required by regulation.
 |---|---|
 | Inventory | empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies) |
 | Format | duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
-| Picture | black and freeze of 2 s or more, flash frames, levels outside legal range, active area |
+| Picture | black and freeze of 2 s or more, flash frames, levels outside legal range, active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
 | Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence; sound in a separate file (WAV) vs the master track with the same channels: gain, channels and sync |
-| Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (missing, or in a version without subtitles), sync, gain, swapped channels, loudness different between sibling versions, different active area |
+| Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area |
 | Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration) |
-| DCP | Interop, encryption, non-DCI container, DCP Validator report missing or older |
+| DCP | Interop, encryption, non-DCI container, DCP Validator report missing or older, 5.1 channels vs the master, AD on channel 8 and sign language on channel 15 (named and carrying signal), AD level vs the delivered WAV |
 | Accessibility | sign language and audio description with duration or frame rate different from the master, sign language with alpha |
 
 Black, freezes and silences that are already in the master at the same point belong to the film:
@@ -144,8 +149,8 @@ review in the player.
 ## Credits and notices
 
 - Finding codes follow the idea of the MovieLabs QC Vocabulary; the descriptions are our own. Some
-  checks are inspired by the EBU QC catalogue (QC.EBU.IO, CC-BY 4.0).
-- Company and product names mentioned (Netflix, Disney, Dolby, DaVinci Resolve…) belong to their
+  checks are inspired by the EBU QC catalogue ([QC.EBU.IO](https://qc.ebu.io), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- Company and product names mentioned (Netflix, Disney, Dolby, Harding, DaVinci Resolve…) belong to their
   owners and appear only as references. Quality Control is not affiliated with them.
 
 ## Requirements
@@ -161,7 +166,15 @@ on first launch, with its licences folder; its source code is published at
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
 
 Quality Control collects and sends no personal data and none of your files: the analysis, the player and
-the reports run on your Mac. It only goes online to check for updates and download FFmpeg (from GitHub).
+the reports run on your Mac (reading burned-in subtitles uses macOS's own OCR, offline). It only goes online to check for updates and download FFmpeg (from GitHub).
+
+## Terms of use and trademarks
+
+The app is free and provided as is, without warranty of any kind, express or implied; you use it at your own
+risk. The reports, the certificate and the checks it produces are technical support: they do not replace the
+destination platform's QC or the deliverer's own review, and the final check of each delivery is the
+responsibility of whoever makes it. Use the app only with material you have the right to use. Trademarks
+mentioned follow the non-affiliation notice in **Credits and notices**.
 
 ## Support
 

@@ -51,7 +51,9 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    referência. Clique em **Analisar** (⌘↩).
 3. **Achados (⌘2):** cada achado tem nível (**Erro**, **Atenção**, **Info**), arquivo, TC, o que é e
    por que importa. Decida: **Arrumar**, **Informar** (ao cliente) ou **Intencional**, com uma nota
-   se quiser. O ▶︎ abre o achado no player.
+   se quiser. O ▶︎ abre o achado no player. Decisão que se repete em toda entrega (por exemplo o DCP
+   3 dB abaixo, de propósito)? Marque como Intencional e clique no marcador: vira **regra da casa** e,
+   nas próximas análises, esse tipo de achado já chega como Intencional. A lista fica nos Ajustes.
 4. **Revisão (⌘3):** o player abre no arquivo e no TC do achado, com 2 s antes e o trecho em laço.
    Revise, decida e passe ao próximo com ⌥→. Aperte **M** para anotar o que só o olho e o ouvido
    pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
@@ -117,6 +119,9 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
 - **Certificado de validação técnica** (PDF): só quando a entrega está validada. Lista os arquivos
   com MD5, as observações informadas ao cliente, o que foi conferido e o que ficou de fora.
 - **Anexos**: ficha técnica e loudness (com as referências de mercado como comparação).
+- **Arquivos .md5** (opção): um `.md5` no formato md5sum ao lado de cada vídeo, som e legenda, como
+  pedem editais e acervos. No DCP, um `.md5` ao lado da pasta, com os MXF e XML (nada é gravado
+  dentro do DCP). É o único item que grava fora de `_QC`.
 
 O certificado diz o que o app conferiu e não substitui o QC da plataforma de destino nem laudos
 exigidos por norma.
@@ -127,11 +132,11 @@ exigidos por norma.
 |---|---|
 | Inventário | arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias) |
 | Formato | duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
-| Imagem | preto e congelamento de 2 s ou mais, flash frame, níveis fora da faixa legal, área ativa |
+| Imagem | preto e congelamento de 2 s ou mais, flash frame, níveis fora da faixa legal, área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
 | Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio; som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais e sync |
-| Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (faltando ou numa versão sem legenda), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
+| Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (medida pela fração de branco na faixa de baixo e contada contra a SRT: faltando, sobrando ou numa versão sem legenda), idioma da legenda queimada (lida pelo OCR do macOS e comparada com cada SRT), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
 | Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração) |
-| DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente ou mais antigo |
+| DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente ou mais antigo, canais 5.1 contra o master, AD no canal 8 e Libras no canal 15 (nomeados e com sinal), nível da AD contra o WAV entregue |
 | Acessibilidade | Libras e audiodescrição com duração ou frame rate diferentes do master, Libras com alpha |
 
 Pretos, congelamentos e silêncios que já estão no master no mesmo ponto são do filme: o app aponta
@@ -144,8 +149,8 @@ revisão no player.
 ## Créditos e avisos
 
 - Os códigos dos achados seguem a ideia do QC Vocabulary da MovieLabs; as descrições são nossas.
-  Parte das verificações se inspira no catálogo de QC da EBU (QC.EBU.IO, CC-BY 4.0).
-- Nomes de empresas e produtos citados (Netflix, Disney, Dolby, DaVinci Resolve…) pertencem aos seus
+  Parte das verificações se inspira no catálogo de QC da EBU ([QC.EBU.IO](https://qc.ebu.io), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- Nomes de empresas e produtos citados (Netflix, Disney, Dolby, Harding, DaVinci Resolve…) pertencem aos seus
   donos e aparecem só como referência. O Quality Control não é afiliado a eles.
 
 ## Requisitos
@@ -161,8 +166,16 @@ primeira abertura, com a pasta de licenças; o código-fonte dele está publicad
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
 
 O Quality Control não coleta nem envia dados pessoais nem os seus arquivos: a análise, o player e os
-relatórios rodam no seu Mac. Ele só se conecta à internet para procurar atualizações e baixar o FFmpeg
+relatórios rodam no seu Mac (a leitura das legendas queimadas usa o OCR do próprio macOS, sem rede). Ele só se conecta à internet para procurar atualizações e baixar o FFmpeg
 (no GitHub).
+
+## Termos de uso e marcas
+
+O app é gratuito e fornecido como está, sem garantia de nenhum tipo, expressa ou implícita; o uso é por conta
+e risco de quem usa. Os relatórios, o certificado e as conferências que ele gera são apoio técnico: não
+substituem o QC da plataforma de destino nem a revisão de quem entrega, e a conferência final de cada entrega
+é de responsabilidade de quem a faz. Use o app só com material que você tem o direito de usar. As marcas
+citadas seguem o aviso de não afiliação em **Créditos e avisos**.
 
 ## Apoie
 

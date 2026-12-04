@@ -1,5 +1,24 @@
 # Quality Control — histórico de versões / version history
 
+## 1.6 — 2026-12-04
+
+- Novo: idioma da legenda queimada lido pelo OCR do próprio macOS (sem rede) e comparado com o texto de cada SRT; aponta a versão com a legenda de outro idioma, inclusive quando as SRTs têm o mesmo tempo.
+- Novo: a legenda queimada é medida pela fração de branco na faixa de baixo e contada contra a SRT, bem mais precisa que antes.
+- Novo: DCP com audiodescrição no canal 8 e Libras no canal 15 conferidos pelo nome e pelo sinal; o nível da AD é comparado com o WAV entregue.
+- Novo: regras da casa. Uma decisão que se repete (ex.: DCP 3 dB abaixo, de propósito) vira regra e o achado já chega como Intencional; a lista fica nos Ajustes.
+- Novo: opção de gerar um .md5 ao lado de cada arquivo da entrega (formato md5sum; DCP ganha um .md5 ao lado da pasta).
+- Novo: bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão).
+- Melhor: menos falsos positivos em entregas reais — nome ISDCF como QBP-en-CCAP, versão 2.0 de master 2.0 + 5.1, Libras (o intérprete não é comparado com a imagem do filme), silêncio na abertura em preto, créditos em 4K × 2K.
+- Barra lateral sem itens crescendo ao passar o mouse; lista "O que falta" revisada; guias com Termos de uso.
+- *New: burned-in subtitle language read by macOS's own OCR (offline) and compared with the text of each SRT; flags the version with a subtitle in another language, even when the SRTs share the same timing.*
+- *New: burned-in subtitles are measured by the white fraction in the bottom band and counted against the SRT, much more precise than before.*
+- *New: DCPs with audio description on channel 8 and sign language on channel 15 checked by name and by signal; the AD level is compared with the delivered WAV.*
+- *New: house rules. A decision you repeat (e.g. the DCP 3 dB lower, on purpose) becomes a rule and the finding comes in already marked Intentional; the list is in Settings.*
+- *New: option to write a .md5 next to each delivery file (md5sum format; a DCP gets one .md5 next to its folder).*
+- *New: black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio).*
+- *Better: fewer false positives on real deliveries — ISDCF names like QBP-en-CCAP, 2.0 versions of a 2.0 + 5.1 master, sign language (the interpreter is not compared with the film's picture), silence over a black opening, 4K vs 2K credits.*
+- *Sidebar items no longer grow on hover; the "What's left" list was revised; guides now include Terms of use.*
+
 ## 1.5 — 2026-12-03
 
 - Guias (LEIA-ME e README-EN) com as seções Licenças e privacidade e Apoie, no padrão dos Onda Apps.
