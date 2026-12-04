@@ -4,21 +4,25 @@
     <title>DCP Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Validator 1.8</title>
-      <pubDate>Thu, 03 Dec 2026 22:04:26 +0000</pubDate>
-      <sparkle:version>1.8</sparkle:version>
-      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <title>DCP Validator 1.9</title>
+      <pubDate>Fri, 04 Dec 2026 03:41:08 +0000</pubDate>
+      <sparkle:version>1.9</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock.</li>
+<li>Guia com a seção &quot;Termos de uso e marcas&quot;: o app é gratuito e fornecido como está, sem garantia, e os relatórios são conferência técnica de apoio.</li>
+<li>Barra lateral: o atalho (⌘1, ⌘2…) que aparece ao passar o mouse não faz mais o subtítulo da página mudar de linha.</li>
+<li>Licenças de terceiros (Ajuda → Licenças de terceiros) sem frase de crédito da Onda no cabeçalho.</li>
 </ul>
 <ul>
-<li>*New icon in the macOS 27 Golden Gate style: glassy background and colors that are easier to tell apart in the Dock.*</li>
+<li>*The guide has a &quot;Terms of use and trademarks&quot; section: the app is free and provided as is, without warranty, and its reports are supporting technical checks.*</li>
+<li>*Sidebar: the shortcut (⌘1, ⌘2…) shown on hover no longer makes the page subtitle re-wrap.*</li>
+<li>*Third-party licences (Help → Third-Party Licences) without the Onda credit line in the header.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.8/dcp-validator-1.8.dmg" length="32260947" type="application/octet-stream"
-                 sparkle:edSignature="hVTRV4lfJraTowtY/yZIgVTErgzgE+HRGG5QtUtqk1rrvxbBxRSZtNawA6vOKccjzo2zEJ0dPaqUg9loC7b/CQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v1.9/dcp-validator-1.9.dmg" length="32267549" type="application/octet-stream"
+                 sparkle:edSignature="KhL9WB4lpdTsUPHiLBkQJK4OAcbcOs89m7l5QcRpTvAZHxqPJzXtq50ggux0Nv8Y2KQFph7VGm3g6+hBSykACQ=="/>
     </item>
   </channel>
 </rss>
