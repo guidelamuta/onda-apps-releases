@@ -19,7 +19,7 @@
 
 ## Download and install
 
-- **Download:** [version 1.6 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.6/quality-control-1.6.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v1.6)
+- **Download:** [version 1.7 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.7/quality-control-1.7.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v1.7)
 - **Requirements:** Apple silicon Mac · macOS 13 (Ventura) or later
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Quality Control.app"`. [Step by step](../README-EN.md#install)
 - **Updates:** automatic, from the app menu → *Check for Updates…*

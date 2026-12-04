@@ -1,5 +1,10 @@
 # Quality Control — histórico de versões / version history
 
+## 1.7 — 2026-12-04
+
+- Achados: o quadro de cima mostra, embaixo de Erros e Atenção, quantos ainda estão abertos ("7 abertos", "todos abertos", "todos decididos"); a barra de status diz "erros abertos · atenção aberta". Antes o quadro contava tudo e a barra só os abertos, sem dizer.
+- *Findings: the top card now shows, under Errors and Warnings, how many are still open ("7 open", "all open", "all decided"); the status bar says "open errors · open warnings". Before, the card counted everything and the bar only the open ones, without saying so.*
+
 ## 1.6 — 2026-12-04
 
 - Novo: idioma da legenda queimada lido pelo OCR do próprio macOS (sem rede) e comparado com o texto de cada SRT; aponta a versão com a legenda de outro idioma, inclusive quando as SRTs têm o mesmo tempo.

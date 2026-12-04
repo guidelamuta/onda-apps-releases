@@ -19,7 +19,7 @@
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 1.6 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.6/quality-control-1.6.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v1.6)
+- **Baixar:** [versão 1.7 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.7/quality-control-1.7.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v1.7)
 - **Requisitos:** Mac com chip Apple · macOS 13 (Ventura) ou mais novo
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Quality Control.app"`. [Passo a passo](../README.md#instalar)
 - **Atualizações:** automáticas, pelo menu do app → *Verificar atualizações…*
