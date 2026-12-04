@@ -1,5 +1,10 @@
 # DCP Validator — histórico de versões / version history
 
+## 2.0 — 2026-12-04
+
+- Barra lateral: o título da página (como "Comparar relatórios") volta a aparecer inteiro; o atalho ⌘ só aparece ao passar o mouse quando cabe ao lado dele.
+- *Sidebar: page titles (such as "Compare reports") show in full again; the ⌘ shortcut appears on hover only when it fits beside the title.*
+
 ## 1.9 — 2026-12-04
 
 - Guia com a seção "Termos de uso e marcas": o app é gratuito e fornecido como está, sem garantia, e os relatórios são conferência técnica de apoio.
