@@ -196,6 +196,17 @@ The app includes third-party software, each under its own licence; the list and 
 
 The app does not collect or send personal data or your files. It only goes online to check for updates and download components from GitHub.
 
+## Terms of use and trademarks
+
+The app is free and provided as is, without warranty of any kind, express or implied; you use it at your
+own risk. The reports and checks it produces are technical support: they do not replace the destination
+platform's QC or the deliverer's own review, and the final check of each delivery is the responsibility of
+whoever makes it. Use the app only with material you have the right to use.
+
+The company, product and format names mentioned in this guide and in the app belong to their owners and
+appear only to say what the app works with. The app is an independent project, not affiliated with,
+certified or endorsed by those owners.
+
 ## Support
 
 Like the app? You can support its development with a coffee: https://buymeacoffee.com/guidelamuta (also in **Help → Support with a coffee**). It is optional: the app is and stays free.

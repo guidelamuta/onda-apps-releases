@@ -200,6 +200,17 @@ O app inclui software de terceiros, cada um com a sua licença; a lista e os tex
 
 O app não coleta nem envia dados pessoais nem os seus arquivos. Ele só se conecta à internet para procurar atualizações e baixar componentes no GitHub.
 
+## Termos de uso e marcas
+
+O app é gratuito e fornecido como está, sem garantia de nenhum tipo, expressa ou implícita; o uso é por
+conta e risco de quem usa. Os relatórios e conferências que ele gera são apoio técnico: não substituem o
+QC da plataforma de destino nem a revisão de quem entrega, e a conferência final de cada entrega é de
+responsabilidade de quem a faz. Use o app só com material que você tem o direito de usar.
+
+Os nomes de empresas, produtos e formatos citados neste guia e no app pertencem aos seus donos e aparecem
+só para dizer com o que o app trabalha. O app é um projeto independente, sem afiliação, certificação ou
+endosso desses donos.
+
 ## Apoie
 
 Gostou do app? Você pode apoiar o desenvolvimento com um café: https://buymeacoffee.com/guidelamuta (também em **Ajuda → Apoiar com um café**). É opcional: o app é e continua gratuito.
