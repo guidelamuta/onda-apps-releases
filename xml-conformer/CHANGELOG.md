@@ -1,5 +1,14 @@
 # XML Conformer — histórico de versões / version history
 
+## 1.9 — 2026-12-04
+
+- Guia com a seção "Termos de uso e marcas": o app é gratuito e fornecido como está, sem garantia, e os relatórios são conferência técnica de apoio.
+- Barra lateral: o atalho (⌘1, ⌘2…) que aparece ao passar o mouse não faz mais o subtítulo da página mudar de linha.
+- Licenças de terceiros (Ajuda → Licenças de terceiros) sem frase de crédito da Onda no cabeçalho.
+- *The guide has a "Terms of use and trademarks" section: the app is free and provided as is, without warranty, and its reports are supporting technical checks.*
+- *Sidebar: the shortcut (⌘1, ⌘2…) shown on hover no longer makes the page subtitle re-wrap.*
+- *Third-party licences (Help → Third-Party Licences) without the Onda credit line in the header.*
+
 ## 1.8 — 2026-12-03
 
 - Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock.
