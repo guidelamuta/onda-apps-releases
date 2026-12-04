@@ -125,6 +125,11 @@ marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
 O Rolling Creator não coleta nem envia dados. Ele só acessa a internet para procurar atualizações e
 baixar o FFmpeg (no GitHub). As licenças dos componentes estão em **Ajuda → Licenças de terceiros**.
 
+## Termos de uso e marcas
+
+O app é gratuito e fornecido como está, sem garantia de nenhum tipo, expressa ou implícita; o uso é por
+conta e risco de quem usa. Use o app só com material que você tem o direito de usar.
+
 ## Apoie
 
 Gostou do app? Você pode apoiar o desenvolvimento com um café: https://buymeacoffee.com/guidelamuta (também em **Ajuda → Apoiar com um café**). É opcional: o app é e continua gratuito.

@@ -123,6 +123,11 @@ Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
 Rolling Creator collects and sends no data. It only goes online to check for updates and download
 FFmpeg (from GitHub). The component licences are under **Help → Third-Party Licences**.
 
+## Terms of use and trademarks
+
+The app is free and provided as is, without warranty of any kind, express or implied; you use it at your
+own risk. Use the app only with material you have the right to use.
+
 ## Support
 
 Like the app? You can support its development with a coffee: https://buymeacoffee.com/guidelamuta (also in **Help → Support with a coffee**). It is optional: the app is and stays free.

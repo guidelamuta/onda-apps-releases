@@ -1,5 +1,12 @@
 # Rolling Creator — histórico de versões / version history
 
+## 1.2 — 2026-12-04
+
+- Guia com os termos de uso (gratuito, fornecido como está, sem garantia).
+- Barra lateral com o espaço do atalho ⌘N sempre reservado, como nos outros Onda Apps.
+- *Guide now includes the terms of use (free, provided as is, no warranty).*
+- *Sidebar always reserves room for the ⌘N shortcut, as in the other Onda Apps.*
+
 ## 1.1 — 2026-12-03
 
 - Guia atualizado: como abrir o app na primeira vez no macOS 15 ou mais novo (Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim) e onde fica o apoio no menu Ajuda.
