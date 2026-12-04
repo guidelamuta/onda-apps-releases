@@ -75,6 +75,17 @@ DCP-o-matic is free software by Carl Hetherington (https://dcpomatic.com). This 
 
 The app does not collect or send personal data or your files. It only goes online to check for updates on GitHub and to look up and download the Player from the DCP-o-matic site.
 
+## Terms of use and trademarks
+
+The app is free and provided as is, without warranty of any kind, express or implied; you use it at your
+own risk. The reports and checks it produces are technical support: they do not replace the destination
+platform's QC or the deliverer's own review, and the final check of each delivery is the responsibility of
+whoever makes it. Use the app only with material you have the right to use.
+
+The company, product and format names mentioned in this guide and in the app belong to their owners and
+appear only to say what the app works with. The app is an independent project, not affiliated with,
+certified or endorsed by those owners.
+
 ## Support DCP-o-matic
 
 DCP-o-matic is free and made by volunteers. To support its author, Carl Hetherington: https://dcpomatic.com/donate (also in **Help → Support DCP-o-matic**).

@@ -1,5 +1,14 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 1.7 — 2026-12-04
+
+- Guia com a seção "Termos de uso e marcas": o app é gratuito e fornecido como está, sem garantia, e não é afiliado ao projeto DCP-o-matic.
+- No Finder, o app aparece na categoria Vídeo.
+- Licenças de terceiros (Ajuda → Licenças de terceiros) sem frase de crédito da Onda no cabeçalho.
+- *The guide has a "Terms of use and trademarks" section: the app is free and provided as is, without warranty, and not affiliated with the DCP-o-matic project.*
+- *In Finder, the app is listed in the Video category.*
+- *Third-party licences (Help → Third-Party Licences) without the Onda credit line in the header.*
+
 ## 1.6 — 2026-12-03
 
 - Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock. O plugin não mudou.
