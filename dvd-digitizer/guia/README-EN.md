@@ -37,7 +37,9 @@ whether to install it; it updates itself and opens again. To check right away: m
 
 1. Put the DVD in the drive: it shows up in the sidebar by itself, one page per disc. You can also
    drag a VIDEO_TS folder onto the window or the Dock icon, or use **File → Open VIDEO_TS Folder**
-   (⌘O). The first time, macOS asks whether the app may access the DVD.
+   (⌘O). The first time, macOS asks whether the app may access the DVD. The drive's tray opens and
+   closes with the **Open** and **Close** buttons at the bottom of the sidebar (or ⌘E and ⇧⌘E): with
+   a disc inside, Open ejects it.
 2. Pick the title on the left and click **Analyze** (⌘R). The analysis says what kind of picture it is.
 3. Choose the **Preset** (for example **Archive master**, ⌥⌘1) and click **Convert** (⌘↩), or
    **Add to Queue** (⌘K) to convert several titles and discs in one go.
@@ -215,6 +217,8 @@ GPL/LGPL parts is published beside it, on the same downloads page (`dvd-engines-
 - **At the same time (1, 2 or 3)**: how many items convert together. The disc is read by one item at a time.
 - The full analysis keeps a local copy of the title; the conversion uses it, so the disc is read
   only once and you can swap discs while the queue runs.
+- **Clear Queue** removes every item (also those waiting for a disc), after asking; **Clear
+  finished** removes only the ones that are done. Converted files are not deleted.
 - **Export Report…** saves a CSV with what was done to each file.
 
 ## Speed
@@ -248,6 +252,17 @@ The app includes third-party software, each under its own licence; the list and 
 The high-quality engines are also downloaded separately, with licences and source code published in the same place. The app only reads unencrypted DVDs and does not break copy protection: use it only with discs you have the right to copy.
 
 The app does not collect or send personal data or your files. It only goes online to check for updates and download components from GitHub.
+
+## Terms of use and trademarks
+
+The app is free and provided as is, without warranty of any kind, express or implied; you use it at your
+own risk. The reports and checks it produces are technical support: they do not replace the destination
+platform's QC or the deliverer's own review, and the final check of each delivery is the responsibility of
+whoever makes it. Use the app only with material you have the right to use.
+
+The company, product and format names mentioned in this guide and in the app belong to their owners and
+appear only to say what the app works with. The app is an independent project, not affiliated with,
+certified or endorsed by those owners.
 
 ## Support
 

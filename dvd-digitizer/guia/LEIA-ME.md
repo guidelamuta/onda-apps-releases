@@ -39,7 +39,8 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
 1. Ponha o DVD no drive: ele aparece sozinho na barra lateral, uma página por disco. Também dá para
    arrastar uma pasta VIDEO_TS para a janela ou para o ícone do Dock, ou usar
    **Arquivo → Abrir pasta VIDEO_TS** (⌘O). Na primeira vez, o macOS pergunta se o app pode
-   acessar o DVD.
+   acessar o DVD. A bandeja do drive abre e fecha pelos botões **Abrir** e **Fechar** no rodapé da
+   barra lateral (ou ⌘E e ⇧⌘E): com disco dentro, Abrir ejeta o disco.
 2. Escolha o título à esquerda e clique em **Analisar** (⌘R). A análise diz que tipo de imagem é.
 3. Escolha a **Predefinição** (por exemplo **Master de arquivo**, ⌥⌘1) e clique em **Converter** (⌘↩),
    ou em **Pôr na fila** (⌘K) para converter vários títulos e discos de uma vez.
@@ -220,6 +221,9 @@ partes GPL/LGPL está publicado ao lado dele, na mesma página de downloads (`dv
   de cada vez.
 - A análise inteira grava uma cópia local do título; a conversão usa essa cópia, então o disco é
   lido uma vez só e dá para trocar de disco com a fila andando.
+- **Limpar fila** tira todos os itens (também os que esperam um disco), depois de pedir
+  confirmação; **Limpar concluídos** tira só os que já terminaram. Os arquivos convertidos não são
+  apagados.
 - **Exportar relatório…** salva um CSV com o que foi feito em cada arquivo.
 
 ## Velocidade
@@ -253,6 +257,17 @@ O app inclui software de terceiros, cada um com a sua licença; a lista e os tex
 Os motores de alta qualidade também são baixados à parte, com as licenças e o código-fonte publicados no mesmo lugar. O app só lê DVDs sem criptografia e não quebra proteção contra cópia: use-o só com discos que você tem o direito de copiar.
 
 O app não coleta nem envia dados pessoais nem os seus arquivos. Ele só se conecta à internet para procurar atualizações e baixar componentes no GitHub.
+
+## Termos de uso e marcas
+
+O app é gratuito e fornecido como está, sem garantia de nenhum tipo, expressa ou implícita; o uso é por
+conta e risco de quem usa. Os relatórios e conferências que ele gera são apoio técnico: não substituem o
+QC da plataforma de destino nem a revisão de quem entrega, e a conferência final de cada entrega é de
+responsabilidade de quem a faz. Use o app só com material que você tem o direito de usar.
+
+Os nomes de empresas, produtos e formatos citados neste guia e no app pertencem aos seus donos e aparecem
+só para dizer com o que o app trabalha. O app é um projeto independente, sem afiliação, certificação ou
+endosso desses donos.
 
 ## Apoie
 

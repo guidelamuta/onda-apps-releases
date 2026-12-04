@@ -1,5 +1,14 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2.4 — 2026-12-04
+
+- Botão "Limpar fila": tira todos os itens da fila (também os que esperam um disco), depois de pedir confirmação; os arquivos já convertidos não são apagados.
+- Botões para abrir e fechar a bandeja do drive, no rodapé da barra lateral, na página de disco e no menu Arquivo (⌘E / ⇧⌘E). Com disco dentro, Abrir ejeta o disco; ficam desativados enquanto o app lê o disco.
+- "Clear Queue" button: removes every item from the queue (also those waiting for a disc), after asking; files already converted are not deleted.
+- Buttons to open and close the drive's tray, at the bottom of the sidebar, on the disc page and in the File menu (⌘E / ⇧⌘E). With a disc inside, Open ejects it; they are disabled while the app is reading the disc.
+- Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.
+- Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.
+
 ## 2.3 — 2026-12-03
 
 - Ícone novo, no estilo do macOS 27 Golden Gate: fundo com brilho de vidro e cores mais fáceis de distinguir no Dock.
