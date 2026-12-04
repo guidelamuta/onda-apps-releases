@@ -1,5 +1,12 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2.5 — 2026-12-04
+
+- Legendas sem repetição: em discos que apontam todas as línguas de um título para a mesma faixa (comum em extras), a legenda aparece uma vez só, e some quando o título não tem legenda gravada de verdade.
+- A tabela de legendas segue o mesmo layout da de áudio: uma língua por linha, com No arquivo, Separado e Na imagem em colunas alinhadas.
+- Subtitles no longer repeat: on discs that point every language of a title at the same stream (common on extras), the subtitle shows once, and disappears when the title has no subtitle actually recorded.
+- The subtitle table follows the same layout as the audio one: one language per line, with In the file, Separate and In the picture in aligned columns.
+
 ## 2.4 — 2026-12-04
 
 - Botão "Limpar fila": tira todos os itens da fila (também os que esperam um disco), depois de pedir confirmação; os arquivos já convertidos não são apagados.

@@ -4,25 +4,21 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 2.4</title>
-      <pubDate>Fri, 04 Dec 2026 03:32:38 +0000</pubDate>
-      <sparkle:version>2.4</sparkle:version>
-      <sparkle:shortVersionString>2.4</sparkle:shortVersionString>
+      <title>DVD Digitizer 2.5</title>
+      <pubDate>Fri, 04 Dec 2026 05:19:45 +0000</pubDate>
+      <sparkle:version>2.5</sparkle:version>
+      <sparkle:shortVersionString>2.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Botão &quot;Limpar fila&quot;: tira todos os itens da fila (também os que esperam um disco), depois de pedir confirmação; os arquivos já convertidos não são apagados.</li>
-<li>Botões para abrir e fechar a bandeja do drive, no rodapé da barra lateral, na página de disco e no menu Arquivo (⌘E / ⇧⌘E). Com disco dentro, Abrir ejeta o disco; ficam desativados enquanto o app lê o disco.</li>
+<li>Legendas sem repetição: em discos que apontam todas as línguas de um título para a mesma faixa (comum em extras), a legenda aparece uma vez só, e some quando o título não tem legenda gravada de verdade.</li>
+<li>A tabela de legendas segue o mesmo layout da de áudio: uma língua por linha, com No arquivo, Separado e Na imagem em colunas alinhadas.</li>
+<li>Subtitles no longer repeat: on discs that point every language of a title at the same stream (common on extras), the subtitle shows once, and disappears when the title has no subtitle actually recorded.</li>
+<li>The subtitle table follows the same layout as the audio one: one language per line, with In the file, Separate and In the picture in aligned columns.</li>
 </ul>
-<ul>
-<li>&quot;Clear Queue&quot; button: removes every item from the queue (also those waiting for a disc), after asking; files already converted are not deleted.</li>
-<li>Buttons to open and close the drive&#x27;s tray, at the bottom of the sidebar, on the disc page and in the File menu (⌘E / ⇧⌘E). With a disc inside, Open ejects it; they are disabled while the app is reading the disc.</li>
-</ul>
-<p>**Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo. Motores opcionais: macOS 15. Super-resolução da Apple: macOS 26.</p>
-<p>**Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later. Optional engines: macOS 15. Apple super resolution: macOS 26.</p>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.4/dvd-digitizer-2.4.dmg" length="3189906" type="application/octet-stream"
-                 sparkle:edSignature="jUB8tEwVLmriQxzr/tYRpwZJcCAKdePZ4WxJsG1QUIxpCqL/zc/rkQ9b4byjIyGK+3SBVf5iXhaS1Dx+vr62Ag=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2.5/dvd-digitizer-2.5.dmg" length="3195630" type="application/octet-stream"
+                 sparkle:edSignature="doJcqv/TGwtQUT+483VH+AuJEIDwr/WOJraopMggLfECb49+jhO0EWXuPWkc0BR/mYDUhjOxd7sIVtbG5FqNCA=="/>
     </item>
   </channel>
 </rss>
