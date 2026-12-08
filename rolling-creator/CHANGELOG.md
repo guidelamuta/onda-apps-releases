@@ -1,5 +1,14 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.8 — 2026-12-08
+
+- A versão agora é a data da publicação: esta é a **2026.12.8**. Se sair outra no mesmo dia, ela vem como 2026.12.8-2. As atualizações automáticas continuam iguais.
+- Barra lateral: a versão aparece embaixo do nome do app.
+- **Ajustes › Arquivos**: mostra a pasta do app em Documentos e os programas baixados (FFmpeg e motores), com botões para mostrar no Finder e apagar.
+- *The version is now the publish date: this one is **2026.12.8**. Another release on the same day would be 2026.12.8-2. Automatic updates work as before.*
+- *Sidebar: the version now sits below the app name.*
+- ***Settings › Files**: shows the app's folder in Documents and the downloaded programs (FFmpeg and engines), with buttons to show them in the Finder or delete them.*
+
 ## 1.2 — 2026-12-04
 
 - Guia com os termos de uso (gratuito, fornecido como está, sem garantia).
