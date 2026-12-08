@@ -52,12 +52,14 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    language, sound, subtitle…) you can change. You can also open **a single file** (the *Open a single
    file…* button, or drop the file on the window): the app analyses just that file, with no master.
    Click **Analyse** (⌘↩).
-3. **Presets (⌘2):** choose what the analysis checks and what goes in the report. Each group of checks
-   has two switches, **Check** and **In the report**, and the first line is the **destination**
-   (Netflix, EBU, Brazil free-to-air TV, Onda…): with a destination, loudness, true peak and names
-   outside it go up from Attention to Error; without one, market standards are only a reference.
-   Presets with ★ come with the app (Complete, Fast, File and format only and one per destination);
-   **Save…** keeps yours in `Documents/QC Validator/Presets`, one file per preset.
+3. **Presets (⌘2):** choose what the analysis checks, with which values, and what goes in the report.
+   Each group of checks has two switches, **Check** and **In the report**. Under **Values** you adjust
+   the group's limits (required loudness and true peak, maximum chroma, macroblocking, blur, silence,
+   CPS and characters per line…) and read the fixed values, which don't change. Presets with ★ come
+   with the app: Complete, Fast, File and format only and one per destination (Netflix, EBU, Brazil
+   free-to-air TV, Onda…), which already carry that destination's required loudness and rules. There
+   is no separate "target": the destination is the preset itself. Change what you like and use
+   **Save…** to keep yours in `Documents/QC Validator/Presets`, one file per preset.
 4. **Findings (⌘3):** each finding has a level (**Error**, **Attention**, **Info**), file, TC, what it
    is and why it matters. Decide: **Fix**, **Tell client** or **Intentional**, with a note if you
    like. The ▶︎ opens the finding in the player. A decision you repeat on every delivery (say, the DCP
@@ -149,7 +151,7 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
   with TC (`chapters.txt` and `.xml`) and a picture of each.
 - **Findings as JSON and XML**, for spreadsheets and other systems.
 - **Hash files** (optional): an md5sum-format `.md5` next to each video, sound and subtitle file, as
-  funding calls and archives ask for, plus `.sha1` and `.xxhash` if ticked. For a DCP, next to the
+  funding calls and archives ask for, plus `.sha1` and `.xxhash` if turned on. For a DCP, next to the
   folder, listing the MXF and XML (nothing is written inside the DCP). It is the only item written
   outside `_QC`.
 
@@ -194,7 +196,7 @@ player (for spelling the app only flags likely typos).
 Each delivery's QC is kept next to it, in the `_QC` folder (or in `_QC/<file>` when you analyse a single file). Everything else the app keeps is in **Documents/QC Validator**, easy to find, change or delete:
 
 - **Presets:** your own check presets, one .json file each. You can copy them to another Mac or delete them in the Finder (the app reads the folder when you open the Presets tab).
-- **Projects:** the QC of deliveries marked "Keep the QC on this Mac only". You can pick another folder on the project card; avoid iCloud or Dropbox folders, which would send the QC to the cloud.
+- **Projects:** the QC of deliveries with "Keep the QC on this Mac only" turned on. You can pick another folder on the project card; avoid iCloud or Dropbox folders, which would send the QC to the cloud.
 - **Sample delivery:** the one the app creates from Help › Open the sample delivery.
 
 Downloaded programs (FFmpeg) are kept in `~/Library/Application Support/Onda Apps/Componentes`, because they serve all the Onda Apps. **Settings › Files** shows or deletes those folders.

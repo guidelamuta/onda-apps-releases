@@ -1,5 +1,18 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.8-2 — 2026-12-08
+
+- **Presets com valores**: cada grupo de verificação ganhou "Valores", com os limites ajustáveis (loudness exigido, true peak, LRA, croma, macroblocos, borrão, silêncio, CPS e caracteres por linha) e os valores fixos de cada teste, para comparar os presets.
+- Não existe mais "alvo" separado: Netflix, TV aberta BR, EBU e os outros destinos são presets ★ com os valores daquele destino. Os presets salvos na 2026.12.8 são convertidos sozinhos.
+- Saturação ignora fundo de chroma key (por exemplo, a janela de Libras em verde).
+- **Interruptores**: todo liga/desliga agora é um interruptor pequeno, igual em todos os apps.
+- Esta é a **2026.12.8-2**, a segunda versão do dia 8 de dezembro de 2026. O app se chama QC Validator (era Quality Control); quem atualiza por dentro do app continua com o arquivo "Quality Control.app" em Aplicativos e pode renomeá-lo no Finder.
+- ***Presets with values**: each check group now has "Values", with adjustable limits (required loudness, true peak, LRA, chroma, macroblocking, blur, silence, CPS and characters per line) and each test's fixed values, so presets can be compared.*
+- *No more separate "target": Netflix, Brazil free-to-air TV, EBU and the other destinations are ★ presets carrying that destination's values. Presets saved in 2026.12.8 are converted automatically.*
+- *Saturation ignores chroma-key backgrounds (for example, a green sign-language plate).*
+- ***Switches**: every on/off option is now a small switch, the same in every app.*
+- *This is **2026.12.8-2**, the second release of December 8, 2026. The app is called QC Validator (formerly Quality Control); if you update from inside the app, the file stays "Quality Control.app" in Applications and you can rename it in the Finder.*
+
 ## 2026.12.8 — 2026-12-08
 
 - **Novo nome: QC Validator** (era Quality Control), para combinar com o DCP Validator. Quem atualiza por dentro do app continua com o arquivo "Quality Control.app" na pasta Aplicativos: dá para renomear no Finder para "QC Validator" sem perder ajustes nem atualizações.

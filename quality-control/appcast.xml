@@ -4,35 +4,29 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.8</title>
-      <pubDate>Tue, 08 Dec 2026 12:30:38 +0000</pubDate>
-      <sparkle:version>2026.12.8</sparkle:version>
-      <sparkle:shortVersionString>2026.12.8</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.8-2</title>
+      <pubDate>Tue, 08 Dec 2026 13:35:14 +0000</pubDate>
+      <sparkle:version>2026.12.8.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.8-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Novo nome: QC Validator** (era Quality Control), para combinar com o DCP Validator. Quem atualiza por dentro do app continua com o arquivo &quot;Quality Control.app&quot; na pasta Aplicativos: dá para renomear no Finder para &quot;QC Validator&quot; sem perder ajustes nem atualizações.</li>
-<li>A versão agora é a data da publicação: esta é a **2026.12.8**.</li>
-<li>Aba **Presets** (⌘2): escolha o que a análise testa e o que entra no relatório, em 14 grupos; o destino (Netflix, EBU, TV aberta BR…) é a primeira linha do preset.</li>
-<li>Imagem: novas checagens de blocagem, desfoque (contra o master), dropout, quadros repetidos, saturação e níveis fora do padrão.</li>
-<li>Dá para importar um arquivo solto, não só uma pasta de entrega.</li>
-<li>Os seus presets, a entrega de exemplo e a pasta do &quot;QC só neste Mac&quot; agora ficam em **Documentos/QC Validator**. Na primeira abertura o app traz sozinho o que já existia.</li>
-<li>**Ajustes › Arquivos**: mostra a pasta do app em Documentos e os programas baixados, com botões para mostrar no Finder e apagar.</li>
-<li>Corrigido: um arquivo sem corte de cena interrompia a análise inteira.</li>
+<li>**Presets com valores**: cada grupo de verificação ganhou &quot;Valores&quot;, com os limites ajustáveis (loudness exigido, true peak, LRA, croma, macroblocos, borrão, silêncio, CPS e caracteres por linha) e os valores fixos de cada teste, para comparar os presets.</li>
+<li>Não existe mais &quot;alvo&quot; separado: Netflix, TV aberta BR, EBU e os outros destinos são presets ★ com os valores daquele destino. Os presets salvos na 2026.12.8 são convertidos sozinhos.</li>
+<li>Saturação ignora fundo de chroma key (por exemplo, a janela de Libras em verde).</li>
+<li>**Interruptores**: todo liga/desliga agora é um interruptor pequeno, igual em todos os apps.</li>
+<li>Esta é a **2026.12.8-2**, a segunda versão do dia 8 de dezembro de 2026. O app se chama QC Validator (era Quality Control); quem atualiza por dentro do app continua com o arquivo &quot;Quality Control.app&quot; em Aplicativos e pode renomeá-lo no Finder.</li>
 </ul>
 <ul>
-<li>***New name: QC Validator** (was Quality Control), to match DCP Validator. If you update from inside the app, the file in Applications stays &quot;Quality Control.app&quot;: you can rename it to &quot;QC Validator&quot; in the Finder without losing settings or updates.*</li>
-<li>*The version is now the publish date: this one is **2026.12.8**.*</li>
-<li>***Presets** tab (⌘2): choose what the analysis checks and what goes in the report, in 14 groups; the destination (Netflix, EBU, Brazilian broadcast TV…) is the preset&#x27;s first line.*</li>
-<li>*Picture: new checks for blockiness, blur (against the master), dropouts, repeated frames, saturation and out-of-range levels.*</li>
-<li>*You can import a single file, not only a delivery folder.*</li>
-<li>*Your presets, the sample delivery and the &quot;QC on this Mac only&quot; folder are now kept in **Documents/QC Validator**. On first launch the app moves what already existed.*</li>
-<li>***Settings › Files**: shows the app&#x27;s folder in Documents and the downloaded programs, with buttons to show them in the Finder or delete them.*</li>
-<li>*Fixed: a file without scene cuts stopped the whole analysis.*</li>
+<li>***Presets with values**: each check group now has &quot;Values&quot;, with adjustable limits (required loudness, true peak, LRA, chroma, macroblocking, blur, silence, CPS and characters per line) and each test&#x27;s fixed values, so presets can be compared.*</li>
+<li>*No more separate &quot;target&quot;: Netflix, Brazil free-to-air TV, EBU and the other destinations are ★ presets carrying that destination&#x27;s values. Presets saved in 2026.12.8 are converted automatically.*</li>
+<li>*Saturation ignores chroma-key backgrounds (for example, a green sign-language plate).*</li>
+<li>***Switches**: every on/off option is now a small switch, the same in every app.*</li>
+<li>*This is **2026.12.8-2**, the second release of December 8, 2026. The app is called QC Validator (formerly Quality Control); if you update from inside the app, the file stays &quot;Quality Control.app&quot; in Applications and you can rename it in the Finder.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8/quality-control-2026.12.8.dmg" length="18983920" type="application/octet-stream"
-                 sparkle:edSignature="dZ3D4MVJCEk4ZPsoUDOKyVrCAb0nAgqXqoLcwwNuLIrcMayrQsWEcTayULWNqqhCAA+xlt81KUAMZSlerzINDA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8-2/quality-control-2026.12.8-2.dmg" length="19025378" type="application/octet-stream"
+                 sparkle:edSignature="8djDdfI08FMTv7NXCe3IN6D/P+m6uKhzF0Mm4oCkkdVCdN0H+bDGvMfZYlr+PcLn1H0C1AaPycI43/1n5RpLDw=="/>
     </item>
   </channel>
 </rss>

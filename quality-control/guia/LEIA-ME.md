@@ -53,12 +53,14 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    DCP, Libras, som, legenda…) que dá para mudar. Também dá para abrir **um arquivo só** (botão
    *Abrir um arquivo só…* ou soltando o arquivo na janela): o app analisa só ele, sem master. Clique
    em **Analisar** (⌘↩).
-3. **Presets (⌘2):** escolha o que a análise testa e o que sai no relatório. Cada grupo de
-   verificações tem dois interruptores, **Testar** e **No relatório**, e a primeira linha é o
-   **destino** (Netflix, EBU, TV aberta BR, Onda…): com um destino, loudness, true peak e nome fora
-   dele sobem de Atenção para Erro; sem destino, os padrões de mercado são só referência. Os presets
-   com ★ vêm com o app (Completo, Rápido, Só arquivo e formato e um por destino); **Salvar…** guarda
-   os seus em `Documentos/QC Validator/Presets`, um arquivo por preset.
+3. **Presets (⌘2):** escolha o que a análise testa, com que valores, e o que sai no relatório. Cada
+   grupo de verificações tem dois interruptores, **Testar** e **No relatório**. Em **Valores** você
+   ajusta os limites do grupo (loudness e true peak exigidos, croma máximo, macroblocos, borrão,
+   silêncio, CPS e caracteres por linha…) e lê os valores fixos, que não mudam. Os presets com ★ vêm
+   com o app: Completo, Rápido, Só arquivo e formato e um por destino (Netflix, EBU, TV aberta BR,
+   Onda…), que já trazem o loudness exigido e as regras daquele destino. Não existe "alvo" à parte: o
+   destino é o próprio preset. Mude o que quiser e use **Salvar…** para guardar o seu em
+   `Documentos/QC Validator/Presets`, um arquivo por preset.
 4. **Achados (⌘3):** cada achado tem nível (**Erro**, **Atenção**, **Info**), arquivo, TC, o que é e
    por que importa. Decida: **Arrumar**, **Informar** (ao cliente) ou **Intencional**, com uma nota
    se quiser. O ▶︎ abre o achado no player. Decisão que se repete em toda entrega (por exemplo o DCP
@@ -149,7 +151,7 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
   10 min, com TC (`chapters.txt` e `.xml`) e uma imagem de cada.
 - **Achados em JSON e XML**, para planilhas e outros sistemas.
 - **Arquivos de hash** (opção): um `.md5` no formato md5sum ao lado de cada vídeo, som e legenda, como
-  pedem editais e acervos, e também `.sha1` e `.xxhash` se marcados. No DCP, ao lado da pasta, com os
+  pedem editais e acervos, e também `.sha1` e `.xxhash` se ligados. No DCP, ao lado da pasta, com os
   MXF e XML (nada é gravado dentro do DCP). É o único item que grava fora de `_QC`.
 
 **Conferir a cópia:** depois de copiar a entrega para o HD do cliente (ou ao receber uma), o botão
@@ -192,7 +194,7 @@ ortografia o app só aponta erros de digitação prováveis).
 O QC de cada entrega fica junto dela, na pasta `_QC` (ou em `_QC/<arquivo>` quando você analisa um arquivo só). O resto que o app guarda fica em **Documentos/QC Validator**, fácil de achar, mudar ou apagar:
 
 - **Presets:** os seus presets de verificação, um arquivo .json cada. Dá para copiar para outro Mac ou apagar no Finder (o app lê a pasta ao abrir a aba Presets).
-- **Projetos:** o QC das entregas marcadas como "Guardar o QC só neste Mac". Dá para escolher outra pasta no card do projeto; evite pastas do iCloud ou do Dropbox, que levariam o QC para a nuvem.
+- **Projetos:** o QC das entregas com "Guardar o QC só neste Mac" ligado. Dá para escolher outra pasta no card do projeto; evite pastas do iCloud ou do Dropbox, que levariam o QC para a nuvem.
 - **Entrega de exemplo:** a que o app cria em Ajuda › Abrir a entrega de exemplo.
 
 Os programas baixados (o FFmpeg) ficam em `~/Library/Application Support/Onda Apps/Componentes`, porque servem a todos os Onda Apps. Em **Ajustes › Arquivos** você mostra ou apaga essas pastas.
