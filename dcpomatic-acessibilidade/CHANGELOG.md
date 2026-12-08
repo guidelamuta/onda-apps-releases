@@ -1,5 +1,12 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 2026.12.8 — 2026-12-08
+
+- A versão agora é a data da publicação: esta é a **2026.12.8**. Se sair outra no mesmo dia, ela vem como 2026.12.8-2. As atualizações automáticas continuam iguais.
+- **Ajustes › Arquivos**: mostra os programas baixados pelos Onda Apps, com botões para mostrar no Finder e apagar.
+- *The version is now the publish date: this one is **2026.12.8**. Another release on the same day would be 2026.12.8-2. Automatic updates work as before.*
+- ***Settings › Files**: shows the programs downloaded by the Onda Apps, with buttons to show them in the Finder or delete them.*
+
 ## 1.7 — 2026-12-04
 
 - Guia com a seção "Termos de uso e marcas": o app é gratuito e fornecido como está, sem garantia, e não é afiliado ao projeto DCP-o-matic.
