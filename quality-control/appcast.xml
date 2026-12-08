@@ -4,14 +4,17 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.8-3</title>
-      <pubDate>Tue, 08 Dec 2026 15:29:28 +0000</pubDate>
-      <sparkle:version>2026.12.8.3</sparkle:version>
-      <sparkle:shortVersionString>2026.12.8-3</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.8-4</title>
+      <pubDate>Tue, 08 Dec 2026 17:38:18 +0000</pubDate>
+      <sparkle:version>2026.12.8.4</sparkle:version>
+      <sparkle:shortVersionString>2026.12.8-4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
+<li>&quot;O que ainda falta…&quot; (menu Ajuda) organizado por dificuldade e, dentro de cada uma, por utilidade: Mais útil, Útil e De vez em quando, com a contagem de cada grupo.</li>
+<li>Novos itens planejados: Whisper (sync de legenda pela fala, falas × legenda, idioma das faixas), Txt × Textless quadro a quadro, sequências DPX, mídia de entrega FAT32 e .md5 por pasta, bitrate mínimo do edital, versões 24 × 25 e stems repetidos.</li>
+<li>A etiqueta &quot;planejado&quot; não quebra mais em duas linhas.</li>
+<li>Esta é a **2026.12.8-4**, a quarta versão do dia 8 de dezembro de 2026. Ela também traz o que veio nas anteriores do dia:</li>
 <li>O aviso de imagem mais borrada que o master passa a valer a partir de 5 % (era 25 %), calibrado em imagem real; ajustável em Presets › Qualidade da imagem.</li>
-<li>Esta é a **2026.12.8-3**, a terceira versão do dia 8 de dezembro de 2026. Ela também traz o que veio na 2026.12.8-2:</li>
 <li>**Presets com valores**: cada grupo de verificação ganhou &quot;Valores&quot;, com os limites ajustáveis (loudness exigido, true peak, LRA, croma, macroblocos, borrão, silêncio, CPS e caracteres por linha) e os valores fixos de cada teste, para comparar os presets.</li>
 <li>Não existe mais &quot;alvo&quot; separado: Netflix, TV aberta BR, EBU e os outros destinos são presets ★ com os valores daquele destino. Os presets salvos na 2026.12.8 são convertidos sozinhos.</li>
 <li>Saturação ignora fundo de chroma key (por exemplo, a janela de Libras em verde).</li>
@@ -19,8 +22,11 @@
 <li>O app se chama QC Validator (era Quality Control); quem atualiza por dentro do app continua com o arquivo &quot;Quality Control.app&quot; em Aplicativos e pode renomeá-lo no Finder.</li>
 </ul>
 <ul>
+<li>*&quot;What&#x27;s still missing…&quot; (Help menu) is now organised by difficulty and, within each, by usefulness: Most useful, Useful and Occasionally, with a count for each group.*</li>
+<li>*New planned items: Whisper (subtitle sync from speech, speech × subtitles, track language), Txt × Textless frame by frame, DPX sequences, FAT32 delivery media and per-folder .md5, funding-rule minimum bitrate, 24 × 25 versions and repeated stems.*</li>
+<li>*The &quot;planned&quot; tag no longer wraps onto two lines.*</li>
+<li>*This is **2026.12.8-4**, the fourth release of December 8, 2026. It also includes what came in the day&#x27;s earlier releases:*</li>
 <li>*The blurrier-than-master warning now starts at 5% (was 25%), calibrated on real footage; adjustable in Presets › Picture quality.*</li>
-<li>*This is **2026.12.8-3**, the third release of December 8, 2026. It also includes what came in 2026.12.8-2:*</li>
 <li>***Presets with values**: each check group now has &quot;Values&quot;, with adjustable limits (required loudness, true peak, LRA, chroma, macroblocking, blur, silence, CPS and characters per line) and each test&#x27;s fixed values, so presets can be compared.*</li>
 <li>*No more separate &quot;target&quot;: Netflix, Brazil free-to-air TV, EBU and the other destinations are ★ presets carrying that destination&#x27;s values. Presets saved in 2026.12.8 are converted automatically.*</li>
 <li>*Saturation ignores chroma-key backgrounds (for example, a green sign-language plate).*</li>
@@ -29,8 +35,8 @@
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8-3/quality-control-2026.12.8-3.dmg" length="19025956" type="application/octet-stream"
-                 sparkle:edSignature="JG2tNwgfI9vVd3zKHQ1z4OKazaXOabHbHb8Se4yIkgTLIwDi+v6g54Y7i4AhIkgkBgUNKSFW9qI3qdqFPOCTAg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8-4/quality-control-2026.12.8-4.dmg" length="19020206" type="application/octet-stream"
+                 sparkle:edSignature="9pI1bVAT+kG1rXoUZD4ntFsSAMYMRbkuy6hc7sIMdtm4HvBLh5fJX0geo6kjttDIl7ECrG3PsR3NUPAna898AA=="/>
     </item>
   </channel>
 </rss>

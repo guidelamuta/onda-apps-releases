@@ -1,5 +1,28 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.8-4 — 2026-12-08
+
+- "O que ainda falta…" (menu Ajuda) organizado por dificuldade e, dentro de cada uma, por utilidade: Mais útil, Útil e De vez em quando, com a contagem de cada grupo.
+- Novos itens planejados: Whisper (sync de legenda pela fala, falas × legenda, idioma das faixas), Txt × Textless quadro a quadro, sequências DPX, mídia de entrega FAT32 e .md5 por pasta, bitrate mínimo do edital, versões 24 × 25 e stems repetidos.
+- A etiqueta "planejado" não quebra mais em duas linhas.
+- Esta é a **2026.12.8-4**, a quarta versão do dia 8 de dezembro de 2026. Ela também traz o que veio nas anteriores do dia:
+- O aviso de imagem mais borrada que o master passa a valer a partir de 5 % (era 25 %), calibrado em imagem real; ajustável em Presets › Qualidade da imagem.
+- **Presets com valores**: cada grupo de verificação ganhou "Valores", com os limites ajustáveis (loudness exigido, true peak, LRA, croma, macroblocos, borrão, silêncio, CPS e caracteres por linha) e os valores fixos de cada teste, para comparar os presets.
+- Não existe mais "alvo" separado: Netflix, TV aberta BR, EBU e os outros destinos são presets ★ com os valores daquele destino. Os presets salvos na 2026.12.8 são convertidos sozinhos.
+- Saturação ignora fundo de chroma key (por exemplo, a janela de Libras em verde).
+- **Interruptores**: todo liga/desliga agora é um interruptor pequeno, igual em todos os apps.
+- O app se chama QC Validator (era Quality Control); quem atualiza por dentro do app continua com o arquivo "Quality Control.app" em Aplicativos e pode renomeá-lo no Finder.
+- *"What's still missing…" (Help menu) is now organised by difficulty and, within each, by usefulness: Most useful, Useful and Occasionally, with a count for each group.*
+- *New planned items: Whisper (subtitle sync from speech, speech × subtitles, track language), Txt × Textless frame by frame, DPX sequences, FAT32 delivery media and per-folder .md5, funding-rule minimum bitrate, 24 × 25 versions and repeated stems.*
+- *The "planned" tag no longer wraps onto two lines.*
+- *This is **2026.12.8-4**, the fourth release of December 8, 2026. It also includes what came in the day's earlier releases:*
+- *The blurrier-than-master warning now starts at 5% (was 25%), calibrated on real footage; adjustable in Presets › Picture quality.*
+- ***Presets with values**: each check group now has "Values", with adjustable limits (required loudness, true peak, LRA, chroma, macroblocking, blur, silence, CPS and characters per line) and each test's fixed values, so presets can be compared.*
+- *No more separate "target": Netflix, Brazil free-to-air TV, EBU and the other destinations are ★ presets carrying that destination's values. Presets saved in 2026.12.8 are converted automatically.*
+- *Saturation ignores chroma-key backgrounds (for example, a green sign-language plate).*
+- ***Switches**: every on/off option is now a small switch, the same in every app.*
+- *The app is called QC Validator (formerly Quality Control); if you update from inside the app, the file stays "Quality Control.app" in Applications and you can rename it in the Finder.*
+
 ## 2026.12.8-3 — 2026-12-08
 
 - O aviso de imagem mais borrada que o master passa a valer a partir de 5 % (era 25 %), calibrado em imagem real; ajustável em Presets › Qualidade da imagem.
