@@ -145,18 +145,18 @@ A predefinição **Master de arquivo** gera um conjunto completo para guardar:
 ## Áudio e legendas
 
 - **Áudio**: cada trilha do DVD aparece numa linha, com o idioma lido do disco (por exemplo
-  "Português · AC-3 5.1") e duas caixas: **No arquivo** (vai dentro do vídeo) e **Separado** (sai
+  "Português · AC-3 5.1") e dois interruptores: **No arquivo** (vai dentro do vídeo) e **Separado** (sai
   também num arquivo próprio). Dá para escolher uma a uma: por exemplo, só o português no vídeo e
-  o inglês só separado. Sem nenhuma marcada em "No arquivo", o vídeo sai sem som.
+  o inglês só separado. Sem nenhuma ligada em "No arquivo", o vídeo sai sem som.
 - **O que cada formato aceita dentro do vídeo** (conferido com o macOS): com o áudio *Original*,
-  o MP4 (H.264/H.265) não leva DTS nem MPEG, e o MOV (ProRes) não leva DTS; nesses casos a caixa
+  o MP4 (H.264/H.265) não leva DTS nem MPEG, e o MOV (ProRes) não leva DTS; nesses casos o interruptor
   **No arquivo** fica em cinza, com o motivo na dica, e a trilha ainda pode sair **Separada** (ou
   use AAC/PCM). O MKV (FFV1) leva tudo. As legendas vão dentro de qualquer formato.
-- **Legendas** (as do DVD são imagens): cada trilha numa linha, com três caixas:
+- **Legendas** (as do DVD são imagens): cada trilha numa linha, com três interruptores:
   - **No arquivo**: vai dentro do vídeo como trilha de texto selecionável (lida pelo reconhecimento
     de texto do macOS); no MKV também vai a original em imagem.
   - **Separado**: sai ao lado do vídeo como `.srt` e as originais `.idx/.sub`.
-  - **Na imagem**: desenhada na própria imagem, com as cores do disco. Só uma por vez: marcar outra
+  - **Na imagem**: desenhada na própria imagem, com as cores do disco. Só uma por vez: ligar outra
     desliga a anterior.
   Os tempos foram conferidos contra o disco, com diferença menor que 1 quadro.
 - **Separado**: a trilha sai num arquivo próprio ao lado do vídeo,

@@ -129,7 +129,7 @@ The **Archive master** preset makes a complete set to keep:
 | `… .mov` | **ProRes 422 HQ master** (10-bit 4:2:2): remastered picture at the DVD's native resolution, with the aspect flagged. Original audio, text subtitles and chapters. |
 | `… .mp4` | **Access copy** in H.264, made in the same pass as the master. |
 | `… .original.mpg` | **Original DVD stream**, a bit-exact copy of the title, for future re-processing. |
-| `… .PT-51.ac3` … | **Separate audio files** (the tracks ticked "Separate" in Audio and subtitles): each track in a file of its own. |
+| `… .PT-51.ac3` … | **Separate audio files** (the tracks with "Separate" on in Audio and subtitles): each track in a file of its own. |
 | `… .xx.srt` / `… .idx/.sub` | Subtitles as text (read by macOS text recognition) and the original bitmaps (VobSub). |
 | `… .record.json` | **Record**: disc, title, chapters, analysis, what was done, quality check and tool versions. |
 | `… .sha256` | **Checksums** of every file. To verify years later: `shasum -a 256 -c "file.sha256"`. |
@@ -143,20 +143,20 @@ The **Archive master** preset makes a complete set to keep:
 ## Audio and subtitles
 
 - **Audio**: each DVD track is shown on its own line, with the language read from the disc (for
-  example "Portuguese · AC-3 5.1") and two boxes: **In the file** (goes inside the video) and
+  example "Portuguese · AC-3 5.1") and two switches: **In the file** (goes inside the video) and
   **Separate** (also comes out as a file of its own). They are chosen one by one: for example only
-  Portuguese in the video and English only as a separate file. With nothing ticked in "In the file",
+  Portuguese in the video and English only as a separate file. With nothing on in "In the file",
   the video has no sound.
 - **What each format takes inside the video** (checked with macOS): with *Original* audio, MP4
   (H.264/H.265) cannot carry DTS or MPEG and MOV (ProRes) cannot carry DTS; there the **In the file**
-  box is greyed with the reason in its tooltip, and the track can still come out **Separate** (or use
+  switch is greyed with the reason in its tooltip, and the track can still come out **Separate** (or use
   AAC/PCM). MKV (FFV1) takes everything. Subtitles go inside any format.
-- **Subtitles** (DVD subtitles are pictures): each track on its own line, with three boxes:
+- **Subtitles** (DVD subtitles are pictures): each track on its own line, with three switches:
   - **In the file**: goes inside the video as a selectable text track (read by macOS text
     recognition); in MKV the original picture track goes in too.
   - **Separate**: comes out next to the video as `.srt` plus the original `.idx/.sub`.
   - **In the picture**: drawn into the picture itself, with the disc's colours. Only one at a time:
-    ticking another unticks the previous one.
+    turning on another turns off the previous one.
   Timings were checked against the disc, within less than 1 frame.
 - **Separate**: the track comes out in a file of its own next to the video, aligned with the picture, in the chosen format: *Original* as `.ac3`, `.dts` or
   `.mp2` with no recompression (LPCM becomes 24-bit `.wav`), *PCM* as 24-bit `.wav`, *AAC* as
