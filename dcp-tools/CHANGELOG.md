@@ -1,5 +1,18 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.8-2 — 2026-12-08
+
+- **Interruptores**: todo liga/desliga agora é um interruptor pequeno, igual em todos os apps; clicar no texto ao lado também liga e desliga.
+- A versão agora é a data da publicação: esta é a **2026.12.8-2**, a segunda do dia 8 de dezembro de 2026. As atualizações automáticas continuam iguais.
+- As suas predefinições (um arquivo .json cada, em Presets/Libras e Presets/Legendas) agora ficam em **Documentos/DCP Tools**, fáceis de achar, copiar ou apagar. Na primeira abertura o app traz sozinho os que você já tinha.
+- Barra lateral: a versão aparece embaixo do nome do app.
+- **Ajustes › Arquivos**: mostra a pasta do app em Documentos e os programas baixados (FFmpeg e motores), com botões para mostrar no Finder e apagar.
+- ***Switches**: every on/off option is now a small switch, the same in every app; clicking the text next to it also turns it on or off.*
+- *The version is now the publish date: this one is **2026.12.8-2**, the second of December 8, 2026. Automatic updates work as before.*
+- *Your presets (one .json file each, in Presets/Libras and Presets/Legendas) are now kept in **Documents/DCP Tools**, easy to find, copy or delete. On first launch the app moves the ones you already had.*
+- *Sidebar: the version now sits below the app name.*
+- ***Settings › Files**: shows the app's folder in Documents and the downloaded programs (FFmpeg and engines), with buttons to show them in the Finder or delete them.*
+
 ## 2026.12.8 — 2026-12-08
 
 - A versão agora é a data da publicação: esta é a **2026.12.8**. Se sair outra no mesmo dia, ela vem como 2026.12.8-2. As atualizações automáticas continuam iguais.

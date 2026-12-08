@@ -93,7 +93,7 @@ tudo dentro de um WAV de 48 kHz / 24 bits / mono. Esse WAV vai no **canal 15** d
 MCA do canal e a dica de como configurar a KDM. Vídeo com canal alfa (ex.: ProRes 4444) pode
 entrar direto: a parte transparente vira preto.
 
-**Fundo verde (chroma key).** Marque *Recortar fundo verde (chroma key) e centralizar o intérprete*
+**Fundo verde (chroma key).** Ligue *Recortar fundo verde (chroma key) e centralizar o intérprete*
 quando o vídeo foi gravado em fundo verde ou azul — por exemplo um 1920×1080 com o intérprete num
 canto. O app lê a cor do fundo nas bordas, recorta o fundo (fica preto), descobre a área por onde
 o intérprete se move no vídeo inteiro e recorta em volta dela, centralizada na janela 480×640. O

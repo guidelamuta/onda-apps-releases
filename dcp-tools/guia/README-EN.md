@@ -91,7 +91,7 @@ in a 48 kHz / 24-bit / mono WAV. That WAV goes on **channel 15** of a 16-channel
 to the WAV comes a `.txt` with ready-to-paste CPL snippets, the channel's MCA label and KDM
 guidance. Videos with an alpha channel (e.g. ProRes 4444) work directly: transparent areas become black.
 
-**Green screen (chroma key).** Tick *Key out green screen (chroma key) and center the interpreter*
+**Green screen (chroma key).** Turn on *Key out green screen (chroma key) and center the interpreter*
 when the video was shot on green or blue — e.g. a 1920×1080 with the interpreter in a corner. The
 app reads the background colour at the edges, keys it out (black), finds the area the interpreter
 moves in over the whole video and crops around it, centred in the 480×640 window. The framing is
