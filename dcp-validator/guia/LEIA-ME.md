@@ -187,6 +187,16 @@ Aceita várias pastas (ou uma pasta com vários DCPs). Opções principais: `-o 
 `--comparar ANTERIOR.json NOVO.json`, `--listar-testes`, `--ajuda`. O código de saída é 1 se algum
 DCP tiver erro.
 
+## Onde ficam os arquivos
+
+O que o app guarda fica em **Documentos/DCP Validator**, fácil de achar, mudar ou apagar:
+
+- **Presets:** as suas predefinições de testes, um arquivo .json cada. Dá para copiar para outro Mac ou apagar no Finder (o app lê a pasta ao abrir).
+
+Os programas baixados (o FFmpeg) ficam em `~/Library/Application Support/Onda Apps/Componentes`, porque servem a todos os Onda Apps. Em **Ajustes › Arquivos** você mostra ou apaga essas pastas.
+
+Se você já tinha predefinições numa versão anterior, o app as traz para a pasta nova sozinho. Na primeira vez que ele usa Documentos, o macOS pode pedir permissão: clique em **Permitir**.
+
 ## Requisitos
 
 - Mac com chip Apple e macOS 13 (Ventura) ou mais novo.

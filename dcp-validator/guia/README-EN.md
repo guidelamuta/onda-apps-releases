@@ -181,6 +181,16 @@ Accepts several folders (or a folder with several DCPs). Main options: `-o <fold
 `--conferido-por "Name"`, `--pular <IDs>`, `--comparar BEFORE.json AFTER.json`,
 `--listar-testes`, `--ajuda`. The exit code is 1 if any DCP has an error.
 
+## Where files are kept
+
+What the app keeps is in **Documents/DCP Validator**, easy to find, change or delete:
+
+- **Presets:** your own test presets, one .json file each. You can copy them to another Mac or delete them in the Finder (the app reads the folder when it opens).
+
+Downloaded programs (FFmpeg) are kept in `~/Library/Application Support/Onda Apps/Componentes`, because they serve all the Onda Apps. **Settings › Files** shows or deletes those folders.
+
+If you had presets in an earlier version, the app moves them to the new folder by itself. The first time it uses Documents, macOS may ask for permission: click **Allow**.
+
 ## Requirements
 
 - Mac with Apple silicon and macOS 13 (Ventura) or later.
