@@ -21,7 +21,7 @@
 
 ## Download and install
 
-- **Download:** [version 2026.12.8-2 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8-2/quality-control-2026.12.8-2.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v2026.12.8-2)
+- **Download:** [version 2026.12.8-3 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8-3/quality-control-2026.12.8-3.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v2026.12.8-3)
 - **Requirements:** Apple silicon Mac · macOS 13 (Ventura) or later
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/QC Validator.app"`. [Step by step](../README-EN.md#install)
 - **Updates:** automatic, from the app menu → *Check for Updates…*
