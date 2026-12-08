@@ -242,6 +242,18 @@ acesso sai na mesma passada do master. Num Mac com chip M3 Ultra, o ProRes HQ po
 
 No `--convert`, o último número limita a conversão a esse tanto de segundos.
 
+## Onde ficam os arquivos
+
+Tudo o que o app guarda fica em **Documentos/DVD Digitizer**, fácil de achar, mudar ou apagar:
+
+- **Presets:** os seus, um arquivo .json por preset. Dá para copiar para outro Mac ou apagar no Finder.
+- **Cache:** as cópias locais dos discos, para converter de novo sem ler o drive. O tamanho aparece na barra lateral, com o botão **Limpar**.
+- **QC:** os quadros que o controle de qualidade separou para você conferir.
+
+Os programas baixados (FFmpeg e os motores de alta qualidade) ficam em `~/Library/Application Support/Onda Apps/Componentes`, porque são grandes e servem a todos os Onda Apps. Em **Ajustes › Arquivos** você mostra ou apaga essas pastas.
+
+Se você já tinha presets numa versão anterior, o app os traz para a pasta nova sozinho. Na primeira vez que ele usa Documentos, o macOS pode pedir permissão: clique em **Permitir**.
+
 ## Requisitos
 
 - Mac com chip Apple e macOS 14 (Sonoma) ou mais novo.

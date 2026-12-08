@@ -237,6 +237,18 @@ per second in SD.
 
 In `--convert`, the last number limits the conversion to that many seconds.
 
+## Where files are kept
+
+Everything the app keeps is in **Documents/DVD Digitizer**, easy to find, change or delete:
+
+- **Presets:** your own, one .json file per preset. You can copy them to another Mac or delete them in the Finder.
+- **Cache:** the local copies of discs, to convert again without reading the drive. Its size shows in the sidebar, with the **Clear** button.
+- **QC:** the frames the quality check set aside for you to look at.
+
+Downloaded programs (FFmpeg and the high-quality engines) are kept in `~/Library/Application Support/Onda Apps/Componentes`, because they are large and serve all the Onda Apps. **Settings › Files** shows or deletes those folders.
+
+If you had presets in an earlier version, the app moves them to the new folder by itself. The first time it uses Documents, macOS may ask for permission: click **Allow**.
+
 ## Requirements
 
 - Mac with Apple silicon and macOS 14 (Sonoma) or later.
