@@ -21,9 +21,9 @@
 
 ## 1.7 — 2026-12-02
 
-- O app não traz mais o crédito "Desenvolvido por Onda Finalização" nas informações do Finder (Obter Informações).
+- O app não traz mais texto de crédito nas informações do Finder (Obter Informações).
 - Relatórios (PDF, HTML e comparação) sem o crédito no rodapé: só o nome e a versão do app.
-- *The app no longer carries the "Developed by Onda Finalização" credit in Finder info (Get Info).*
+- *The app no longer carries a credit line in Finder info (Get Info).*
 - *Reports (PDF, HTML and comparison) without the credit in the footer: just the app name and version.*
 
 ## 1.6 — 2026-12-02
