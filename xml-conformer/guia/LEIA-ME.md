@@ -143,7 +143,7 @@ O TC de início não muda. Os dois modos foram conferidos no Resolve (24 → 25,
 
 ### Timecode queimado no export (OCR)
 
-Marque **Ler timecode queimado (OCR)** quando o export de referência tiver burn-in. O programa lê os TCs da imagem com o reconhecimento de texto do macOS, o Vision, que vem dentro do app:
+Ligue **Ler timecode queimado (OCR)** quando o export de referência tiver burn-in. O programa lê os TCs da imagem com o reconhecimento de texto do macOS, o Vision, que vem dentro do app:
 
 - **TC da timeline:** acha sozinho onde o export começa, mesmo com slate ou contagem antes, ou quando é só um trecho. A conferência de imagem passa a usar esse início.
 - **TC de origem:** em cada clipe, o TC lido é comparado com o que o XML diz para aquele quadro.
@@ -156,7 +156,7 @@ A comparação é feita com o XML como ele veio, antes do relink e dos ajustes p
 
 ### EDL CMX3600
 
-Marque **EDL CMX3600** na linha do relatório. Sai uma EDL por trilha de vídeo, ao lado do XML, no mesmo padrão que o próprio Resolve exporta:
+Ligue **EDL CMX3600** na linha do relatório. Sai uma EDL por trilha de vídeo, ao lado do XML, no mesmo padrão que o próprio Resolve exporta:
 
 - **Eventos:** corte, dissolve, fade de/para preto (BL).
 - **Velocidade:** M2 em fps da timeline, com reverso e congelado.
@@ -167,7 +167,7 @@ Conferido importando a EDL no Resolve, com o quadro gravado na imagem: velocidad
 
 ### Reconstruir enquadramento pelo export
 
-Marque **Reconstruir enquadramento** (no Terminal, `--reenquadrar`), junto com o vídeo de referência. Serve para os clipes que não batem com o export porque o XML ou o .drt não levou o enquadramento: Transform, punch-in, push-in, estabilização.
+Ligue **Reconstruir enquadramento** (no Terminal, `--reenquadrar`), junto com o vídeo de referência. Serve para os clipes que não batem com o export porque o XML ou o .drt não levou o enquadramento: Transform, punch-in, push-in, estabilização.
 
 - O programa mede, contra o quadro do export, o zoom e a posição que fazem a mídia bater e grava esses valores no clipe.
 - A medição usa correlação normalizada via FFT, que testa todas as posições de uma vez para cada zoom. Ela é feita em dois pontos do clipe.
@@ -183,7 +183,7 @@ Num projeto real, o programa achou sozinho os mesmos valores medidos à mão: pu
 
 ### 100% dos quadros
 
-Marque **100% dos quadros**, ao lado dos pontos por clipe, para comparar **todos** os quadros de cada clipe com o export, e não só alguns pontos.
+Ligue **100% dos quadros**, ao lado dos pontos por clipe, para comparar **todos** os quadros de cada clipe com o export, e não só alguns pontos.
 
 - Cada quadro é comparado com a origem esperada e com os vizinhos. O relatório diz a porcentagem de quadros exatos de cada clipe e os **trechos** em que a origem anda deslocada, com o slip de cada um. Exemplo: um quadro pulado, ou taxa variável num trecho.
 - Mídia em outro FPS (29,97 numa timeline 23,976) tem cadência: quando o quadro esperado cai entre dois, qualquer um dos dois conta como exato.
