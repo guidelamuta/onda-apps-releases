@@ -1,12 +1,14 @@
 <img src="../assets/quality-control-icone.png" width="96" align="right" alt="">
 
-# Quality Control
+# QC Validator
+
+> **Antes se chamava Quality Control** (até a versão 1.8). Quem atualiza por dentro do app continua com o arquivo "Quality Control.app" na pasta Aplicativos; dá para renomear no Finder para "QC Validator" sem perder ajustes nem atualizações.
 
 **Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF.**
 
 [English](README-EN.md) · [Guia completo](guia/LEIA-ME.md) · [Histórico de versões](CHANGELOG.md)
 
-![Quality Control](../assets/quality-control.png)
+![QC Validator](../assets/quality-control.png)
 
 ## Recursos
 
@@ -21,7 +23,7 @@
 
 - **Baixar:** [versão 2026.12.8 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8/quality-control-2026.12.8.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v2026.12.8)
 - **Requisitos:** Mac com chip Apple · macOS 13 (Ventura) ou mais novo
-- **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Quality Control.app"`. [Passo a passo](../README.md#instalar)
+- **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/QC Validator.app"`. [Passo a passo](../README.md#instalar)
 - **Atualizações:** automáticas, pelo menu do app → *Verificar atualizações…*
 - **Apoie:** gostou do app? [Um café pelo Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — opcional, o app continua gratuito
 - **Termos:** gratuito e fornecido como está, sem garantia; os relatórios são conferências de apoio e as marcas citadas são dos seus donos. [Termos de uso e marcas](../README.md#termos-de-uso-e-marcas)

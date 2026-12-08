@@ -1,12 +1,14 @@
 <img src="../assets/quality-control-icone.png" width="96" align="right" alt="">
 
-# Quality Control
+# QC Validator
+
+> **Formerly called Quality Control** (up to version 1.8). If you update from inside the app, the file in Applications stays "Quality Control.app"; you can rename it to "QC Validator" in the Finder without losing settings or updates.
 
 **Checks film and TV deliveries, flags errors and attention points and produces the report and the validation certificate as PDF.**
 
 [Português](README.md) · [Full guide](guia/README-EN.md) · [Version history](CHANGELOG.md)
 
-![Quality Control](../assets/quality-control.png)
+![QC Validator](../assets/quality-control.png)
 
 ## Features
 
@@ -21,7 +23,7 @@
 
 - **Download:** [version 2026.12.8 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.8/quality-control-2026.12.8.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/s-quality-control-v2026.12.8)
 - **Requirements:** Apple silicon Mac · macOS 13 (Ventura) or later
-- **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Quality Control.app"`. [Step by step](../README-EN.md#install)
+- **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/QC Validator.app"`. [Step by step](../README-EN.md#install)
 - **Updates:** automatic, from the app menu → *Check for Updates…*
 - **Support:** like the app? [A coffee via Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — optional, the app stays free
 - **Terms:** free and provided as is, without warranty; reports are supporting checks and the trademarks mentioned belong to their owners. [Terms of use and trademarks](../README-EN.md#terms-of-use-and-trademarks)
