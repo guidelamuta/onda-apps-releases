@@ -182,6 +182,16 @@ python3 slvs.py   encode  green.mp4   -o window_ch15.wav  -l bzs --chroma
 python3 dcpsub.py convert subtitle.srt -o subtitle.xml --standard smpte2014 --rate 24 --type ccap --lang pt-BR
 ```
 
+## Where files are kept
+
+What the app keeps is in **Documents/DCP Tools**, easy to find, change or delete:
+
+- **Presets/Libras** and **Presets/Legendas:** your own presets, one .json file each. You can copy them to another Mac or delete them in the Finder; the app reads the folder again when it comes back to the front.
+
+Downloaded programs (FFmpeg) are kept in `~/Library/Application Support/Onda Apps/Componentes`, because they serve all the Onda Apps. **Settings › Files** shows or deletes those folders.
+
+If you had presets in an earlier version, the app moves them to the new folder by itself. The first time it uses Documents, macOS may ask for permission: click **Allow**.
+
 ## Requirements
 
 - Mac with Apple silicon and macOS 13 (Ventura) or later.

@@ -186,6 +186,16 @@ python3 slvs.py   encode  verde.mp4   -o janela_ch15.wav  -l bzs --chroma
 python3 dcpsub.py convert legenda.srt -o legenda.xml --standard smpte2014 --rate 24 --type ccap --lang pt-BR
 ```
 
+## Onde ficam os arquivos
+
+O que o app guarda fica em **Documentos/DCP Tools**, fácil de achar, mudar ou apagar:
+
+- **Presets/Libras** e **Presets/Legendas:** as suas predefinições, um arquivo .json cada. Dá para copiar para outro Mac ou apagar no Finder; o app relê a pasta quando volta para a frente.
+
+Os programas baixados (o FFmpeg) ficam em `~/Library/Application Support/Onda Apps/Componentes`, porque servem a todos os Onda Apps. Em **Ajustes › Arquivos** você mostra ou apaga essas pastas.
+
+Se você já tinha predefinições numa versão anterior, o app as traz para a pasta nova sozinho. Na primeira vez que ele usa Documentos, o macOS pode pedir permissão: clique em **Permitir**.
+
 ## Requisitos
 
 - Mac com chip Apple e macOS 13 (Ventura) ou mais novo.

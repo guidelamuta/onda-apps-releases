@@ -17,7 +17,7 @@
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 2.0 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2.0/dcp-tools-2.0.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/z-dcp-tools-v2.0)
+- **Baixar:** [versão 2026.12.8 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.8/dcp-tools-2026.12.8.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/z-dcp-tools-v2026.12.8)
 - **Requisitos:** Mac com chip Apple · macOS 13 (Ventura) ou mais novo
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/DCP Tools.app"`. [Passo a passo](../README.md#instalar)
 - **Atualizações:** automáticas, pelo menu do app → *Verificar atualizações…*
