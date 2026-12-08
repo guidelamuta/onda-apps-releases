@@ -1,4 +1,4 @@
-# Quality Control
+# QC Validator
 
 **Checks film and TV deliveries, flags errors and attention points and produces the report and the validation certificate as PDF.**
 
@@ -17,7 +17,7 @@ Everything runs on your Mac: no file is sent anywhere. The only connection is th
 
 ## Install
 
-1. Open the `.dmg` and drag **Quality Control** to the **Applications** folder. If there's already
+1. Open the `.dmg` and drag **QC Validator** to the **Applications** folder. If there's already
    a version there, choose **Replace**.
 2. Open the app. The first time, macOS blocks it because the app has no paid Apple signature:
    go to **System Settings → Privacy & Security** and click **Open Anyway**.
@@ -26,7 +26,7 @@ Everything runs on your Mac: no file is sent anywhere. The only connection is th
 
    Or, in one go, in Terminal:
    ```
-   xattr -dr com.apple.quarantine "/Applications/Quality Control.app"
+   xattr -dr com.apple.quarantine "/Applications/QC Validator.app"
    ```
 
 On first launch the app downloads the FFmpeg shared by the Onda apps (once per Mac).
@@ -34,8 +34,12 @@ On first launch the app downloads the FFmpeg shared by the Onda apps (once per M
 ## Updates
 
 The app checks for a new version once a day. When it finds one, it shows what changed and asks
-whether to install; it updates itself and reopens. To check right away: **Quality Control → Check
-for Updates…**. To turn automatic checking on or off: **Quality Control → Settings…** (⌘,).
+whether to install; it updates itself and reopens. To check right away: **QC Validator → Check
+for Updates…**. To turn automatic checking on or off: **QC Validator → Settings…** (⌘,).
+
+The app was called **Quality Control** up to version 1.8. Updating from inside the app gets you
+QC Validator, but the file keeps its old name in Applications. If you like, rename it to
+**QC Validator** in the Finder: settings and updates keep working.
 
 ---
 
@@ -45,10 +49,16 @@ for Updates…**. To turn automatic checking on or off: **Quality Control → Se
    environments. They go in the header of every report.
 2. **Delivery (⌘1):** drag the delivery folder onto the dashed card (or ⌘O). Check the inventory: the
    ★ marks the master, the reference for comparisons, and each file has a role (version, DCP, sign
-   language, sound, subtitle…) you can change. If the client sent a fixed specification, choose a
-   **target** (Netflix, EBU, Brazil free-to-air TV…); without a target, market standards are only a
-   reference. Click **Analyse** (⌘↩).
-3. **Findings (⌘2):** each finding has a level (**Error**, **Attention**, **Info**), file, TC, what it
+   language, sound, subtitle…) you can change. You can also open **a single file** (the *Open a single
+   file…* button, or drop the file on the window): the app analyses just that file, with no master.
+   Click **Analyse** (⌘↩).
+3. **Presets (⌘2):** choose what the analysis checks and what goes in the report. Each group of checks
+   has two switches, **Check** and **In the report**, and the first line is the **destination**
+   (Netflix, EBU, Brazil free-to-air TV, Onda…): with a destination, loudness, true peak and names
+   outside it go up from Attention to Error; without one, market standards are only a reference.
+   Presets with ★ come with the app (Complete, Fast, File and format only and one per destination);
+   **Save…** keeps yours in `Documents/QC Validator/Presets`, one file per preset.
+4. **Findings (⌘3):** each finding has a level (**Error**, **Attention**, **Info**), file, TC, what it
    is and why it matters. Decide: **Fix**, **Tell client** or **Intentional**, with a note if you
    like. The ▶︎ opens the finding in the player. A decision you repeat on every delivery (say, the DCP
    3 dB lower on purpose)? Mark it Intentional and click the bookmark: it becomes a **house rule** and,
@@ -57,18 +67,18 @@ for Updates…**. To turn automatic checking on or off: **Quality Control → Se
    Intentional), moving to the next. An alert that doesn't apply (false positive, a file that isn't part
    of the delivery)? Delete it with the trash button; **Restore deleted** brings it back. Right-click on
    findings and files for Show in Finder, Copy TC, Copy path, Decide and more.
-4. **Review (⌘3):** the player opens at the finding's file and TC, 2 s early, looping the section.
+5. **Review (⌘4):** the player opens at the finding's file and TC, 2 s early, looping the section.
    Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
    the note is tied to the TC (or to the section between I and O), with the frame, and joins the
    findings list. The side list shows the file's findings, with filters (Error, Attention, Info, notes;
    open or decided); a click goes straight to the TC. **Safe areas** shows the action (93%) and title
    (90%) guides, and **Out of range** paints red, with the player paused, the pixels outside legal range.
-5. Fixed something? **Re-analyse**. The app only reads again what changed, shows what was **fixed**
+6. Fixed something? **Re-analyse**. The app only reads again what changed, shows what was **fixed**
    and what is **new**, and keeps your decisions.
-6. **Colour tags (⌘4):** after the analysis the page already lists the delivery's videos; SDR files with
+7. **Colour tags (⌘5):** after the analysis the page already lists the delivery's videos; SDR files with
    the wrong tag (for example 1-2-1) are set to 1-1-1 without re-encoding. It also works on its own,
    with no delivery or analysis (see below).
-7. **Report (⌘5):** choose what to generate and click **Generate reports**.
+8. **Report (⌘6):** choose what to generate and click **Generate reports**.
 
 To try it without a delivery at hand: **Help › Open the sample delivery** generates a synthetic 40 s
 delivery with known errors and opens it. With notifications on in Settings, macOS tells you when the
@@ -79,8 +89,9 @@ analysis and the reports are done.
 In the delivery folder itself, in `_QC/`: `analise.json` (measurements and findings), `qc.json`
 (decisions, notes, header), `checksums.md5`, `frames/` and `relatorios/`. If the delivery is in a synced
 folder (Dropbox, iCloud), `_QC/` syncs with it. For clients who forbid cloud storage, turn on **Keep the
-QC on this Mac only** in the *QC project* card on the Delivery page: the project moves to the app's support
-folder (`~/Library/Application Support/Quality Control/Projetos/`), and what already existed is moved.
+QC on this Mac only** in the *QC project* card on the Delivery page. The project moves to a folder named
+after the delivery inside `Documents/QC Validator/` (or the folder chosen in **Folder on this Mac**), and
+what already existed is moved. If your Documents folder syncs with iCloud, the app warns you: choose another folder.
 
 The player plays straight from the file, with no preview: ProRes and H.264/HEVC through macOS itself, and
 DCP, MXF and MKV decoded while playing (4K DCP at half resolution, 2K; at 2× and 4×, at 1K). Note frames
@@ -176,7 +187,19 @@ player (for spelling the app only flags likely typos).
 - Finding codes follow the idea of the MovieLabs QC Vocabulary; the descriptions are our own. Some
   checks are inspired by the EBU QC catalogue ([QC.EBU.IO](https://qc.ebu.io), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - Company and product names mentioned (Netflix, Disney, Dolby, Harding, DaVinci Resolve…) belong to their
-  owners and appear only as references. Quality Control is not affiliated with them.
+  owners and appear only as references. QC Validator is not affiliated with them.
+
+## Where files are kept
+
+Each delivery's QC is kept next to it, in the `_QC` folder (or in `_QC/<file>` when you analyse a single file). Everything else the app keeps is in **Documents/QC Validator**, easy to find, change or delete:
+
+- **Presets:** your own check presets, one .json file each. You can copy them to another Mac or delete them in the Finder (the app reads the folder when you open the Presets tab).
+- **Projects:** the QC of deliveries marked "Keep the QC on this Mac only". You can pick another folder on the project card; avoid iCloud or Dropbox folders, which would send the QC to the cloud.
+- **Sample delivery:** the one the app creates from Help › Open the sample delivery.
+
+Downloaded programs (FFmpeg) are kept in `~/Library/Application Support/Onda Apps/Componentes`, because they serve all the Onda Apps. **Settings › Files** shows or deletes those folders.
+
+The first time the app uses Documents, macOS may ask for permission: click **Allow**.
 
 ## Requirements
 
@@ -190,7 +213,7 @@ Python); the list and full texts are under **Help → Third-Party Licences**. FF
 on first launch, with its licences folder; its source code is published at
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
 
-Quality Control collects and sends no personal data and none of your files: the analysis, the player and
+QC Validator collects and sends no personal data and none of your files: the analysis, the player and
 the reports run on your Mac (reading burned-in subtitles uses macOS's own OCR, offline). It only goes online to check for updates and download FFmpeg (from GitHub).
 
 ## Terms of use and trademarks

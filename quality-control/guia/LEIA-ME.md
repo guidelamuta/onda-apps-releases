@@ -1,4 +1,4 @@
-# Quality Control
+# QC Validator
 
 **Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF.**
 
@@ -17,7 +17,7 @@ Tudo roda no seu Mac: nenhum arquivo é enviado para fora. A única conexão é 
 
 ## Instalar
 
-1. Abra o `.dmg` e arraste o **Quality Control** para a pasta **Applications**. Se já houver uma
+1. Abra o `.dmg` e arraste o **QC Validator** para a pasta **Applications**. Se já houver uma
    versão lá, escolha **Substituir**.
 2. Abra o app. Na primeira vez o macOS bloqueia, porque o app não tem assinatura paga da Apple:
    vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
@@ -26,7 +26,7 @@ Tudo roda no seu Mac: nenhum arquivo é enviado para fora. A única conexão é 
 
    Ou, de uma vez, pelo Terminal:
    ```
-   xattr -dr com.apple.quarantine "/Applications/Quality Control.app"
+   xattr -dr com.apple.quarantine "/Applications/QC Validator.app"
    ```
 
 Na primeira abertura o app baixa o FFmpeg comum dos apps da Onda (uma vez só por Mac).
@@ -35,8 +35,12 @@ Na primeira abertura o app baixa o FFmpeg comum dos apps da Onda (uma vez só po
 
 O app procura uma versão nova uma vez por dia. Quando encontra, mostra o que mudou e pergunta se
 pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: menu
-**Quality Control → Verificar atualizações…**. Para ligar ou desligar a procura automática:
-**Quality Control → Ajustes…** (⌘,).
+**QC Validator → Verificar atualizações…**. Para ligar ou desligar a procura automática:
+**QC Validator → Ajustes…** (⌘,).
+
+O app se chamava **Quality Control** até a versão 1.8. Quem atualiza por dentro do app recebe o
+QC Validator, mas o arquivo continua com o nome antigo em Aplicativos. Se quiser, renomeie no
+Finder para **QC Validator**: os ajustes e as atualizações continuam funcionando.
 
 ---
 
@@ -46,10 +50,16 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    e de som. Eles vão no cabeçalho de todos os relatórios.
 2. **Entrega (⌘1):** arraste a pasta da entrega para o cartão tracejado (ou ⌘O). Confira o
    inventário: a ★ marca o master, referência das comparações, e cada arquivo tem um papel (versão,
-   DCP, Libras, som, legenda…) que dá para mudar. Se o cliente mandou uma especificação fechada,
-   escolha um **alvo** (Netflix, EBU, TV aberta BR…); sem alvo, os padrões de mercado são só
-   referência. Clique em **Analisar** (⌘↩).
-3. **Achados (⌘2):** cada achado tem nível (**Erro**, **Atenção**, **Info**), arquivo, TC, o que é e
+   DCP, Libras, som, legenda…) que dá para mudar. Também dá para abrir **um arquivo só** (botão
+   *Abrir um arquivo só…* ou soltando o arquivo na janela): o app analisa só ele, sem master. Clique
+   em **Analisar** (⌘↩).
+3. **Presets (⌘2):** escolha o que a análise testa e o que sai no relatório. Cada grupo de
+   verificações tem dois interruptores, **Testar** e **No relatório**, e a primeira linha é o
+   **destino** (Netflix, EBU, TV aberta BR, Onda…): com um destino, loudness, true peak e nome fora
+   dele sobem de Atenção para Erro; sem destino, os padrões de mercado são só referência. Os presets
+   com ★ vêm com o app (Completo, Rápido, Só arquivo e formato e um por destino); **Salvar…** guarda
+   os seus em `Documentos/QC Validator/Presets`, um arquivo por preset.
+4. **Achados (⌘3):** cada achado tem nível (**Erro**, **Atenção**, **Info**), arquivo, TC, o que é e
    por que importa. Decida: **Arrumar**, **Informar** (ao cliente) ou **Intencional**, com uma nota
    se quiser. O ▶︎ abre o achado no player. Decisão que se repete em toda entrega (por exemplo o DCP
    3 dB abaixo, de propósito)? Marque como Intencional e clique no marcador: vira **regra da casa** e,
@@ -58,18 +68,18 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    pulando para o próximo. Alerta que não vale (falso positivo, arquivo que não é da entrega)? Apague
    pela lixeira; **Restaurar apagados** traz de volta. O botão direito, nos achados e nos arquivos,
    tem Mostrar no Finder, Copiar TC, Copiar caminho, Decidir e o resto.
-4. **Revisão (⌘3):** o player abre no arquivo e no TC do achado, com 2 s antes e o trecho em laço.
+5. **Revisão (⌘4):** o player abre no arquivo e no TC do achado, com 2 s antes e o trecho em laço.
    Revise, decida e passe ao próximo com ⌥→. Aperte **M** para anotar o que só o olho e o ouvido
    pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
    A lista ao lado mostra os achados do arquivo, com filtros (Erro, Atenção, Info, notas; abertos ou
    decididos); o clique leva direto ao TC. **Áreas seguras** mostra as guias de ação (93 %) e título
    (90 %), e **Fora da faixa** pinta de vermelho, com o player parado, os pixels fora da faixa legal.
-5. Arrumou alguma coisa? **Reanalisar**. O app só lê de novo o que mudou, mostra o que foi
+6. Arrumou alguma coisa? **Reanalisar**. O app só lê de novo o que mudou, mostra o que foi
    **corrigido** e o que é **novo**, e mantém as decisões.
-6. **Tags de cor (⌘4):** depois da análise, a página já vem com os vídeos da entrega; os SDR com a tag
+7. **Tags de cor (⌘5):** depois da análise, a página já vem com os vídeos da entrega; os SDR com a tag
    errada (por exemplo 1-2-1) são padronizados em 1-1-1 sem recodificar. Também funciona sozinha, sem
    entrega nem análise (veja abaixo).
-7. **Relatório (⌘5):** escolha o que gerar e clique em **Gerar relatórios**.
+8. **Relatório (⌘6):** escolha o que gerar e clique em **Gerar relatórios**.
 
 Para experimentar sem ter uma entrega à mão: **Ajuda › Abrir a entrega de exemplo** gera uma entrega
 sintética de 40 s, com erros conhecidos, e abre no app. Com os avisos ligados nos Ajustes, o macOS avisa
@@ -80,8 +90,9 @@ quando a análise e os relatórios terminam.
 Na própria pasta da entrega, em `_QC/`: `analise.json` (medições e achados), `qc.json` (decisões,
 notas, cabeçalho), `checksums.md5`, `frames/` e `relatorios/`. Se a entrega está numa pasta sincronizada
 (Dropbox, iCloud), o `_QC/` sincroniza junto. Para clientes que proíbem nuvem, ligue **Guardar o QC só
-neste Mac** no cartão *Projeto de QC* da página Entrega: o projeto vai para a pasta de suporte do app
-(`~/Library/Application Support/Quality Control/Projetos/`), e o que já existia é movido.
+neste Mac** no cartão *Projeto de QC* da página Entrega. O projeto vai para uma pasta com o nome da
+entrega dentro de `Documentos/QC Validator/` (ou da pasta escolhida em **Pasta deste Mac**), e o que já
+existia é movido. Se a sua pasta Documentos sincroniza com o iCloud, o app avisa: escolha outra pasta.
 
 O player toca direto do arquivo, sem prévia: ProRes e H.264/HEVC pelo próprio macOS, e DCP, MXF e MKV
 decodificados enquanto tocam (o DCP 4K em meia resolução, 2K; em 2× e 4×, em 1K). O frame das notas sai
@@ -174,7 +185,19 @@ ortografia o app só aponta erros de digitação prováveis).
 - Os códigos dos achados seguem a ideia do QC Vocabulary da MovieLabs; as descrições são nossas.
   Parte das verificações se inspira no catálogo de QC da EBU ([QC.EBU.IO](https://qc.ebu.io), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - Nomes de empresas e produtos citados (Netflix, Disney, Dolby, Harding, DaVinci Resolve…) pertencem aos seus
-  donos e aparecem só como referência. O Quality Control não é afiliado a eles.
+  donos e aparecem só como referência. O QC Validator não é afiliado a eles.
+
+## Onde ficam os arquivos
+
+O QC de cada entrega fica junto dela, na pasta `_QC` (ou em `_QC/<arquivo>` quando você analisa um arquivo só). O resto que o app guarda fica em **Documentos/QC Validator**, fácil de achar, mudar ou apagar:
+
+- **Presets:** os seus presets de verificação, um arquivo .json cada. Dá para copiar para outro Mac ou apagar no Finder (o app lê a pasta ao abrir a aba Presets).
+- **Projetos:** o QC das entregas marcadas como "Guardar o QC só neste Mac". Dá para escolher outra pasta no card do projeto; evite pastas do iCloud ou do Dropbox, que levariam o QC para a nuvem.
+- **Entrega de exemplo:** a que o app cria em Ajuda › Abrir a entrega de exemplo.
+
+Os programas baixados (o FFmpeg) ficam em `~/Library/Application Support/Onda Apps/Componentes`, porque servem a todos os Onda Apps. Em **Ajustes › Arquivos** você mostra ou apaga essas pastas.
+
+Na primeira vez que o app usa Documentos, o macOS pode pedir permissão: clique em **Permitir**.
 
 ## Requisitos
 
@@ -188,7 +211,7 @@ lista e os textos completos estão em **Ajuda → Licenças de terceiros**. O FF
 primeira abertura, com a pasta de licenças; o código-fonte dele está publicado em
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
 
-O Quality Control não coleta nem envia dados pessoais nem os seus arquivos: a análise, o player e os
+O QC Validator não coleta nem envia dados pessoais nem os seus arquivos: a análise, o player e os
 relatórios rodam no seu Mac (a leitura das legendas queimadas usa o OCR do próprio macOS, sem rede). Ele só se conecta à internet para procurar atualizações e baixar o FFmpeg
 (no GitHub).
 

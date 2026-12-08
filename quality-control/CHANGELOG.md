@@ -1,4 +1,23 @@
-# Quality Control — histórico de versões / version history
+# QC Validator — histórico de versões / version history
+
+## 2026.12.8 — 2026-12-08
+
+- **Novo nome: QC Validator** (era Quality Control), para combinar com o DCP Validator. Quem atualiza por dentro do app continua com o arquivo "Quality Control.app" na pasta Aplicativos: dá para renomear no Finder para "QC Validator" sem perder ajustes nem atualizações.
+- A versão agora é a data da publicação: esta é a **2026.12.8**.
+- Aba **Presets** (⌘2): escolha o que a análise testa e o que entra no relatório, em 14 grupos; o destino (Netflix, EBU, TV aberta BR…) é a primeira linha do preset.
+- Imagem: novas checagens de blocagem, desfoque (contra o master), dropout, quadros repetidos, saturação e níveis fora do padrão.
+- Dá para importar um arquivo solto, não só uma pasta de entrega.
+- Os seus presets, a entrega de exemplo e a pasta do "QC só neste Mac" agora ficam em **Documentos/QC Validator**. Na primeira abertura o app traz sozinho o que já existia.
+- **Ajustes › Arquivos**: mostra a pasta do app em Documentos e os programas baixados, com botões para mostrar no Finder e apagar.
+- Corrigido: um arquivo sem corte de cena interrompia a análise inteira.
+- ***New name: QC Validator** (was Quality Control), to match DCP Validator. If you update from inside the app, the file in Applications stays "Quality Control.app": you can rename it to "QC Validator" in the Finder without losing settings or updates.*
+- *The version is now the publish date: this one is **2026.12.8**.*
+- ***Presets** tab (⌘2): choose what the analysis checks and what goes in the report, in 14 groups; the destination (Netflix, EBU, Brazilian broadcast TV…) is the preset's first line.*
+- *Picture: new checks for blockiness, blur (against the master), dropouts, repeated frames, saturation and out-of-range levels.*
+- *You can import a single file, not only a delivery folder.*
+- *Your presets, the sample delivery and the "QC on this Mac only" folder are now kept in **Documents/QC Validator**. On first launch the app moves what already existed.*
+- ***Settings › Files**: shows the app's folder in Documents and the downloaded programs, with buttons to show them in the Finder or delete them.*
+- *Fixed: a file without scene cuts stopped the whole analysis.*
 
 ## 1.8 — 2026-12-07
 
