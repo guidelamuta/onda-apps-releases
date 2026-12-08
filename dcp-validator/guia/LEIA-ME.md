@@ -134,7 +134,7 @@ guardado para a próxima vez.
 - Enquanto analisa, o ícone do Dock mostra a porcentagem; com o app em segundo plano, um “✓”
   avisa que terminou.
 - **Comparar relatórios** (⌘2): escolha o relatório JSON de antes e o de depois de uma correção;
-  sai um HTML só com o que mudou. Para ter o JSON, marque *JSON* em Relatório → Formatos.
+  sai um HTML só com o que mudou. Para ter o JSON, ligue *JSON* em Relatório → Formatos.
 
 ## VF (version file)
 

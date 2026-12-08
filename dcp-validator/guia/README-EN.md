@@ -130,7 +130,7 @@ stores your own (test options only, never folder or language). Everything is rem
 - While it works, the Dock icon shows the percentage; with the app in the background, a “✓” says
   it finished.
 - **Compare reports** (⌘2): choose the JSON report from before and from after a fix; you get an
-  HTML with only what changed. To get the JSON, tick *JSON* in Report → Formats.
+  HTML with only what changed. To get the JSON, turn on *JSON* in Report → Formats.
 
 ## VF (version file)
 
