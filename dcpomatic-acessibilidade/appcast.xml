@@ -4,23 +4,25 @@
     <title>DCP-o-matic Player Patcher</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP-o-matic Player Patcher 2026.12.8</title>
-      <pubDate>Tue, 08 Dec 2026 12:27:28 +0000</pubDate>
-      <sparkle:version>2026.12.8</sparkle:version>
-      <sparkle:shortVersionString>2026.12.8</sparkle:shortVersionString>
+      <title>DCP-o-matic Player Patcher 2026.12.8-2</title>
+      <pubDate>Tue, 08 Dec 2026 13:22:09 +0000</pubDate>
+      <sparkle:version>2026.12.8.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.8-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>A versão agora é a data da publicação: esta é a **2026.12.8**. Se sair outra no mesmo dia, ela vem como 2026.12.8-2. As atualizações automáticas continuam iguais.</li>
+<li>**Interruptores**: todo liga/desliga agora é um interruptor pequeno, igual em todos os apps; clicar no texto ao lado também liga e desliga.</li>
+<li>A versão agora é a data da publicação: esta é a **2026.12.8-2**, a segunda do dia 8 de dezembro de 2026. As atualizações automáticas continuam iguais.</li>
 <li>**Ajustes › Arquivos**: mostra os programas baixados pelos Onda Apps, com botões para mostrar no Finder e apagar.</li>
 </ul>
 <ul>
-<li>*The version is now the publish date: this one is **2026.12.8**. Another release on the same day would be 2026.12.8-2. Automatic updates work as before.*</li>
+<li>***Switches**: every on/off option is now a small switch, the same in every app; clicking the text next to it also turns it on or off.*</li>
+<li>*The version is now the publish date: this one is **2026.12.8-2**, the second of December 8, 2026. Automatic updates work as before.*</li>
 <li>***Settings › Files**: shows the programs downloaded by the Onda Apps, with buttons to show them in the Finder or delete them.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.8/dcpomatic-acessibilidade-2026.12.8.dmg" length="3233407" type="application/octet-stream"
-                 sparkle:edSignature="uEh8g/zvATX3UaNi++/yju+E6BwQb+7lvl58jeAREkEajnqXzumPZi+idCnSwlzWPF2i7balYzw8HKCGzDb0BA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.8-2/dcpomatic-acessibilidade-2026.12.8-2.dmg" length="3239283" type="application/octet-stream"
+                 sparkle:edSignature="sLG00D4ab8r6/MxgfNVZ36V8pwKdjym0GlvvsIB+vjWS32q7MduwiePdTwZO+A3m04SMbsAJfjojudrpfGxDDw=="/>
     </item>
   </channel>
 </rss>

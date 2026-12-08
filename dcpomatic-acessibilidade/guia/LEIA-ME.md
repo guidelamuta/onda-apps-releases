@@ -43,7 +43,7 @@ antigo; clique em **Instalar** para atualizar só o plugin.
 1. Abra o app, escolha a versão do Player (estável ou beta) e o destino, e clique em **Instalar**.
    O app baixa o Player, aplica o patch e o instala.
 2. Também dá para soltar o `.dmg` do Player (baixado do site) na janela ou no ícone do app.
-3. Rode o app de novo sempre que sair uma versão nova do Player — ou marque **Avisar quando sair
+3. Rode o app de novo sempre que sair uma versão nova do Player — ou ligue **Avisar quando sair
    uma versão nova do Player**, que verifica o site a cada 6 horas.
 
 Para voltar ao Player original, use **Restaurar o Player original**.

@@ -42,7 +42,7 @@ date; click **Install** to update just the plugin.
 1. Open the app, choose the Player version (stable or beta) and the destination, and click
    **Install**. The app downloads the Player, applies the patch and installs it.
 2. You can also drop the Player `.dmg` (downloaded from the site) onto the window or the app icon.
-3. Run the app again whenever a new Player version comes out — or tick **Notify me when a new
+3. Run the app again whenever a new Player version comes out — or turn on **Notify me when a new
    Player version comes out**, which checks the site every 6 hours.
 
 To go back to the original Player, use **Restore the original Player**.
