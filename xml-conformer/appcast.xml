@@ -4,25 +4,27 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 1.9</title>
-      <pubDate>Fri, 04 Dec 2026 03:41:22 +0000</pubDate>
-      <sparkle:version>1.9</sparkle:version>
-      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+      <title>XML Conformer 2026.12.8</title>
+      <pubDate>Tue, 08 Dec 2026 12:27:01 +0000</pubDate>
+      <sparkle:version>2026.12.8</sparkle:version>
+      <sparkle:shortVersionString>2026.12.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Guia com a seção &quot;Termos de uso e marcas&quot;: o app é gratuito e fornecido como está, sem garantia, e os relatórios são conferência técnica de apoio.</li>
-<li>Barra lateral: o atalho (⌘1, ⌘2…) que aparece ao passar o mouse não faz mais o subtítulo da página mudar de linha.</li>
-<li>Licenças de terceiros (Ajuda → Licenças de terceiros) sem frase de crédito da Onda no cabeçalho.</li>
+<li>A versão agora é a data da publicação: esta é a **2026.12.8**. Se sair outra no mesmo dia, ela vem como 2026.12.8-2. As atualizações automáticas continuam iguais.</li>
+<li>As suas predefinições (um arquivo .json cada) agora ficam em **Documentos/XML Conformer**, fáceis de achar, copiar ou apagar. Na primeira abertura o app traz sozinho os que você já tinha.</li>
+<li>Barra lateral: a versão aparece embaixo do nome do app.</li>
+<li>**Ajustes › Arquivos**: mostra a pasta do app em Documentos e os programas baixados (FFmpeg e motores), com botões para mostrar no Finder e apagar.</li>
 </ul>
 <ul>
-<li>*The guide has a &quot;Terms of use and trademarks&quot; section: the app is free and provided as is, without warranty, and its reports are supporting technical checks.*</li>
-<li>*Sidebar: the shortcut (⌘1, ⌘2…) shown on hover no longer makes the page subtitle re-wrap.*</li>
-<li>*Third-party licences (Help → Third-Party Licences) without the Onda credit line in the header.*</li>
+<li>*The version is now the publish date: this one is **2026.12.8**. Another release on the same day would be 2026.12.8-2. Automatic updates work as before.*</li>
+<li>*Your presets (one .json file each) are now kept in **Documents/XML Conformer**, easy to find, copy or delete. On first launch the app moves the ones you already had.*</li>
+<li>*Sidebar: the version now sits below the app name.*</li>
+<li>***Settings › Files**: shows the app&#x27;s folder in Documents and the downloaded programs (FFmpeg and engines), with buttons to show them in the Finder or delete them.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v1.9/xml-conformer-1.9.dmg" length="17702324" type="application/octet-stream"
-                 sparkle:edSignature="i+9Y63pCxe+ntN6s709h5tRXS+rFfwupVOi6a9/GMch+9jbYm1Qvn/dAECJ5gunfcr4F3aCOT6yIghc7zYwaBw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.8/xml-conformer-2026.12.8.dmg" length="17722456" type="application/octet-stream"
+                 sparkle:edSignature="0ngwaNKicfqCiZLf56Ej/i5GnKs4LEqpw4H2aGoNmvBhefMiK3RCec8zcy0GQphCHmenjCfiX4OnGlm9YGAJDA=="/>
     </item>
   </channel>
 </rss>

@@ -142,6 +142,16 @@ python3 xml_conformer.py --cli timeline.xml ["FCP Translation Results ….txt"] 
         [--resolucao "DCI 4K Scope 4096×1716" | --resolucao 3840x2160] [--janela 1920x804] [--manter-mascaras]
 ```
 
+## Where files are kept
+
+What the app keeps is in **Documents/XML Conformer**, easy to find, change or delete:
+
+- **Presets:** your own presets, one .json file each. You can copy them to another Mac or delete them in the Finder (the app reads the folder when it opens).
+
+Downloaded programs (FFmpeg) are kept in `~/Library/Application Support/Onda Apps/Componentes`, because they serve all the Onda Apps. **Settings › Files** shows or deletes those folders.
+
+If you had presets in an earlier version, the app moves them to the new folder by itself. The first time it uses Documents, macOS may ask for permission: click **Allow**.
+
 ## Requirements
 
 - Mac with Apple silicon and macOS 14 (Sonoma) or later.
