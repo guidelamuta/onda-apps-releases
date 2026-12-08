@@ -53,15 +53,26 @@ for Updates…**. To turn automatic checking on or off: **Quality Control → Se
    like. The ▶︎ opens the finding in the player. A decision you repeat on every delivery (say, the DCP
    3 dB lower on purpose)? Mark it Intentional and click the bookmark: it becomes a **house rule** and,
    in later analyses, that kind of finding comes in already marked Intentional. The list is in Settings.
+   With the keyboard: ↑ ↓ pick a finding and **1**, **2** and **3** decide (Fix, Tell client,
+   Intentional), moving to the next. An alert that doesn't apply (false positive, a file that isn't part
+   of the delivery)? Delete it with the trash button; **Restore deleted** brings it back. Right-click on
+   findings and files for Show in Finder, Copy TC, Copy path, Decide and more.
 4. **Review (⌘3):** the player opens at the finding's file and TC, 2 s early, looping the section.
    Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
    the note is tied to the TC (or to the section between I and O), with the frame, and joins the
-   findings list.
+   findings list. The side list shows the file's findings, with filters (Error, Attention, Info, notes;
+   open or decided); a click goes straight to the TC. **Safe areas** shows the action (93%) and title
+   (90%) guides, and **Out of range** paints red, with the player paused, the pixels outside legal range.
 5. Fixed something? **Re-analyse**. The app only reads again what changed, shows what was **fixed**
    and what is **new**, and keeps your decisions.
-6. **Colour tags (⌘4):** SDR files with the wrong tag (for example 1-2-1) are set to 1-1-1 without
-   re-encoding. It also works on its own, with no delivery or analysis (see below).
+6. **Colour tags (⌘4):** after the analysis the page already lists the delivery's videos; SDR files with
+   the wrong tag (for example 1-2-1) are set to 1-1-1 without re-encoding. It also works on its own,
+   with no delivery or analysis (see below).
 7. **Report (⌘5):** choose what to generate and click **Generate reports**.
+
+To try it without a delivery at hand: **Help › Open the sample delivery** generates a synthetic 40 s
+delivery with known errors and opens it. With notifications on in Settings, macOS tells you when the
+analysis and the reports are done.
 
 ### Where the QC project lives
 
@@ -106,22 +117,35 @@ delivery) and sets the SDR ones to 1-1-1:
   goes to the Trash.
 - HDR files are left out (1-1-1 is for SDR only).
 
-On the Delivery page, the *Colour tags* card and the button on colour-tag findings do the same for the
-delivery's files.
+After the analysis the page already opens with the delivery's videos, and the button on colour-tag findings takes you there.
 
 ## Reports
 
 Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of the window language):
 
 - **Error report** (PDF): open points first, then those reported to the client and the intentional
-  ones, with TC, level, description, note and evidence frame. It comes with a **CSV** and **DaVinci
-  Resolve markers** (one EDL per file: *Timeline › Import › Timeline Markers from EDL*).
+  ones, with TC, level, description, note and evidence frame. It comes with a **CSV** and, in
+  `relatorios/markers/` (`marcadores/` in Portuguese), each file's **markers** for DaVinci Resolve (EDL:
+  *Timeline › Import › Timeline Markers from EDL*), Premiere (XML: *File › Import*) and Avid (TXT:
+  *Markers › Import*).
+- **Client report** (PDF): only the points marked Tell client, with TC, note and frame.
 - **Technical validation certificate** (PDF): only when the delivery is validated. Lists the files
   with MD5, the notes reported to the client, what was checked and what was not.
-- **Annexes**: technical sheet and loudness (with market references for comparison).
-- **.md5 files** (optional): an md5sum-format `.md5` next to each video, sound and subtitle file, as
-  funding calls and archives ask for. For a DCP, one `.md5` next to the folder, listing the MXF and
-  XML (nothing is written inside the DCP). It is the only item written outside `_QC`.
+- **Annexes**: technical sheet (with bitrate, GOP, a bitrate graph and the hashes) and loudness (with
+  market references for comparison).
+- **Storyboard** (PDF): one frame per shot of the master, with the TC.
+- **Chapters**: the file's own chapters or, without them, points suggested at scene cuts every 10 min,
+  with TC (`chapters.txt` and `.xml`) and a picture of each.
+- **Findings as JSON and XML**, for spreadsheets and other systems.
+- **Hash files** (optional): an md5sum-format `.md5` next to each video, sound and subtitle file, as
+  funding calls and archives ask for, plus `.sha1` and `.xxhash` if ticked. For a DCP, next to the
+  folder, listing the MXF and XML (nothing is written inside the DCP). It is the only item written
+  outside `_QC`.
+
+**Check the copy:** after copying the delivery to the client's drive (or when receiving one), *Check*
+recomputes each file and compares it with the `.md5`, `.sha1` and `.xxhash` files in the folder, with
+the ASC MHL and with the analysis hashes. The result shows on screen and in a `.txt` in
+`_QC/relatorios/`.
 
 The certificate states what the app checked and does not replace the destination platform's QC or
 certifications required by regulation.
@@ -131,11 +155,12 @@ certifications required by regulation.
 | Area | Checks |
 |---|---|
 | Inventory | empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies) |
-| Format | duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
-| Picture | black and freeze of 2 s or more, flash frames, levels outside legal range, active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
-| Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence; sound in a separate file (WAV) vs the master track with the same channels: gain, channels and sync |
+| Format | container vs essence (extension that doesn't match the format, MP4 with a .mov extension, header frames vs counted frames, variable frame rate, disabled picture or sound track), sound track language tag vs the name, long GOP, bitrate far below sibling versions, duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
+| Picture | black and freeze of 2 s or more, flash frames, flicker (brightness pulsing frame to frame), levels outside legal range, active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
+| Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence, 1 kHz tone left in the programme, dual mono, DC offset; sound in a separate file (WAV) vs the master track with the same channels: gain, channels and sync |
 | Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area |
-| Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration) |
+| Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration), style guide per language (Netflix reference: CPS, 42 characters, 5/6 s to 7 s, 2 frames between subtitles), typos (macOS spell checker), proper names spelled differently across languages, SDH without sound descriptions or speaker identification |
+| DCP (bitrate) | picture bitrate peak above 250 Mbit/s |
 | DCP | Interop, encryption, non-DCI container, DCP Validator report missing or older, 5.1 channels vs the master, AD on channel 8 and sign language on channel 15 (named and carrying signal), AD level vs the delivered WAV |
 | Accessibility | sign language and audio description with duration or frame rate different from the master, sign language with alpha |
 
@@ -143,8 +168,8 @@ Black, freezes and silences that are already in the master at the same point bel
 the app flags them only in the master and, in the versions, only what differs.
 
 **Not covered:** PSE (flash and pattern) certification requires an approved tool; DCP package
-validation is done in DCP Validator; spelling, translation and editorial content are left to the
-review in the player.
+validation is done in DCP Validator; translation and editorial content are left to the review in the
+player (for spelling the app only flags likely typos).
 
 ## Credits and notices
 
@@ -160,7 +185,7 @@ review in the player.
 
 ## Licences and privacy
 
-The app includes third-party software, each under its own licence (Sparkle, ReportLab, PyInstaller,
+The app includes third-party software, each under its own licence (Sparkle, ReportLab, xxHash, PyInstaller,
 Python); the list and full texts are under **Help → Third-Party Licences**. FFmpeg is downloaded separately,
 on first launch, with its licences folder; its source code is published at
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.

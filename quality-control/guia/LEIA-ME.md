@@ -54,14 +54,26 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    se quiser. O ▶︎ abre o achado no player. Decisão que se repete em toda entrega (por exemplo o DCP
    3 dB abaixo, de propósito)? Marque como Intencional e clique no marcador: vira **regra da casa** e,
    nas próximas análises, esse tipo de achado já chega como Intencional. A lista fica nos Ajustes.
+   Pelo teclado: ↑ ↓ escolhem o achado e **1**, **2** e **3** decidem (Arrumar, Informar, Intencional),
+   pulando para o próximo. Alerta que não vale (falso positivo, arquivo que não é da entrega)? Apague
+   pela lixeira; **Restaurar apagados** traz de volta. O botão direito, nos achados e nos arquivos,
+   tem Mostrar no Finder, Copiar TC, Copiar caminho, Decidir e o resto.
 4. **Revisão (⌘3):** o player abre no arquivo e no TC do achado, com 2 s antes e o trecho em laço.
    Revise, decida e passe ao próximo com ⌥→. Aperte **M** para anotar o que só o olho e o ouvido
    pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
+   A lista ao lado mostra os achados do arquivo, com filtros (Erro, Atenção, Info, notas; abertos ou
+   decididos); o clique leva direto ao TC. **Áreas seguras** mostra as guias de ação (93 %) e título
+   (90 %), e **Fora da faixa** pinta de vermelho, com o player parado, os pixels fora da faixa legal.
 5. Arrumou alguma coisa? **Reanalisar**. O app só lê de novo o que mudou, mostra o que foi
    **corrigido** e o que é **novo**, e mantém as decisões.
-6. **Tags de cor (⌘4):** arquivos SDR com a tag errada (por exemplo 1-2-1) são padronizados em 1-1-1 sem
-   recodificar. Também funciona sozinha, sem entrega nem análise (veja abaixo).
+6. **Tags de cor (⌘4):** depois da análise, a página já vem com os vídeos da entrega; os SDR com a tag
+   errada (por exemplo 1-2-1) são padronizados em 1-1-1 sem recodificar. Também funciona sozinha, sem
+   entrega nem análise (veja abaixo).
 7. **Relatório (⌘5):** escolha o que gerar e clique em **Gerar relatórios**.
+
+Para experimentar sem ter uma entrega à mão: **Ajuda › Abrir a entrega de exemplo** gera uma entrega
+sintética de 40 s, com erros conhecidos, e abre no app. Com os avisos ligados nos Ajustes, o macOS avisa
+quando a análise e os relatórios terminam.
 
 ### Onde fica o projeto de QC
 
@@ -105,23 +117,33 @@ entrega aberta) e padroniza os SDR em 1-1-1:
 - **Onde fica:** uma cópia ao lado, com o sufixo `_709`, ou no lugar do original, que vai para a Lixeira.
 - Arquivos HDR ficam de fora (1-1-1 é só para SDR).
 
-Na página Entrega, o cartão *Tags de cor* e o botão nos achados de tag de cor fazem o mesmo para os arquivos
-da entrega.
+Depois da análise, a página já abre com os vídeos da entrega, e o botão nos achados de tag de cor leva para ela.
 
 ## Relatórios
 
 Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do idioma da janela):
 
 - **Relatório de erros** (PDF): os pontos abertos primeiro, depois os informados ao cliente e os
-  intencionais, com TC, nível, descrição, nota e frame de evidência. Junto saem um **CSV** e
-  **marcadores para o DaVinci Resolve** (um EDL por arquivo: *Timeline › Importar › Marcadores da
-  timeline*).
+  intencionais, com TC, nível, descrição, nota e frame de evidência. Junto saem um **CSV** e, em
+  `relatorios/marcadores/`, os **marcadores** de cada arquivo para o DaVinci Resolve (EDL: *Timeline ›
+  Importar › Marcadores da timeline*), o Premiere (XML: *Arquivo › Importar*) e o Avid (TXT: *Marcadores ›
+  Importar*).
+- **Relatório para o cliente** (PDF): só os pontos marcados como Informar, com TC, nota e frame.
 - **Certificado de validação técnica** (PDF): só quando a entrega está validada. Lista os arquivos
   com MD5, as observações informadas ao cliente, o que foi conferido e o que ficou de fora.
-- **Anexos**: ficha técnica e loudness (com as referências de mercado como comparação).
-- **Arquivos .md5** (opção): um `.md5` no formato md5sum ao lado de cada vídeo, som e legenda, como
-  pedem editais e acervos. No DCP, um `.md5` ao lado da pasta, com os MXF e XML (nada é gravado
-  dentro do DCP). É o único item que grava fora de `_QC`.
+- **Anexos**: ficha técnica (com bitrate, GOP, gráfico do bitrate e os hashes) e loudness (com as
+  referências de mercado como comparação).
+- **Storyboard** (PDF): um frame por plano do master, com o TC.
+- **Capítulos**: os capítulos que o arquivo já tem ou, sem eles, pontos sugeridos em cortes de cena a cada
+  10 min, com TC (`chapters.txt` e `.xml`) e uma imagem de cada.
+- **Achados em JSON e XML**, para planilhas e outros sistemas.
+- **Arquivos de hash** (opção): um `.md5` no formato md5sum ao lado de cada vídeo, som e legenda, como
+  pedem editais e acervos, e também `.sha1` e `.xxhash` se marcados. No DCP, ao lado da pasta, com os
+  MXF e XML (nada é gravado dentro do DCP). É o único item que grava fora de `_QC`.
+
+**Conferir a cópia:** depois de copiar a entrega para o HD do cliente (ou ao receber uma), o botão
+*Conferir* recalcula cada arquivo e compara com os `.md5`, `.sha1` e `.xxhash` que estão na pasta, com o
+ASC MHL e com os hashes da análise. O resultado sai na tela e num `.txt` em `_QC/relatorios/`.
 
 O certificado diz o que o app conferiu e não substitui o QC da plataforma de destino nem laudos
 exigidos por norma.
@@ -131,11 +153,12 @@ exigidos por norma.
 | Área | Verificações |
 |---|---|
 | Inventário | arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias) |
-| Formato | duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
-| Imagem | preto e congelamento de 2 s ou mais, flash frame, níveis fora da faixa legal, área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
-| Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio; som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais e sync |
+| Formato | contêiner × essência (extensão que não bate com o formato, MP4 com extensão .mov, frames do cabeçalho contra os contados, frame rate variável, trilha de imagem ou som desativada), idioma marcado nas faixas de som contra o nome, GOP longo, bitrate bem abaixo das versões irmãs, duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
+| Imagem | preto e congelamento de 2 s ou mais, flash frame, flicker (brilho pulsando frame a frame), níveis fora da faixa legal, área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
+| Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio, tom de 1 kHz esquecido no programa, dual mono, DC offset; som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais e sync |
 | Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (medida pela fração de branco na faixa de baixo e contada contra a SRT: faltando, sobrando ou numa versão sem legenda), idioma da legenda queimada (lida pelo OCR do macOS e comparada com cada SRT), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
-| Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração) |
+| Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração), guia de estilo por idioma (referência Netflix: CPS, 42 caracteres, 5/6 s a 7 s, 2 frames entre legendas), erros de digitação (corretor do macOS), nomes próprios escritos diferente entre idiomas, legenda para surdos (LSE/SDH) sem descrição de sons ou sem identificação de quem fala |
+| DCP (bitrate) | pico de bitrate de imagem acima de 250 Mbit/s |
 | DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente ou mais antigo, canais 5.1 contra o master, AD no canal 8 e Libras no canal 15 (nomeados e com sinal), nível da AD contra o WAV entregue |
 | Acessibilidade | Libras e audiodescrição com duração ou frame rate diferentes do master, Libras com alpha |
 
@@ -143,8 +166,8 @@ Pretos, congelamentos e silêncios que já estão no master no mesmo ponto são 
 só no master e, nas versões, só o que for diferente.
 
 **O que fica de fora:** o laudo de PSE (flashes e padrões) exige ferramenta homologada; a validação
-do pacote DCP é feita no DCP Validator; ortografia, tradução e conteúdo editorial ficam para a
-revisão no player.
+do pacote DCP é feita no DCP Validator; tradução e conteúdo editorial ficam para a revisão no player (a
+ortografia o app só aponta erros de digitação prováveis).
 
 ## Créditos e avisos
 
@@ -160,7 +183,7 @@ revisão no player.
 
 ## Licenças e privacidade
 
-O app inclui software de terceiros, cada um com a sua licença (Sparkle, ReportLab, PyInstaller, Python); a
+O app inclui software de terceiros, cada um com a sua licença (Sparkle, ReportLab, xxHash, PyInstaller, Python); a
 lista e os textos completos estão em **Ajuda → Licenças de terceiros**. O FFmpeg é baixado à parte, na
 primeira abertura, com a pasta de licenças; o código-fonte dele está publicado em
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.

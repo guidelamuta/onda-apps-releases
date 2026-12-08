@@ -1,5 +1,18 @@
 # Quality Control — histórico de versões / version history
 
+## 1.8 — 2026-12-07
+
+- Novo: verificações de contêiner × essência (extensão que não bate com o formato, frames do cabeçalho × contados, frame rate variável, trilha desativada), idioma marcado nas faixas de som, tom de 1 kHz esquecido, dual mono, DC offset, flicker, bitrate e GOP.
+- Novo nas legendas: guia de estilo por idioma (referência Netflix), erros de digitação pelo corretor do macOS, nomes próprios diferentes entre idiomas e legenda para surdos sem descrição de sons ou sem quem fala.
+- Novo nos relatórios: relatório para o cliente (só o que é Informar), marcadores também para Premiere e Avid, storyboard, capítulos, achados em JSON e XML, SHA-1 e xxHash ao lado do MD5 e o botão Conferir a cópia (contra .md5, .sha1, .xxhash e ASC MHL).
+- Novo na janela: decidir pelo teclado (1, 2 e 3), menu de contexto nos arquivos e achados, apagar e restaurar alertas, filtros na lista da Revisão, guias de área segura e mapa de pixels fora da faixa no player, aviso do macOS ao terminar e Ajuda › Abrir a entrega de exemplo.
+- Tags de cor ficam só na página Tags de cor, que já abre com os vídeos da entrega depois da análise.
+- *New: container vs essence checks (extension that doesn't match the format, header frames vs counted, variable frame rate, disabled track), sound track language tags, leftover 1 kHz tone, dual mono, DC offset, flicker, bitrate and GOP.*
+- *New for subtitles: style guide per language (Netflix reference), typos via the macOS spell checker, proper names spelled differently across languages and SDH without sound descriptions or speakers.*
+- *New in reports: a client report (only what is Tell client), markers for Premiere and Avid too, storyboard, chapters, findings as JSON and XML, SHA-1 and xxHash next to MD5 and a Check the copy button (against .md5, .sha1, .xxhash and ASC MHL).*
+- *New in the window: decide with the keyboard (1, 2 and 3), context menus on files and findings, delete and restore alerts, filters in the Review list, safe-area guides and an out-of-range pixel map in the player, a macOS notification when done and Help › Open the sample delivery.*
+- *Colour tags now live only on the Colour tags page, which opens with the delivery's videos after the analysis.*
+
 ## 1.7 — 2026-12-04
 
 - Achados: o quadro de cima mostra, embaixo de Erros e Atenção, quantos ainda estão abertos ("7 abertos", "todos abertos", "todos decididos"); a barra de status diz "erros abertos · atenção aberta". Antes o quadro contava tudo e a barra só os abertos, sem dizer.

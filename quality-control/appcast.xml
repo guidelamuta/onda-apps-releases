@@ -4,19 +4,27 @@
     <title>Quality Control</title>
     <language>pt-BR</language>
     <item>
-      <title>Quality Control 1.7</title>
-      <pubDate>Fri, 04 Dec 2026 04:02:29 +0000</pubDate>
-      <sparkle:version>1.7</sparkle:version>
-      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <title>Quality Control 1.8</title>
+      <pubDate>Tue, 08 Dec 2026 01:55:08 +0000</pubDate>
+      <sparkle:version>1.8</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Achados: o quadro de cima mostra, embaixo de Erros e Atenção, quantos ainda estão abertos (&quot;7 abertos&quot;, &quot;todos abertos&quot;, &quot;todos decididos&quot;); a barra de status diz &quot;erros abertos · atenção aberta&quot;. Antes o quadro contava tudo e a barra só os abertos, sem dizer.</li>
-<li>*Findings: the top card now shows, under Errors and Warnings, how many are still open (&quot;7 open&quot;, &quot;all open&quot;, &quot;all decided&quot;); the status bar says &quot;open errors · open warnings&quot;. Before, the card counted everything and the bar only the open ones, without saying so.*</li>
+<li>Novo: verificações de contêiner × essência (extensão que não bate com o formato, frames do cabeçalho × contados, frame rate variável, trilha desativada), idioma marcado nas faixas de som, tom de 1 kHz esquecido, dual mono, DC offset, flicker, bitrate e GOP.</li>
+<li>Novo nas legendas: guia de estilo por idioma (referência Netflix), erros de digitação pelo corretor do macOS, nomes próprios diferentes entre idiomas e legenda para surdos sem descrição de sons ou sem quem fala.</li>
+<li>Novo nos relatórios: relatório para o cliente (só o que é Informar), marcadores também para Premiere e Avid, storyboard, capítulos, achados em JSON e XML, SHA-1 e xxHash ao lado do MD5 e o botão Conferir a cópia (contra .md5, .sha1, .xxhash e ASC MHL).</li>
+<li>Novo na janela: decidir pelo teclado (1, 2 e 3), menu de contexto nos arquivos e achados, apagar e restaurar alertas, filtros na lista da Revisão, guias de área segura e mapa de pixels fora da faixa no player, aviso do macOS ao terminar e Ajuda › Abrir a entrega de exemplo.</li>
+<li>Tags de cor ficam só na página Tags de cor, que já abre com os vídeos da entrega depois da análise.</li>
+<li>*New: container vs essence checks (extension that doesn&#x27;t match the format, header frames vs counted, variable frame rate, disabled track), sound track language tags, leftover 1 kHz tone, dual mono, DC offset, flicker, bitrate and GOP.*</li>
+<li>*New for subtitles: style guide per language (Netflix reference), typos via the macOS spell checker, proper names spelled differently across languages and SDH without sound descriptions or speakers.*</li>
+<li>*New in reports: a client report (only what is Tell client), markers for Premiere and Avid too, storyboard, chapters, findings as JSON and XML, SHA-1 and xxHash next to MD5 and a Check the copy button (against .md5, .sha1, .xxhash and ASC MHL).*</li>
+<li>*New in the window: decide with the keyboard (1, 2 and 3), context menus on files and findings, delete and restore alerts, filters in the Review list, safe-area guides and an out-of-range pixel map in the player, a macOS notification when done and Help › Open the sample delivery.*</li>
+<li>*Colour tags now live only on the Colour tags page, which opens with the delivery&#x27;s videos after the analysis.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.7/quality-control-1.7.dmg" length="18707211" type="application/octet-stream"
-                 sparkle:edSignature="8P4PVrPVOowM/ICerbE8kGs7Ce9lcQVo+fJoT6+HjWXizFJJrzkUjCPw5Zr3wCLH3BBJr9n0BkWGc9ZIIDRdAg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v1.8/quality-control-1.8.dmg" length="18898777" type="application/octet-stream"
+                 sparkle:edSignature="LERLWi3DENnIkUpcozEWu11/e46dcc4V7I6AjUaes2sU+9s/uLeHFS7O54NnxpMJ8m/6pVryNfkDHfE1ytbwAA=="/>
     </item>
   </channel>
 </rss>
