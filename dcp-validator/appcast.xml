@@ -4,29 +4,27 @@
     <title>DCP Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Validator 2026.12.8-2</title>
-      <pubDate>Tue, 08 Dec 2026 13:34:52 +0000</pubDate>
-      <sparkle:version>2026.12.8.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.8-2</sparkle:shortVersionString>
+      <title>DCP Validator 2026.12.9</title>
+      <pubDate>Wed, 09 Dec 2026 11:56:56 +0000</pubDate>
+      <sparkle:version>2026.12.9</sparkle:version>
+      <sparkle:shortVersionString>2026.12.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Interruptores**: todo liga/desliga agora é um interruptor pequeno, igual em todos os apps; clicar no texto ao lado também liga e desliga.</li>
-<li>A versão agora é a data da publicação: esta é a **2026.12.8-2**, a segunda do dia 8 de dezembro de 2026. As atualizações automáticas continuam iguais.</li>
-<li>As suas predefinições de testes (um arquivo .json cada) agora ficam em **Documentos/DCP Validator**, fáceis de achar, copiar ou apagar. Na primeira abertura o app traz sozinho os que você já tinha.</li>
-<li>Barra lateral: a versão aparece embaixo do nome do app.</li>
-<li>**Ajustes › Arquivos**: mostra a pasta do app em Documentos e os programas baixados (FFmpeg e motores), com botões para mostrar no Finder e apagar.</li>
+<li>**Software livre (GPL-3)**: o app agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip).</li>
+<li>O item do menu Ajuda agora se chama **Licenças**: mostra a licença do app e as dos componentes de terceiros.</li>
+<li>Na interface em inglês, quatro avisos sobre os formatos do relatório apareciam em português; agora estão em inglês.</li>
+<li>Esta é a **2026.12.9**, de 9 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Switches**: every on/off option is now a small switch, the same in every app; clicking the text next to it also turns it on or off.*</li>
-<li>*The version is now the publish date: this one is **2026.12.8-2**, the second of December 8, 2026. Automatic updates work as before.*</li>
-<li>*Your test presets (one .json file each) are now kept in **Documents/DCP Validator**, easy to find, copy or delete. On first launch the app moves the ones you already had.*</li>
-<li>*Sidebar: the version now sits below the app name.*</li>
-<li>***Settings › Files**: shows the app&#x27;s folder in Documents and the downloaded programs (FFmpeg and engines), with buttons to show them in the Finder or delete them.*</li>
+<li>***Free software (GPL-3)**: the app is now free software, under the GNU GPL version 3 or later. This version&#x27;s source code is on this same page (…-source.zip file).*</li>
+<li>*The Help menu item is now called **Licences**: it shows the app&#x27;s licence and those of the third-party components.*</li>
+<li>*In the English interface, four messages about report formats showed in Portuguese; they are now in English.*</li>
+<li>*This is **2026.12.9**, from December 9, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.8-2/dcp-validator-2026.12.8-2.dmg" length="32274804" type="application/octet-stream"
-                 sparkle:edSignature="EBoL6hzYZBvvaVSwuskMvOsNP9uh/mvCWjRwmy7W2x7HFuv5NHE/DScx401MJ4eMd/MoYRlYLdCHBXdsZPUHBA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.9/dcp-validator-2026.12.9.dmg" length="32281590" type="application/octet-stream"
+                 sparkle:edSignature="7kzbWawhsLYCV9L/Mn1nz/82OptF7SQCKEK+fKdZCGhro0ND64uolwTyHwagqtoMZNjkcunSPvGHiQswhHMSAw=="/>
     </item>
   </channel>
 </rss>
