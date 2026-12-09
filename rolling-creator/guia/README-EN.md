@@ -89,6 +89,22 @@ position without the blur; the blur is in the file. Creating with motion blur ta
 
 A line under the choice sums up the chosen movement.
 
+### Stops
+
+When the artwork stops on screen, right under Movement you choose where it sits still:
+
+- **Stop at the end:** **Bottom on the edge** (the bottom of the artwork touches the bottom edge) or **Last
+  block centred** (the app finds the artwork's last block of text, such as the logo, and puts it in the
+  middle of the screen).
+- **Stop at the start** (in "Starts on screen"): **Top on the edge** or **First block centred**.
+- **Nudge:** moves the stop in pixels (positive moves up, negative down). The preview jumps to the stop
+  frame on every change, so you can line it up exactly.
+- **Curve:** **Sharp** stops at once; **Gentle** (about 1 s) and **Very gentle** (about 2 s) slow down one
+  pixel per frame at a time until they stop. Every frame still moves a whole number of pixels, so the text
+  never judders. At 1 px/frame the stop is already as gentle as it gets, and with alternating steps (exact
+  duration) it stays sharp.
+- **Hold at the start / end (s):** seconds with the artwork still before and after the roll.
+
 ## Background
 
 The empty screen at the start and end (and the side strips, when the artwork is narrower than the frame)
@@ -97,7 +113,7 @@ is a single colour, it uses that colour, so the artwork comes in and goes out wi
 it with the colour picker (with the macOS eyedropper) or go back to **Black**; **Artwork colour** goes back
 to the colour it read. In ProRes 4444 the background stays transparent.
 
-Under **Output → Advanced** you'll find the holds at the start and end, interlaced mode (even speeds only)
+Under **Output → Advanced** you'll find interlaced mode (even speeds only)
 and the file format.
 
 ## The file

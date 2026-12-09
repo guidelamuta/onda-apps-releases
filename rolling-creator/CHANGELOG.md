@@ -1,5 +1,20 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.9-3 — 2026-12-09
+
+- **Onde a parada cai**: na página Quadro, a parada no fim (e a do início, em "Já começa na tela") pode ser na borda, como antes, ou com o último (ou primeiro) bloco da arte no centro da tela. O app acha o bloco sozinho, e um ajuste em pixels faz o acerto fino; a prévia pula para o frame da parada a cada mudança.
+- **Curva da parada**: Seca, Suave ou Bem suave. A rolagem desacelera um pixel inteiro por vez, então o texto continua sem tremer. O motion blur acompanha cada velocidade.
+- As **pausas** no início e no fim saíram de Destino → Avançado e agora ficam na página Quadro, junto das paradas.
+- **Correção**: sem pausa no fim, o último frame parava um passo antes da posição final. Agora o arquivo sempre termina com um frame na parada.
+- Guias atualizados, com a seção nova "Paradas".
+- Esta é a **2026.12.9-3**, de 9 de dezembro de 2026.
+- ***Where the stop lands**: on the Frame page, the stop at the end (and the one at the start, in "Starts on screen") can sit on the edge, as before, or with the artwork's last (or first) block centred on screen. The app finds the block by itself, and a nudge in pixels fine-tunes it; the preview jumps to the stop frame on each change.*
+- ***Stop curve**: Sharp, Gentle or Very gentle. The roll slows down one whole pixel at a time, so the text still never judders. Motion blur follows each speed.*
+- *The **holds** at the start and at the end moved from Output → Advanced to the Frame page, next to the stops.*
+- ***Fix**: without a hold at the end, the last frame stopped one step short of the end position. The file now always ends with one frame on the stop.*
+- *Guides updated, with the new "Stops" section.*
+- *This is **2026.12.9-3**, from December 9, 2026.*
+
 ## 2026.12.9-2 — 2026-12-09
 
 - Os botões de Movimento não perdem mais o clique (a opção do meio às vezes não voltava).

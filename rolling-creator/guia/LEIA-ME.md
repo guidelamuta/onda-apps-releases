@@ -91,6 +91,21 @@ leva cerca do dobro do tempo.
 
 Embaixo da escolha, uma linha resume o movimento escolhido.
 
+### Paradas
+
+Quando a arte para na tela, logo abaixo do Movimento você escolhe onde ela fica parada:
+
+- **Parada no fim:** **Fim na borda** (o fim da arte encosta na borda de baixo) ou **Último bloco no
+  centro** (o app acha o último bloco de texto da arte, como o logo, e põe no meio da tela).
+- **Parada no início** (em "Já começa na tela"): **Topo na borda** ou **Primeiro bloco no centro**.
+- **Ajuste:** move a parada em pixels (positivo sobe, negativo desce). A prévia pula para o frame da
+  parada a cada mudança, para alinhar certinho.
+- **Curva:** **Seca** para de uma vez; **Suave** (cerca de 1 s) e **Bem suave** (cerca de 2 s)
+  desaceleram um pixel por frame de cada vez, até parar. Cada frame continua andando um número inteiro
+  de pixels, então o texto não treme. A 1 px/frame a parada já é a mais suave possível, e no tempo exato
+  com passos alternados ela fica seca.
+- **Pausa no início / no fim (s):** segundos com a arte parada antes e depois da rolagem.
+
 ## Fundo
 
 A tela vazia do começo e do fim (e as faixas dos lados, quando a arte é mais estreita que o quadro) fica
@@ -98,7 +113,7 @@ na cor de **Fundo**, na página Quadro. Ao abrir a arte, o app lê a borda dela:
 cor, para a arte entrar e sair sem emenda. Dá para trocar no seletor de cor (com o conta-gotas do macOS)
 ou voltar para **Preto**; **Cor da arte** volta para a cor lida. No ProRes 4444 o fundo fica transparente.
 
-Em **Destino → Avançado** ficam as pausas no início e no fim, o modo para material entrelaçado (só
+Em **Destino → Avançado** ficam o modo para material entrelaçado (só
 velocidades pares) e o formato do arquivo.
 
 ## O arquivo
