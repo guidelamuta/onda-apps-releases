@@ -56,7 +56,8 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
 3. **Presets (⌘2):** escolha o que a análise testa, com que valores, e o que sai no relatório. Cada
    grupo de verificações tem dois interruptores, **Testar** e **No relatório**. Em **Valores** você
    ajusta os limites do grupo (loudness e true peak exigidos, croma máximo, macroblocos, borrão,
-   silêncio, CPS e caracteres por linha…) e lê os valores fixos, que não mudam. Os presets com ★ vêm
+   silêncio, CPS e caracteres por linha, bitrate mínimo e mídia de entrega do edital — FAT32 e capacidade do
+   pen ou HD…) e lê os valores fixos, que não mudam. Os presets com ★ vêm
    com o app: Completo, Rápido, Só arquivo e formato e um por destino (Netflix, EBU, TV aberta BR,
    Onda…), que já trazem o loudness exigido e as regras daquele destino. Não existe "alvo" à parte: o
    destino é o próprio preset. Mude o que quiser e use **Salvar…** para guardar o seu em
@@ -149,10 +150,29 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
 - **Storyboard** (PDF): um frame por plano do master, com o TC.
 - **Capítulos**: os capítulos que o arquivo já tem ou, sem eles, pontos sugeridos em cortes de cena a cada
   10 min, com TC (`chapters.txt` e `.xml`) e uma imagem de cada.
+- **Legendas queimadas por versão** (PDF): a mesma legenda em 4 instantes em todas as versões e DCPs, com o
+  idioma que o OCR leu; o que não bate sai marcado "a conferir". A mesma grade fica na página Achados.
 - **Achados em JSON e XML**, para planilhas e outros sistemas.
 - **Arquivos de hash** (opção): um `.md5` no formato md5sum ao lado de cada vídeo, som e legenda, como
   pedem editais e acervos, e também `.sha1` e `.xxhash` se ligados. No DCP, ao lado da pasta, com os
-  MXF e XML (nada é gravado dentro do DCP). É o único item que grava fora de `_QC`.
+  MXF e XML (nada é gravado dentro do DCP).
+- **Fala (Whisper)**: o app ouve o som do master no próprio Mac, sem rede, e aponta fala sem legenda (com o
+  texto ouvido), legenda atrasada ou adiantada (atraso medido), legenda sem fala perto e som em outro idioma.
+  Na 1ª análise com o grupo Fala, baixa o componente Whisper uma vez (≈ 540 MB; "Agora não" pula a Fala).
+- **★ Cinemateca Brasileira (depósito legal)**: confere a entrega contra o manual de depósito legal (2025):
+  matriz em sequência DPX/EXR/TIFF por rolo (ou MKV FFV1 para TV), contêiner DCI, 24 fps, start picture
+  86400 × rolo, WAV 48/96 kHz 24 bits, DCP SMPTE sem criptografia 5.1/7.1 de 150 a 250 Mbit/s, AD mono,
+  Libras MXF/ProRes sem alfa, legendas SRT/XML por rolo, pastas e nomes no padrão e disco até 80 %.
+- **Atualizar a lista (⌘R) e continuar depois**: o projeto se grava sozinho em `_QC/`. Ao reabrir ou atualizar,
+  o app mostra o que entrou, saiu ou mudou desde a análise; a reanálise só lê esses arquivos e mantém as
+  decisões. Análise interrompida continua de onde parou. ⌘S grava na hora; se não der para gravar, o app avisa ao fechar.
+- **Listagem de arquivos** (PDF e TXT): a árvore de pastas da entrega com o que é cada arquivo — DCP OV/VF e o que
+  é ativável, legendas queimadas ou limpo, codec, som e canais, rolo, acessibilidade — para mandar junto do
+  material. Em **Editar listagem…** dá para corrigir a descrição de cada item, esconder o que não vai e
+  separar "arquivos de exibição" e "para armazenamento"; as edições ficam no projeto. O TXT também se edita.
+- **Hash por pasta** (opção): um `.md5` dentro de cada pasta de 1º nível, com tudo o que ela tem (inclusive
+  documentos e quadros DPX), como pedem editais que querem um por mídia (HD1, HD2, pen). O que está solto na
+  raiz vai para `<entrega>.md5`. Os dois de hash são os únicos itens que gravam fora de `_QC`.
 
 **Conferir a cópia:** depois de copiar a entrega para o HD do cliente (ou ao receber uma), o botão
 *Conferir* recalcula cada arquivo e compara com os `.md5`, `.sha1` e `.xxhash` que estão na pasta, com o
@@ -168,7 +188,7 @@ exigidos por norma.
 | Inventário | arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias) |
 | Formato | contêiner × essência (extensão que não bate com o formato, MP4 com extensão .mov, frames do cabeçalho contra os contados, frame rate variável, trilha de imagem ou som desativada), idioma marcado nas faixas de som contra o nome, GOP longo, bitrate bem abaixo das versões irmãs, duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
 | Imagem | preto e congelamento de 2 s ou mais, flash frame, flicker (brilho pulsando frame a frame), níveis fora da faixa legal, área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
-| Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio, tom de 1 kHz esquecido no programa, dual mono, DC offset; som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais e sync |
+| Som | loudness integrado (ITU-R BS.1770), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio, tom de 1 kHz esquecido no programa, dual mono, DC offset, stems repetidos (dois arquivos com o mesmo áudio bit a bit e nomes diferentes, mesmo com cabeçalho diferente); som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais e sync |
 | Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (medida pela fração de branco na faixa de baixo e contada contra a SRT: faltando, sobrando ou numa versão sem legenda), idioma da legenda queimada (lida pelo OCR do macOS e comparada com cada SRT), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
 | Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração), guia de estilo por idioma (referência Netflix: CPS, 42 caracteres, 5/6 s a 7 s, 2 frames entre legendas), erros de digitação (corretor do macOS), nomes próprios escritos diferente entre idiomas, legenda para surdos (LSE/SDH) sem descrição de sons ou sem identificação de quem fala |
 | DCP (bitrate) | pico de bitrate de imagem acima de 250 Mbit/s |
@@ -208,7 +228,7 @@ Na primeira vez que o app usa Documentos, o macOS pode pedir permissão: clique 
 
 ## Licenças e privacidade
 
-O app é software livre, sob a GNU General Public License versão 3 ou (a seu critério) qualquer versão posterior: você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo nos termos dessa licença. O código-fonte de cada versão vai publicado junto dela, em https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-source.zip"), e o texto da licença está em **Ajuda → Licenças**.
+O app é software livre, sob a GNU Affero General Public License versão 3 ou (a seu critério) qualquer versão posterior: você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo nos termos dessa licença. O código-fonte de cada versão vai publicado junto dela, em https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-source.zip"), e o texto da licença está em **Ajuda → Licenças**.
 
 O app inclui software de terceiros, cada um com a sua licença (Sparkle, ReportLab, xxHash, PyInstaller, Python); a
 lista e os textos completos estão em **Ajuda → Licenças**. O FFmpeg é baixado à parte, na

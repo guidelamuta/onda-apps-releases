@@ -1,5 +1,30 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.9-2 — 2026-12-09
+
+- **Fala (Whisper)**: grupo novo e opcional. O app ouve o som do master no próprio Mac, sem enviar nada para fora, e aponta fala sem legenda, legenda sem fala, o atraso da legenda medido pela fala e o idioma falado diferente do nome. Na primeira vez, oferece baixar o componente Whisper (≈ 540 MB); "Agora não" segue sem a Fala.
+- **Sequência DPX** vira um item só (corrige o travamento ao abrir DPX de um servidor): quadros faltando, cabeçalho, tags de cor e som do rolo; AD e Libras conferidas por rolo.
+- **Preset ★ Cinemateca Brasileira** (depósito legal): matriz, DCP, acessibilidade, legendas, pastas, nomes e suporte.
+- **Presets**: bitrate mínimo, mídia em FAT32 e capacidade do pen drive ou HD; um .md5 por pasta.
+- **Grade das legendas queimadas** por versão: o mesmo instante em todas as versões e DCPs, com o idioma lido da imagem, na página Achados e em PDF.
+- **Atualizar a lista (⌘R)**: mostra o que entrou, saiu ou mudou desde a análise e reanalisa só isso. Uma análise interrompida continua de onde parou. ⌘S salva o projeto, e o app avisa ao fechar se algo não foi gravado.
+- **Revisão**: lista de achados com filtro por área; em janela estreita, ela fica embaixo do player.
+- **Listagem de arquivos** (PDF + TXT) para mandar junto do material, editável no app: descrição por item, esconder itens, seções e título.
+- **Som**: avisa stems repetidos (o mesmo áudio com nomes diferentes) e stems só com silêncio.
+- **Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.
+- Esta é a **2026.12.9-2**, de 9 de dezembro de 2026.
+- ***Speech (Whisper)**: a new, optional group. The app listens to the master's sound on this Mac, sending nothing anywhere, and flags speech without a subtitle, subtitles without speech, the subtitle delay measured from the speech, and a spoken language that differs from the name. The first time, it offers to download the Whisper component (≈ 540 MB); "Not now" carries on without Speech.*
+- *A **DPX sequence** is now a single item (fixes the freeze when opening DPX from a server): missing frames, header, colour tags and reel sound; AD and sign language checked per reel.*
+- ***★ Cinemateca Brasileira preset** (legal deposit): master, DCP, accessibility, subtitles, folders, names and media.*
+- ***Presets**: minimum bitrate, FAT32 media and the capacity of the flash drive or disk; one .md5 per folder.*
+- ***Burned-in subtitle grid** per version: the same instant in every version and DCP, with the language read from the picture, on the Findings page and as a PDF.*
+- ***Refresh the list (⌘R)**: shows what came in, went out or changed since the analysis and re-analyses only that. An interrupted analysis resumes where it stopped. ⌘S saves the project, and the app warns on closing if something was not saved.*
+- ***Review**: findings list with an area filter; in a narrow window it sits below the player.*
+- ***File listing** (PDF + TXT) to send along with the material, editable in the app: a description per item, hidden items, sections and title.*
+- ***Sound**: flags repeated stems (the same audio under different names) and silent-only stems.*
+- ***AGPL-3 licence**: the app moves from the GNU GPL 3 to the GNU Affero GPL version 3 or later. It remains free software, free of charge, with the source code on this same page (…-source.zip file). The difference: anyone who offers a modified version as a service over a network must also open the code.*
+- *This is **2026.12.9-2**, from December 9, 2026.*
+
 ## 2026.12.9 — 2026-12-09
 
 - **Software livre (GPL-3)**: o app agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip).

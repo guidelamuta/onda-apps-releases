@@ -55,7 +55,8 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
 3. **Presets (⌘2):** choose what the analysis checks, with which values, and what goes in the report.
    Each group of checks has two switches, **Check** and **In the report**. Under **Values** you adjust
    the group's limits (required loudness and true peak, maximum chroma, macroblocking, blur, silence,
-   CPS and characters per line…) and read the fixed values, which don't change. Presets with ★ come
+   CPS and characters per line, the funding call's minimum bitrate and delivery media — FAT32 and pen
+   drive or disk capacity…) and read the fixed values, which don't change. Presets with ★ come
    with the app: Complete, Fast, File and format only and one per destination (Netflix, EBU, Brazil
    free-to-air TV, Onda…), which already carry that destination's required loudness and rules. There
    is no separate "target": the destination is the preset itself. Change what you like and use
@@ -149,11 +150,31 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
 - **Storyboard** (PDF): one frame per shot of the master, with the TC.
 - **Chapters**: the file's own chapters or, without them, points suggested at scene cuts every 10 min,
   with TC (`chapters.txt` and `.xml`) and a picture of each.
+- **Burned-in subtitles per version** (PDF): the same subtitle at 4 moments in every version and DCP, with
+  the language the OCR read; what doesn't match is marked "to check". The same grid is on the Findings page.
 - **Findings as JSON and XML**, for spreadsheets and other systems.
 - **Hash files** (optional): an md5sum-format `.md5` next to each video, sound and subtitle file, as
   funding calls and archives ask for, plus `.sha1` and `.xxhash` if turned on. For a DCP, next to the
-  folder, listing the MXF and XML (nothing is written inside the DCP). It is the only item written
-  outside `_QC`.
+  folder, listing the MXF and XML (nothing is written inside the DCP).
+- **Speech (Whisper)**: the app listens to the master's sound on this Mac, offline, and flags speech without a
+  subtitle (with the text heard), late or early subtitles (delay measured), subtitles with no speech nearby and
+  sound in another language. The first analysis with the Speech group downloads the Whisper component once
+  (≈ 540 MB; "Not now" skips Speech).
+- **★ Cinemateca Brasileira (legal deposit)**: checks the delivery against the 2025 legal deposit manual:
+  per-reel DPX/EXR/TIFF sequence master (or FFV1 MKV for TV), DCI container, 24 fps, start picture
+  86400 × reel, 48/96 kHz 24-bit WAV, unencrypted SMPTE 5.1/7.1 DCP at 150–250 Mbit/s, mono AD,
+  MXF/ProRes sign language without alpha, per-reel SRT/XML subtitles, folder and file naming, drive up to 80%.
+- **Refresh the list (⌘R) and pick up later**: the project saves itself in `_QC/`. When reopened or refreshed,
+  the app shows what was added, removed or changed since the analysis; re-analysis only reads those files and
+  keeps the decisions. A stopped analysis continues where it left off. ⌘S saves at once; if saving fails, the app warns on close.
+- **File listing** (PDF and TXT): the delivery's folder tree with what each file is — OV/VF DCP and what is
+  selectable, burned-in subtitles or clean, codec, sound and channels, reel, accessibility — to send along with
+  the material. **Edit listing…** lets you fix each item's description, hide what is not going and split
+  "for screening" and "for storage"; edits are kept in the project. The TXT can be edited too.
+- **Hash per folder** (optional): one `.md5` inside each first-level folder, covering everything in it
+  (documents and DPX frames included), for funding calls that want one per medium (HD1, HD2, pen drive).
+  Loose files at the root go into `<delivery>.md5`. The two hash items are the only ones written outside
+  `_QC`.
 
 **Check the copy:** after copying the delivery to the client's drive (or when receiving one), *Check*
 recomputes each file and compares it with the `.md5`, `.sha1` and `.xxhash` files in the folder, with
@@ -170,7 +191,7 @@ certifications required by regulation.
 | Inventory | empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies) |
 | Format | container vs essence (extension that doesn't match the format, MP4 with a .mov extension, header frames vs counted frames, variable frame rate, disabled picture or sound track), sound track language tag vs the name, long GOP, bitrate far below sibling versions, duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
 | Picture | black and freeze of 2 s or more, flash frames, flicker (brightness pulsing frame to frame), levels outside legal range, active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
-| Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence, 1 kHz tone left in the programme, dual mono, DC offset; sound in a separate file (WAV) vs the master track with the same channels: gain, channels and sync |
+| Sound | integrated loudness (ITU-R BS.1770), LRA, true peak, silent channel, silent LFE, inverted phase, silence, 1 kHz tone left in the programme, dual mono, DC offset, repeated stems (two files with bit-identical audio under different names, even with different headers); sound in a separate file (WAV) vs the master track with the same channels: gain, channels and sync |
 | Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area |
 | Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration), style guide per language (Netflix reference: CPS, 42 characters, 5/6 s to 7 s, 2 frames between subtitles), typos (macOS spell checker), proper names spelled differently across languages, SDH without sound descriptions or speaker identification |
 | DCP (bitrate) | picture bitrate peak above 250 Mbit/s |
@@ -210,7 +231,7 @@ The first time the app uses Documents, macOS may ask for permission: click **All
 
 ## Licences and privacy
 
-The app is free software, under the GNU General Public License version 3 or (at your option) any later version: you may use, study, modify and redistribute it under that licence. The source code of each version is published with it, at https://github.com/guidelamuta/onda-apps-releases/releases ("…-source.zip" file), and the licence text is in **Help → Licences**.
+The app is free software, under the GNU Affero General Public License version 3 or (at your option) any later version: you may use, study, modify and redistribute it under that licence. The source code of each version is published with it, at https://github.com/guidelamuta/onda-apps-releases/releases ("…-source.zip" file), and the licence text is in **Help → Licences**.
 
 The app includes third-party software, each under its own licence (Sparkle, ReportLab, xxHash, PyInstaller,
 Python); the list and full texts are under **Help → Licences**. FFmpeg is downloaded separately,
