@@ -2,6 +2,7 @@
 
 Ferramentas de finalização para macOS: DCP, acessibilidade, DVD, conformação de
 timelines, QC de entregas e créditos rolando. Gratuitas, com atualização automática.
+E, para Linux, a gravação de arquivos em fita LTO.
 
 [English](README-EN.md)
 
@@ -13,6 +14,7 @@ timelines, QC de entregas e créditos rolando. Gratuitas, com atualização auto
 | <img src="assets/dvd-digitizer-icone.png" width="40" alt=""> | [DVD Digitizer](dvd-digitizer/README.md) | Digitaliza e arquiva DVDs: MP4 para assistir ou master em ProRes/FFV1, com NTSC/PAL e 3:2 detectados sozinho. | Mac com chip Apple · macOS 14 (Sonoma) ou mais novo (motores opcionais: macOS 15) |
 | <img src="assets/quality-control-icone.png" width="40" alt=""> | [QC Validator](quality-control/README.md) <sub>(ex-Quality Control)</sub> | Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/rolling-creator-icone.png" width="40" alt=""> | [Rolling Creator](rolling-creator/README.md) | Créditos finais rolando sem tremer a partir de uma imagem alta: sugere as velocidades com menos batimento ou acerta um tempo fixo e gera o ProRes. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
+| <img src="assets/tar-to-tape-icone.png" width="40" alt=""> | [TAR to TAPE](tar-to-tape/README.md) | Grava uma pasta em fita LTO como um único arquivo TAR padrão, confere a fita lendo-a de volta e gera a folha de leitura. | Linux (Ubuntu 24.04 ou mais novo) · drive de fita LTO (testado em LTO-9, IBM ULTRIUM-HH9, SAS) |
 | <img src="assets/xml-conformer-icone.png" width="40" alt=""> | [XML Conformer](xml-conformer/README.md) | Converte timelines do Premiere, Final Cut, Avid, Resolve e EDL num XML que o DaVinci Resolve importa sem errar escala, velocidade e transições. | Mac com chip Apple · macOS 14 (Sonoma) ou mais novo |
 
 ## Instalar
@@ -31,16 +33,20 @@ timelines, QC de entregas e créditos rolando. Gratuitas, com atualização auto
      ```
    Isso só é preciso uma vez. Depois o app abre normal, e as atualizações chegam sem esse aviso.
 
+O **TAR to TAPE** é para Linux e se instala de outro jeito (`bash instalar.sh`): veja a [página dele](tar-to-tape/README.md).
+
 ## Atualizações
 
 Os apps se atualizam sozinhos: procuram versão nova uma vez por dia (ou pelo menu do app →
 *Verificar atualizações…*). Cada atualização é assinada (EdDSA), e o app só instala o que tiver a assinatura
 da Onda. A pasta de cada app tem o `appcast.xml` que ele consulta e o histórico de versões.
 
+O TAR to TAPE (Linux) não se atualiza sozinho nem acessa a internet: baixe a versão nova e rode `bash instalar.sh` de novo.
+
 ## Apoie
 
 Os apps são gratuitos. Se eles ajudam no seu trabalho, você pode apoiar o desenvolvimento com um café:
-[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator e XML Conformer). O DCP-o-matic
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator, TAR to TAPE e XML Conformer). O DCP-o-matic
 Player Patcher funciona sobre o DCP-o-matic, que é gratuito e feito por voluntários: para ele, apoie o autor do
 Player em [dcpomatic.com/donate](https://dcpomatic.com/donate).
 
