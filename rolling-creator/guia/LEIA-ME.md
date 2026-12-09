@@ -155,7 +155,7 @@ marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
 
 ## Licenças e privacidade
 
-O app é software livre, sob a GNU General Public License versão 3 ou (a seu critério) qualquer versão
+O app é software livre, sob a GNU Affero General Public License versão 3 ou (a seu critério) qualquer versão
 posterior: você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo nos termos dessa licença. O
 código-fonte de cada versão vai publicado junto dela, em
 https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-source.zip"), e o texto da licença

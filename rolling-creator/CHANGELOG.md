@@ -1,5 +1,12 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.9-4 — 2026-12-09
+
+- **Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.
+- Esta é a **2026.12.9-4**, de 9 de dezembro de 2026.
+- ***AGPL-3 licence**: the app moves from the GNU GPL 3 to the GNU Affero GPL version 3 or later. It remains free software, free of charge, with the source code on this same page (…-source.zip file). The difference: anyone who offers a modified version as a service over a network must also open the code.*
+- *This is **2026.12.9-4**, from December 9, 2026.*
+
 ## 2026.12.9-3 — 2026-12-09
 
 - **Onde a parada cai**: na página Quadro, a parada no fim (e a do início, em "Já começa na tela") pode ser na borda, como antes, ou com o último (ou primeiro) bloco da arte no centro da tela. O app acha o bloco sozinho, e um ajuste em pixels faz o acerto fino; a prévia pula para o frame da parada a cada mudança.
