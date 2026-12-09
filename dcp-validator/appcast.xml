@@ -4,27 +4,23 @@
     <title>DCP Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Validator 2026.12.9</title>
-      <pubDate>Wed, 09 Dec 2026 11:56:56 +0000</pubDate>
-      <sparkle:version>2026.12.9</sparkle:version>
-      <sparkle:shortVersionString>2026.12.9</sparkle:shortVersionString>
+      <title>DCP Validator 2026.12.9-2</title>
+      <pubDate>Wed, 09 Dec 2026 16:23:44 +0000</pubDate>
+      <sparkle:version>2026.12.9.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.9-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Software livre (GPL-3)**: o app agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip).</li>
-<li>O item do menu Ajuda agora se chama **Licenças**: mostra a licença do app e as dos componentes de terceiros.</li>
-<li>Na interface em inglês, quatro avisos sobre os formatos do relatório apareciam em português; agora estão em inglês.</li>
-<li>Esta é a **2026.12.9**, de 9 de dezembro de 2026.</li>
+<li>**Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.</li>
+<li>Esta é a **2026.12.9-2**, de 9 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Free software (GPL-3)**: the app is now free software, under the GNU GPL version 3 or later. This version&#x27;s source code is on this same page (…-source.zip file).*</li>
-<li>*The Help menu item is now called **Licences**: it shows the app&#x27;s licence and those of the third-party components.*</li>
-<li>*In the English interface, four messages about report formats showed in Portuguese; they are now in English.*</li>
-<li>*This is **2026.12.9**, from December 9, 2026.*</li>
+<li>***AGPL-3 licence**: the app moves from the GNU GPL 3 to the GNU Affero GPL version 3 or later. It remains free software, free of charge, with the source code on this same page (…-source.zip file). The difference: anyone who offers a modified version as a service over a network must also open the code.*</li>
+<li>*This is **2026.12.9-2**, from December 9, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.9/dcp-validator-2026.12.9.dmg" length="32281590" type="application/octet-stream"
-                 sparkle:edSignature="7kzbWawhsLYCV9L/Mn1nz/82OptF7SQCKEK+fKdZCGhro0ND64uolwTyHwagqtoMZNjkcunSPvGHiQswhHMSAw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.9-2/dcp-validator-2026.12.9-2.dmg" length="32280535" type="application/octet-stream"
+                 sparkle:edSignature="VztKiB1uz2dce4gG4jzxkuHU2hdZh9ogIUitEcV6VV2tReP3huoXHCjl3QSl4OvESC8m6iBQOMuz+WJR7BatAA=="/>
     </item>
   </channel>
 </rss>
