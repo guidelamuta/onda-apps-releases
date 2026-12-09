@@ -1,5 +1,17 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.9-2 — 2026-12-09
+
+- Os botões de Movimento não perdem mais o clique (a opção do meio às vezes não voltava).
+- Nomes mais simples: Entra e sai, Entra e fica, Já começa na tela (com uma linha que explica a escolha); "pausa" no lugar de "parada".
+- Motion blur opcional (desligado de início): rastro curto como o de uma câmera de cinema, só enquanto o texto anda.
+- Fundo: o app lê a cor da borda da arte e usa na tela vazia do começo e do fim, sem emenda; dá para trocar a cor ou voltar ao preto.
+- *Movement buttons no longer miss clicks (the middle option sometimes did not come back).*
+- *Simpler names: In and out, In and hold, Starts on screen (with a line that explains the choice); "hold" everywhere.*
+- *Optional motion blur (off by default): a short trail like a film camera's, only while the text moves.*
+- *Background: the app reads the colour of the artwork's edge and uses it for the empty screen at the start and end, with no seam; you can change the colour or go back to black.*
+- Esta é a 2026.12.9-2, de 9 de dezembro de 2026.
+
 ## 2026.12.9 — 2026-12-09
 
 - **Software livre (GPL-3)**: o app agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip).

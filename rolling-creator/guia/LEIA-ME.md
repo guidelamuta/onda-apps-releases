@@ -69,20 +69,37 @@ Em **Todas as velocidades** ficam as outras, com a duração e o tempo de leitur
 
 Digite a duração que os créditos precisam ter (`4:00`, `00:04:00:00` ou `240s`). O app mostra:
 
-- **Velocidade inteira ★:** a rolagem perfeita que cabe no tempo; o que sobrar fica parado (no fim,
+- **Velocidade inteira ★:** a rolagem perfeita que cabe no tempo; o que sobrar vira pausa (no fim,
   no início ou metade em cada ponta);
 - **Passos alternados:** alterna dois passos (por exemplo, 6 e 7 px) para ocupar quase todo o tempo.
   Fica quase liso, mas não tão perfeito quanto uma velocidade inteira.
 
+### Motion blur
+
+O interruptor **Motion blur**, na página Velocidade, vem desligado. Ligado, ele imita uma câmera de
+cinema com obturador de 180°: enquanto o texto sobe, cada frame ganha um rastro curto na direção do
+movimento (metade do passo: com 5 px/frame, 2,5 px), o que suaviza o batimento a 24 fps. Os frames parados
+continuam nítidos. A prévia mostra a posição sem o desfoque; ele aparece no arquivo. Gerar com motion blur
+leva cerca do dobro do tempo.
+
 ## Movimento
 
 - **Entra e sai:** começa com a tela vazia e termina vazia.
-- **Entra e para:** começa vazia e termina com o fim da arte parado na tela (bom para terminar no
+- **Entra e fica:** começa vazia e termina com o fim da arte parado na tela (bom para terminar no
   logo).
-- **Começa na tela:** o topo da arte já aparece no primeiro frame e termina no último cartão.
+- **Já começa na tela:** o topo da arte já aparece no primeiro frame e termina com o fim da arte parado.
 
-Em **Destino → Avançado** ficam as paradas antes e no fim, o modo para material entrelaçado (só velocidades
-pares) e o formato do arquivo.
+Embaixo da escolha, uma linha resume o movimento escolhido.
+
+## Fundo
+
+A tela vazia do começo e do fim (e as faixas dos lados, quando a arte é mais estreita que o quadro) fica
+na cor de **Fundo**, na página Quadro. Ao abrir a arte, o app lê a borda dela: se for uma cor só, usa essa
+cor, para a arte entrar e sair sem emenda. Dá para trocar no seletor de cor (com o conta-gotas do macOS)
+ou voltar para **Preto**; **Cor da arte** volta para a cor lida. No ProRes 4444 o fundo fica transparente.
+
+Em **Destino → Avançado** ficam as pausas no início e no fim, o modo para material entrelaçado (só
+velocidades pares) e o formato do arquivo.
 
 ## O arquivo
 
@@ -90,7 +107,7 @@ pares) e o formato do arquivo.
   créditos ficam sobre o vídeo). Dá para escolher em **Destino → Avançado**.
 - Cor Rec. 709, no tamanho exato do quadro. A arte nunca é redimensionada.
 - O arquivo fica ao lado da arte, com o formato no nome (por exemplo,
-  `ROLLING-NE-03-12 - 4096x1716 24p.mov`), ou na pasta escolhida em **Ajustes**.
+  `Creditos Finais - 4096x1716 24p.mov`), ou na pasta escolhida em **Ajustes**.
 
 ## No DaVinci Resolve
 
@@ -111,7 +128,8 @@ marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
 
 - Faça a arte **na largura exata do quadro** (por exemplo, 4096 px para DCI 4K, 1920 px para HD). A
   altura pode ser a que for preciso.
-- Fundo transparente (PNG, TIFF ou PSD) deixa os créditos sobre o vídeo; fundo preto, sobre preto.
+- Fundo transparente (PNG, TIFF ou PSD) deixa os créditos sobre o vídeo; fundo de uma cor só (preto ou
+  outra), sobre essa cor.
 - Prefira RGB. Arte em CMYK é convertida, mas as cores podem mudar.
 - PSD: o app usa a imagem achatada (salve com "Maximizar compatibilidade").
 

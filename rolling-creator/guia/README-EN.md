@@ -67,20 +67,38 @@ The length follows from the speed. The app shows three choices, all at whole spe
 
 Type the length the credits must have (`4:00`, `00:04:00:00` or `240s`). The app shows:
 
-- **Whole speed ★:** the perfect roll that fits the time; whatever is left over is held still (at the
+- **Whole speed ★:** the perfect roll that fits the time; whatever is left over becomes a hold (at the
   end, at the start or half at each end);
 - **Alternating steps:** alternates two step sizes (for example, 6 and 7 px) to fill almost all the
   time. Nearly smooth, but not quite as perfect as a whole speed.
 
+### Motion blur
+
+The **Motion blur** switch, on the Speed page, starts off. On, it mimics a film camera with a 180°
+shutter: while the text moves, every frame gets a short trail in the direction of motion (half the step:
+2.5 px at 5 px/frame), which softens the judder at 24 fps. Still frames stay sharp. The preview shows the
+position without the blur; the blur is in the file. Creating with motion blur takes about twice as long.
+
 ## Movement
 
 - **In and out:** starts on an empty screen and ends empty.
-- **In and stop:** starts empty and ends with the bottom of the artwork held on screen (good for ending
+- **In and hold:** starts empty and ends with the bottom of the artwork held on screen (good for ending
   on the logo).
-- **Starts on screen:** the top of the artwork shows on the first frame and it ends on the last card.
+- **Starts on screen:** the top of the artwork shows on the first frame and it ends with the bottom of the
+  artwork held.
 
-Under **Output → Advanced** you'll find the holds before and at the end, interlaced mode (even speeds only) and
-the file format.
+A line under the choice sums up the chosen movement.
+
+## Background
+
+The empty screen at the start and end (and the side strips, when the artwork is narrower than the frame)
+takes the **Background** colour, on the Frame page. When you open the artwork, the app reads its edge: if it
+is a single colour, it uses that colour, so the artwork comes in and goes out without a seam. You can change
+it with the colour picker (with the macOS eyedropper) or go back to **Black**; **Artwork colour** goes back
+to the colour it read. In ProRes 4444 the background stays transparent.
+
+Under **Output → Advanced** you'll find the holds at the start and end, interlaced mode (even speeds only)
+and the file format.
 
 ## The file
 
@@ -88,7 +106,7 @@ the file format.
   credits go over the picture). You can choose under **Output → Advanced**.
 - Rec. 709 colour, at the exact frame size. The artwork is never resized.
 - The file goes next to the artwork, with the format in its name (for example,
-  `ROLLING-NE-03-12 - 4096x1716 24p.mov`), or in the folder chosen in **Settings**.
+  `End Credits - 4096x1716 24p.mov`), or in the folder chosen in **Settings**.
 
 ## In DaVinci Resolve
 
@@ -109,7 +127,8 @@ Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
 
 - Make the artwork **at the exact frame width** (for example, 4096 px for DCI 4K, 1920 px for HD). The
   height can be whatever it takes.
-- A transparent background (PNG, TIFF or PSD) puts the credits over the picture; black, over black.
+- A transparent background (PNG, TIFF or PSD) puts the credits over the picture; a single-colour background
+  (black or any other), over that colour.
 - Prefer RGB. CMYK artwork is converted, but colours may shift.
 - PSD: the app uses the flattened image (save with "Maximize compatibility").
 
