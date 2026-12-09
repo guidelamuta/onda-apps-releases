@@ -1,5 +1,12 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.9-4 — 2026-12-09
+
+- **Sequências DPX, EXR e TIFF** agora são reconhecidas como master (antes iam para "Outros arquivos"). O som das comparações vem do arquivo com som do mesmo conteúdo, e o player e os frames dos relatórios abrem a sequência.
+- Esta é a **2026.12.9-4**, de 9 de dezembro de 2026.
+- ***DPX, EXR and TIFF sequences** are now recognised as the master (before, they went to "Other files"). The sound for the comparisons comes from the file with sound of the same content, and the player and the report frames open the sequence.*
+- *This is **2026.12.9-4**, from December 9, 2026.*
+
 ## 2026.12.9-3 — 2026-12-09
 
 - **Whisper**: antes de baixar o componente (536,5 MB, uma vez só), o app pergunta. Com "Agora não", a análise segue sem a Fala até você abrir o app de novo.

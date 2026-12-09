@@ -4,25 +4,23 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.9-3</title>
-      <pubDate>Wed, 09 Dec 2026 16:34:59 +0000</pubDate>
-      <sparkle:version>2026.12.9.3</sparkle:version>
-      <sparkle:shortVersionString>2026.12.9-3</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.9-4</title>
+      <pubDate>Wed, 09 Dec 2026 17:34:19 +0000</pubDate>
+      <sparkle:version>2026.12.9.4</sparkle:version>
+      <sparkle:shortVersionString>2026.12.9-4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Whisper**: antes de baixar o componente (536,5 MB, uma vez só), o app pergunta. Com &quot;Agora não&quot;, a análise segue sem a Fala até você abrir o app de novo.</li>
-<li>**Atraso da legenda medido pela fala**: acerta também com diálogo denso (antes podia não acusar um atraso real), desconta o tempo que a legenda fica na tela depois da fala e ignora legendas de som ([música], [porta fecha]). O achado mostra o deslocamento no sentido certo e a porcentagem da fala coberta antes e depois.</li>
-<li>Esta é a **2026.12.9-3**, de 9 de dezembro de 2026.</li>
+<li>**Sequências DPX, EXR e TIFF** agora são reconhecidas como master (antes iam para &quot;Outros arquivos&quot;). O som das comparações vem do arquivo com som do mesmo conteúdo, e o player e os frames dos relatórios abrem a sequência.</li>
+<li>Esta é a **2026.12.9-4**, de 9 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Whisper**: before downloading the component (536.5 MB, once), the app asks. With &quot;Not now&quot;, the analysis carries on without Speech until you open the app again.*</li>
-<li>***Subtitle delay measured from the speech**: it now also gets dense dialogue right (before, it could miss a real delay), discounts the time a subtitle stays on screen after the line, and ignores sound subtitles ([music], [door closes]). The finding shows the shift in the right direction and the share of speech covered before and after.*</li>
-<li>*This is **2026.12.9-3**, from December 9, 2026.*</li>
+<li>***DPX, EXR and TIFF sequences** are now recognised as the master (before, they went to &quot;Other files&quot;). The sound for the comparisons comes from the file with sound of the same content, and the player and the report frames open the sequence.*</li>
+<li>*This is **2026.12.9-4**, from December 9, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.9-3/quality-control-2026.12.9-3.dmg" length="19184210" type="application/octet-stream"
-                 sparkle:edSignature="uot9L+W3LjpI5kgQzYUYWxDKMYGjRX3Sj2PYBYIFWbtD8WgBlnfosMb+UM4ezmMeqPsHbuqoYMyFS+T5GFQDBQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.9-4/quality-control-2026.12.9-4.dmg" length="19194301" type="application/octet-stream"
+                 sparkle:edSignature="t0FTfDHm32GXYZ4Zmq0VN7Kuz0qmsdDC6W1Age1bATLycji/TIxf8Zmjb/Hk7iDZKokwFgL5M7Ax30zoNIfGBA=="/>
     </item>
   </channel>
 </rss>

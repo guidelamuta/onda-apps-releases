@@ -50,7 +50,8 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    e de som. Eles vão no cabeçalho de todos os relatórios.
 2. **Entrega (⌘1):** arraste a pasta da entrega para o cartão tracejado (ou ⌘O). Confira o
    inventário: a ★ marca o master, referência das comparações, e cada arquivo tem um papel (versão,
-   DCP, Libras, som, legenda…) que dá para mudar. Também dá para abrir **um arquivo só** (botão
+   DCP, Libras, som, legenda…) que dá para mudar. Uma sequência DPX/EXR/TIFF é o master do conteúdo
+   dela; o som das comparações vem do ProRes (ou outro arquivo com som) do mesmo conteúdo. Também dá para abrir **um arquivo só** (botão
    *Abrir um arquivo só…* ou soltando o arquivo na janela): o app analisa só ele, sem master. Clique
    em **Analisar** (⌘↩).
 3. **Presets (⌘2):** escolha o que a análise testa, com que valores, e o que sai no relatório. Cada

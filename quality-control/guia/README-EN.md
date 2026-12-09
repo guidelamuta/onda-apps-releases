@@ -49,7 +49,8 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    environments. They go in the header of every report.
 2. **Delivery (⌘1):** drag the delivery folder onto the dashed card (or ⌘O). Check the inventory: the
    ★ marks the master, the reference for comparisons, and each file has a role (version, DCP, sign
-   language, sound, subtitle…) you can change. You can also open **a single file** (the *Open a single
+   language, sound, subtitle…) you can change. A DPX/EXR/TIFF sequence is the master of its content;
+   the sound for comparisons comes from the ProRes (or another file with sound) of the same content. You can also open **a single file** (the *Open a single
    file…* button, or drop the file on the window): the app analyses just that file, with no master.
    Click **Analyse** (⌘↩).
 3. **Presets (⌘2):** choose what the analysis checks, with which values, and what goes in the report.
