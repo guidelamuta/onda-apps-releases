@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.9-5 — 2026-12-09
+
+- **Entrega em grupos**: som, AD e legendas aparecem dentro do conteúdo a que pertencem (pelo rolo, pelo tipo ou pela duração), e o resto fica em Som, Legendas, Documentos, Outros e Lixo. Para mudar, arraste o arquivo ou use o menu do botão direito.
+- **A análise segue os grupos**: cada legenda, AD, Libras e WAV é conferido contra o conteúdo dele, e a Fala compara cada legenda com a fala do seu próprio conteúdo.
+- Esta é a **2026.12.9-5**, de 9 de dezembro de 2026.
+- ***Delivery in groups**: sound, AD and subtitles show up inside the content they belong to (by reel, type or duration), and the rest sits in Sound, Subtitles, Documents, Other and Junk. To change it, drag the file or use the right-click menu.*
+- ***The analysis follows the groups**: each subtitle, AD, sign-language and WAV file is checked against its own content, and Speech compares each subtitle with the speech of its own content.*
+- *This is **2026.12.9-5**, from December 9, 2026.*
+
 ## 2026.12.9-4 — 2026-12-09
 
 - **Sequências DPX, EXR e TIFF** agora são reconhecidas como master (antes iam para "Outros arquivos"). O som das comparações vem do arquivo com som do mesmo conteúdo, e o player e os frames dos relatórios abrem a sequência.

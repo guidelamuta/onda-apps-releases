@@ -51,7 +51,13 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
 2. **Entrega (⌘1):** arraste a pasta da entrega para o cartão tracejado (ou ⌘O). Confira o
    inventário: a ★ marca o master, referência das comparações, e cada arquivo tem um papel (versão,
    DCP, Libras, som, legenda…) que dá para mudar. Uma sequência DPX/EXR/TIFF é o master do conteúdo
-   dela; o som das comparações vem do ProRes (ou outro arquivo com som) do mesmo conteúdo. Também dá para abrir **um arquivo só** (botão
+   dela; o som das comparações vem do ProRes (ou outro arquivo com som) do mesmo conteúdo. Som,
+   audiodescrição e legendas aparecem dentro do conteúdo a que pertencem (pelo rolo no nome ou na pasta,
+   pelo tipo FTR/TLR do nome ou pela duração); o resto fica em Som, Legendas, Documentos, Outros e Lixo.
+   Para corrigir, arraste a linha para outro conteúdo ou categoria, ou use *Mover para o conteúdo* e
+   *Mudar a categoria* no menu do botão direito. A análise segue esses grupos: cada legenda é conferida
+   contra o conteúdo dela (duração, fala, legenda queimada), a AD e a Libras contra o seu, e o WAV separado
+   só contra o conteúdo em que está. Também dá para abrir **um arquivo só** (botão
    *Abrir um arquivo só…* ou soltando o arquivo na janela): o app analisa só ele, sem master. Clique
    em **Analisar** (⌘↩).
 3. **Presets (⌘2):** escolha o que a análise testa, com que valores, e o que sai no relatório. Cada

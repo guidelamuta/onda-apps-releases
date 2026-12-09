@@ -50,7 +50,13 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
 2. **Delivery (⌘1):** drag the delivery folder onto the dashed card (or ⌘O). Check the inventory: the
    ★ marks the master, the reference for comparisons, and each file has a role (version, DCP, sign
    language, sound, subtitle…) you can change. A DPX/EXR/TIFF sequence is the master of its content;
-   the sound for comparisons comes from the ProRes (or another file with sound) of the same content. You can also open **a single file** (the *Open a single
+   the sound for comparisons comes from the ProRes (or another file with sound) of the same content. Sound,
+   audio description and subtitles appear inside the content they belong to (by the reel in the name or
+   folder, the FTR/TLR type in the name, or the duration); the rest goes to Sound, Subtitles, Documents,
+   Other and Junk. To fix it, drag the row to another content or category, or use *Move to content* and
+   *Change the category* in the right-click menu. The analysis follows these groups: each subtitle is checked
+   against its own content (duration, speech, burned-in subtitles), AD and sign language against theirs, and a
+   separate WAV only against the content it is in. You can also open **a single file** (the *Open a single
    file…* button, or drop the file on the window): the app analyses just that file, with no master.
    Click **Analyse** (⌘↩).
 3. **Presets (⌘2):** choose what the analysis checks, with which values, and what goes in the report.

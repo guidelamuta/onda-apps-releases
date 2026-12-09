@@ -4,23 +4,25 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.9-4</title>
-      <pubDate>Wed, 09 Dec 2026 17:34:19 +0000</pubDate>
-      <sparkle:version>2026.12.9.4</sparkle:version>
-      <sparkle:shortVersionString>2026.12.9-4</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.9-5</title>
+      <pubDate>Wed, 09 Dec 2026 18:42:05 +0000</pubDate>
+      <sparkle:version>2026.12.9.5</sparkle:version>
+      <sparkle:shortVersionString>2026.12.9-5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Sequências DPX, EXR e TIFF** agora são reconhecidas como master (antes iam para &quot;Outros arquivos&quot;). O som das comparações vem do arquivo com som do mesmo conteúdo, e o player e os frames dos relatórios abrem a sequência.</li>
-<li>Esta é a **2026.12.9-4**, de 9 de dezembro de 2026.</li>
+<li>**Entrega em grupos**: som, AD e legendas aparecem dentro do conteúdo a que pertencem (pelo rolo, pelo tipo ou pela duração), e o resto fica em Som, Legendas, Documentos, Outros e Lixo. Para mudar, arraste o arquivo ou use o menu do botão direito.</li>
+<li>**A análise segue os grupos**: cada legenda, AD, Libras e WAV é conferido contra o conteúdo dele, e a Fala compara cada legenda com a fala do seu próprio conteúdo.</li>
+<li>Esta é a **2026.12.9-5**, de 9 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***DPX, EXR and TIFF sequences** are now recognised as the master (before, they went to &quot;Other files&quot;). The sound for the comparisons comes from the file with sound of the same content, and the player and the report frames open the sequence.*</li>
-<li>*This is **2026.12.9-4**, from December 9, 2026.*</li>
+<li>***Delivery in groups**: sound, AD and subtitles show up inside the content they belong to (by reel, type or duration), and the rest sits in Sound, Subtitles, Documents, Other and Junk. To change it, drag the file or use the right-click menu.*</li>
+<li>***The analysis follows the groups**: each subtitle, AD, sign-language and WAV file is checked against its own content, and Speech compares each subtitle with the speech of its own content.*</li>
+<li>*This is **2026.12.9-5**, from December 9, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.9-4/quality-control-2026.12.9-4.dmg" length="19194301" type="application/octet-stream"
-                 sparkle:edSignature="t0FTfDHm32GXYZ4Zmq0VN7Kuz0qmsdDC6W1Age1bATLycji/TIxf8Zmjb/Hk7iDZKokwFgL5M7Ax30zoNIfGBA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.9-5/quality-control-2026.12.9-5.dmg" length="19216529" type="application/octet-stream"
+                 sparkle:edSignature="fIta/25SQnBDbcZpzzPzlK95WiLkipX1/kRcg13RtQWUK5jrEo5v+50vVqyDRGeJirp7lI6lUKi9gBD2QULRAA=="/>
     </item>
   </channel>
 </rss>
