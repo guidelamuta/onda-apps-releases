@@ -67,7 +67,9 @@ loaded in the Player.
 
 ## Licences and privacy
 
-The app includes third-party software (Sparkle, for updates); the texts are in **Help → Third-Party Licences**.
+The app (the installer) is free software, under the GNU General Public License version 3 or (at your option) any later version: you may use, study, modify and redistribute it under that licence. The source code of each version is published with it, at https://github.com/guidelamuta/onda-apps-releases/releases ("…-source.zip" file), and the licence text is in **Help → Licences**.
+
+The app includes third-party software (Sparkle, for updates); the texts are in **Help → Licences**.
 
 The plugin the app installs inside the Player is free software under the GNU GPL version 2 or later (the same licence as DCP-o-matic), without any warranty. Its complete source code is published with each release, at https://github.com/guidelamuta/onda-apps-releases/releases ("…-plugin-source.zip").
 
