@@ -158,7 +158,8 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
   MXF e XML (nada é gravado dentro do DCP).
 - **Fala (Whisper)**: o app ouve o som do master no próprio Mac, sem rede, e aponta fala sem legenda (com o
   texto ouvido), legenda atrasada ou adiantada (atraso medido), legenda sem fala perto e som em outro idioma.
-  Na 1ª análise com o grupo Fala, baixa o componente Whisper uma vez (≈ 540 MB; "Agora não" pula a Fala).
+  Na 1ª análise com o grupo Fala, o app pergunta se pode baixar o componente Whisper (≈ 540 MB, uma vez só);
+  "Agora não" pula a Fala até você abrir o app de novo.
 - **★ Cinemateca Brasileira (depósito legal)**: confere a entrega contra o manual de depósito legal (2025):
   matriz em sequência DPX/EXR/TIFF por rolo (ou MKV FFV1 para TV), contêiner DCI, 24 fps, start picture
   86400 × rolo, WAV 48/96 kHz 24 bits, DCP SMPTE sem criptografia 5.1/7.1 de 150 a 250 Mbit/s, AD mono,

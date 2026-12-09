@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.9-3 — 2026-12-09
+
+- **Whisper**: antes de baixar o componente (536,5 MB, uma vez só), o app pergunta. Com "Agora não", a análise segue sem a Fala até você abrir o app de novo.
+- **Atraso da legenda medido pela fala**: acerta também com diálogo denso (antes podia não acusar um atraso real), desconta o tempo que a legenda fica na tela depois da fala e ignora legendas de som ([música], [porta fecha]). O achado mostra o deslocamento no sentido certo e a porcentagem da fala coberta antes e depois.
+- Esta é a **2026.12.9-3**, de 9 de dezembro de 2026.
+- ***Whisper**: before downloading the component (536.5 MB, once), the app asks. With "Not now", the analysis carries on without Speech until you open the app again.*
+- ***Subtitle delay measured from the speech**: it now also gets dense dialogue right (before, it could miss a real delay), discounts the time a subtitle stays on screen after the line, and ignores sound subtitles ([music], [door closes]). The finding shows the shift in the right direction and the share of speech covered before and after.*
+- *This is **2026.12.9-3**, from December 9, 2026.*
+
 ## 2026.12.9-2 — 2026-12-09
 
 - **Fala (Whisper)**: grupo novo e opcional. O app ouve o som do master no próprio Mac, sem enviar nada para fora, e aponta fala sem legenda, legenda sem fala, o atraso da legenda medido pela fala e o idioma falado diferente do nome. Na primeira vez, oferece baixar o componente Whisper (≈ 540 MB); "Agora não" segue sem a Fala.

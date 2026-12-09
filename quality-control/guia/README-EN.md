@@ -158,8 +158,8 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
   folder, listing the MXF and XML (nothing is written inside the DCP).
 - **Speech (Whisper)**: the app listens to the master's sound on this Mac, offline, and flags speech without a
   subtitle (with the text heard), late or early subtitles (delay measured), subtitles with no speech nearby and
-  sound in another language. The first analysis with the Speech group downloads the Whisper component once
-  (≈ 540 MB; "Not now" skips Speech).
+  sound in another language. On the first analysis with the Speech group, the app asks before downloading the
+  Whisper component (≈ 540 MB, once only); "Not now" skips Speech until you reopen the app.
 - **★ Cinemateca Brasileira (legal deposit)**: checks the delivery against the 2025 legal deposit manual:
   per-reel DPX/EXR/TIFF sequence master (or FFV1 MKV for TV), DCI container, 24 fps, start picture
   86400 × reel, 48/96 kHz 24-bit WAV, unencrypted SMPTE 5.1/7.1 DCP at 150–250 Mbit/s, mono AD,
