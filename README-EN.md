@@ -50,11 +50,14 @@ Open an [issue](https://github.com/guidelamuta/onda-apps-releases/issues/new/cho
 
 ## Licences
 
-Each app lists, in **Help → Third-Party Licences**, the licence texts of the third-party software inside it.
-FFmpeg and the DVD Digitizer engines are downloaded separately with their licences, and the source of the
-GPL/LGPL parts is published in the [componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes) release. The DCP-o-matic
+The apps are free software, under the [GNU General Public License version 3](LICENSE) or (at your option) any
+later version: you may use, study, modify and redistribute them under that licence. The source code of each
+version is published with it, on the Releases page (`…-source.zip` file). Each app shows, in **Help → Licences**,
+its own licence and the licence texts of the third-party software inside it. FFmpeg and the DVD Digitizer
+engines are downloaded separately with their licences, and the source of the GPL/LGPL parts is published in the
+[componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes) release. The DCP-o-matic
 Player Patcher plugin is GPL 2.0 or later, with its source published with each release. The apps do not
-collect personal data; downloads and update checks go to GitHub, under its privacy policy. This repository has no app source code.
+collect personal data; downloads and update checks go to GitHub, under its privacy policy.
 
 ## Terms of use and trademarks
 
