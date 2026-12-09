@@ -50,12 +50,12 @@ Abra uma [issue](https://github.com/guidelamuta/onda-apps-releases/issues/new/ch
 
 ## Licenças
 
-Os apps são software livre, sob a [GNU General Public License versão 3](LICENSE) ou (a seu critério) qualquer
+Os apps são software livre, sob a [GNU Affero General Public License versão 3](LICENSE) ou (a seu critério) qualquer
 versão posterior: você pode usá-los, estudá-los, modificá-los e redistribuí-los nos termos dessa licença. O
 código-fonte de cada versão vai publicado junto dela, na página de Releases (arquivo `…-source.zip`). Cada app
 traz, em **Ajuda → Licenças**, a licença dele e os textos de licença do software de terceiros que vai dentro
-dele. O FFmpeg e os motores do DVD Digitizer são baixados à parte, com as licenças, e o código-fonte das partes
-GPL/LGPL está publicado na Release [componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes). O plugin do DCP-o-matic Player
+dele. O FFmpeg, os motores do DVD Digitizer e o Whisper do QC Validator (MIT) são baixados à parte, com as
+licenças, e o código-fonte deles está publicado na Release [componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes). O plugin do DCP-o-matic Player
 Patcher é GPL 2.0 ou posterior, com o código-fonte publicado junto de cada versão. Os apps não coletam dados
 pessoais; ao baixar e procurar atualizações, o acesso é ao GitHub, sob a política de privacidade dele.
 

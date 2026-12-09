@@ -50,11 +50,11 @@ Open an [issue](https://github.com/guidelamuta/onda-apps-releases/issues/new/cho
 
 ## Licences
 
-The apps are free software, under the [GNU General Public License version 3](LICENSE) or (at your option) any
+The apps are free software, under the [GNU Affero General Public License version 3](LICENSE) or (at your option) any
 later version: you may use, study, modify and redistribute them under that licence. The source code of each
 version is published with it, on the Releases page (`…-source.zip` file). Each app shows, in **Help → Licences**,
-its own licence and the licence texts of the third-party software inside it. FFmpeg and the DVD Digitizer
-engines are downloaded separately with their licences, and the source of the GPL/LGPL parts is published in the
+its own licence and the licence texts of the third-party software inside it. FFmpeg, the DVD Digitizer
+engines and QC Validator's Whisper (MIT) are downloaded separately with their licences, and their source is published in the
 [componentes](https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes) release. The DCP-o-matic
 Player Patcher plugin is GPL 2.0 or later, with its source published with each release. The apps do not
 collect personal data; downloads and update checks go to GitHub, under its privacy policy.
