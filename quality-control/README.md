@@ -2,7 +2,6 @@
 
 # QC Validator
 
-> **Antes se chamava Quality Control** (até a versão 1.8). Quem atualiza por dentro do app continua com o arquivo "Quality Control.app" na pasta Aplicativos; dá para renomear no Finder para "QC Validator" sem perder ajustes nem atualizações.
 
 **Confere entregas de cinema e TV, aponta erros e pontos de atenção e gera o relatório e o certificado de validação em PDF.**
 
