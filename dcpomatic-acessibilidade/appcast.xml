@@ -4,25 +4,25 @@
     <title>DCP-o-matic Player Patcher</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP-o-matic Player Patcher 2026.12.9</title>
-      <pubDate>Wed, 09 Dec 2026 11:57:08 +0000</pubDate>
-      <sparkle:version>2026.12.9</sparkle:version>
-      <sparkle:shortVersionString>2026.12.9</sparkle:shortVersionString>
+      <title>DCP-o-matic Player Patcher 2026.12.9-2</title>
+      <pubDate>Wed, 09 Dec 2026 16:23:57 +0000</pubDate>
+      <sparkle:version>2026.12.9.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.9-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Software livre (GPL-3)**: o app (o instalador) agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip). O plugin continua GPL 2 ou posterior, com o código no arquivo …-plugin-source.zip.</li>
-<li>O item do menu Ajuda agora se chama **Licenças**: mostra a licença do app e as dos componentes de terceiros.</li>
-<li>Esta é a **2026.12.9**, de 9 de dezembro de 2026.</li>
+<li>**Licença AGPL-3**: o app (o instalador) passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.</li>
+<li>O plugin instalado no Player continua GPL 2 ou posterior, como o DCP-o-matic.</li>
+<li>Esta é a **2026.12.9-2**, de 9 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Free software (GPL-3)**: the app (the installer) is now free software, under the GNU GPL version 3 or later. This version&#x27;s source code is on this same page (…-source.zip file). The plugin stays GPL 2 or later, with its code in the …-plugin-source.zip file.*</li>
-<li>*The Help menu item is now called **Licences**: it shows the app&#x27;s licence and those of the third-party components.*</li>
-<li>*This is **2026.12.9**, from December 9, 2026.*</li>
+<li>***AGPL-3 licence**: the app (the installer) moves from the GNU GPL 3 to the GNU Affero GPL version 3 or later. It remains free software, free of charge, with the source code on this same page (…-source.zip file). The difference: anyone who offers a modified version as a service over a network must also open the code.*</li>
+<li>*The plugin installed in the Player remains GPL 2 or later, like DCP-o-matic.*</li>
+<li>*This is **2026.12.9-2**, from December 9, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.9/dcpomatic-acessibilidade-2026.12.9.dmg" length="3255498" type="application/octet-stream"
-                 sparkle:edSignature="7yVKD3YyKck2ZMtmPqBzHo82/fDahSAZcTHQSjYBwsSWz6gNVOQqvuasxLmcWtZuZ3PPWRcIaIH9MYBYc8gCBg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.9-2/dcpomatic-acessibilidade-2026.12.9-2.dmg" length="3257465" type="application/octet-stream"
+                 sparkle:edSignature="RZ+9Pdiz0B8UWhTQPbZIFIUW0iJ9s8LrTPa4+dfTMnqzlxJ5tnZxSqICpRzm1+WCzjefha4VW/bzcZTXo/gODw=="/>
     </item>
   </channel>
 </rss>
