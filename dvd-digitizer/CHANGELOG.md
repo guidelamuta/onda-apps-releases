@@ -1,5 +1,12 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2026.12.9-2 — 2026-12-09
+
+- **Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.
+- Esta é a **2026.12.9-2**, de 9 de dezembro de 2026.
+- ***AGPL-3 licence**: the app moves from the GNU GPL 3 to the GNU Affero GPL version 3 or later. It remains free software, free of charge, with the source code on this same page (…-source.zip file). The difference: anyone who offers a modified version as a service over a network must also open the code.*
+- *This is **2026.12.9-2**, from December 9, 2026.*
+
 ## 2026.12.9 — 2026-12-09
 
 - **Software livre (GPL-3)**: o app agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip).
