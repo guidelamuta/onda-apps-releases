@@ -1,5 +1,18 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.9 — 2026-12-09
+
+- **Software livre (GPL-3)**: o app agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip).
+- O item do menu Ajuda agora se chama **Licenças**: mostra a licença do app e as dos componentes de terceiros.
+- Ir a um achado abre o player pausado no quadro do achado; ao tocar, o laço com pré-roll continua.
+- "O que ainda falta…" ganhou: atualizar a lista de arquivos da entrega, salvar o projeto do QC, aviso de projeto não salvo e lista de achados com filtros embaixo do player.
+- Esta é a **2026.12.9**, de 9 de dezembro de 2026.
+- ***Free software (GPL-3)**: the app is now free software, under the GNU GPL version 3 or later. This version's source code is on this same page (…-source.zip file).*
+- *The Help menu item is now called **Licences**: it shows the app's licence and those of the third-party components.*
+- *Going to a finding opens the player paused on the finding's frame; when you play, the pre-roll loop continues.*
+- *"What's still missing…" now lists: refresh the delivery's file list, save the QC project, unsaved-project warning and a filterable findings list below the player.*
+- *This is **2026.12.9**, from December 9, 2026.*
+
 ## 2026.12.8-4 — 2026-12-08
 
 - "O que ainda falta…" (menu Ajuda) organizado por dificuldade e, dentro de cada uma, por utilidade: Mais útil, Útil e De vez em quando, com a contagem de cada grupo.

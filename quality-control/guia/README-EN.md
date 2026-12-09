@@ -69,7 +69,7 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    Intentional), moving to the next. An alert that doesn't apply (false positive, a file that isn't part
    of the delivery)? Delete it with the trash button; **Restore deleted** brings it back. Right-click on
    findings and files for Show in Finder, Copy TC, Copy path, Decide and more.
-5. **Review (⌘4):** the player opens at the finding's file and TC, 2 s early, looping the section.
+5. **Review (⌘4):** the player opens paused on the finding's file and frame; when you play, the section loops, starting 2 s early.
    Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
    the note is tied to the TC (or to the section between I and O), with the frame, and joins the
    findings list. The side list shows the file's findings, with filters (Error, Attention, Info, notes;
@@ -210,8 +210,10 @@ The first time the app uses Documents, macOS may ask for permission: click **All
 
 ## Licences and privacy
 
+The app is free software, under the GNU General Public License version 3 or (at your option) any later version: you may use, study, modify and redistribute it under that licence. The source code of each version is published with it, at https://github.com/guidelamuta/onda-apps-releases/releases ("…-source.zip" file), and the licence text is in **Help → Licences**.
+
 The app includes third-party software, each under its own licence (Sparkle, ReportLab, xxHash, PyInstaller,
-Python); the list and full texts are under **Help → Third-Party Licences**. FFmpeg is downloaded separately,
+Python); the list and full texts are under **Help → Licences**. FFmpeg is downloaded separately,
 on first launch, with its licences folder; its source code is published at
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
 

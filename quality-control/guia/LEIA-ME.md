@@ -70,7 +70,7 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    pulando para o próximo. Alerta que não vale (falso positivo, arquivo que não é da entrega)? Apague
    pela lixeira; **Restaurar apagados** traz de volta. O botão direito, nos achados e nos arquivos,
    tem Mostrar no Finder, Copiar TC, Copiar caminho, Decidir e o resto.
-5. **Revisão (⌘4):** o player abre no arquivo e no TC do achado, com 2 s antes e o trecho em laço.
+5. **Revisão (⌘4):** o player abre pausado no arquivo e no frame do achado; ao tocar, o trecho fica em laço, começando 2 s antes.
    Revise, decida e passe ao próximo com ⌥→. Aperte **M** para anotar o que só o olho e o ouvido
    pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
    A lista ao lado mostra os achados do arquivo, com filtros (Erro, Atenção, Info, notas; abertos ou
@@ -208,8 +208,10 @@ Na primeira vez que o app usa Documentos, o macOS pode pedir permissão: clique 
 
 ## Licenças e privacidade
 
+O app é software livre, sob a GNU General Public License versão 3 ou (a seu critério) qualquer versão posterior: você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo nos termos dessa licença. O código-fonte de cada versão vai publicado junto dela, em https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-source.zip"), e o texto da licença está em **Ajuda → Licenças**.
+
 O app inclui software de terceiros, cada um com a sua licença (Sparkle, ReportLab, xxHash, PyInstaller, Python); a
-lista e os textos completos estão em **Ajuda → Licenças de terceiros**. O FFmpeg é baixado à parte, na
+lista e os textos completos estão em **Ajuda → Licenças**. O FFmpeg é baixado à parte, na
 primeira abertura, com a pasta de licenças; o código-fonte dele está publicado em
 https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
 
