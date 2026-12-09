@@ -1,5 +1,14 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.9 — 2026-12-09
+
+- **Software livre (GPL-3)**: o app agora é software livre, sob a GNU GPL versão 3 ou posterior. O código-fonte desta versão está nesta mesma página (arquivo …-source.zip).
+- O item do menu Ajuda agora se chama **Licenças**: mostra a licença do app e as dos componentes de terceiros.
+- Esta é a **2026.12.9**, de 9 de dezembro de 2026.
+- ***Free software (GPL-3)**: the app is now free software, under the GNU GPL version 3 or later. This version's source code is on this same page (…-source.zip file).*
+- *The Help menu item is now called **Licences**: it shows the app's licence and those of the third-party components.*
+- *This is **2026.12.9**, from December 9, 2026.*
+
 ## 2026.12.8-2 — 2026-12-08
 
 - **Interruptores**: todo liga/desliga agora é um interruptor pequeno, igual em todos os apps; clicar no texto ao lado também liga e desliga.

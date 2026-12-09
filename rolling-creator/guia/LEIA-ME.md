@@ -122,8 +122,14 @@ marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
 
 ## Licenças e privacidade
 
+O app é software livre, sob a GNU General Public License versão 3 ou (a seu critério) qualquer versão
+posterior: você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo nos termos dessa licença. O
+código-fonte de cada versão vai publicado junto dela, em
+https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-source.zip"), e o texto da licença
+está em **Ajuda → Licenças**.
+
 O Rolling Creator não coleta nem envia dados. Ele só acessa a internet para procurar atualizações e
-baixar o FFmpeg (no GitHub). As licenças dos componentes estão em **Ajuda → Licenças de terceiros**.
+baixar o FFmpeg (no GitHub). As licenças dos componentes estão em **Ajuda → Licenças**.
 
 ## Termos de uso e marcas
 

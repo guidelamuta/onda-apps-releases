@@ -20,7 +20,7 @@
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 2026.12.8-2 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.8-2/rolling-creator-2026.12.8-2.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/q-rolling-creator-v2026.12.8-2)
+- **Baixar:** [versão 2026.12.9 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.9/rolling-creator-2026.12.9.dmg) · [página da versão](https://github.com/guidelamuta/onda-apps-releases/releases/tag/q-rolling-creator-v2026.12.9)
 - **Requisitos:** Mac com chip Apple · macOS 13 (Ventura) ou mais novo · para pôr na timeline: DaVinci Resolve Studio com o scripting externo ligado
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14 ou anterior, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Rolling Creator.app"`. [Passo a passo](../README.md#instalar)
 - **Atualizações:** automáticas, pelo menu do app → *Verificar atualizações…*

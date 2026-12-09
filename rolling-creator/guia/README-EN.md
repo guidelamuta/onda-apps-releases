@@ -120,8 +120,13 @@ Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
 
 ## Licences and privacy
 
+The app is free software, under the GNU General Public License version 3 or (at your option) any later
+version: you may use, study, modify and redistribute it under that licence. The source code of each
+version is published with it, at https://github.com/guidelamuta/onda-apps-releases/releases
+("…-source.zip" file), and the licence text is in **Help → Licences**.
+
 Rolling Creator collects and sends no data. It only goes online to check for updates and download
-FFmpeg (from GitHub). The component licences are under **Help → Third-Party Licences**.
+FFmpeg (from GitHub). The component licences are under **Help → Licences**.
 
 ## Terms of use and trademarks
 
