@@ -259,7 +259,9 @@ If you had presets in an earlier version, the app moves them to the new folder b
 
 ## Licences and privacy
 
-The app includes third-party software, each under its own licence; the list and full texts are in **Help → Third-Party Licences**. FFmpeg is downloaded separately on first launch, with its licence folder; its source code is published at https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
+The app is free software, under the GNU General Public License version 3 or (at your option) any later version: you may use, study, modify and redistribute it under that licence. The source code of each version is published with it, at https://github.com/guidelamuta/onda-apps-releases/releases ("…-source.zip" file), and the licence text is in **Help → Licences**.
+
+The app includes third-party software, each under its own licence; the list and full texts are in **Help → Licences**. FFmpeg is downloaded separately on first launch, with its licence folder; its source code is published at https://github.com/guidelamuta/onda-apps-releases/releases/tag/componentes.
 
 The high-quality engines are also downloaded separately, with licences and source code published in the same place. The app only reads unencrypted DVDs and does not break copy protection: use it only with discs you have the right to copy.
 

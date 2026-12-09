@@ -17,7 +17,7 @@
 
 ## Download and install
 
-- **Download:** [version 2026.12.8-2 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.8-2/dvd-digitizer-2026.12.8-2.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/t-dvd-digitizer-v2026.12.8-2)
+- **Download:** [version 2026.12.9 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.9/dvd-digitizer-2026.12.9.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/t-dvd-digitizer-v2026.12.9)
 - **Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later (optional engines: macOS 15)
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/DVD Digitizer.app"`. [Step by step](../README-EN.md#install)
 - **Updates:** automatic, from the app menu → *Check for Updates…*
