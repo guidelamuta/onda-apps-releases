@@ -50,7 +50,8 @@ já gravados e as configurações ficam como estão. A versão instalada aparece
 2. Na aba **Gravar**, escolha a **pasta matriz** (a pasta que vai para a fita) e digite a
    **identificação da fita** (por exemplo `lto_001`).
 3. **Checar drive e fita** mostra o drive, o cartucho e se a fita está vazia, com dados ou
-   invalidada.
+   invalidada. Mostra também o uso da fita: vida útil restante, número de cargas e o total
+   já gravado e lido nela.
 4. **1. Checar pasta** examina nomes, estrutura, links e tamanho (limite de 80% da fita).
    Bloqueios impedem a gravação; avisos não.
 5. **2. Gravar e verificar** pede que você digite a identificação da fita para confirmar.
@@ -60,6 +61,7 @@ já gravados e as configurações ficam como estão. A versão instalada aparece
 
 Só entregue uma fita com **PASS**. Se a gravação for cancelada ou falhar, a fita fica com
 um TAR incompleto: use **Invalidar a fita**, para que ela não seja confundida com uma boa.
+Para invalidar, o programa pede que você digite a palavra INVALIDAR.
 
 O manifesto `manifesto_sha256.txt` é gravado dentro da pasta matriz e vai junto na fita
 (dá para desligar essa opção). Fora isso, o programa só lê a pasta de origem.

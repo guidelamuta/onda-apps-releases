@@ -50,7 +50,8 @@ already written and your settings stay as they are. The installed version is sho
 2. In the **Write** tab, choose the **master folder** (the folder that goes on the tape)
    and type the **tape ID** (for example `lto_001`).
 3. **Check drive and tape** shows the drive, the cartridge and whether the tape is blank,
-   has data or is invalidated.
+   has data or is invalidated. It also shows the tape usage: useful life remaining, number of
+   loads and the total written and read so far.
 4. **1. Check folder** examines names, structure, links and size (limit: 80% of the tape).
    Blocking issues prevent writing; warnings do not.
 5. **2. Write and verify** asks you to type the tape ID to confirm. If the tape already
@@ -59,7 +60,8 @@ already written and your settings stay as they are. The installed version is sho
    and compares. The result is **PASS** or **FAIL**.
 
 Only deliver a tape with **PASS**. If a write is cancelled or fails, the tape is left with
-an incomplete TAR: use **Invalidate tape** so it cannot be mistaken for a good one.
+an incomplete TAR: use **Invalidate tape** so it cannot be mistaken for a good one. To
+invalidate, the program asks you to type the word INVALIDATE.
 
 The manifest `manifesto_sha256.txt` is written inside the master folder and goes on the
 tape with it (this can be turned off). Other than that, the program only reads the source

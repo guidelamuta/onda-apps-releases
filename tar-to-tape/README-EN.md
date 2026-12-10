@@ -20,7 +20,7 @@
 
 ## Download and install
 
-- **Download:** [version 2026.12.9 (.tar.gz)](https://github.com/guidelamuta/onda-apps-releases/releases/download/p-tar-to-tape-v2026.12.9/tar-to-tape-2026.12.9.tar.gz) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/p-tar-to-tape-v2026.12.9)
+- **Download:** [version 2026.12.9-4 (.tar.gz)](https://github.com/guidelamuta/onda-apps-releases/releases/download/p-tar-to-tape-v2026.12.9-4/tar-to-tape-2026.12.9-4.tar.gz) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/p-tar-to-tape-v2026.12.9-4)
 - **Requirements:** Linux (Ubuntu 24.04 or newer) · LTO tape drive connected by SAS (tested on LTO-9, IBM ULTRIUM-HH9) · user in the `tape` group
 - **Install:** extract the `.tar.gz` and, in a terminal inside the folder, run `bash instalar.sh`. It installs the system packages (`tar`, `mt-st`, `sg3-utils`, `lsscsi`, `stenc`), adds your user to the `tape` group and downloads PySide6. Then open **TARtoTAPE** from the applications menu, or `tartotape` in a terminal. [Step by step](guia/README-EN.md#install)
 - **Updates:** the program does not update itself or go online. Download the new version and run `bash instalar.sh` again; jobs and settings stay as they are
