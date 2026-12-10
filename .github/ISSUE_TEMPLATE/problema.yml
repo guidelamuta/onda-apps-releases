@@ -11,6 +11,9 @@ body:
         - DCP Validator
         - DCP-o-matic Player Patcher
         - DVD Digitizer
+        - QC Validator
+        - Rolling Creator
+        - TAR to TAPE
         - XML Conformer
     validations:
       required: true
@@ -18,16 +21,16 @@ body:
     id: versao
     attributes:
       label: Versão do app / App version
-      description: Menu do app → Sobre / App menu → About
-      placeholder: "1.5"
+      description: "Menu do app → Sobre; no TAR to TAPE: aba Configurações ou `tartotape --version` / App menu → About; in TAR to TAPE: Settings tab or `tartotape --version`"
+      placeholder: "2026.12.9-4"
     validations:
       required: true
   - type: input
     id: macos
     attributes:
-      label: macOS e Mac / macOS and Mac
-      description: Menu Apple → Sobre Este Mac / Apple menu → About This Mac
-      placeholder: "macOS 15.2, Apple M2"
+      label: Sistema e computador / System and computer
+      description: "Mac: menu Apple → Sobre Este Mac; Linux: distribuição e versão, e o drive de fita / Mac: Apple menu → About This Mac; Linux: distribution and version, and the tape drive"
+      placeholder: "macOS 15.2, Apple M2 · Ubuntu 24.04, IBM ULTRIUM-HH9"
     validations:
       required: true
   - type: textarea

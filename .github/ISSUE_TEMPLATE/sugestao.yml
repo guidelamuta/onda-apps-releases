@@ -11,6 +11,9 @@ body:
         - DCP Validator
         - DCP-o-matic Player Patcher
         - DVD Digitizer
+        - QC Validator
+        - Rolling Creator
+        - TAR to TAPE
         - XML Conformer
     validations:
       required: true
