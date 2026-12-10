@@ -14,7 +14,7 @@ And, for Linux, writing archives to LTO tape.
 | <img src="assets/dvd-digitizer-icone.png" width="40" alt=""> | [DVD Digitizer](dvd-digitizer/README-EN.md) | Digitizes and archives DVDs: MP4 for viewing or a ProRes/FFV1 master, with NTSC/PAL and 3:2 detected automatically. | Apple silicon Mac · macOS 14 (Sonoma) or later (optional engines: macOS 15) |
 | <img src="assets/quality-control-icone.png" width="40" alt=""> | [QC Validator](quality-control/README-EN.md) | Checks film and TV deliveries, flags errors and attention points and produces the report and the validation certificate as PDF. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/rolling-creator-icone.png" width="40" alt=""> | [Rolling Creator](rolling-creator/README-EN.md) | Rolling end credits with no judder from a tall image: suggests the speeds with the least judder or hits a fixed duration, and renders the ProRes. | Apple silicon Mac · macOS 13 (Ventura) or later |
-| <img src="assets/tar-to-tape-icone.png" width="40" alt=""> | [TAR to TAPE](tar-to-tape/README-EN.md) | Writes a folder to LTO tape as a single standard TAR file, checks the tape by reading it back and produces the reading sheet. | Linux (Ubuntu 24.04 or newer) · LTO tape drive (tested on LTO-9, IBM ULTRIUM-HH9, SAS) |
+| <img src="assets/tar-to-tape-icone.png" width="40" alt=""> | [TARtoTAPE](tar-to-tape/README-EN.md) | Writes a folder to LTO tape as a single standard TAR file, checks the tape by reading it back and produces the reading sheet. | Linux (Ubuntu 24.04 or newer) · LTO tape drive (tested on LTO-9, IBM ULTRIUM-HH9, SAS) |
 | <img src="assets/xml-conformer-icone.png" width="40" alt=""> | [XML Conformer](xml-conformer/README-EN.md) | Converts Premiere, Final Cut, Avid, Resolve and EDL timelines into an XML that DaVinci Resolve imports without getting scale, speed and transitions wrong. | Apple silicon Mac · macOS 14 (Sonoma) or later |
 
 ## Install
@@ -33,7 +33,7 @@ And, for Linux, writing archives to LTO tape.
      ```
    This is only needed once. After that the app opens normally and updates arrive without the warning.
 
-**TAR to TAPE** is for Linux and installs differently (`bash instalar.sh`): see [its page](tar-to-tape/README-EN.md).
+**TARtoTAPE** is for Linux and installs differently (`bash instalar.sh`): see [its page](tar-to-tape/README-EN.md).
 
 ## Updates
 
@@ -41,12 +41,12 @@ The apps update themselves: they look for a new version once a day (or from the 
 Updates…*). Every update is signed (EdDSA) and the app only installs what carries Onda's signature. Each app's
 folder holds the `appcast.xml` it checks and the version history.
 
-TAR to TAPE (Linux) does not update itself or go online: download the new version and run `bash instalar.sh` again.
+TARtoTAPE (Linux) does not update itself or go online: download the new version and run `bash instalar.sh` again.
 
 ## Support
 
 The apps are free. If they help your work, you can support their development with a coffee:
-[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator, TAR to TAPE and XML Conformer).
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator, TARtoTAPE and XML Conformer).
 DCP-o-matic Player Patcher builds on DCP-o-matic, which is free and made by volunteers: for it, support the
 Player's author at [dcpomatic.com/donate](https://dcpomatic.com/donate).
 

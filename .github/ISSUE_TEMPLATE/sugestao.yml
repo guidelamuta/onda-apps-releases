@@ -13,7 +13,7 @@ body:
         - DVD Digitizer
         - QC Validator
         - Rolling Creator
-        - TAR to TAPE
+        - TARtoTAPE
         - XML Conformer
     validations:
       required: true

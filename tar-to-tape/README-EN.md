@@ -1,12 +1,12 @@
 <img src="../assets/tar-to-tape-icone.png" width="96" align="right" alt="">
 
-# TAR to TAPE
+# TARtoTAPE
 
 **Writes a folder to LTO tape as a single standard TAR file, checks the tape by reading it back and produces the reading sheet.**
 
 [Português](README.md) · [Full guide](guia/README-EN.md) · [Version history](CHANGELOG.md)
 
-![TAR to TAPE](../assets/tar-to-tape.png)
+![TARtoTAPE](../assets/tar-to-tape.png)
 
 ## Features
 
@@ -29,4 +29,4 @@
 
 The `.tar.gz` contains the program, the installer (`instalar.sh`), the licence and the Portuguese (`LEIA-ME.md`) and English (`README-EN.md`) guides.
 
-TAR to TAPE is an independent project, not affiliated with, certified or endorsed by the Cinemateca Brasileira. LTO and Ultrium are trademarks of their owners.
+TARtoTAPE is an independent project, not affiliated with, certified or endorsed by the Cinemateca Brasileira. LTO and Ultrium are trademarks of their owners.

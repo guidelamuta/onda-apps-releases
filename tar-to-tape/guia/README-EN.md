@@ -1,10 +1,10 @@
-# TAR to TAPE
+# TARtoTAPE
 
 **Writes a folder to LTO tape as a single standard TAR file, checks the tape by reading it back and produces the reading sheet.**
 
 *Linux (Ubuntu 24.04 or newer) · LTO tape drive (tested on LTO-9, IBM ULTRIUM-HH9, SAS)*
 
-TAR to TAPE was made for deliveries on LTO tape, such as the Legal Deposit of the
+TARtoTAPE was made for deliveries on LTO tape, such as the Legal Deposit of the
 Cinemateca Brasileira: the tape holds a single POSIX-standard TAR, with no compression and
 no encryption, readable on any Linux with just `mt` and `tar`.
 

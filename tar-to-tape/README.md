@@ -1,12 +1,12 @@
 <img src="../assets/tar-to-tape-icone.png" width="96" align="right" alt="">
 
-# TAR to TAPE
+# TARtoTAPE
 
 **Grava uma pasta em fita LTO como um único arquivo TAR padrão, confere a fita lendo-a de volta e gera a folha de leitura.**
 
 [English](README-EN.md) · [Guia completo](guia/LEIA-ME.md) · [Histórico de versões](CHANGELOG.md)
 
-![TAR to TAPE](../assets/tar-to-tape.png)
+![TARtoTAPE](../assets/tar-to-tape.png)
 
 ## Recursos
 
@@ -29,4 +29,4 @@
 
 O `.tar.gz` traz o programa, o instalador (`instalar.sh`), a licença e o guia em português (`LEIA-ME.md`) e em inglês (`README-EN.md`).
 
-O TAR to TAPE é um projeto independente, sem vínculo, certificação ou endosso da Cinemateca Brasileira. LTO e Ultrium são marcas dos seus donos.
+O TARtoTAPE é um projeto independente, sem vínculo, certificação ou endosso da Cinemateca Brasileira. LTO e Ultrium são marcas dos seus donos.

@@ -1,10 +1,10 @@
-# TAR to TAPE
+# TARtoTAPE
 
 **Grava uma pasta em fita LTO como um único arquivo TAR padrão, confere a fita lendo-a de volta e gera a folha de leitura.**
 
 *Linux (Ubuntu 24.04 ou mais novo) · drive de fita LTO (testado em LTO-9, IBM ULTRIUM-HH9, SAS)*
 
-O TAR to TAPE foi feito para entregas em fita LTO, como o Depósito Legal da Cinemateca
+O TARtoTAPE foi feito para entregas em fita LTO, como o Depósito Legal da Cinemateca
 Brasileira: a fita sai com um único TAR no padrão POSIX, sem compressão e sem
 criptografia, legível em qualquer Linux só com `mt` e `tar`.
 

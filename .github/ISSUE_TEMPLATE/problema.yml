@@ -13,7 +13,7 @@ body:
         - DVD Digitizer
         - QC Validator
         - Rolling Creator
-        - TAR to TAPE
+        - TARtoTAPE
         - XML Conformer
     validations:
       required: true
@@ -21,7 +21,7 @@ body:
     id: versao
     attributes:
       label: Versão do app / App version
-      description: "Menu do app → Sobre; no TAR to TAPE: aba Configurações ou `tartotape --version` / App menu → About; in TAR to TAPE: Settings tab or `tartotape --version`"
+      description: "Menu do app → Sobre; no TARtoTAPE: aba Configurações ou `tartotape --version` / App menu → About; in TARtoTAPE: Settings tab or `tartotape --version`"
       placeholder: "2026.12.9-4"
     validations:
       required: true
