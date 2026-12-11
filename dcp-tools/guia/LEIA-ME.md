@@ -148,6 +148,12 @@ No fim sai o XML e um relatório em texto listando **tudo** o que foi mexido e o
 
 O XML já sai alinhado com o que o **DCP-o-matic verifica** (SMPTE Bv2.1).
 
+No **Closed Caption**, cada linha sai num trecho de texto só: linha toda em itálico continua em
+itálico, mas formatação em parte da linha (uma palavra em itálico, por exemplo) é retirada. É de
+propósito: o verificador do DCP-o-matic tem um erro de contagem que, com dois trechos na mesma linha,
+acusa "mais de 32 caracteres numa linha de closed caption" sem existir. Na legenda aberta a
+formatação fica, e o relatório avisa quando esse alarme falso pode aparecer.
+
 ### Closed caption de longa-metragem: divisão em rolos
 
 A norma limita o XML do closed caption a **256 KB por rolo**. Quando a conversão passa disso, o app

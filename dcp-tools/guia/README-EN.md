@@ -144,6 +144,12 @@ Output: the XML plus a text report listing **everything** that was changed and w
 
 The XML already matches what **DCP-o-matic checks** (SMPTE Bv2.1).
 
+In a **Closed Caption**, every line is written as a single run of text: a line that is all italic
+stays italic, but formatting on part of a line (one word in italics, for instance) is removed. This
+is on purpose: the DCP-o-matic verifier has a counting error that, with two runs on the same line,
+reports "more than 32 characters in a closed caption line" when there aren't. Open subtitles keep
+their formatting, and the report tells you when that false alarm may show up.
+
 ### Feature-length closed captions: splitting into reels
 
 The spec limits closed caption XML to **256 KB per reel**. When a conversion goes over, the app

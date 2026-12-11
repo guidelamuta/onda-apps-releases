@@ -1,5 +1,18 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.11 — 2026-12-11
+
+- **Closed caption sem o alarme falso do DCP-o-matic**: cada linha sai num só trecho de texto. Com uma palavra em itálico no meio da linha, o verificador do DCP-o-matic acusava “mais de 32 caracteres numa linha” sem existir (erro de contagem dele). Linha toda em itálico continua em itálico; formatação só em parte da linha é retirada, e o relatório diz quantas linhas mudaram.
+- **Legenda e open caption**: a formatação fica, e o relatório ganha uma seção de observações quando esse alarme falso pode aparecer.
+- **Libras fora da norma avisa na lista**: com “Forçar 24 fps” ou “Ajustar para 480×640” desligados e o vídeo fora desse formato, ou blocos diferentes de 2 s, a linha fica “Com avisos” (ISDCF Doc 13) e o registro abre.
+- **Normas conferidas a cada versão**: o XML gerado é testado contra as regras do verificador do DCP-o-matic e os esquemas SMPTE ST 428-7 e Interop, e a Libras contra o ISDCF Doc 13.
+- Esta é a **2026.12.11**, de 11 de dezembro de 2026.
+- ***Closed captions without DCP-o-matic's false alarm**: every line is written as a single run of text. With one italic word mid-line, the DCP-o-matic verifier reported “more than 32 characters in a line” when there weren't (a counting error in the verifier). A line that is all italic stays italic; formatting on only part of a line is removed, and the report says how many lines changed.*
+- ***Subtitles and open captions**: formatting is kept, and the report gets a notes section when that false alarm may show up.*
+- ***Off-spec sign language is flagged in the list**: with “Force 24 fps” or “Fit to 480×640” off and the video outside that format, or chunks other than 2 s, the row shows “With warnings” (ISDCF Doc 13) and the log opens.*
+- ***Standards checked on every version**: the generated XML is tested against the DCP-o-matic verifier's rules and the SMPTE ST 428-7 and Interop schemas, and the sign language track against ISDCF Doc 13.*
+- *This is **2026.12.11**, from December 11, 2026.*
+
 ## 2026.12.9-2 — 2026-12-09
 
 - **Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.
