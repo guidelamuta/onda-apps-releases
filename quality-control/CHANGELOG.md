@@ -1,5 +1,24 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.11-2 — 2026-12-11
+
+- **Loudness**: EBU R128 (2023) e DPP agora são destinos separados; CST-RT-040 ganhou o limite de LRA 20; AGCOM e "Disney 2.0" saíram (sem alvo na fonte).
+- **Alvos medidos pelo diálogo** (Netflix, Disney, ATSC) aparecem com * e, fora do alvo, viram Atenção, porque o app mede o programa inteiro. True peak acima do limite continua Erro.
+- **Níveis de vídeo** pela EBU R103: 5–246 em 8 bits, contando acima de 1 % do quadro.
+- **HDR sem metadado**: só para PQ (HDR10) e como Atenção; HLG não leva metadado estático.
+- **Legenda para surdos (SDH)** conferida a 20 CPS, como nos guias da Netflix.
+- Textos corrigidos: dual mono, idioma das faixas e Libras no DCP (ISDCF Doc 13).
+- DPX: códigos que faltavam da ST 268:2014.
+- Esta é a **2026.12.11-2**, de 11 de dezembro de 2026.
+- ***Loudness**: EBU R128 (2023) and DPP are now separate destinations; CST-RT-040 gains its LRA 20 limit; AGCOM and "Disney 2.0" removed (no target in the source).*
+- ***Dialogue-measured targets** (Netflix, Disney, ATSC) are marked * and, when missed, give Attention, because the app measures the whole programme. True peak above the limit stays an Error.*
+- ***Video levels** follow EBU R103: 5–246 in 8-bit, counted above 1% of the frame.*
+- ***HDR without metadata**: PQ (HDR10) only, as Attention; HLG carries no static metadata.*
+- ***SDH subtitles** checked at 20 CPS, as in Netflix's guides.*
+- *Wording fixed: dual mono, track language and sign language in the DCP (ISDCF Doc 13).*
+- *DPX: missing ST 268:2014 codes added.*
+- *This is **2026.12.11-2**, from December 11, 2026.*
+
 ## 2026.12.11 — 2026-12-11
 
 - **Pop de sincronia**: o bipe de 1 kHz de um quadro na cabeça ou na cauda do som agora é encontrado e registrado.
