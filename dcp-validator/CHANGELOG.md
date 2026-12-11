@@ -1,5 +1,30 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.11-2 — 2026-12-11
+
+- **Linhas de legenda e closed caption contadas como aparecem na tela**: textos na mesma altura e ao mesmo tempo formam uma linha só e somam. Isso pega casos que antes passavam em branco, como duas falas lado a lado na mesma linha da closed caption passando de 32 caracteres. O relatório mostra o rolo, o tempo e o texto.
+- **Alarme falso do DCP-o-matic**: o verificador do DCP-o-matic (libdcp) acusa “mais de 32 caracteres” em closed captions que estão certas. Quando uma linha tem um trecho com fonte diferente (um nome em itálico, por exemplo), ele deixa de tirar da conta o que já saiu da tela e vai somando as linhas seguintes. O DCP Validator agora avisa quando isso vai acontecer, como informação, sem mudar o resultado.
+- **Segunda revisão das regras contra o libdcp**:
+  - a regra dos 4 segundos da primeira legenda vale só para o primeiro rolo do filme (dava aviso falso quando o rolo 1 não tinha legenda);
+  - o intervalo de 2 quadros também é conferido da última legenda de um rolo para a primeira do seguinte;
+  - a duração do MXF da legenda é comparada com a duração do rolo (Bv2.1);
+  - novos pontos conferidos: `<Text>` vazio, linhas da closed caption fora da ordem vertical ou com alinhamentos misturados, IssueDate da legenda com fuso, mais de um namespace no XML da legenda, closed caption sem LoadFont (aviso), MainMarkers com EntryPoint ou Duration, IDs repetidos no PKL, PKL sem AnnotationText;
+  - criptografia parcial agora considera todas as faixas (legendas inclusive);
+  - o perfil “SMPTE-RDD-52:2020-Bv2.0” também é aceito;
+  - gravidades: área ativa inválida virou erro; faixas com durações diferentes no rolo viraram Bv2.1; idioma de closed caption diferente entre rolos virou aviso; legendas sobrepostas viraram informação.
+- Esta é a **2026.12.11-2**, de 11 de dezembro de 2026.
+- ***Subtitle and closed caption lines counted as they appear on screen**: texts at the same height at the same time form one line and add up. This catches cases that used to pass silently, such as two speakers side by side on one closed caption line going over 32 characters. The report shows the reel, the time and the text.*
+- ***DCP-o-matic false alarm**: the DCP-o-matic verifier (libdcp) reports “more than 32 characters” on closed captions that are fine. When a line has a piece in a different font (an italic name, for example), it stops removing what already left the screen and keeps adding up the next lines. DCP Validator now notes when this will happen, as information, without changing the result.*
+- ***Second review of the rules against libdcp**:*
+  - *the 4-second rule for the first subtitle applies only to the first reel of the film (it gave a false warning when reel 1 had no subtitles);*
+  - *the 2-frame gap is also checked from the last subtitle of a reel to the first of the next;*
+  - *the subtitle MXF duration is compared with the reel duration (Bv2.1);*
+  - *new checks: empty `<Text>`, closed caption lines out of vertical order or with mixed alignment, subtitle IssueDate with a time zone, more than one namespace in the subtitle XML, closed caption without LoadFont (warning), MainMarkers with EntryPoint or Duration, repeated IDs in the PKL, PKL without AnnotationText;*
+  - *partial encryption now considers every track (subtitles included);*
+  - *the “SMPTE-RDD-52:2020-Bv2.0” profile is also accepted;*
+  - *severities: invalid active area is now an error; tracks with different durations in a reel are now Bv2.1; closed caption language differing between reels is now a warning; overlapping subtitles are now information.*
+- *This is **2026.12.11-2**, from December 11, 2026.*
+
 ## 2026.12.11 — 2026-12-11
 
 - **Revisão das normas**: a gravidade de cada regra agora segue o verificador do libdcp (a base do DCP-o-matic) e o ISDCF Doc 13. Menos alarmes falsos de Bv2.1 e mais pontos conferidos:
