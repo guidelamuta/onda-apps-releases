@@ -4,25 +4,35 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.9-5</title>
-      <pubDate>Wed, 09 Dec 2026 18:42:05 +0000</pubDate>
-      <sparkle:version>2026.12.9.5</sparkle:version>
-      <sparkle:shortVersionString>2026.12.9-5</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.11</title>
+      <pubDate>Fri, 11 Dec 2026 20:29:54 +0000</pubDate>
+      <sparkle:version>2026.12.11</sparkle:version>
+      <sparkle:shortVersionString>2026.12.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Entrega em grupos**: som, AD e legendas aparecem dentro do conteúdo a que pertencem (pelo rolo, pelo tipo ou pela duração), e o resto fica em Som, Legendas, Documentos, Outros e Lixo. Para mudar, arraste o arquivo ou use o menu do botão direito.</li>
-<li>**A análise segue os grupos**: cada legenda, AD, Libras e WAV é conferido contra o conteúdo dele, e a Fala compara cada legenda com a fala do seu próprio conteúdo.</li>
-<li>Esta é a **2026.12.9-5**, de 9 de dezembro de 2026.</li>
+<li>**Pop de sincronia**: o bipe de 1 kHz de um quadro na cabeça ou na cauda do som agora é encontrado e registrado.</li>
+<li>**Som trocado**: canais fora de ordem são apontados em qualquer combinação, não só nas trocas mais comuns.</li>
+<li>**AD-mix**: a audiodescrição mixada é conferida em sincronia com o master, procurando até ±10 s.</li>
+<li>**DCP**: lê o resultado do relatório do DCP Validator ao lado do DCP (Com erros vira erro) e aponta relatório de outro CPL; o código da legenda no nome ISDCF diz se ela vem queimada (minúscula) ou como faixa no CPL (maiúscula); bitrate entre 230 e 250 Mbit/s vira atenção.</li>
+<li>**Lixo**: pastas e arquivos ocultos que iriam junto na cópia, como a pasta .sync do Resilio, aparecem como lixo.</li>
+<li>Plano muito escuro, com algum ponto claro, vira Info em vez de preto.</li>
+<li>Sem o FFmpeg, a análise para com uma mensagem clara; um arquivo que some durante a análise não derruba as outras; a correção das tags de cor só substitui o arquivo depois de conferida.</li>
+<li>Esta é a **2026.12.11**, de 11 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Delivery in groups**: sound, AD and subtitles show up inside the content they belong to (by reel, type or duration), and the rest sits in Sound, Subtitles, Documents, Other and Junk. To change it, drag the file or use the right-click menu.*</li>
-<li>***The analysis follows the groups**: each subtitle, AD, sign-language and WAV file is checked against its own content, and Speech compares each subtitle with the speech of its own content.*</li>
-<li>*This is **2026.12.9-5**, from December 9, 2026.*</li>
+<li>***Sync pop**: the one-frame 1 kHz beep at the head or tail of the sound is now found and recorded.*</li>
+<li>***Swapped sound**: out-of-order channels are flagged in any combination, not only the most common swaps.*</li>
+<li>***AD-mix**: the mixed audio description is checked for sync against the master, searching up to ±10 s.*</li>
+<li>***DCP**: reads the result of the DCP Validator report next to the DCP (With errors becomes an error) and flags a report from another CPL; the subtitle code in the ISDCF name says whether it is burned in (lowercase) or a track in the CPL (uppercase); bitrate between 230 and 250 Mbit/s becomes attention.*</li>
+<li>***Junk**: hidden folders and files that would go along in the copy, such as Resilio&#x27;s .sync folder, show up as junk.*</li>
+<li>*A very dark shot with some bright point becomes Info instead of black.*</li>
+<li>*Without FFmpeg the analysis stops with a clear message; a file that disappears during the analysis does not bring down the others; the colour-tag fix only replaces the file after it is checked.*</li>
+<li>*This is **2026.12.11**, from December 11, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.9-5/quality-control-2026.12.9-5.dmg" length="19216529" type="application/octet-stream"
-                 sparkle:edSignature="fIta/25SQnBDbcZpzzPzlK95WiLkipX1/kRcg13RtQWUK5jrEo5v+50vVqyDRGeJirp7lI6lUKi9gBD2QULRAA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.11/quality-control-2026.12.11.dmg" length="19239453" type="application/octet-stream"
+                 sparkle:edSignature="oORJxDvZCH+KhyHruVkYs7093BS/EyDst3ndDNK4knpzCfAVtzKIA30c9xBOhIuuMD8KrdTkQ3RDfGlPfVQWBw=="/>
     </item>
   </channel>
 </rss>

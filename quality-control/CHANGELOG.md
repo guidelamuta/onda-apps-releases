@@ -1,5 +1,24 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.11 — 2026-12-11
+
+- **Pop de sincronia**: o bipe de 1 kHz de um quadro na cabeça ou na cauda do som agora é encontrado e registrado.
+- **Som trocado**: canais fora de ordem são apontados em qualquer combinação, não só nas trocas mais comuns.
+- **AD-mix**: a audiodescrição mixada é conferida em sincronia com o master, procurando até ±10 s.
+- **DCP**: lê o resultado do relatório do DCP Validator ao lado do DCP (Com erros vira erro) e aponta relatório de outro CPL; o código da legenda no nome ISDCF diz se ela vem queimada (minúscula) ou como faixa no CPL (maiúscula); bitrate entre 230 e 250 Mbit/s vira atenção.
+- **Lixo**: pastas e arquivos ocultos que iriam junto na cópia, como a pasta .sync do Resilio, aparecem como lixo.
+- Plano muito escuro, com algum ponto claro, vira Info em vez de preto.
+- Sem o FFmpeg, a análise para com uma mensagem clara; um arquivo que some durante a análise não derruba as outras; a correção das tags de cor só substitui o arquivo depois de conferida.
+- Esta é a **2026.12.11**, de 11 de dezembro de 2026.
+- ***Sync pop**: the one-frame 1 kHz beep at the head or tail of the sound is now found and recorded.*
+- ***Swapped sound**: out-of-order channels are flagged in any combination, not only the most common swaps.*
+- ***AD-mix**: the mixed audio description is checked for sync against the master, searching up to ±10 s.*
+- ***DCP**: reads the result of the DCP Validator report next to the DCP (With errors becomes an error) and flags a report from another CPL; the subtitle code in the ISDCF name says whether it is burned in (lowercase) or a track in the CPL (uppercase); bitrate between 230 and 250 Mbit/s becomes attention.*
+- ***Junk**: hidden folders and files that would go along in the copy, such as Resilio's .sync folder, show up as junk.*
+- *A very dark shot with some bright point becomes Info instead of black.*
+- *Without FFmpeg the analysis stops with a clear message; a file that disappears during the analysis does not bring down the others; the colour-tag fix only replaces the file after it is checked.*
+- *This is **2026.12.11**, from December 11, 2026.*
+
 ## 2026.12.9-5 — 2026-12-09
 
 - **Entrega em grupos**: som, AD e legendas aparecem dentro do conteúdo a que pertencem (pelo rolo, pelo tipo ou pela duração), e o resto fica em Som, Legendas, Documentos, Outros e Lixo. Para mudar, arraste o arquivo ou use o menu do botão direito.
