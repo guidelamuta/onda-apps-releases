@@ -1,5 +1,23 @@
 # TARtoTAPE — histórico de versões / version history
 
+## 2026.12.11 — 2026-12-11
+
+- Com a interface em português, os botões das janelas de confirmação aparecem como Sim e Não.
+- A folha de leitura informa o tipo de fita que o drive reconheceu (por exemplo, LTO-9), em vez de um valor fixo.
+- Ao restaurar uma fita, o programa confere antes se há espaço livre no destino, pelo tamanho registrado na gravação daquele cartucho, e avisa claramente se o espaço acabar.
+- Se o disco da pasta de trabalhos encher durante a gravação, o programa não fica mais parado.
+- Quando a fita já tem dados e a sobrescrita não é confirmada, não sobra mais uma pasta de trabalho com erro.
+- Captura de tela nova na página.
+- Esta é a **2026.12.11**, de 11 de dezembro de 2026.
+
+- *With the interface in Portuguese, the buttons in confirmation windows show as Sim and Não.*
+- *The reading sheet states the tape type the drive recognised (for example, LTO-9) instead of a fixed value.*
+- *When restoring a tape, the program first checks for free space at the destination, using the size recorded when that cartridge was written, and says clearly if space runs out.*
+- *If the jobs folder's disk fills up during a write, the program no longer stalls.*
+- *When the tape already has data and overwriting is not confirmed, no job folder with an error is left behind.*
+- *New screenshot on the page.*
+- *This is **2026.12.11**, from December 11, 2026.*
+
 ## 2026.12.9-4 — 2026-12-09
 
 - Invalidar a fita ficou mais seguro: o botão foi afastado dos outros, pede que você digite a palavra INVALIDAR e alerta quando a última gravação deu PASS. O trabalho passa a constar como fita invalidada.
