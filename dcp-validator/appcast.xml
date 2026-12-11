@@ -4,23 +4,49 @@
     <title>DCP Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Validator 2026.12.9-2</title>
-      <pubDate>Wed, 09 Dec 2026 16:23:44 +0000</pubDate>
-      <sparkle:version>2026.12.9.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.9-2</sparkle:shortVersionString>
+      <title>DCP Validator 2026.12.11</title>
+      <pubDate>Fri, 11 Dec 2026 16:14:52 +0000</pubDate>
+      <sparkle:version>2026.12.11</sparkle:version>
+      <sparkle:shortVersionString>2026.12.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.</li>
-<li>Esta é a **2026.12.9-2**, de 9 de dezembro de 2026.</li>
-</ul>
-<ul>
-<li>***AGPL-3 licence**: the app moves from the GNU GPL 3 to the GNU Affero GPL version 3 or later. It remains free software, free of charge, with the source code on this same page (…-source.zip file). The difference: anyone who offers a modified version as a service over a network must also open the code.*</li>
-<li>*This is **2026.12.9-2**, from December 9, 2026.*</li>
+<li>**Revisão das normas**: a gravidade de cada regra agora segue o verificador do libdcp (a base do DCP-o-matic) e o ISDCF Doc 13. Menos alarmes falsos de Bv2.1 e mais pontos conferidos:</li>
+<li>Bv2.1: container full (o Bv2.1 só aceita flat ou scope); frame rate por resolução (2K: 24, 25 ou 48; 4K: só 24); perfil “SMPTE-RDD-52:2020-Bv2.1” exato; legenda ou closed caption sem EntryPoint; ReleaseTerritory e a lista de idiomas de legenda (MainSubtitleLanguageList) conferidos.</li>
+<li>Viraram erro: falta de ContentVersion, MainSoundConfiguration com número de canais errado, legenda sem LoadFont, faixa com menos de 1 segundo.</li>
+<li>Viraram aviso (eram Bv2.1): FFOC/LFOC, tempos e linhas de legenda, AnnotationText diferente do título, closed caption acima de 256 KB.</li>
+<li>Libras: vídeo fora de 480×640 ou de 24 fps é erro; acima de 1 Mbit/s avisa.</li>
+<li>**Nova recomendação**: avisa quando o CPL não traz ReleaseTerritory, Distributor ou Facility, ou quando o nome não traz o código do laboratório. Não muda o resultado: são campos opcionais.</li>
+<li>O Facility do CPL agora é lido (o app procurava o campo com o nome errado).</li>
+<li>Legendas SMPTE com StartTime diferente de zero não acusam mais legendas fora do rolo.</li>
+<li>**Correções**:</li>
+<li>o relatório não quebra mais quando nenhum teste fica N/A;</li>
+<li>um MXF truncado ou um CPL estragado vira erro no relatório em vez de parar a análise;</li>
+<li>sem o FFmpeg, as miniaturas ficam puladas em vez de dar erro;</li>
+<li>um PKL sem hash não acusa arquivo corrompido;</li>
+<li>IDs repetidos no ASSETMAP agora são detectados;</li>
+<li>a pasta vigiada não começa uma segunda análise ao mesmo tempo.</li>
+<li>Esta é a **2026.12.11**, de 11 de dezembro de 2026.</li>
+<li>***Standards review**: each rule&#x27;s severity now follows the libdcp verifier (the base of DCP-o-matic) and ISDCF Doc 13. Fewer false Bv2.1 alarms and more checks:*</li>
+<li>*Bv2.1: full container (Bv2.1 only accepts flat or scope); frame rate by resolution (2K: 24, 25 or 48; 4K: only 24); exact “SMPTE-RDD-52:2020-Bv2.1” profile; subtitle or closed caption without EntryPoint; ReleaseTerritory and MainSubtitleLanguageList checked.*</li>
+<li>*Now errors: missing ContentVersion, MainSoundConfiguration with the wrong channel count, subtitle without LoadFont, a track shorter than 1 second.*</li>
+<li>*Now warnings (were Bv2.1): FFOC/LFOC, subtitle timing and lines, AnnotationText different from the title, closed captions over 256 KB.*</li>
+<li>*Sign language: video other than 480×640 or 24 fps is an error; above 1 Mbit/s warns.*</li>
+<li>***New recommendation**: warns when the CPL has no ReleaseTerritory, Distributor or Facility, or when the name has no facility code. It doesn&#x27;t change the result: these fields are optional.*</li>
+<li>*The CPL&#x27;s Facility is now read (the app looked for the wrong element name).*</li>
+<li>*SMPTE subtitles with a non-zero StartTime no longer report subtitles outside the reel.*</li>
+<li>***Fixes**:*</li>
+<li>*the report no longer breaks when no test is N/A;*</li>
+<li>*a truncated MXF or a broken CPL becomes an error in the report instead of stopping the analysis;*</li>
+<li>*without FFmpeg, thumbnails are skipped instead of failing;*</li>
+<li>*a PKL without hashes no longer reports a corrupted file;*</li>
+<li>*repeated IDs in the ASSETMAP are now detected;*</li>
+<li>*the watched folder no longer starts a second analysis at the same time.*</li>
+<li>*This is **2026.12.11**, from December 11, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.9-2/dcp-validator-2026.12.9-2.dmg" length="32280535" type="application/octet-stream"
-                 sparkle:edSignature="VztKiB1uz2dce4gG4jzxkuHU2hdZh9ogIUitEcV6VV2tReP3huoXHCjl3QSl4OvESC8m6iBQOMuz+WJR7BatAA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.11/dcp-validator-2026.12.11.dmg" length="32280955" type="application/octet-stream"
+                 sparkle:edSignature="ImfANk1c7bUPrJIvBgCxqc7XuoAAGM7AbSOA5TElhk2SJvcx9vXVtp2dsQ4iHPqn65QJVPbF5CABWRvboiIMDw=="/>
     </item>
   </channel>
 </rss>

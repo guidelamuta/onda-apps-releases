@@ -1,5 +1,40 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.11 — 2026-12-11
+
+- **Revisão das normas**: a gravidade de cada regra agora segue o verificador do libdcp (a base do DCP-o-matic) e o ISDCF Doc 13. Menos alarmes falsos de Bv2.1 e mais pontos conferidos:
+  - Bv2.1: container full (o Bv2.1 só aceita flat ou scope); frame rate por resolução (2K: 24, 25 ou 48; 4K: só 24); perfil “SMPTE-RDD-52:2020-Bv2.1” exato; legenda ou closed caption sem EntryPoint; ReleaseTerritory e a lista de idiomas de legenda (MainSubtitleLanguageList) conferidos.
+  - Viraram erro: falta de ContentVersion, MainSoundConfiguration com número de canais errado, legenda sem LoadFont, faixa com menos de 1 segundo.
+  - Viraram aviso (eram Bv2.1): FFOC/LFOC, tempos e linhas de legenda, AnnotationText diferente do título, closed caption acima de 256 KB.
+  - Libras: vídeo fora de 480×640 ou de 24 fps é erro; acima de 1 Mbit/s avisa.
+- **Nova recomendação**: avisa quando o CPL não traz ReleaseTerritory, Distributor ou Facility, ou quando o nome não traz o código do laboratório. Não muda o resultado: são campos opcionais.
+- O Facility do CPL agora é lido (o app procurava o campo com o nome errado).
+- Legendas SMPTE com StartTime diferente de zero não acusam mais legendas fora do rolo.
+- **Correções**:
+  - o relatório não quebra mais quando nenhum teste fica N/A;
+  - um MXF truncado ou um CPL estragado vira erro no relatório em vez de parar a análise;
+  - sem o FFmpeg, as miniaturas ficam puladas em vez de dar erro;
+  - um PKL sem hash não acusa arquivo corrompido;
+  - IDs repetidos no ASSETMAP agora são detectados;
+  - a pasta vigiada não começa uma segunda análise ao mesmo tempo.
+- Esta é a **2026.12.11**, de 11 de dezembro de 2026.
+- ***Standards review**: each rule's severity now follows the libdcp verifier (the base of DCP-o-matic) and ISDCF Doc 13. Fewer false Bv2.1 alarms and more checks:*
+  - *Bv2.1: full container (Bv2.1 only accepts flat or scope); frame rate by resolution (2K: 24, 25 or 48; 4K: only 24); exact “SMPTE-RDD-52:2020-Bv2.1” profile; subtitle or closed caption without EntryPoint; ReleaseTerritory and MainSubtitleLanguageList checked.*
+  - *Now errors: missing ContentVersion, MainSoundConfiguration with the wrong channel count, subtitle without LoadFont, a track shorter than 1 second.*
+  - *Now warnings (were Bv2.1): FFOC/LFOC, subtitle timing and lines, AnnotationText different from the title, closed captions over 256 KB.*
+  - *Sign language: video other than 480×640 or 24 fps is an error; above 1 Mbit/s warns.*
+- ***New recommendation**: warns when the CPL has no ReleaseTerritory, Distributor or Facility, or when the name has no facility code. It doesn't change the result: these fields are optional.*
+- *The CPL's Facility is now read (the app looked for the wrong element name).*
+- *SMPTE subtitles with a non-zero StartTime no longer report subtitles outside the reel.*
+- ***Fixes**:*
+  - *the report no longer breaks when no test is N/A;*
+  - *a truncated MXF or a broken CPL becomes an error in the report instead of stopping the analysis;*
+  - *without FFmpeg, thumbnails are skipped instead of failing;*
+  - *a PKL without hashes no longer reports a corrupted file;*
+  - *repeated IDs in the ASSETMAP are now detected;*
+  - *the watched folder no longer starts a second analysis at the same time.*
+- *This is **2026.12.11**, from December 11, 2026.*
+
 ## 2026.12.9-2 — 2026-12-09
 
 - **Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.
