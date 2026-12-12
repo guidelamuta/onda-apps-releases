@@ -2,7 +2,7 @@
 
 # BetterInfo
 
-**The technical sheet of any media file: summary, comparison, delivery checks and loudness, built on MediaInfoLib.**
+**The technical sheet of any media file: summary, file comparison, loudness and PDF report, built on MediaInfoLib.**
 
 [Português](README.md) · [Full guide](guia/README-EN.md) · [Version history](CHANGELOG.md)
 
@@ -14,9 +14,8 @@
 - The Tree with every MediaInfo field and the classic text, for when you want it all
 - Many files in one table with the columns you pick; DCP and IMF folders read through the CPL
 - Compare files side by side, with the differences highlighted
-- Check against a delivery spec: 8 ★ presets (ProRes, Web, HDR10, XDCAM, BWF, EBU R128, ATSC A/85) and your own
 - EBU R128 loudness (integrated, LRA, true peak), with the programme measured together when the audio comes as mono tracks
-- Report as PDF, HTML, CSV, JSON or text
+- Report as PDF (one A4 page per file), HTML, CSV, JSON or text
 - Right-click in Finder: *Quick Actions → Show in BetterInfo*; it also works from Terminal
 
 ## Download and install

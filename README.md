@@ -8,7 +8,7 @@ E, para Linux, a gravação de arquivos em fita LTO.
 
 | | App | O que faz | Requisitos |
 |---|---|---|---|
-| <img src="assets/better-info-icone.png" width="40" alt=""> | [BetterInfo](better-info/README.md) | A ficha técnica de qualquer arquivo de mídia: resumo, comparação, conferência de entrega e loudness, sobre a MediaInfoLib. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
+| <img src="assets/better-info-icone.png" width="40" alt=""> | [BetterInfo](better-info/README.md) | A ficha técnica de qualquer arquivo de mídia: resumo, comparação entre arquivos, loudness e relatório em PDF, sobre a MediaInfoLib. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/dcp-tools-icone.png" width="40" alt=""> | [DCP Tools](dcp-tools/README.md) | Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13) e legendas .srt/.vtt em XML SMPTE. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/dcp-validator-icone.png" width="40" alt=""> | [DCP Validator](dcp-validator/README.md) | Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/dcpomatic-acessibilidade-icone.png" width="40" alt=""> | [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/README.md) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. | Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) |

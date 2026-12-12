@@ -8,7 +8,7 @@ And, for Linux, writing archives to LTO tape.
 
 | | App | What it does | Requirements |
 |---|---|---|---|
-| <img src="assets/better-info-icone.png" width="40" alt=""> | [BetterInfo](better-info/README-EN.md) | The technical sheet of any media file: summary, comparison, delivery checks and loudness, built on MediaInfoLib. | Apple silicon Mac · macOS 13 (Ventura) or later |
+| <img src="assets/better-info-icone.png" width="40" alt=""> | [BetterInfo](better-info/README-EN.md) | The technical sheet of any media file: summary, file comparison, loudness and PDF report, built on MediaInfoLib. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/dcp-tools-icone.png" width="40" alt=""> | [DCP Tools](dcp-tools/README-EN.md) | Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13) and .srt/.vtt subtitles as SMPTE XML. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/dcp-validator-icone.png" width="40" alt=""> | [DCP Validator](dcp-validator/README-EN.md) | Tests a finished DCP with more than 40 checks and writes a PDF report. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/dcpomatic-acessibilidade-icone.png" width="40" alt=""> | [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/README-EN.md) | Adds sign language and audio description to the DCP-o-matic 2 Player. | Apple silicon (macOS 11+) or Intel (macOS 13+) Mac |

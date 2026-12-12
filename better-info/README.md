@@ -2,7 +2,7 @@
 
 # BetterInfo
 
-**A ficha técnica de qualquer arquivo de mídia: resumo, comparação, conferência de entrega e loudness, sobre a MediaInfoLib.**
+**A ficha técnica de qualquer arquivo de mídia: resumo, comparação entre arquivos, loudness e relatório em PDF, sobre a MediaInfoLib.**
 
 [English](README-EN.md) · [Guia completo](guia/LEIA-ME.md) · [Histórico de versões](CHANGELOG.md)
 
@@ -14,9 +14,8 @@
 - A Árvore com todos os campos do MediaInfo e o texto clássico, para quem quer tudo
 - Vários arquivos numa tabela com as colunas à escolha; pastas de DCP e IMF lidas pela CPL
 - Comparar arquivos lado a lado, com as diferenças em destaque
-- Conferir contra uma especificação de entrega: 8 predefinições ★ (ProRes, Web, HDR10, XDCAM, BWF, EBU R128, ATSC A/85) e as suas próprias
 - Loudness EBU R128 (integrado, LRA, true peak), com o programa medido junto quando o áudio vem em faixas mono
-- Relatório em PDF, HTML, CSV, JSON ou texto
+- Relatório em PDF (uma página A4 por arquivo), HTML, CSV, JSON ou texto
 - Botão direito no Finder: *Ações Rápidas → Ver no BetterInfo*; também funciona pelo Terminal
 
 ## Baixar e instalar
