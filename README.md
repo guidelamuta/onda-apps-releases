@@ -1,13 +1,14 @@
 # Onda Apps
 
 Ferramentas de finalização para macOS: DCP, acessibilidade, DVD, conformação de
-timelines, QC de entregas e créditos rolando. Gratuitas, com atualização automática.
+timelines, QC de entregas, créditos rolando e a ficha técnica de mídia. Gratuitas, com atualização automática.
 E, para Linux, a gravação de arquivos em fita LTO.
 
 [English](README-EN.md)
 
 | | App | O que faz | Requisitos |
 |---|---|---|---|
+| <img src="assets/better-info-icone.png" width="40" alt=""> | [BetterInfo](better-info/README.md) | A ficha técnica de qualquer arquivo de mídia: resumo, comparação, conferência de entrega e loudness, sobre a MediaInfoLib. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/dcp-tools-icone.png" width="40" alt=""> | [DCP Tools](dcp-tools/README.md) | Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13) e legendas .srt/.vtt em XML SMPTE. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/dcp-validator-icone.png" width="40" alt=""> | [DCP Validator](dcp-validator/README.md) | Testa um DCP pronto com mais de 40 verificações e gera um relatório em PDF. | Mac com chip Apple · macOS 13 (Ventura) ou mais novo |
 | <img src="assets/dcpomatic-acessibilidade-icone.png" width="40" alt=""> | [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/README.md) | Acrescenta Libras e audiodescrição ao DCP-o-matic 2 Player. | Mac com chip Apple (macOS 11+) ou Intel (macOS 13+) |
@@ -46,7 +47,7 @@ O TARtoTAPE (Linux) não se atualiza sozinho nem acessa a internet: baixe a vers
 ## Apoie
 
 Os apps são gratuitos. Se eles ajudam no seu trabalho, você pode apoiar o desenvolvimento com um café:
-[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator, TARtoTAPE e XML Conformer). O DCP-o-matic
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (BetterInfo, DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator, TARtoTAPE e XML Conformer). O DCP-o-matic
 Player Patcher funciona sobre o DCP-o-matic, que é gratuito e feito por voluntários: para ele, apoie o autor do
 Player em [dcpomatic.com/donate](https://dcpomatic.com/donate).
 

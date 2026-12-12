@@ -1,13 +1,14 @@
 # Onda Apps
 
 Post-production finishing tools for macOS: DCP, accessibility, DVD, timeline
-conforming, delivery QC and rolling credits. Free, with automatic updates.
+conforming, delivery QC, rolling credits and media technical sheets. Free, with automatic updates.
 And, for Linux, writing archives to LTO tape.
 
 [Português](README.md)
 
 | | App | What it does | Requirements |
 |---|---|---|---|
+| <img src="assets/better-info-icone.png" width="40" alt=""> | [BetterInfo](better-info/README-EN.md) | The technical sheet of any media file: summary, comparison, delivery checks and loudness, built on MediaInfoLib. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/dcp-tools-icone.png" width="40" alt=""> | [DCP Tools](dcp-tools/README-EN.md) | Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13) and .srt/.vtt subtitles as SMPTE XML. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/dcp-validator-icone.png" width="40" alt=""> | [DCP Validator](dcp-validator/README-EN.md) | Tests a finished DCP with more than 40 checks and writes a PDF report. | Apple silicon Mac · macOS 13 (Ventura) or later |
 | <img src="assets/dcpomatic-acessibilidade-icone.png" width="40" alt=""> | [DCP-o-matic Player Patcher](dcpomatic-acessibilidade/README-EN.md) | Adds sign language and audio description to the DCP-o-matic 2 Player. | Apple silicon (macOS 11+) or Intel (macOS 13+) Mac |
@@ -46,7 +47,7 @@ TARtoTAPE (Linux) does not update itself or go online: download the new version 
 ## Support
 
 The apps are free. If they help your work, you can support their development with a coffee:
-[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator, TARtoTAPE and XML Conformer).
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (BetterInfo, DCP Tools, DCP Validator, DVD Digitizer, QC Validator, Rolling Creator, TARtoTAPE and XML Conformer).
 DCP-o-matic Player Patcher builds on DCP-o-matic, which is free and made by volunteers: for it, support the
 Player's author at [dcpomatic.com/donate](https://dcpomatic.com/donate).
 
