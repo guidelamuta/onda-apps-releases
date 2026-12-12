@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>BetterInfo</title>
+    <language>pt-BR</language>
+    <item>
+      <title>BetterInfo 2026.12.12</title>
+      <pubDate>Sat, 12 Dec 2026 04:03:25 +0000</pubDate>
+      <sparkle:version>2026.12.12</sparkle:version>
+      <sparkle:shortVersionString>2026.12.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Primeira versão do BetterInfo: a ficha técnica de qualquer arquivo de mídia, lida pela MediaInfoLib.</li>
+<li>Resumo em linguagem de finalização (codec e perfil, frame rate exato, varredura, cor e HDR, timecode e rolo, mapa de áudio canal por canal, legendas), além da Árvore com todos os campos do MediaInfo e o texto clássico.</li>
+<li>Vários arquivos numa tabela com colunas à escolha; DCP e IMF lidos pela CPL.</li>
+<li>Comparar arquivos lado a lado, com as diferenças em destaque.</li>
+<li>Conferir contra uma especificação de entrega: 8 predefinições ★ (ProRes, Web, HDR10, XDCAM, BWF, EBU R128, ATSC A/85) e as suas próprias.</li>
+<li>Loudness EBU R128 (integrado, LRA, true peak), com o programa medido junto quando o áudio vem em faixas mono.</li>
+<li>Relatório em PDF, HTML, CSV, JSON ou texto.</li>
+<li>Botão direito no Finder: Ações Rápidas → Ver no BetterInfo. Também funciona pelo Terminal.</li>
+<li>Esta é a **2026.12.12**, de 12 de dezembro de 2026.</li>
+</ul>
+<ul>
+<li>*First release of BetterInfo: the technical sheet of any media file, read by MediaInfoLib.*</li>
+<li>*A summary in finishing terms (codec and profile, exact frame rate, scan, colour and HDR, timecode and reel, the audio map channel by channel, subtitles), plus the Tree with every MediaInfo field and the classic text.*</li>
+<li>*Many files in one table with the columns you pick; DCP and IMF read through the CPL.*</li>
+<li>*Compare files side by side, with the differences highlighted.*</li>
+<li>*Check against a delivery spec: 8 ★ presets (ProRes, Web, HDR10, XDCAM, BWF, EBU R128, ATSC A/85) and your own.*</li>
+<li>*EBU R128 loudness (integrated, LRA, true peak), with the programme measured together when the audio comes as mono tracks.*</li>
+<li>*Report as PDF, HTML, CSV, JSON or text.*</li>
+<li>*Right-click in Finder: Quick Actions → Show in BetterInfo. It also works from Terminal.*</li>
+<li>*This is **2026.12.12**, from December 12, 2026.*</li>
+</ul>
+<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
+<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.12/better-info-2026.12.12.dmg" length="7166151" type="application/octet-stream"
+                 sparkle:edSignature="n/sREbZ0vpmuxePdiu0BWycAJ2Tg66xPPTzQZQD5Gn921/N95GPwG0kOMXiJu1lA8Q+KtLzk7/LsTqlx392ZDw=="/>
+    </item>
+  </channel>
+</rss>
