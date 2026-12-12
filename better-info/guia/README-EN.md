@@ -10,8 +10,8 @@ frame rate (23.976 = 24000/1001), scan, sampling, colour (Rec.709, Rec.2020 PQ�
 the audio map channel by channel, and the subtitles. Underneath it all, the complete MediaInfo is still
 there, field by field, along with the classic text to copy.
 
-It also reads many files at once into a table, compares files side by side, checks them against a delivery
-spec, measures loudness (EBU R128) and saves the report as PDF, HTML, CSV, JSON or text.
+It also reads many files at once into a table, compares files side by side, measures
+loudness (EBU R128) and saves the report as PDF, HTML, CSV, JSON or text.
 
 ---
 
@@ -42,7 +42,7 @@ of the window.
 ## How to use
 
 Drag files or folders into the window or onto the Dock icon, or use **⌘O**. Folders are searched for media
-files; a DCP or IMF folder is read through its CPL. The window has five pages in the sidebar (⌘1 to ⌘5),
+files; a DCP or IMF folder is read through its CPL. The window has four pages in the sidebar (⌘1 to ⌘4),
 in work order:
 
 1. **Files:** the table, one file per row. **Columns** picks what shows (codec, resolution, fps, colour,
@@ -52,13 +52,12 @@ in work order:
      shorter than the video, audio not at 48 kHz…) and the cards: File, Timecode, Video, HDR, Audio map,
      each audio track with its channels (L R C LFE Ls Rs), Subtitles, Chapters and Loudness.
    - **Tree:** every MediaInfo field, searchable. **Complete** shows every parameter. Right-click a field
-     to copy its value or make a check rule from it.
+     to copy its value.
    - **Text:** MediaInfo's classic text (and the JSON), to copy.
 3. **Compare:** two or more files side by side (the ones picked in the table, or all), with the
    differences in orange. **Summary** compares the cards; **All fields**, the whole MediaInfo. **Only
    differences** hides what matches.
-4. **Check:** checks the files against a spec (see below).
-5. **Report:** saves the sheet as PDF or HTML and the data as CSV, JSON or text.
+4. **Report:** saves the sheet as PDF or HTML and the data as CSV, JSON or text.
 
 **Save report…** (⌘↩), at the bottom, saves the PDF from any page.
 
@@ -68,27 +67,13 @@ With the app in **Applications**, right-click a video (or a folder) in Finder an
 Show in BetterInfo** (on some macOS versions it is under **Services**). If it isn't there, turn it on in
 **System Settings → Keyboard → Keyboard Shortcuts → Services → Files and Folders**.
 
-## Check
-
-A spec is a list of rules on MediaInfo fields: "Video · Width equal to 1920", "Audio · SamplingRate equal
-to 48000", "General · Loudness_Integrated between −24 and −22". Turn on **Check the files** and pick a preset:
-
-- **★ ProRes 422 HQ 1080p 23,976**, **★ ProRes 4444**, **★ Web H.264 1080p**, **★ HDR10 UHD**,
-  **★ XDCAM HD422 1080i 29,97**, **★ Som BWF 48 kHz / 24 bits**: what the format defines.
-- **★ Loudness EBU R128 (−23 LUFS)** and **★ Loudness ATSC A/85 (−24 LKFS)**: measure loudness first.
-
-Change, delete or add rules (or make them from the Tree) and click **Save…** to keep your own. When the
-rules no longer match the chosen preset, it shows as **Custom**. Each rule is an **Error** or a **Warning**
-and checks **every track**, **the first track** or **any track** of that kind.
-
-The result shows on the Check page, in a table column, at the top of the Summary and in the report.
 
 ## Loudness
 
 **Measure loudness** (⌘L, or the button on the Loudness card) measures integrated loudness (LUFS), loudness
 range (LRA) and true peak (dBTP) of every audio track, per EBU R128 / ITU-R BS.1770. When the audio comes
 as separate mono tracks (2 or 6), the app also measures the programme together, as stereo or 5.1
-(L R C LFE Ls Rs); the check uses that measurement.
+(L R C LFE Ls Rs).
 
 ## From Terminal
 
@@ -98,17 +83,13 @@ The same app works without the window:
 /Applications/BetterInfo.app/Contents/MacOS/BetterInfo --summary file.mov
 /Applications/BetterInfo.app/Contents/MacOS/BetterInfo --json files…
 /Applications/BetterInfo.app/Contents/MacOS/BetterInfo --csv folder/*.mxf > table.csv
-/Applications/BetterInfo.app/Contents/MacOS/BetterInfo --check "ProRes 422 HQ 1080p 23,976" files…
 ```
 
 It takes files and folders: a DCP or IMF folder is read through its CPL, as in the window; other folders are
-searched for media files. `--text` gives MediaInfo's text (`--complete` with every field), `--lang en` prints in English. `--check`
-takes a preset name or a `.json` file and exits with code 1 when any file has an error, for scripts.
+searched for media files. `--text` gives MediaInfo's text (`--complete` with every field), `--lang en` prints in English.
 
 ## Where files are kept
 
-- **Check presets:** `Documents/BetterInfo/Presets`, one `.json` file each (you can copy, send and edit
-  them). **Open the folder**, on the Check page, opens it.
 - **FFmpeg** (loudness): in the Onda Apps' shared folder, `~/Library/Application Support/Onda Apps/Componentes`.
   Settings shows and deletes it.
 - Reports and exports go wherever you choose (or to the output folder in Settings).

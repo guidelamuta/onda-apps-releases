@@ -1,5 +1,20 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.12-2 — 2026-12-12
+
+- A página Conferir saiu do app; o Comparar continua.
+- Ficha mais compacta: cartões em colunas que se encaixam sem buracos, o detalhe na mesma linha do valor, quadros menores. Um arquivo comum cabe numa tela só.
+- Relatório em PDF com uma página A4 por arquivo (mais o índice), com o loudness numa tabela.
+- O idioma das faixas de áudio e legenda aparece em português ("Português", "Inglês").
+- Corrigido: com vários arquivos lidos ao mesmo tempo, o texto completo do MediaInfo de um arquivo podia se misturar com o de outro (aparecia em "Todos os campos" do relatório).
+- Esta é a **2026.12.12-2**, de 12 de dezembro de 2026.
+- *The Check page was removed from the app; Compare stays.*
+- *A more compact Sheet: cards in columns that fit together with no gaps, the detail on the same line as the value, smaller frames. A typical file fits on one screen.*
+- *PDF report with one A4 page per file (plus the index), with loudness in a table.*
+- *Audio and subtitle track languages show in the app's language.*
+- *Fixed: when several files were read at once, one file's full MediaInfo text could mix with another's (it showed in the report's "All fields").*
+- *This is **2026.12.12-2**, from December 12, 2026.*
+
 ## 2026.12.12 — 2026-12-12
 
 - Primeira versão do BetterInfo: a ficha técnica de qualquer arquivo de mídia, lida pela MediaInfoLib.

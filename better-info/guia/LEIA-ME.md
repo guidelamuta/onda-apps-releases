@@ -10,8 +10,8 @@ exato (23,976 = 24000/1001), varredura, amostragem, cor (Rec.709, Rec.2020 PQ…
 o mapa de áudio canal por canal e as legendas. Embaixo de tudo continua o MediaInfo completo, campo por
 campo, e o texto clássico para copiar.
 
-Ele também lê vários arquivos de uma vez numa tabela, compara arquivos lado a lado, confere contra uma
-especificação de entrega, mede o loudness (EBU R128) e salva a ficha em PDF, HTML, CSV, JSON ou texto.
+Ele também lê vários arquivos de uma vez numa tabela, compara arquivos lado a lado, mede o
+loudness (EBU R128) e salva a ficha em PDF, HTML, CSV, JSON ou texto.
 
 ---
 
@@ -43,8 +43,8 @@ no alto da janela.
 ## Como usar
 
 Arraste arquivos ou pastas para a janela, para o ícone no Dock, ou use **⌘O**. Pastas são vasculhadas
-atrás de arquivos de mídia; uma pasta de DCP ou de IMF é lida pela CPL. A janela tem cinco páginas na
-barra lateral (⌘1 a ⌘5), na ordem do trabalho:
+atrás de arquivos de mídia; uma pasta de DCP ou de IMF é lida pela CPL. A janela tem quatro páginas na
+barra lateral (⌘1 a ⌘4), na ordem do trabalho:
 
 1. **Arquivos:** a tabela, um arquivo por linha. Em **Colunas** você escolhe o que aparece (codec,
    resolução, fps, cor, timecode, áudio, loudness…). Dois cliques abrem a ficha; ⌘ e ⇧ escolhem vários.
@@ -53,13 +53,12 @@ barra lateral (⌘1 a ⌘5), na ordem do trabalho:
      mais curto que o vídeo, áudio fora de 48 kHz…) e os cartões: Arquivo, Timecode, Vídeo, HDR, Mapa
      de áudio, cada faixa de áudio com os canais (L R C LFE Ls Rs), Legendas, Capítulos e Loudness.
    - **Árvore:** todos os campos do MediaInfo, com busca. **Completo** mostra todos os parâmetros.
-     Botão direito num campo copia o valor ou cria uma regra de conferência com ele.
+     Botão direito num campo copia o valor.
    - **Texto:** o texto clássico do MediaInfo (e o JSON), para copiar.
 3. **Comparar:** dois ou mais arquivos lado a lado (os escolhidos na tabela, ou todos), com as diferenças
    em laranja. **Resumo** compara os cartões; **Todos os campos**, o MediaInfo inteiro. **Só as
    diferenças** esconde o que é igual.
-4. **Conferir:** confere os arquivos contra uma especificação (veja abaixo).
-5. **Relatório:** salva a ficha em PDF ou HTML e os dados em CSV, JSON ou texto.
+4. **Relatório:** salva a ficha em PDF ou HTML e os dados em CSV, JSON ou texto.
 
 **Salvar relatório…** (⌘↩), no canto de baixo, salva o PDF de qualquer página.
 
@@ -69,28 +68,12 @@ Com o app em **Applications**, clique com o botão direito num vídeo (ou numa p
 **Ações Rápidas → Ver no BetterInfo** (em algumas versões do macOS fica em **Serviços**). Se não aparecer,
 ligue em **Ajustes do Sistema → Teclado → Atalhos de Teclado → Serviços → Arquivos e Pastas**.
 
-## Conferir
-
-Uma especificação é uma lista de regras sobre os campos do MediaInfo: "Vídeo · Width igual a 1920",
-"Áudio · SamplingRate igual a 48000", "Geral · Loudness_Integrated entre −24 e −22". Ligue **Conferir os
-arquivos** e escolha uma predefinição:
-
-- **★ ProRes 422 HQ 1080p 23,976**, **★ ProRes 4444**, **★ Web H.264 1080p**, **★ HDR10 UHD**,
-  **★ XDCAM HD422 1080i 29,97**, **★ Som BWF 48 kHz / 24 bits**: o que o formato define.
-- **★ Loudness EBU R128 (−23 LUFS)** e **★ Loudness ATSC A/85 (−24 LKFS)**: medem o loudness antes.
-
-Mude, apague ou acrescente regras (ou crie pela Árvore) e clique em **Salvar…** para guardar a sua. Quando
-as regras deixam de bater com a predefinição escolhida, ela aparece como **Customizada**. Cada regra é
-**Erro** ou **Aviso** e confere **todas as faixas**, **a primeira** ou **alguma faixa** daquele tipo.
-
-O resultado aparece na página Conferir, numa coluna da tabela, no alto do Resumo e no relatório.
 
 ## Loudness
 
 **Medir loudness** (⌘L, ou o botão no cartão Loudness) mede integrado (LUFS), faixa de loudness (LRA) e
 true peak (dBTP) de cada faixa de áudio, pela EBU R128 / ITU-R BS.1770. Quando o áudio vem em faixas mono
-separadas (2 ou 6), o app mede também o programa junto, como estéreo ou 5.1 (L R C LFE Ls Rs); é essa
-medida que a conferência usa.
+separadas (2 ou 6), o app mede também o programa junto, como estéreo ou 5.1 (L R C LFE Ls Rs).
 
 ## Pelo Terminal
 
@@ -100,18 +83,13 @@ O mesmo app funciona sem janela:
 /Applications/BetterInfo.app/Contents/MacOS/BetterInfo --summary arquivo.mov
 /Applications/BetterInfo.app/Contents/MacOS/BetterInfo --json arquivos…
 /Applications/BetterInfo.app/Contents/MacOS/BetterInfo --csv pasta/*.mxf > tabela.csv
-/Applications/BetterInfo.app/Contents/MacOS/BetterInfo --check "ProRes 422 HQ 1080p 23,976" arquivos…
 ```
 
 Aceita arquivos e pastas: uma pasta de DCP ou IMF é lida pela CPL, como na janela; outras pastas são vasculhadas
-atrás de arquivos de mídia. `--text` dá o texto do MediaInfo (`--complete` com todos os campos), `--lang en` sai em inglês. O
-`--check` aceita o nome de uma predefinição ou um arquivo `.json` e sai com código 1 quando algum arquivo
-tem erro, para usar em scripts.
+atrás de arquivos de mídia. `--text` dá o texto do MediaInfo (`--complete` com todos os campos), `--lang en` sai em inglês.
 
 ## Onde ficam os arquivos
 
-- **Predefinições de conferência:** `Documentos/BetterInfo/Presets`, uma por arquivo `.json` (dá para
-  copiar, mandar para alguém e editar). **Abrir a pasta**, na página Conferir, abre ali.
 - **FFmpeg** (loudness): na pasta comum dos Onda Apps, `~/Library/Application Support/Onda Apps/Componentes`.
   Os Ajustes mostram e apagam.
 - Relatórios e exportações vão para onde você escolher (ou para a pasta de saída dos Ajustes).

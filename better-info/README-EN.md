@@ -21,7 +21,7 @@
 
 ## Download and install
 
-- **Download:** [version 2026.12.12 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.12/better-info-2026.12.12.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/zz-better-info-v2026.12.12)
+- **Download:** [version 2026.12.12-2 (.dmg)](https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.12-2/better-info-2026.12.12-2.dmg) · [release page](https://github.com/guidelamuta/onda-apps-releases/releases/tag/zz-better-info-v2026.12.12-2)
 - **Requirements:** Apple silicon Mac · macOS 13 (Ventura) or later
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14 or earlier, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/BetterInfo.app"`. [Step by step](../README-EN.md#install)
 - **Updates:** automatic, from the app menu → *Check for Updates…*
