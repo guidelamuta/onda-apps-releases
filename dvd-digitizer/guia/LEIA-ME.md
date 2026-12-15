@@ -173,6 +173,9 @@ e **Ver quadros marcados** abre esses quadros para conferir a olho. Texturas fin
 (água, xadrez, texto) podem gerar alarme falso. O arquivo só é mantido se a imagem tiver a duração
 esperada e a mesma duração do som.
 
+Com o [BetterInfo](https://github.com/guidelamuta/onda-apps-releases) instalado, o rodapé mostra também
+**Ver no BetterInfo**, que abre a ficha técnica completa do arquivo convertido.
+
 ## Motores de alta qualidade (opcionais)
 
 Sem eles, o app usa o FFmpeg. Com eles, a imagem fica melhor:

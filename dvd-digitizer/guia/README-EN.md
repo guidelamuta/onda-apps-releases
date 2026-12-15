@@ -171,6 +171,9 @@ frames with motion around them** (a sign of judder). The list shows the time of 
 text) may cause false alarms. The file is only kept if the picture has the expected duration and
 the same duration as the sound.
 
+With [BetterInfo](https://github.com/guidelamuta/onda-apps-releases) installed, the footer also shows
+**Show in BetterInfo**, which opens the full technical sheet of the converted file.
+
 ## Optional high-quality engines
 
 Without them, the app uses FFmpeg. With them, the picture is better:
