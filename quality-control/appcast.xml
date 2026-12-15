@@ -4,35 +4,25 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.11-2</title>
-      <pubDate>Fri, 11 Dec 2026 21:10:18 +0000</pubDate>
-      <sparkle:version>2026.12.11.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.11-2</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.15</title>
+      <pubDate>Tue, 15 Dec 2026 16:42:19 +0000</pubDate>
+      <sparkle:version>2026.12.15</sparkle:version>
+      <sparkle:shortVersionString>2026.12.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Loudness**: EBU R128 (2023) e DPP agora são destinos separados; CST-RT-040 ganhou o limite de LRA 20; AGCOM e &quot;Disney 2.0&quot; saíram (sem alvo na fonte).</li>
-<li>**Alvos medidos pelo diálogo** (Netflix, Disney, ATSC) aparecem com * e, fora do alvo, viram Atenção, porque o app mede o programa inteiro. True peak acima do limite continua Erro.</li>
-<li>**Níveis de vídeo** pela EBU R103: 5–246 em 8 bits, contando acima de 1 % do quadro.</li>
-<li>**HDR sem metadado**: só para PQ (HDR10) e como Atenção; HLG não leva metadado estático.</li>
-<li>**Legenda para surdos (SDH)** conferida a 20 CPS, como nos guias da Netflix.</li>
-<li>Textos corrigidos: dual mono, idioma das faixas e Libras no DCP (ISDCF Doc 13).</li>
-<li>DPX: códigos que faltavam da ST 268:2014.</li>
-<li>Esta é a **2026.12.11-2**, de 11 de dezembro de 2026.</li>
+<li>**Ver no BetterInfo** no menu do botão direito de um arquivo de mídia e na lista de etiquetas de cor (aparece quando o BetterInfo está instalado).</li>
+<li>Texto que faltava em inglês (&quot;{0} bits&quot;).</li>
+<li>Esta é a **2026.12.15**, de 15 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Loudness**: EBU R128 (2023) and DPP are now separate destinations; CST-RT-040 gains its LRA 20 limit; AGCOM and &quot;Disney 2.0&quot; removed (no target in the source).*</li>
-<li>***Dialogue-measured targets** (Netflix, Disney, ATSC) are marked * and, when missed, give Attention, because the app measures the whole programme. True peak above the limit stays an Error.*</li>
-<li>***Video levels** follow EBU R103: 5–246 in 8-bit, counted above 1% of the frame.*</li>
-<li>***HDR without metadata**: PQ (HDR10) only, as Attention; HLG carries no static metadata.*</li>
-<li>***SDH subtitles** checked at 20 CPS, as in Netflix&#x27;s guides.*</li>
-<li>*Wording fixed: dual mono, track language and sign language in the DCP (ISDCF Doc 13).*</li>
-<li>*DPX: missing ST 268:2014 codes added.*</li>
-<li>*This is **2026.12.11-2**, from December 11, 2026.*</li>
+<li>***Show in BetterInfo** in a media file&#x27;s right-click menu and in the colour tag list (shown when BetterInfo is installed).*</li>
+<li>*A missing English text (&quot;{0} bits&quot;).*</li>
+<li>*This is **2026.12.15**, from December 15, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.11-2/quality-control-2026.12.11-2.dmg" length="19240877" type="application/octet-stream"
-                 sparkle:edSignature="+o5uE+YyaXN2KXhRXedpOP8MmmavAVStBICef3h1cnrLeWzm9FSGo4VcXztskymuxuJFxiSs/QY+iCNOed1sCg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.15/quality-control-2026.12.15.dmg" length="19247255" type="application/octet-stream"
+                 sparkle:edSignature="zdgWUQ2c/wXYtwNdivlsg8F9b58QWyamWc9qyAlaqrrPV3Z3Y8wsYn39AOe8GlGuid1TP1+q1OJMOuZ0DTEmAw=="/>
     </item>
   </channel>
 </rss>

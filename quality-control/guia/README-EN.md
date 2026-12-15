@@ -76,7 +76,8 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    With the keyboard: ↑ ↓ pick a finding and **1**, **2** and **3** decide (Fix, Tell client,
    Intentional), moving to the next. An alert that doesn't apply (false positive, a file that isn't part
    of the delivery)? Delete it with the trash button; **Restore deleted** brings it back. Right-click on
-   findings and files for Show in Finder, Copy TC, Copy path, Decide and more.
+   findings and files for Show in Finder, Copy TC, Copy path, Decide and more. With BetterInfo installed,
+   **Show in BetterInfo** opens the full technical sheet of a media file.
 5. **Review (⌘4):** the player opens paused on the finding's file and frame; when you play, the section loops, starting 2 s early.
    Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
    the note is tied to the TC (or to the section between I and O), with the frame, and joins the

@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.15 — 2026-12-15
+
+- **Ver no BetterInfo** no menu do botão direito de um arquivo de mídia e na lista de etiquetas de cor (aparece quando o BetterInfo está instalado).
+- Texto que faltava em inglês ("{0} bits").
+- Esta é a **2026.12.15**, de 15 de dezembro de 2026.
+- ***Show in BetterInfo** in a media file's right-click menu and in the colour tag list (shown when BetterInfo is installed).*
+- *A missing English text ("{0} bits").*
+- *This is **2026.12.15**, from December 15, 2026.*
+
 ## 2026.12.11-2 — 2026-12-11
 
 - **Loudness**: EBU R128 (2023) e DPP agora são destinos separados; CST-RT-040 ganhou o limite de LRA 20; AGCOM e "Disney 2.0" saíram (sem alvo na fonte).

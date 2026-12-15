@@ -77,7 +77,8 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    Pelo teclado: ↑ ↓ escolhem o achado e **1**, **2** e **3** decidem (Arrumar, Informar, Intencional),
    pulando para o próximo. Alerta que não vale (falso positivo, arquivo que não é da entrega)? Apague
    pela lixeira; **Restaurar apagados** traz de volta. O botão direito, nos achados e nos arquivos,
-   tem Mostrar no Finder, Copiar TC, Copiar caminho, Decidir e o resto.
+   tem Mostrar no Finder, Copiar TC, Copiar caminho, Decidir e o resto. Com o BetterInfo instalado,
+   **Ver no BetterInfo** abre a ficha técnica completa de um arquivo de mídia.
 5. **Revisão (⌘4):** o player abre pausado no arquivo e no frame do achado; ao tocar, o trecho fica em laço, começando 2 s antes.
    Revise, decida e passe ao próximo com ⌥→. Aperte **M** para anotar o que só o olho e o ouvido
    pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
