@@ -51,9 +51,12 @@ in work order:
    - **Summary:** frames from the file, notes (variable frame rate, video without colour tags, audio
      shorter than the video, audio not at 48 kHz…) and the cards: File, Timecode, Video, HDR, Audio map,
      each audio track with its channels (L R C LFE Ls Rs), Subtitles, Chapters and Loudness.
-   - **Tree:** every MediaInfo field, searchable. **Complete** shows every parameter. Right-click a field
-     to copy its value.
-   - **Text:** MediaInfo's classic text (and the JSON), to copy.
+     The **Fields** menu picks the lines the cards show (the report follows the same choice);
+     right-click a line → **Hide this field**. **Back to default** shows everything again.
+   - **Tree:** every MediaInfo field, one section per track that opens and closes with a click
+     (**Expand all** / **Collapse all**). The search filters and highlights. **Complete** shows every
+     parameter. Right-click a field to copy its value.
+   - **Text:** MediaInfo's classic text, one section per track, to copy whole, by section or as JSON.
 3. **Compare:** two or more files side by side (the ones picked in the table, or all), with the
    differences in orange. **Summary** compares the cards; **All fields**, the whole MediaInfo. **Only
    differences** hides what matches.
@@ -74,6 +77,17 @@ Show in BetterInfo** (on some macOS versions it is under **Services**). If it is
 range (LRA) and true peak (dBTP) of every audio track, per EBU R128 / ITU-R BS.1770. When the audio comes
 as separate mono tracks (2 or 6), the app also measures the programme together, as stereo or 5.1
 (L R C LFE Ls Rs).
+
+## Black and silence
+
+**Find black and silence** (⌘B, or **Analyse** on the Black and silence card) runs the file through FFmpeg
+and shows, in the file's own timecode:
+- **Picture in** and **Picture out**: the first and last frame with picture (after the black at the head and
+  before the black at the tail);
+- **Black inside**: black frames inside the programme, from 1 frame (⚠︎);
+- **Silence**: stretches with every track below −60 dBFS for half a second or more.
+
+The result goes into the report (PDF, HTML, JSON) and can be a column of the table and the CSV.
 
 ## From Terminal
 

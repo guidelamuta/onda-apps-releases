@@ -52,9 +52,13 @@ barra lateral (⌘1 a ⌘4), na ordem do trabalho:
    - **Resumo:** quadros do arquivo, observações (frame rate variável, vídeo sem etiqueta de cor, áudio
      mais curto que o vídeo, áudio fora de 48 kHz…) e os cartões: Arquivo, Timecode, Vídeo, HDR, Mapa
      de áudio, cada faixa de áudio com os canais (L R C LFE Ls Rs), Legendas, Capítulos e Loudness.
-   - **Árvore:** todos os campos do MediaInfo, com busca. **Completo** mostra todos os parâmetros.
-     Botão direito num campo copia o valor.
-   - **Texto:** o texto clássico do MediaInfo (e o JSON), para copiar.
+     O menu **Campos** escolhe as linhas que aparecem nos cartões (o relatório segue a mesma escolha);
+     botão direito numa linha → **Ocultar este campo**. **Voltar ao padrão** mostra tudo de novo.
+   - **Árvore:** todos os campos do MediaInfo, uma seção por faixa, que abre e fecha com um clique
+     (**Abrir tudo** / **Fechar tudo**). A busca filtra e destaca. **Completo** mostra todos os
+     parâmetros. Botão direito num campo copia o valor.
+   - **Texto:** o texto clássico do MediaInfo, uma seção por faixa, para copiar inteiro, por seção ou
+     como JSON.
 3. **Comparar:** dois ou mais arquivos lado a lado (os escolhidos na tabela, ou todos), com as diferenças
    em laranja. **Resumo** compara os cartões; **Todos os campos**, o MediaInfo inteiro. **Só as
    diferenças** esconde o que é igual.
@@ -74,6 +78,17 @@ ligue em **Ajustes do Sistema → Teclado → Atalhos de Teclado → Serviços �
 **Medir loudness** (⌘L, ou o botão no cartão Loudness) mede integrado (LUFS), faixa de loudness (LRA) e
 true peak (dBTP) de cada faixa de áudio, pela EBU R128 / ITU-R BS.1770. Quando o áudio vem em faixas mono
 separadas (2 ou 6), o app mede também o programa junto, como estéreo ou 5.1 (L R C LFE Ls Rs).
+
+## Preto e silêncio
+
+**Procurar preto e silêncio** (⌘B, ou **Analisar** no cartão Preto e silêncio) passa o arquivo pelo FFmpeg e
+mostra, em timecode do próprio arquivo:
+- **Imagem entra** e **Imagem sai**: o primeiro e o último quadro com imagem (depois do preto da cabeça e
+  antes do preto do rabo);
+- **Preto no meio**: quadros pretos dentro do programa, a partir de 1 quadro (⚠︎);
+- **Silêncio**: trechos com todas as faixas abaixo de −60 dBFS por meio segundo ou mais.
+
+O resultado entra no relatório (PDF, HTML, JSON) e pode virar coluna da tabela e do CSV.
 
 ## Pelo Terminal
 

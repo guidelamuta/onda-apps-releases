@@ -1,5 +1,20 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.15 — 2026-12-15
+
+- Árvore com seções que abrem e fecham, e busca que destaca o que achou; o Texto também vem em seções.
+- Menu Campos: escolha o que aparece no Resumo; o relatório segue a escolha.
+- Preto e silêncio (⌘B): onde a imagem entra e sai, preto no meio do programa e trechos de silêncio, com timecode; no cartão, no PDF/HTML/JSON e em colunas do CSV.
+- DCP e IMF: loudness e preto e silêncio pedem os arquivos MXF (a CPL sozinha não tem o áudio e a imagem).
+- Corrigido: cancelar a medição de loudness num momento exato podia fechar o app.
+- Esta é a **2026.12.15**, de 15 de dezembro de 2026.
+- *Tree with sections that open and close, and a search that highlights what it finds; the Text also comes in sections.*
+- *Fields menu: pick what shows in the Summary; the report follows the choice.*
+- *Black and silence (⌘B): where the picture starts and ends, black inside the programme and silent stretches, with timecode; on the card, in PDF/HTML/JSON and as CSV columns.*
+- *DCP and IMF: loudness and black and silence need the MXF files (the CPL alone has no audio or picture).*
+- *Fixed: cancelling the loudness measurement at an exact moment could close the app.*
+- *This is **2026.12.15**, from December 15, 2026.*
+
 ## 2026.12.12-2 — 2026-12-12
 
 - A página Conferir saiu do app; o Comparar continua.
