@@ -42,7 +42,7 @@ Os apps se atualizam sozinhos: procuram versão nova uma vez por dia (ou pelo me
 *Verificar atualizações…*). Cada atualização é assinada (EdDSA), e o app só instala o que tiver a assinatura
 da Onda. A pasta de cada app tem o `appcast.xml` que ele consulta e o histórico de versões.
 
-O TARtoTAPE (Linux) não se atualiza sozinho nem acessa a internet: baixe a versão nova e rode `bash instalar.sh` de novo.
+O TARtoTAPE (Linux) não se atualiza sozinho: ele só avisa quando há versão nova; baixe-a e rode `bash instalar.sh` de novo.
 
 ## Apoie
 

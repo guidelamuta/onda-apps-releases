@@ -1,5 +1,31 @@
 # TARtoTAPE — histórico de versões / version history
 
+## 2026.12.15 — 2026-12-15
+
+- Nova aba Biblioteca: todas as gravações desta máquina com a situação de cada uma (válida, regravada depois, invalidada, FAIL), o cartucho, a vida útil e a entrega anotada, mais a busca “em qual fita está este arquivo?”.
+- Formatos extras à escolha: manifesto MD5, além do SHA-256, e metadados técnicos dos vídeos e áudios pelo mediainfo (txt e json na fita, resumo na folha de leitura e no dossiê).
+- Filtro de arquivos de sistema, ligado por padrão: `.DS_Store`, `._*`, `Thumbs.db` e semelhantes ficam fora da fita, e a lista do que ficou de fora vai para a pasta do trabalho.
+- Memória intermediária opcional (1, 2 ou 4 GiB) para quando a origem é mais lenta que o drive.
+- Porcentagem, velocidade e tempo restante também ao verificar, listar e restaurar.
+- Se algum arquivo da pasta mudar, sumir ou aparecer durante a gravação, o resultado é FAIL, com a lista em `origem_alterada.txt`.
+- Linha de comando completa: invalidar, folha, biblioteca, buscar e entrega. Durante gravar, verificar, listar, restaurar e invalidar o computador não entra em suspensão.
+- Invalidar a fita pela interface marca a gravação daquele cartucho, mesmo de outro dia. A confirmação para sobrescrever vale só para o cartucho que você viu.
+- O instalador agora instala também o mediainfo.
+- Testado no drive LTO-9 real: gravação, verificação, restauração e leitura à mão com tar e sha256sum.
+- Esta é a **2026.12.15**, de 15 de dezembro de 2026.
+
+- *New Library tab: every write made on this machine with its status (valid, rewritten later, invalidated, FAIL), the cartridge, its remaining life and the recorded delivery, plus a “which tape holds this file?” search.*
+- *Optional extra formats: an MD5 manifest in addition to SHA-256, and technical metadata for video and audio from mediainfo (txt and json on the tape, a summary on the reading sheet and in the dossier).*
+- *System-file filter, on by default: `.DS_Store`, `._*`, `Thumbs.db` and the like stay off the tape, and the list of what was left out goes in the job folder.*
+- *Optional memory buffer (1, 2 or 4 GiB) for when the source is slower than the drive.*
+- *Percentage, speed and time remaining also when verifying, listing and restoring.*
+- *If any file in the folder changes, disappears or appears during the write, the result is FAIL, with the list in `origem_alterada.txt`.*
+- *Complete command line: invalidar, folha, biblioteca, buscar and entrega. While writing, verifying, listing, restoring and invalidating, the computer does not go to sleep.*
+- *Invalidating the tape from the interface marks that cartridge's write, even one from another day. The overwrite confirmation only applies to the cartridge you saw.*
+- *The installer now also installs mediainfo.*
+- *Tested on the real LTO-9 drive: writing, verification, restoring and reading by hand with tar and sha256sum.*
+- *This is **2026.12.15**, from December 15, 2026.*
+
 ## 2026.12.11 — 2026-12-11
 
 - Com a interface em português, os botões das janelas de confirmação aparecem como Sim e Não.

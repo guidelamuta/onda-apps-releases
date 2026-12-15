@@ -42,7 +42,7 @@ The apps update themselves: they look for a new version once a day (or from the 
 Updates…*). Every update is signed (EdDSA) and the app only installs what carries Onda's signature. Each app's
 folder holds the `appcast.xml` it checks and the version history.
 
-TARtoTAPE (Linux) does not update itself or go online: download the new version and run `bash instalar.sh` again.
+TARtoTAPE (Linux) does not update itself: it only tells you when there is a new version; download it and run `bash instalar.sh` again.
 
 ## Support
 
