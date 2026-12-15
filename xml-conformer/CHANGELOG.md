@@ -1,5 +1,12 @@
 # XML Conformer — histórico de versões / version history
 
+## 2026.12.15 — 2026-12-15
+
+- **Ver as mídias no BetterInfo**: abre a ficha técnica das mídias da timeline convertida; acima de 20 arquivos, pergunta antes (aparece quando o BetterInfo está instalado).
+- Esta é a **2026.12.15**, de 15 de dezembro de 2026.
+- ***Show the media in BetterInfo**: opens the technical sheet of the converted timeline's media; above 20 files it asks first (shown when BetterInfo is installed).*
+- *This is **2026.12.15**, from December 15, 2026.*
+
 ## 2026.12.9-2 — 2026-12-09
 
 - **Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.

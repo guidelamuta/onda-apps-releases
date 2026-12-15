@@ -53,7 +53,7 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
 3. Clique em **Converter** (⌘↩). O rodapé mostra a etapa, a porcentagem e o tempo que falta, e o ícone do Dock mostra a porcentagem (e um ✓ se terminar com o app em segundo plano). Durante a conversão o botão vira **Cancelar** (⌘.): para na hora, encerra os ffmpeg em andamento e mantém o que já foi gravado (a timeline em andamento não é gravada). Ao lado da origem (ou na pasta escolhida) aparecem:
    - `<nome>_RESOLVE.xml`, que é o arquivo a importar no Resolve;
    - `<nome>_RESOLVE_relatorio.html` / `.json` / `.txt`, com as configurações do projeto, o passo a passo da importação e a lista do que conferir.
-   Ao terminar, o rodapé oferece o próximo passo: **Abrir no Resolve**, **Abrir relatório** e **Mostrar no Finder**. Se der erro, o Registro abre sozinho, rolado até o erro. Uma resolução ou janela digitada errada aparece em laranja embaixo do campo, antes de converter.
+   Ao terminar, o rodapé oferece o próximo passo: **Abrir no Resolve**, **Abrir relatório** e **Mostrar no Finder**. Com o BetterInfo instalado, **Ver as mídias no BetterInfo** abre a ficha técnica de cada mídia da timeline (acima de 20 arquivos, pergunta antes). Se der erro, o Registro abre sozinho, rolado até o erro. Uma resolução ou janela digitada errada aparece em laranja embaixo do campo, antes de converter.
 4. Clique em **Abrir no Resolve** (⇧⌘R, também no rodapé, na página Resultado e no menu de contexto da linha), ou faça à mão seguindo o passo a passo do relatório: configurações do projeto e depois File > Import > Timeline.
 
 ### Abrir no Resolve

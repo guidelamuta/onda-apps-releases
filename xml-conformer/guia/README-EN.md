@@ -55,7 +55,7 @@ whether to install it; it updates itself and opens again. To check right away: m
    - `<name>_RESOLVE.xml`, the file to import into Resolve;
    - `<name>_RESOLVE_relatorio.html` / `.json` / `.txt`, with the project settings, the import step-by-step and the list of what to check.
 
-   The footer's **Open** button goes to the report, the XML in Finder or the output folder.
+   The footer's **Open** button goes to the report, the XML in Finder or the output folder. With BetterInfo installed, **Show the media in BetterInfo** (on the result page) opens the technical sheet of each media file of the timeline (above 20 files it asks first).
 4. Click **Open in Resolve** (⇧⌘R, also in the footer, the Result page and the row's context menu), or do it by hand following the report's step-by-step: project settings and then File > Import > Timeline.
 
 ### Open in Resolve
