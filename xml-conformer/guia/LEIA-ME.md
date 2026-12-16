@@ -63,7 +63,7 @@ Importa o XML gerado no projeto aberto do DaVinci Resolve, já com as configura�
 - **Projeto sem timelines:** o app ajusta resolução, FPS, Input Scaling e **Mixed frame rate format = Final Cut Pro 7** antes de importar.
 - **Projeto com timelines no mesmo FPS:** a timeline entra com configuração própria (resolução e Input Scaling do XML); a resolução do projeto volta ao que era. Nome repetido ganha “ 2”, “ 3”…
 - **Projeto em outro FPS:** o Resolve não deixa mudar o FPS de um projeto com timelines, e a montagem sairia errada. O app pergunta se pode criar um projeto novo com o nome da timeline (salva o atual antes).
-- **Mídia sem acesso:** as que existem entram num bin com o nome da timeline; as que faltam ficam offline, prontas para o Relink Media.
+- **Mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Por isso o app lista as mídias que faltam e pergunta antes. O melhor é conectar o disco (ou usar a Pasta das brutas) e converter de novo; se importar mesmo assim, esses clipes ficam de fora e o registro diz quais.
 - **Renderizando:** se o Resolve estiver renderizando, o app não mexe em nada e pede para tentar depois.
 
 ### Projeto do Premiere (.prproj), timeline do Resolve (.drt) e EDL

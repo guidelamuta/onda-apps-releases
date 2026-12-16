@@ -1,5 +1,16 @@
 # XML Conformer — histórico de versões / version history
 
+## 2026.12.16 — 2026-12-16
+
+- **Abrir no Resolve, Input Scaling:** "Scale full frame with crop" e "Center crop with no resizing" agora chegam certos ao projeto e à timeline do Resolve (antes, o primeiro não era aplicado e o segundo virava o primeiro).
+- **Abrir no Resolve, mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Agora o app lista as mídias que faltam e pergunta antes de importar; se importar mesmo assim, o registro diz quais ficaram de fora.
+- Conferido no DaVinci Resolve 21.2.2.
+- Esta é a **2026.12.16**, de 16 de dezembro de 2026.
+- ***Open in Resolve, Input Scaling:** "Scale full frame with crop" and "Center crop with no resizing" now reach the Resolve project and timeline correctly (before, the first was not applied and the second became the first).*
+- ***Open in Resolve, media not reachable:** when importing by script, Resolve drops clips whose media doesn't exist (they don't come in offline). The app now lists the missing media and asks before importing; if you import anyway, the log names what was left out.*
+- *Checked in DaVinci Resolve 21.2.2.*
+- *This is **2026.12.16**, from December 16, 2026.*
+
 ## 2026.12.15 — 2026-12-15
 
 - **Ver as mídias no BetterInfo**: abre a ficha técnica das mídias da timeline convertida; acima de 20 arquivos, pergunta antes (aparece quando o BetterInfo está instalado).

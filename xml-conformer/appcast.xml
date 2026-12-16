@@ -4,23 +4,27 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 2026.12.15</title>
-      <pubDate>Tue, 15 Dec 2026 16:42:32 +0000</pubDate>
-      <sparkle:version>2026.12.15</sparkle:version>
-      <sparkle:shortVersionString>2026.12.15</sparkle:shortVersionString>
+      <title>XML Conformer 2026.12.16</title>
+      <pubDate>Wed, 16 Dec 2026 21:47:30 +0000</pubDate>
+      <sparkle:version>2026.12.16</sparkle:version>
+      <sparkle:shortVersionString>2026.12.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Ver as mídias no BetterInfo**: abre a ficha técnica das mídias da timeline convertida; acima de 20 arquivos, pergunta antes (aparece quando o BetterInfo está instalado).</li>
-<li>Esta é a **2026.12.15**, de 15 de dezembro de 2026.</li>
+<li>**Abrir no Resolve, Input Scaling:** &quot;Scale full frame with crop&quot; e &quot;Center crop with no resizing&quot; agora chegam certos ao projeto e à timeline do Resolve (antes, o primeiro não era aplicado e o segundo virava o primeiro).</li>
+<li>**Abrir no Resolve, mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Agora o app lista as mídias que faltam e pergunta antes de importar; se importar mesmo assim, o registro diz quais ficaram de fora.</li>
+<li>Conferido no DaVinci Resolve 21.2.2.</li>
+<li>Esta é a **2026.12.16**, de 16 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Show the media in BetterInfo**: opens the technical sheet of the converted timeline&#x27;s media; above 20 files it asks first (shown when BetterInfo is installed).*</li>
-<li>*This is **2026.12.15**, from December 15, 2026.*</li>
+<li>***Open in Resolve, Input Scaling:** &quot;Scale full frame with crop&quot; and &quot;Center crop with no resizing&quot; now reach the Resolve project and timeline correctly (before, the first was not applied and the second became the first).*</li>
+<li>***Open in Resolve, media not reachable:** when importing by script, Resolve drops clips whose media doesn&#x27;t exist (they don&#x27;t come in offline). The app now lists the missing media and asks before importing; if you import anyway, the log names what was left out.*</li>
+<li>*Checked in DaVinci Resolve 21.2.2.*</li>
+<li>*This is **2026.12.16**, from December 16, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.15/xml-conformer-2026.12.15.dmg" length="17743372" type="application/octet-stream"
-                 sparkle:edSignature="MQkq/n766Zpcg6aoi0BWg201LQZBqgidlsFG4xvUCOHXlDRnq49VJRM92Np68dcSK7ZCB/JNlSuRPI6ccGZUBw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.16/xml-conformer-2026.12.16.dmg" length="17747062" type="application/octet-stream"
+                 sparkle:edSignature="nUj7YXm2x7SXJYZMkhTcqMU3E0BNH07oVdFXln1127xddfINlYFuuck3LTo38XRI7ZAiKwf4Dv0LZbmA7g+hBg=="/>
     </item>
   </channel>
 </rss>
