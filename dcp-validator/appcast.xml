@@ -4,41 +4,29 @@
     <title>DCP Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Validator 2026.12.11-2</title>
-      <pubDate>Fri, 11 Dec 2026 21:09:18 +0000</pubDate>
-      <sparkle:version>2026.12.11.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.11-2</sparkle:shortVersionString>
+      <title>DCP Validator 2026.12.16</title>
+      <pubDate>Wed, 16 Dec 2026 21:47:06 +0000</pubDate>
+      <sparkle:version>2026.12.16</sparkle:version>
+      <sparkle:shortVersionString>2026.12.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Linhas de legenda e closed caption contadas como aparecem na tela**: textos na mesma altura e ao mesmo tempo formam uma linha só e somam. Isso pega casos que antes passavam em branco, como duas falas lado a lado na mesma linha da closed caption passando de 32 caracteres. O relatório mostra o rolo, o tempo e o texto.</li>
-<li>**Alarme falso do DCP-o-matic**: o verificador do DCP-o-matic (libdcp) acusa “mais de 32 caracteres” em closed captions que estão certas. Quando uma linha tem um trecho com fonte diferente (um nome em itálico, por exemplo), ele deixa de tirar da conta o que já saiu da tela e vai somando as linhas seguintes. O DCP Validator agora avisa quando isso vai acontecer, como informação, sem mudar o resultado.</li>
-<li>**Segunda revisão das regras contra o libdcp**:</li>
-<li>a regra dos 4 segundos da primeira legenda vale só para o primeiro rolo do filme (dava aviso falso quando o rolo 1 não tinha legenda);</li>
-<li>o intervalo de 2 quadros também é conferido da última legenda de um rolo para a primeira do seguinte;</li>
-<li>a duração do MXF da legenda é comparada com a duração do rolo (Bv2.1);</li>
-<li>novos pontos conferidos: `&lt;Text&gt;` vazio, linhas da closed caption fora da ordem vertical ou com alinhamentos misturados, IssueDate da legenda com fuso, mais de um namespace no XML da legenda, closed caption sem LoadFont (aviso), MainMarkers com EntryPoint ou Duration, IDs repetidos no PKL, PKL sem AnnotationText;</li>
-<li>criptografia parcial agora considera todas as faixas (legendas inclusive);</li>
-<li>o perfil “SMPTE-RDD-52:2020-Bv2.0” também é aceito;</li>
-<li>gravidades: área ativa inválida virou erro; faixas com durações diferentes no rolo viraram Bv2.1; idioma de closed caption diferente entre rolos virou aviso; legendas sobrepostas viraram informação.</li>
-<li>Esta é a **2026.12.11-2**, de 11 de dezembro de 2026.</li>
+<li>**Três conferências novas, as últimas que faltavam do verificador do DCP-o-matic (libdcp)**:</li>
+<li>**Tamanho de cada tile-part do JPEG 2000**: cada componente de cor de um quadro pode ter no máximo 200 Mbit/s no frame rate do filme (1.041.666 bytes a 24 fps). Um quadro pode estar abaixo do limite total de 250 Mbit/s e ainda assim ter um componente grande demais, que alguns servidores não tocam. Usa o marcador TLM, então não precisa ler o quadro inteiro.</li>
+<li>**ID dentro de cada MXF**: o ID gravado no arquivo de imagem, som ou legenda tem de ser o mesmo do ASSETMAP e do CPL. Pega MXFs trocados ou reaproveitados de outro DCP.</li>
+<li>**Namespace do CPL e do PKL**: tem de ser o do padrão (SMPTE 429-7 e 429-8, ou Interop). O DaVinci Resolve, por exemplo, pode gravar o PKL com o namespace do IMF, que não é o do DCP.</li>
+<li>Esta é a **2026.12.16**, de 16 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Subtitle and closed caption lines counted as they appear on screen**: texts at the same height at the same time form one line and add up. This catches cases that used to pass silently, such as two speakers side by side on one closed caption line going over 32 characters. The report shows the reel, the time and the text.*</li>
-<li>***DCP-o-matic false alarm**: the DCP-o-matic verifier (libdcp) reports “more than 32 characters” on closed captions that are fine. When a line has a piece in a different font (an italic name, for example), it stops removing what already left the screen and keeps adding up the next lines. DCP Validator now notes when this will happen, as information, without changing the result.*</li>
-<li>***Second review of the rules against libdcp**:*</li>
-<li>*the 4-second rule for the first subtitle applies only to the first reel of the film (it gave a false warning when reel 1 had no subtitles);*</li>
-<li>*the 2-frame gap is also checked from the last subtitle of a reel to the first of the next;*</li>
-<li>*the subtitle MXF duration is compared with the reel duration (Bv2.1);*</li>
-<li>*new checks: empty `&lt;Text&gt;`, closed caption lines out of vertical order or with mixed alignment, subtitle IssueDate with a time zone, more than one namespace in the subtitle XML, closed caption without LoadFont (warning), MainMarkers with EntryPoint or Duration, repeated IDs in the PKL, PKL without AnnotationText;*</li>
-<li>*partial encryption now considers every track (subtitles included);*</li>
-<li>*the “SMPTE-RDD-52:2020-Bv2.0” profile is also accepted;*</li>
-<li>*severities: invalid active area is now an error; tracks with different durations in a reel are now Bv2.1; closed caption language differing between reels is now a warning; overlapping subtitles are now information.*</li>
-<li>*This is **2026.12.11-2**, from December 11, 2026.*</li>
+<li>***Three new checks, the last ones missing from the DCP-o-matic verifier (libdcp)**:*</li>
+<li>***JPEG 2000 tile-part size**: each colour component of a frame may have at most 200 Mbit/s at the film&#x27;s frame rate (1,041,666 bytes at 24 fps). A frame can be under the 250 Mbit/s total limit and still have one component that is too large, which some servers won&#x27;t play. It uses the TLM marker, so it doesn&#x27;t need to read the whole frame.*</li>
+<li>***ID inside each MXF**: the ID stored in the picture, sound or subtitle file must be the same as in the ASSETMAP and the CPL. This catches MXFs swapped in or reused from another DCP.*</li>
+<li>***CPL and PKL namespace**: it must be the standard one (SMPTE 429-7 and 429-8, or Interop). DaVinci Resolve, for example, may write the PKL with the IMF namespace, which is not the DCP one.*</li>
+<li>*This is **2026.12.16**, from December 16, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.11-2/dcp-validator-2026.12.11-2.dmg" length="32289872" type="application/octet-stream"
-                 sparkle:edSignature="NTIVUk5JDR6qfSJT11YbvZmNpW2PbgRuXTaxaDxIsO2EGLgFlsT1pjKzcHzObl/Y6Z45T5pC6rltx3J7rfNUCw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.16/dcp-validator-2026.12.16.dmg" length="32292255" type="application/octet-stream"
+                 sparkle:edSignature="8Hia9c2jxPqfgZ7I80HrXMzuYZOQX+q6jgcd/3uN+IF6NBtzxNkzK+0T+XK1fjkeirESHAqjguuCisHm9UVpDg=="/>
     </item>
   </channel>
 </rss>

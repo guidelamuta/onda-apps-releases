@@ -1,5 +1,18 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.16 — 2026-12-16
+
+- **Três conferências novas, as últimas que faltavam do verificador do DCP-o-matic (libdcp)**:
+  - **Tamanho de cada tile-part do JPEG 2000**: cada componente de cor de um quadro pode ter no máximo 200 Mbit/s no frame rate do filme (1.041.666 bytes a 24 fps). Um quadro pode estar abaixo do limite total de 250 Mbit/s e ainda assim ter um componente grande demais, que alguns servidores não tocam. Usa o marcador TLM, então não precisa ler o quadro inteiro.
+  - **ID dentro de cada MXF**: o ID gravado no arquivo de imagem, som ou legenda tem de ser o mesmo do ASSETMAP e do CPL. Pega MXFs trocados ou reaproveitados de outro DCP.
+  - **Namespace do CPL e do PKL**: tem de ser o do padrão (SMPTE 429-7 e 429-8, ou Interop). O DaVinci Resolve, por exemplo, pode gravar o PKL com o namespace do IMF, que não é o do DCP.
+- Esta é a **2026.12.16**, de 16 de dezembro de 2026.
+- ***Three new checks, the last ones missing from the DCP-o-matic verifier (libdcp)**:*
+  - ***JPEG 2000 tile-part size**: each colour component of a frame may have at most 200 Mbit/s at the film's frame rate (1,041,666 bytes at 24 fps). A frame can be under the 250 Mbit/s total limit and still have one component that is too large, which some servers won't play. It uses the TLM marker, so it doesn't need to read the whole frame.*
+  - ***ID inside each MXF**: the ID stored in the picture, sound or subtitle file must be the same as in the ASSETMAP and the CPL. This catches MXFs swapped in or reused from another DCP.*
+  - ***CPL and PKL namespace**: it must be the standard one (SMPTE 429-7 and 429-8, or Interop). DaVinci Resolve, for example, may write the PKL with the IMF namespace, which is not the DCP one.*
+- *This is **2026.12.16**, from December 16, 2026.*
+
 ## 2026.12.11-2 — 2026-12-11
 
 - **Linhas de legenda e closed caption contadas como aparecem na tela**: textos na mesma altura e ao mesmo tempo formam uma linha só e somam. Isso pega casos que antes passavam em branco, como duas falas lado a lado na mesma linha da closed caption passando de 32 caracteres. O relatório mostra o rolo, o tempo e o texto.
