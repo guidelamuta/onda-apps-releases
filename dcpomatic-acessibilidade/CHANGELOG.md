@@ -1,5 +1,14 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 2026.12.16 — 2026-12-16
+
+- O Player beta 2.19.3 agora abre depois do patch. O pacote oficial dessa versão saiu com um defeito: uma biblioteca procura outra sem dizer onde, e o Player não abre nem sem o patch. O Patcher completa esse caminho ao instalar. Quem já instalou o 2.19.3 recebe a correção ao rodar o Patcher de novo.
+- Testado com o Player estável 2.18.53 e o beta 2.19.3: Libras, audiodescrição e DCP criptografado com KDM.
+- Esta é a **2026.12.16**, de 16 de dezembro de 2026.
+- *The Player 2.19.3 beta now opens after patching. The official package for that version shipped with a defect: one library looks for another without saying where, so the Player doesn't open even without the patch. The Patcher adds that path when it installs. Anyone who already installed 2.19.3 gets the fix by running the Patcher again.*
+- *Tested with Player 2.18.53 (stable) and 2.19.3 (beta): sign language, audio description and encrypted DCP with KDM.*
+- *This is **2026.12.16**, from December 16, 2026.*
+
 ## 2026.12.9-2 — 2026-12-09
 
 - **Licença AGPL-3**: o app (o instalador) passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.
