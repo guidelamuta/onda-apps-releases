@@ -13,7 +13,7 @@
 - Lê XML e projeto .prproj do Premiere, FCPXML do Final Cut, AAF do Avid, .drt do Resolve e EDL CMX3600
 - Corrige o que o Resolve erra sozinho: escala, posição, velocidade, rampas, reverso, congelado e transições
 - Confere a conversão contra o vídeo exportado (com leitura do timecode queimado) e reconstrói enquadramento
-- Relink para os originais de câmera (inclusive RAW) e botão Abrir no Resolve
+- Relink para os originais de câmera (inclusive RAW) e botão Abrir no Resolve, que põe o export de referência numa trilha, cobre os títulos e confere um quadro de cada clipe dentro do Resolve
 
 ## Baixar e instalar
 

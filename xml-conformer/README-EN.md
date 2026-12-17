@@ -13,7 +13,7 @@
 - Reads Premiere XML and .prproj projects, Final Cut FCPXML, Avid AAF, Resolve .drt and CMX3600 EDL
 - Fixes what Resolve gets wrong by itself: scale, position, speed, ramps, reverse, freeze and transitions
 - Checks the conversion against the exported video (reading burnt-in timecode) and rebuilds framing
-- Relink to camera originals (including RAW) and an Open in Resolve button
+- Relink to camera originals (including RAW) and an Open in Resolve button that puts the reference export on a track, covers the titles and checks one frame of each clip inside Resolve
 
 ## Download and install
 
