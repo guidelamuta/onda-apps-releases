@@ -17,8 +17,6 @@ sidebar holds the tools:
   and the XML schema, changing nothing.
 - **Check** — plays the film with the sign language window in the corner and the subtitle drawn
   over it, frame by frame.
-- **Package** — makes sign language, closed caption and audio description in one go, checks each
-  and delivers a PDF report.
 
 FFmpeg is downloaded by itself on first launch. The interface is in Portuguese and English (**DCP Tools → Settings…**
 (⌘,) → Idioma / Language), which also applies to the generated `.txt` reports.
@@ -57,7 +55,7 @@ whether to install it; it updates itself and opens again. To check right away: m
    **Recent**, or drop them on the Dock icon. Each file goes to the right page by itself: videos to
    Sign Language, subtitles to Subtitles, DCP XML to Verify, audio to Audio description, a finished
    sign language WAV to Check. A whole **folder** works too: the app sorts what's inside. On the
-   Check and Package pages, what you drop stays there.
+   Check page, what you drop stays there.
 3. Click **Convert** (⌘↩). Files are converted one after the other with the same options, and
    each row shows its status (queued, converting 40 %, ✓ done, ✕ error). A file with a problem
    does not stop the others.
@@ -69,7 +67,7 @@ Every field has an **ⓘ** next to it explaining what it does, and the advanced 
 collapsed. While converting, **Convert** turns into **Cancel** (⌘.); the footer shows the time
 left and the Dock icon shows the percentage.
 
-**Shortcuts:** ⌘1 Sign Language · ⌘2 Subtitles · ⌘3 Audio description · ⌘4 Verify · ⌘5 Check · ⌘6 Package · ⌘O Add · ⌘↩ Convert · ⌘. Cancel · ⌘, Settings ·
+**Shortcuts:** ⌘1 Sign Language · ⌘2 Subtitles · ⌘3 Audio description · ⌘4 Verify · ⌘5 Check · ⌘O Add · ⌘↩ Convert · ⌘. Cancel · ⌘, Settings ·
 ⌥⌘L full log.
 
 ## Presets
@@ -228,21 +226,6 @@ To watch before closing the DCP. There are three slots, all optional:
 
 Original files are untouched. The player bar finds the exact spot, frame by frame. A sign language
 WAV opened from the Finder or dropped on the Dock icon goes straight to this page.
-
-## Package
-
-To deliver a film's accessibility in one go: drag the **folder** with the files (or each one) to
-the **Package** page. The app recognises the sign language video, the descriptive subtitle and the
-audio description audio by type and name, and you check the title, language and frame rate.
-
-**Build package** makes, in a "‹Title› Accessibility" folder:
-
-- the channel 15 sign language WAV (or just checks one that was already finished);
-- the closed caption XML (SMPTE Bv2.1, 3 × 32), already run through Verify;
-- the channel 8 audio description WAV, with its level measured;
-- **‹Title› — Accessibility report.pdf**: each
-  requirement, the measured value and whether it complies, plus the DCP-o-matic steps. Good to
-  send to the distributor or the exhibitor.
 
 ---
 

@@ -1,5 +1,32 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.17-3 — 2026-12-17
+
+- **A página Pacote saiu.** Libras, closed caption e audiodescrição continuam, cada um na sua página.
+- **Audiodescrição:** o áudio da narração vira o WAV do canal 8 (VI-N), mono, 48 kHz, 24 bits. O som não é processado; o app só mede loudness, true peak e LRA.
+- **Verificar:** confere um XML de legenda que veio de fora com as regras do verificador do DCP-o-matic e o esquema XML, e manda corrigir no Legendas com um clique.
+- **Conferir:** o filme com a janela de Libras no canto e a legenda desenhada por cima, quadro a quadro.
+- **Legendas** lê também .ass, .scc, .stl e o XML de outro DCP.
+- Pastas inteiras e arquivos soltos no Dock vão sozinhos para a página certa.
+- **Correções desta versão:**
+  - SCC em timecode não-drop começando em 01:00:00:00 saía 3,6 s atrasado. Agora o SCC usa o tempo nominal, como o STL, e bate com o DCP em 24 fps de um filme telecinado.
+  - XML de legenda em ISO-8859-1 ou Windows-1252 perdia os acentos, e XML indentado dava contagem de caracteres errada no Verificar.
+  - "Corrigir" num XML do rolo 2 em diante mantém o rolo e o tempo das primeiras legendas.
+  - .ass mantém itálico, negrito e cor na segunda linha; legendas roll-up do SCC não criam mais um trecho curtinho entre as frases.
+- Esta é a **2026.12.17-3**, de 17 de dezembro de 2026.
+- ***The Package page is gone.** Sign language, closed caption and audio description stay, each on its own page.*
+- ***Audio description:** the narration audio becomes the channel 8 (VI-N) WAV, mono, 48 kHz, 24-bit. The sound is not processed; the app only measures loudness, true peak and LRA.*
+- ***Verify:** checks a subtitle XML from elsewhere against the DCP-o-matic verifier's rules and the XML schema, and sends it to Subtitles to fix with one click.*
+- ***Check:** the film with the sign language window in the corner and the subtitle drawn on top, frame by frame.*
+- ***Subtitles** also reads .ass, .scc, .stl and another DCP's XML.*
+- *Whole folders and loose files dropped on the Dock go to the right page by themselves.*
+- ***Fixes in this version:***
+  - *SCC in non-drop timecode starting at 01:00:00:00 came out 3.6 s late. SCC now uses nominal time, like STL, and matches the 24 fps DCP of a telecined film.*
+  - *Subtitle XML in ISO-8859-1 or Windows-1252 lost its accents, and indented XML gave a wrong character count in Verify.*
+  - *"Fix" on an XML from reel 2 onwards keeps the reel and the timing of the first subtitles.*
+  - *.ass keeps italic, bold and colour on the second line; SCC roll-up captions no longer create a tiny cue between sentences.*
+- *This is **2026.12.17-3**, from December 17, 2026.*
+
 ## 2026.12.17-2 — 2026-12-17
 
 - **Audiodescrição:** o áudio da narração vira o WAV do canal 8 (VI-N), mono, 48 kHz, 24 bits. O som não é processado; o app só mede loudness, true peak e LRA.

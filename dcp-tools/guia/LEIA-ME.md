@@ -17,8 +17,6 @@ lateral da janela ficam as ferramentas:
   DCP-o-matic e o esquema XML, sem alterar nada.
 - **Conferir** — assiste ao filme com a janela de Libras no canto e a legenda desenhada por cima,
   quadro a quadro.
-- **Pacote** — faz Libras, closed caption e audiodescrição de uma vez, confere cada um e entrega
-  um relatório em PDF.
 
 O FFmpeg é baixado sozinho na primeira abertura. A interface é em português e inglês (**DCP Tools → Ajustes…** (⌘,)
 → Idioma / Language), e vale também para os relatórios `.txt` gerados.
@@ -58,7 +56,7 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    **Adicionar…** (⌘O) ou **Recentes**, ou solte no ícone do Dock. Cada arquivo vai sozinho para a
    página certa: vídeo para Libras, legenda para Legendas, XML de DCP para Verificar, áudio para
    Audiodescrição, WAV de Libras pronto para Conferir. Uma **pasta** inteira também vale: o app
-   separa o que tem dentro. Nas páginas Conferir e Pacote, o que você solta fica nelas.
+   separa o que tem dentro. Na página Conferir, o que você solta fica nela.
 3. Clique em **Converter** (⌘↩). Os arquivos são convertidos um depois do outro, com as mesmas
    opções, e cada linha mostra o estado (na fila, convertendo 40 %, ✓ pronto, ✕ erro). Um arquivo
    com problema não para os outros.
@@ -70,7 +68,7 @@ Cada campo tem um **ⓘ** do lado que explica para que serve, e as opções avan
 recolhidas. Durante a conversão, **Converter** vira **Cancelar** (⌘.); o rodapé mostra quanto
 falta e o ícone do Dock mostra a porcentagem.
 
-**Atalhos:** ⌘1 Libras · ⌘2 Legendas · ⌘3 Audiodescrição · ⌘4 Verificar · ⌘5 Conferir · ⌘6 Pacote · ⌘O Adicionar · ⌘↩ Converter · ⌘. Cancelar · ⌘, Ajustes ·
+**Atalhos:** ⌘1 Libras · ⌘2 Legendas · ⌘3 Audiodescrição · ⌘4 Verificar · ⌘5 Conferir · ⌘O Adicionar · ⌘↩ Converter · ⌘. Cancelar · ⌘, Ajustes ·
 ⌥⌘L registro completo.
 
 ## Predefinições
@@ -231,21 +229,6 @@ Para assistir antes de fechar o DCP. São três lugares, todos opcionais:
 
 Os arquivos originais não mudam. A barra do player acha o ponto exato, quadro a quadro. Um WAV de
 Libras aberto pelo Finder ou solto no ícone do Dock vai direto para esta página.
-
-## Pacote
-
-Para entregar a acessibilidade de um filme de uma vez: arraste a **pasta** com os arquivos (ou cada
-um) para a página **Pacote**. O app reconhece o vídeo de Libras, a legenda descritiva e o áudio da
-audiodescrição pelo tipo e pelo nome, e você confere o título, o idioma e os quadros por segundo.
-
-**Gerar pacote** faz, numa pasta "‹Título› Acessibilidade":
-
-- o WAV de Libras do canal 15 (ou só confere o que já estava pronto);
-- o closed caption em XML (SMPTE Bv2.1, 3 × 32), já passado pelo Verificar;
-- o WAV da audiodescrição do canal 8, com o nível medido;
-- **‹Título› — Relatório de acessibilidade.pdf**: cada requisito, o valor medido e se está
-  conforme, mais o passo a passo no DCP-o-matic. Serve para mandar ao distribuidor ou à
-  exibidora.
 
 ---
 
