@@ -14,7 +14,7 @@
 - Solte a pasta da entrega: o app reconhece master, versões, DCPs, som e legendas e compara tudo com o master
 - Formato, imagem e som medidos em cada arquivo: duração, frame rate, TC, cor, preto, congelamento, flash frame, loudness, true peak, fase
 - Comparação com o master: frames a mais ou a menos, imagem diferente, legenda queimada, sync, ganho e canais
-- Versões derivadas: textless quadro a quadro, versões em 24↔25 fps (duração, pitch e SRT), 2.0 contra o 5.1 reduzido e legendas do DCP contra as SRTs
+- Versões derivadas: textless quadro a quadro, versões em 24↔25 fps (duração, pitch e SRT), 2.0 contra o 5.1 reduzido, legendas do DCP contra as SRTs e stems contra o printmaster (null test)
 - Sem padrão rígido: você decide cada achado (arrumar, informar ao cliente ou intencional) até a entrega ficar validada
 - Player com timecode real: cada achado abre no TC certo, e a tecla M cria notas com o frame
 - Relatório de erros (PDF, CSV e marcadores do DaVinci Resolve) e certificado de validação, com o nome e a logo da sua empresa
