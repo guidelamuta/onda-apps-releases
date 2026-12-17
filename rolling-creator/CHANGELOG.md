@@ -1,5 +1,18 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- **Arte em outra largura, por múltiplo exato:** arte de 2K num quadro 4K, de HD em UHD ou de 4K em 2K agora é ajustada à largura do quadro antes de rolar, com o movimento sempre em pixels inteiros. As paradas e os blocos acompanham a escala. Na página Arte, a opção "Ajustar à largura do quadro" vem ligada quando se aplica.
+- **Aviso de traço fino:** traços horizontais de 1 px (serifas finas, fios) tremulam no entrelaçado ou numa tela menor. A página Arte avisa e diz a linha do primeiro.
+- **Guias na prévia:** centro da tela, área segura de 90 % e linhas de corte 2.39.
+- **Prévia em tela cheia** no tamanho e na velocidade reais, na segunda tela quando houver. Esc fecha, Espaço pausa, ← → anda um quadro. Avisa quando a frequência da tela não é múltipla do fps.
+- Esta é a **2026.12.17**, de 17 de dezembro de 2026.
+- ***Artwork at another width, by an exact multiple:** 2K art in a 4K frame, HD in UHD or 4K in 2K is now fitted to the frame width before it rolls, with motion always in whole pixels. Stops and blocks follow the scale. On the Art page, "Fit to frame width" is on when it applies.*
+- ***Thin-stroke warning:** 1 px horizontal strokes (thin serifs, hairlines) twinkle when interlaced or on a smaller screen. The Art page warns and gives the row of the first one.*
+- ***Guides on the preview:** screen centre, 90 % safe area and 2.39 crop lines.*
+- ***Full-screen preview** at real size and speed, on a second screen when there is one. Esc closes, Space pauses, ← → steps a frame. It notes when the screen's refresh rate isn't a multiple of the fps.*
+- *This is **2026.12.17**, from December 17, 2026.*
+
 ## 2026.12.9-4 — 2026-12-09
 
 - **Licença AGPL-3**: o app passa da GNU GPL 3 para a GNU Affero GPL versão 3 ou posterior. Continua software livre e gratuito, com o código-fonte nesta mesma página (arquivo …-source.zip). A diferença: quem oferecer uma versão modificada como serviço pela rede também precisa abrir o código.

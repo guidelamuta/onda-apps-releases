@@ -50,6 +50,16 @@ A janela tem quatro páginas na barra lateral (⌘1 a ⌘4), na ordem do trabalh
 
 Confira a prévia e clique em **Gerar**, no canto de baixo (o botão fica em todas as páginas).
 
+Embaixo da prévia, ao lado do tempo:
+
+- **Guias** (o quadrado tracejado): mostra o centro da tela, a área segura de 90 % e, nos quadros mais
+  altos que Scope, onde cairia um corte 2.39.
+- **Tela cheia** (as setas): toca a rolagem numa tela inteira, no tamanho real (1 pixel do arquivo = 1
+  pixel da tela, quando cabe) e na velocidade real, a partir da arte em resolução cheia. Com uma segunda
+  tela, ela abre lá. **Esc** fecha, **espaço** pausa, **← →** anda um frame. Numa tela de 60 Hz, 24 fps
+  têm cadência irregular (o arquivo não tem): numa tela de 120 Hz ou 48 Hz o movimento fica igual ao do
+  cinema. O motion blur não aparece aqui.
+
 Passe o mouse sobre qualquer ⓘ para ver a explicação da opção.
 
 ## Velocidade
@@ -143,6 +153,13 @@ marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
 
 - Faça a arte **na largura exata do quadro** (por exemplo, 4096 px para DCI 4K, 1920 px para HD). A
   altura pode ser a que for preciso.
+- Arte feita para outra largura, num múltiplo exato (2K num quadro 4K, HD em UHD, ou 4K num quadro 2K):
+  o app oferece **Ajustar à largura do quadro (2×, exato)** e muda o tamanho uma vez, antes de rolar
+  (Lanczos para ampliar, média exata para reduzir). Cada frame continua andando pixels inteiros. Sem
+  múltiplo exato, a arte fica no tamanho dela, centralizada, e o app avisa.
+- Traços de 1 px na horizontal (serifas finas, fios) cintilam na rolagem quando o material é entrelaçado
+  ou quando o filme é exibido reduzido (um DCP 4K num projetor 2K). O app avisa ao abrir a arte e diz a
+  linha do primeiro; com 2 px ou mais não acontece.
 - Fundo transparente (PNG, TIFF ou PSD) deixa os créditos sobre o vídeo; fundo de uma cor só (preto ou
   outra), sobre essa cor.
 - Prefira RGB. Arte em CMYK é convertida, mas as cores podem mudar.

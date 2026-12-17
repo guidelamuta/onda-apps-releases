@@ -49,6 +49,16 @@ The window has four pages in the sidebar (⌘1 to ⌘4), in working order:
 
 Check the preview and click **Create**, at the bottom (the button is on every page).
 
+Under the preview, next to the time:
+
+- **Guides** (the dashed square): shows the centre of the screen, the 90 % safe area and, on frames taller
+  than Scope, where a 2.39 crop would fall.
+- **Full screen** (the arrows): plays the roll on a whole screen, at real size (1 pixel of the file = 1
+  pixel of the screen, when it fits) and real speed, from the full-resolution artwork. With a second
+  screen, it opens there. **Esc** closes, **Space** pauses, **← →** steps one frame. On a 60 Hz screen,
+  24 fps has an uneven cadence (the file does not): on a 120 Hz or 48 Hz screen the motion matches the
+  cinema. The motion blur is not shown here.
+
 Hover any ⓘ to see what the option does.
 
 ## Speed
@@ -143,6 +153,13 @@ Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
 
 - Make the artwork **at the exact frame width** (for example, 4096 px for DCI 4K, 1920 px for HD). The
   height can be whatever it takes.
+- Artwork made for another width, by an exact multiple (2K in a 4K frame, HD in UHD, or 4K in a 2K frame):
+  the app offers **Fit the frame width (2×, exact)** and resizes it once, before it rolls (Lanczos to
+  enlarge, an exact average to reduce). Every frame still moves whole pixels. With no exact multiple, the
+  artwork keeps its own size, centred, and the app warns you.
+- 1 px horizontal strokes (thin serifs, hairlines) twinkle as they roll when the material is interlaced or
+  the film is shown smaller (a 4K DCP on a 2K projector). The app warns you when it opens the artwork and
+  gives the row of the first one; at 2 px or more it does not happen.
 - A transparent background (PNG, TIFF or PSD) puts the credits over the picture; a single-colour background
   (black or any other), over that colour.
 - Prefer RGB. CMYK artwork is converted, but colours may shift.
