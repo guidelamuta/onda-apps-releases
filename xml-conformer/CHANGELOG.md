@@ -1,5 +1,28 @@
 # XML Conformer — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- **Abrir no Resolve** agora faz mais depois de importar (conferido no DaVinci Resolve 21.2.2):
+  - **Export de referência numa trilha** "REF export", em modo Difference e desligada: ligue a trilha e o que não bater com o export aparece claro.
+  - **Títulos cobertos com o export:** onde havia título ou gerador, o trecho do export entra numa trilha de cima, e a timeline já sai completa para rever.
+  - **Conferência dentro do Resolve:** compara um quadro de cada clipe com o export e marca o que não bate, com o slip a fazer. Dá para cancelar sem perder a importação.
+  - **Marcadores coloridos:** vermelho = não bate, amarelo = conferir, roxo = título, ciano = transição aproximada.
+  - **Flip e frame blending** ligados no Resolve (o XML não leva o flip), e a origem de cada clipe conferida.
+- **Mídia que falta:** "Procurar numa pasta…" acha os arquivos antes de importar, comparando também as pastas de cima (cartão, rolo); quando há dois arquivos iguais, pergunta em vez de adivinhar.
+- **Soltar no ícone do Dock** com a fila vazia converte e já abre no Resolve (desliga em Ajustes).
+- Abrir um arquivo pelo Dock ou pelo Finder não abre mais uma segunda janela.
+- Esta é a **2026.12.17**, de 17 de dezembro de 2026.
+- ***Open in Resolve** now does more after importing (checked in DaVinci Resolve 21.2.2):*
+  - ***Reference export on a track** "REF export", in Difference mode and disabled: enable the track and whatever doesn't match the export shows up bright.*
+  - ***Titles covered with the export:** where there was a title or generator, that stretch of the export goes on a track above, so the timeline comes out complete for review.*
+  - ***Check inside Resolve:** compares one frame of each clip with the export and marks what doesn't match, with the slip to make. You can cancel it without losing the import.*
+  - ***Colored markers:** red = doesn't match, yellow = check, purple = title, cyan = approximated transition.*
+  - ***Flip and frame blending** turned on in Resolve (the XML doesn't carry flip), and each clip's source is checked.*
+- ***Missing media:** "Search a Folder…" finds the files before importing, also comparing the folders above (card, reel); when there are two identical files, it asks instead of guessing.*
+- ***Dropping on the Dock icon** with an empty queue converts and opens in Resolve (turn it off in Settings).*
+- *Opening a file from the Dock or the Finder no longer opens a second window.*
+- *This is **2026.12.17**, from December 17, 2026.*
+
 ## 2026.12.16 — 2026-12-16
 
 - **Abrir no Resolve, Input Scaling:** "Scale full frame with crop" e "Center crop with no resizing" agora chegam certos ao projeto e à timeline do Resolve (antes, o primeiro não era aplicado e o segundo virava o primeiro).

@@ -63,8 +63,32 @@ Importa o XML gerado no projeto aberto do DaVinci Resolve, já com as configura�
 - **Projeto sem timelines:** o app ajusta resolução, FPS, Input Scaling e **Mixed frame rate format = Final Cut Pro 7** antes de importar.
 - **Projeto com timelines no mesmo FPS:** a timeline entra com configuração própria (resolução e Input Scaling do XML); a resolução do projeto volta ao que era. Nome repetido ganha “ 2”, “ 3”…
 - **Projeto em outro FPS:** o Resolve não deixa mudar o FPS de um projeto com timelines, e a montagem sairia errada. O app pergunta se pode criar um projeto novo com o nome da timeline (salva o atual antes).
-- **Mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Por isso o app lista as mídias que faltam e pergunta antes. O melhor é conectar o disco (ou usar a Pasta das brutas) e converter de novo; se importar mesmo assim, esses clipes ficam de fora e o registro diz quais.
+- **Mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Por isso o app lista as mídias que faltam e pergunta antes:
+  - **Procurar numa pasta…** procura os arquivos pelo nome, nas subpastas também (com dois de mesmo nome, prefere o que está numa pasta de mesmo nome que a original). O XML gerado não muda: o Resolve recebe uma cópia com os caminhos achados.
+  - **Importar sem eles:** esses clipes ficam de fora, e o registro diz quais.
 - **Renderizando:** se o Resolve estiver renderizando, o app não mexe em nada e pede para tentar depois.
+
+Depois de importar, o app ainda:
+
+- **Liga o flip e o frame blending** nos clipes que pedem (o XML não leva o flip). Isso vale também para o flip que a conferência achou no export.
+- **Põe marcadores coloridos** na timeline:
+  - **vermelho:** a imagem não bate com o export;
+  - **amarelo:** item para conferir;
+  - **roxo:** título ou gerador;
+  - **ciano:** transição aproximada (Push, Slide, Zoom e Morph Cut viram Cross Dissolve).
+  
+  Um marcador da montagem original não é trocado: o novo vai para o quadro seguinte.
+- **Confere a origem** de cada clipe no Resolve. Um clipe que entrou no quadro errado ganha um marcador vermelho.
+
+Com o export de referência na conversão, também (cada um se desliga na seção **Ao abrir no Resolve** da página Resultado):
+
+- **Export numa trilha de referência:** o export entra numa trilha “REF export” no topo, em modo **Difference** e desligada. Ligue a trilha: onde a montagem bate com o export a imagem fica preta, e o que não bate aparece claro.
+- **Cobrir títulos com o export:** onde havia título ou gerador, o trecho do export entra numa trilha “Títulos (export)”. A timeline já sai completa para rever; troque pelos títulos do Resolve depois.
+- **Conferir no Resolve:** o app tira um quadro de cada clipe do próprio Resolve e compara com o export (até 400 pontos, longe de transições e títulos). O rodapé mostra o andamento e o **Cancelar** para a conferência; a timeline importada fica. Um ponto deslocado ganha um marcador vermelho com o slip a fazer, e um parecido mas não igual (enquadramento, cor, efeito) ganha um amarelo. Nesse tempo o Resolve vai para a página Edit e a agulha anda sozinha.
+
+O export só vale se a timeline continuar igual a ele: com FPS ou resolução de saída diferentes, essas três coisas ficam de fora e o registro avisa.
+
+**Soltar no ícone do Dock:** com a fila vazia, soltar uma timeline no ícone do app (ou usar o “Abrir com” do Finder) converte com os ajustes atuais e, se sair uma timeline só, já abre no Resolve. Com a fila ocupada, o arquivo só entra na fila. Desligue em **Ajustes**.
 
 ### Projeto do Premiere (.prproj), timeline do Resolve (.drt) e EDL
 

@@ -65,8 +65,32 @@ Imports the generated XML into the open DaVinci Resolve project with the right s
 - **Project without timelines:** the app sets resolution, FPS, Input Scaling and **Mixed frame rate format = Final Cut Pro 7** before importing.
 - **Project with timelines at the same FPS:** the timeline gets its own settings (the XML's resolution and Input Scaling); the project resolution is put back. A repeated name gets “ 2”, “ 3”…
 - **Project at another FPS:** Resolve can't change the FPS of a project that has timelines, and the edit would come out wrong. The app asks to create a new project named after the timeline (saving the current one first).
-- **Media not reachable:** when importing by script, Resolve drops clips whose media doesn't exist (they don't come in offline). So the app lists the missing media and asks first. Best is to connect the drive (or use the Originals folder) and convert again; if you import anyway, those clips are left out and the log names them.
+- **Media not reachable:** when importing by script, Resolve drops clips whose media doesn't exist (they don't come in offline). So the app lists the missing media and asks first:
+  - **Search a Folder…** looks for the files by name, in subfolders too (with two of the same name, it prefers the one in a folder named like the original). The generated XML doesn't change: Resolve gets a copy with the paths found.
+  - **Import without them:** those clips are left out, and the log names them.
 - **Rendering:** if Resolve is rendering, the app touches nothing and asks you to try later.
+
+After importing, the app also:
+
+- **Turns on flip and frame blending** on the clips that need them (the XML doesn't carry flip). This includes a flip the check found in the export.
+- **Adds colored markers** to the timeline:
+  - **red:** the image doesn't match the export;
+  - **yellow:** item to check;
+  - **purple:** title or generator;
+  - **cyan:** approximated transition (Push, Slide, Zoom and Morph Cut become Cross Dissolve).
+  
+  A marker from the original edit is not replaced: the new one goes on the next frame.
+- **Checks the source** of each clip in Resolve. A clip that came in at the wrong frame gets a red marker.
+
+With the reference export in the conversion, it also does the following (each one can be turned off in **When opening in Resolve** on the Result page):
+
+- **Export on a reference track:** the export goes on a “REF export” track on top, in **Difference** mode and disabled. Enable the track: where the edit matches the export the image goes black, and whatever doesn't match shows up bright.
+- **Cover titles with the export:** where there was a title or generator, that stretch of the export goes on a “Titles (export)” track. The timeline comes out complete for review; swap in Resolve titles later.
+- **Check in Resolve:** the app grabs one frame of each clip from Resolve itself and compares it with the export (up to 400 points, away from transitions and titles). The footer shows the progress, and **Cancel** stops the check; the imported timeline stays. An offset point gets a red marker with the slip to make, and a similar but not equal one (framing, color, effect) gets a yellow one. Meanwhile Resolve goes to the Edit page and the playhead moves on its own.
+
+The export only counts while the timeline still matches it: with a different output FPS or resolution, these three are skipped and the log says so.
+
+**Drop on the Dock icon:** with an empty queue, dropping a timeline on the app icon (or using Finder's “Open With”) converts with the current settings and, if one timeline comes out, opens it in Resolve. With a busy queue, the file just joins the queue. Turn it off in **Settings**.
 
 ### Premiere project (.prproj), Resolve timeline (.drt) and EDL
 

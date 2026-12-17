@@ -4,27 +4,39 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 2026.12.16</title>
-      <pubDate>Wed, 16 Dec 2026 21:47:30 +0000</pubDate>
-      <sparkle:version>2026.12.16</sparkle:version>
-      <sparkle:shortVersionString>2026.12.16</sparkle:shortVersionString>
+      <title>XML Conformer 2026.12.17</title>
+      <pubDate>Thu, 17 Dec 2026 09:24:19 +0000</pubDate>
+      <sparkle:version>2026.12.17</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Abrir no Resolve, Input Scaling:** &quot;Scale full frame with crop&quot; e &quot;Center crop with no resizing&quot; agora chegam certos ao projeto e à timeline do Resolve (antes, o primeiro não era aplicado e o segundo virava o primeiro).</li>
-<li>**Abrir no Resolve, mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Agora o app lista as mídias que faltam e pergunta antes de importar; se importar mesmo assim, o registro diz quais ficaram de fora.</li>
-<li>Conferido no DaVinci Resolve 21.2.2.</li>
-<li>Esta é a **2026.12.16**, de 16 de dezembro de 2026.</li>
+<li>**Abrir no Resolve** agora faz mais depois de importar (conferido no DaVinci Resolve 21.2.2):</li>
+<li>**Export de referência numa trilha** &quot;REF export&quot;, em modo Difference e desligada: ligue a trilha e o que não bater com o export aparece claro.</li>
+<li>**Títulos cobertos com o export:** onde havia título ou gerador, o trecho do export entra numa trilha de cima, e a timeline já sai completa para rever.</li>
+<li>**Conferência dentro do Resolve:** compara um quadro de cada clipe com o export e marca o que não bate, com o slip a fazer. Dá para cancelar sem perder a importação.</li>
+<li>**Marcadores coloridos:** vermelho = não bate, amarelo = conferir, roxo = título, ciano = transição aproximada.</li>
+<li>**Flip e frame blending** ligados no Resolve (o XML não leva o flip), e a origem de cada clipe conferida.</li>
+<li>**Mídia que falta:** &quot;Procurar numa pasta…&quot; acha os arquivos antes de importar, comparando também as pastas de cima (cartão, rolo); quando há dois arquivos iguais, pergunta em vez de adivinhar.</li>
+<li>**Soltar no ícone do Dock** com a fila vazia converte e já abre no Resolve (desliga em Ajustes).</li>
+<li>Abrir um arquivo pelo Dock ou pelo Finder não abre mais uma segunda janela.</li>
+<li>Esta é a **2026.12.17**, de 17 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Open in Resolve, Input Scaling:** &quot;Scale full frame with crop&quot; and &quot;Center crop with no resizing&quot; now reach the Resolve project and timeline correctly (before, the first was not applied and the second became the first).*</li>
-<li>***Open in Resolve, media not reachable:** when importing by script, Resolve drops clips whose media doesn&#x27;t exist (they don&#x27;t come in offline). The app now lists the missing media and asks before importing; if you import anyway, the log names what was left out.*</li>
-<li>*Checked in DaVinci Resolve 21.2.2.*</li>
-<li>*This is **2026.12.16**, from December 16, 2026.*</li>
+<li>***Open in Resolve** now does more after importing (checked in DaVinci Resolve 21.2.2):*</li>
+<li>***Reference export on a track** &quot;REF export&quot;, in Difference mode and disabled: enable the track and whatever doesn&#x27;t match the export shows up bright.*</li>
+<li>***Titles covered with the export:** where there was a title or generator, that stretch of the export goes on a track above, so the timeline comes out complete for review.*</li>
+<li>***Check inside Resolve:** compares one frame of each clip with the export and marks what doesn&#x27;t match, with the slip to make. You can cancel it without losing the import.*</li>
+<li>***Colored markers:** red = doesn&#x27;t match, yellow = check, purple = title, cyan = approximated transition.*</li>
+<li>***Flip and frame blending** turned on in Resolve (the XML doesn&#x27;t carry flip), and each clip&#x27;s source is checked.*</li>
+<li>***Missing media:** &quot;Search a Folder…&quot; finds the files before importing, also comparing the folders above (card, reel); when there are two identical files, it asks instead of guessing.*</li>
+<li>***Dropping on the Dock icon** with an empty queue converts and opens in Resolve (turn it off in Settings).*</li>
+<li>*Opening a file from the Dock or the Finder no longer opens a second window.*</li>
+<li>*This is **2026.12.17**, from December 17, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.16/xml-conformer-2026.12.16.dmg" length="17747062" type="application/octet-stream"
-                 sparkle:edSignature="nUj7YXm2x7SXJYZMkhTcqMU3E0BNH07oVdFXln1127xddfINlYFuuck3LTo38XRI7ZAiKwf4Dv0LZbmA7g+hBg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.17/xml-conformer-2026.12.17.dmg" length="17796959" type="application/octet-stream"
+                 sparkle:edSignature="2SL/q/bKD9j9jJjjv2eLdVi+c8zkVJZaYGiVr00VwxRnkP8f9A+yUAjsBnG9UinQSVqnujHWfkhfZm3Y8fT5Dw=="/>
     </item>
   </channel>
 </rss>
