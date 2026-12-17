@@ -14,6 +14,7 @@
 - MP4 para assistir ou master de arquivo em ProRes/FFV1, com o stream original, checksums e registro
 - Legendas do disco viram .srt (reconhecimento de texto do macOS); áudios e legendas faixa a faixa
 - Motores opcionais QTGMC e Real-ESRGAN, baixados pelo próprio app; fila de vários discos
+- Prévia antes e depois com cortina, trechos marcados com QTGMC forçado, revisão das legendas e leitura de discos riscados setor por setor
 
 ## Baixar e instalar
 

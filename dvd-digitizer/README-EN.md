@@ -14,6 +14,7 @@
 - MP4 for viewing or a ProRes/FFV1 archive master, with the original stream, checksums and a record
 - Disc subtitles become .srt (macOS text recognition); audio and subtitles track by track
 - Optional QTGMC and Real-ESRGAN engines, downloaded by the app itself; multi-disc queue
+- Before/after preview with a curtain, marked stretches with forced QTGMC, subtitle review and sector-by-sector reading of scratched discs
 
 ## Download and install
 
