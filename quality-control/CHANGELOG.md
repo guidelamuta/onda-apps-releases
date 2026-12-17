@@ -1,5 +1,28 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.16 — 2026-12-16
+
+- **Versões em outro frame rate (24↔25):** o app reconhece a versão acelerada ou desacelerada, confere a duração pela razão, o pitch do som e as legendas SRT na velocidade certa.
+- **Textless quadro a quadro:** compara a versão com texto e a textless quadro a quadro e mostra onde há letreiros; avisa se a textless parece idêntica à versão com texto.
+- **Downmix 2.0:** confere se o 2.0 bate com o 5.1 reduzido (Lo/Ro ou Lt/Rt), com fase e sync.
+- **Legendas do DCP:** compara as legendas e o CCAP do DCP com as SRTs da entrega, pelo idioma.
+- **Disney:** metas de loudness da Disney, 5.1 e acima −27 LKFS pelo diálogo, 2.0 −24 no programa (±0,4); cada faixa vale pelo seu número de canais.
+- **Sequências DPX** conferidas quadro a quadro.
+- **Reanalisar este arquivo** no menu de contexto, para refazer só um arquivo trocado.
+- Arquivo renomeado mantém o papel, o master e as decisões; o aviso de projeto não salvo diz qual pasta está sem permissão.
+- Abas novas: Renomear (⌘6) e Relatório (⌘7). Correção no menu Ver.
+- Esta é a **2026.12.16**, de 16 de dezembro de 2026.
+- ***Versions at another frame rate (24↔25):** the app recognises a sped-up or slowed-down version and checks its duration by the ratio, the sound's pitch and the SRT subtitles at the right speed.*
+- ***Textless frame by frame:** compares the texted and textless versions frame by frame and shows where there are titles; warns if the textless looks identical to the texted version.*
+- ***2.0 downmix:** checks that the 2.0 matches the downmixed 5.1 (Lo/Ro or Lt/Rt), with phase and sync.*
+- ***DCP subtitles:** compares the DCP's subtitles and CCAP with the delivery's SRTs, by language.*
+- ***Disney:** Disney loudness targets, 5.1 and up −27 LKFS on dialogue, 2.0 −24 programme (±0.4); each track is judged by its channel count.*
+- ***DPX sequences** checked frame by frame.*
+- ***Reanalyse this file** in the context menu, to redo only a replaced file.*
+- *A renamed file keeps its role, master and decisions; the unsaved-project warning names the folder it has no permission for.*
+- *New tabs: Rename (⌘6) and Report (⌘7). Fix in the View menu.*
+- *This is **2026.12.16**, from December 16, 2026.*
+
 ## 2026.12.15 — 2026-12-15
 
 - **Ver no BetterInfo** no menu do botão direito de um arquivo de mídia e na lista de etiquetas de cor (aparece quando o BetterInfo está instalado).

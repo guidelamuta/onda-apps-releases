@@ -49,7 +49,9 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    environments. They go in the header of every report.
 2. **Delivery (⌘1):** drag the delivery folder onto the dashed card (or ⌘O). Check the inventory: the
    ★ marks the master, the reference for comparisons, and each file has a role (version, DCP, sign
-   language, sound, subtitle…) you can change. A DPX/EXR/TIFF sequence is the master of its content;
+   language, sound, subtitle…) you can change. Right-click a file and **Re-analyse this file** reads just that
+   one again, without the cache. A DPX/EXR/TIFF sequence is the master of its content (the app reads every
+   frame: header, size and MD5 of each);
    the sound for comparisons comes from the ProRes (or another file with sound) of the same content. Sound,
    audio description and subtitles appear inside the content they belong to (by the reel in the name or
    folder, the FTR/TLR type in the name, or the duration); the rest goes to Sound, Subtitles, Documents,
@@ -89,7 +91,8 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
 7. **Colour tags (⌘5):** after the analysis the page already lists the delivery's videos; SDR files with
    the wrong tag (for example 1-2-1) are set to 1-1-1 without re-encoding. It also works on its own,
    with no delivery or analysis (see below).
-8. **Report (⌘6):** choose what to generate and click **Generate reports**.
+8. **Rename (⌘6):** names outside the convention, with the suggestion; renames in a batch and undoes (see below).
+9. **Report (⌘7):** choose what to generate and click **Generate reports**.
 
 To try it without a delivery at hand: **Help › Open the sample delivery** generates a synthetic 40 s
 delivery with known errors and opens it. With notifications on in Settings, macOS tells you when the
@@ -141,6 +144,19 @@ delivery) and sets the SDR ones to 1-1-1:
 
 After the analysis the page already opens with the delivery's videos, and the button on colour-tag findings takes you there.
 
+## Rename
+
+The **Rename** page lists names outside the delivery convention, with the app's suggestion next to them:
+
+- **QBP → PT:** outside a DCP the code is PT (QBP is an ISDCF code, for DCP names only).
+- **Spaces, accents and symbols:** removed (platforms and labs ask for A–Z, 0–9, `_ - .` only).
+- **Version with no type, language or resolution:** the app builds the name from the technical read, following
+  the other versions (TITLE_FTR_ASPECT_LANG-SUB_SOUND_RES_CODEC). It comes unticked, marked "check": fix language and subtitles.
+
+Edit the name if you like, tick it and click **Rename**. Role, master, content and decisions follow the new name,
+and the measurements are not redone. **Undo the last batch** restores the names. Nothing inside a DCP is renamed
+(the CPL points to the files by name), nor sequence frames.
+
 ## Reports
 
 Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of the window language):
@@ -174,7 +190,8 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
   MXF/ProRes sign language without alpha, per-reel SRT/XML subtitles, folder and file naming, drive up to 80%.
 - **Refresh the list (⌘R) and pick up later**: the project saves itself in `_QC/`. When reopened or refreshed,
   the app shows what was added, removed or changed since the analysis; re-analysis only reads those files and
-  keeps the decisions. A stopped analysis continues where it left off. ⌘S saves at once; if saving fails, the app warns on close.
+  keeps the decisions. A renamed or moved file (same size and date) is recognised: role, master and decisions follow
+  the new name and the measurements are not redone. A stopped analysis continues where it left off. ⌘S saves at once; if saving fails, the app warns on close.
 - **File listing** (PDF and TXT): the delivery's folder tree with what each file is — OV/VF DCP and what is
   selectable, burned-in subtitles or clean, codec, sound and channels, reel, accessibility — to send along with
   the material. **Edit listing…** lets you fix each item's description, hide what is not going and split
@@ -196,14 +213,17 @@ certifications required by regulation.
 
 | Area | Checks |
 |---|---|
-| Inventory | empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies and hidden items that would be copied along, like Resilio's .sync folder and .VolumeIcon.icns) |
+| Inventory | DPX/EXR sequences frame by frame (missing, empty or cut frames, header or size that changes, reel frame total against the master), empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies and hidden items that would be copied along, like Resilio's .sync folder and .VolumeIcon.icns) |
 | Format | container vs essence (extension that doesn't match the format, MP4 with a .mov extension, header frames vs counted frames, variable frame rate, disabled picture or sound track), sound track language tag vs the name, long GOP, bitrate far below sibling versions, duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
-| Picture | black and freeze of 2 s or more (a very dark shot with some bright point becomes Info), flash frames, flicker (brightness pulsing frame to frame), levels outside the EBU R103 range (5–246 in 8-bit, up to 1% of the frame), active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
+| Picture | Textless frame by frame against the texted master (where it differs: text is Info with the stretches; different picture, an isolated swapped or corrupt frame and a Textless identical to the master are Error; different colour is Attention), black and freeze of 2 s or more (a very dark shot with some bright point becomes Info), flash frames, flicker (brightness pulsing frame to frame), levels outside the EBU R103 range (5–246 in 8-bit, up to 1% of the frame), active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
 | Sound | integrated loudness (ITU-R BS.1770; with a dialogue-measured target such as Netflix, Disney and ATSC, being outside it is Attention rather than Error, because the app measures the whole programme), LRA, true peak, silent channel, silent LFE, inverted phase, silence, 1 kHz tone left in the programme, sync pop (one-frame 1 kHz beep) at the head or tail, dual mono, DC offset, repeated stems (two files with bit-identical audio under different names, even with different headers); sound in a separate file (WAV) vs the master track with the same channels: gain, channels (swapped in a pair or in any order, like L←R, R←C, C←L) and sync |
 | Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area |
 | Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration), style guide per language (Netflix reference: CPS, 42 characters, 5/6 s to 7 s, 2 frames between subtitles), typos (macOS spell checker), proper names spelled differently across languages, SDH without sound descriptions or speaker identification |
 | DCP (bitrate) | picture bitrate peak above 250 Mbit/s (error) or between 230 and 250 Mbit/s (warning, as in DCP Validator) |
 | DCP | Interop, encryption, non-DCI container, DCP Validator report missing, older or for another CPL (different UUID in the JSON), the report's result (With errors becomes an error), subtitles by the ISDCF name (lowercase = burned into the picture, uppercase = track in the CPL), 5.1 channels vs the master, AD on channel 8 and sign language on channel 15 (named and carrying signal), AD level vs the delivered WAV |
+| DCP (subtitles and CCAP) | subtitles and CCAP inside the DCP (Interop or SMPTE, per reel) against the delivery SRT in the same language (CCAP against the SDH): fixed shift, missing or extra events and different text are Error; in or out more than 1 frame apart is Attention; encrypted subtitles are not checked (Info) |
+| Other frame rate (24 ↔ 25) | a 25 fps version of a 24 or 23.976 master joins its family by frame count. Speed-up (same frames) is Info; keeping the length (repeated frames) is Attention; sound not sped up is Error; sped-up sound without pitch correction (+0.71 semitone) is Attention, preserved pitch is Info; the version SRT with an event off the master SRT frame is Attention, and no own SRT is Info |
+| 2.0 × 5.1 | every 2.0 track in the family (in videos and separate WAVs; M&E, AD and sign language left out) against the folded-down 5.1, on the waveform: a channel with inverted phase, L and R swapped, centre dialogue missing and an offset 2.0 are Error; a correct Lo/Ro or Lt/Rt downmix and a separate stereo mix are Info |
 | Accessibility | sign language and audio description with duration or frame rate different from the master, sign language with alpha, AD mix out of sync with the master (searched up to ±10 s) |
 
 Black, freezes and silences that are already in the master at the same point belong to the film:

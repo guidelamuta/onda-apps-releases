@@ -50,8 +50,9 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    e de som. Eles vão no cabeçalho de todos os relatórios.
 2. **Entrega (⌘1):** arraste a pasta da entrega para o cartão tracejado (ou ⌘O). Confira o
    inventário: a ★ marca o master, referência das comparações, e cada arquivo tem um papel (versão,
-   DCP, Libras, som, legenda…) que dá para mudar. Uma sequência DPX/EXR/TIFF é o master do conteúdo
-   dela; o som das comparações vem do ProRes (ou outro arquivo com som) do mesmo conteúdo. Som,
+   DCP, Libras, som, legenda…) que dá para mudar. Com o botão direito num arquivo, **Reanalisar este
+   arquivo** lê só ele de novo, sem o cache. Uma sequência DPX/EXR/TIFF é o master do conteúdo
+   dela (o app lê todos os quadros: cabeçalho, tamanho e MD5 de cada um); o som das comparações vem do ProRes (ou outro arquivo com som) do mesmo conteúdo. Som,
    audiodescrição e legendas aparecem dentro do conteúdo a que pertencem (pelo rolo no nome ou na pasta,
    pelo tipo FTR/TLR do nome ou pela duração); o resto fica em Som, Legendas, Documentos, Outros e Lixo.
    Para corrigir, arraste a linha para outro conteúdo ou categoria, ou use *Mover para o conteúdo* e
@@ -90,7 +91,8 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
 7. **Tags de cor (⌘5):** depois da análise, a página já vem com os vídeos da entrega; os SDR com a tag
    errada (por exemplo 1-2-1) são padronizados em 1-1-1 sem recodificar. Também funciona sozinha, sem
    entrega nem análise (veja abaixo).
-8. **Relatório (⌘6):** escolha o que gerar e clique em **Gerar relatórios**.
+8. **Renomear (⌘6):** nomes fora do padrão, com a sugestão; renomeia em lote e desfaz (veja abaixo).
+9. **Relatório (⌘7):** escolha o que gerar e clique em **Gerar relatórios**.
 
 Para experimentar sem ter uma entrega à mão: **Ajuda › Abrir a entrega de exemplo** gera uma entrega
 sintética de 40 s, com erros conhecidos, e abre no app. Com os avisos ligados nos Ajustes, o macOS avisa
@@ -141,6 +143,19 @@ entrega aberta) e padroniza os SDR em 1-1-1:
 
 Depois da análise, a página já abre com os vídeos da entrega, e o botão nos achados de tag de cor leva para ela.
 
+## Renomear
+
+A página **Renomear** lista os nomes fora do padrão da entrega, com a sugestão do app ao lado:
+
+- **QBP → PT:** fora do DCP o código é PT (QBP é código ISDCF, só para nome de DCP).
+- **Espaço, acento e símbolo:** saem (plataformas e laboratórios pedem só A–Z, 0–9, `_ - .`).
+- **Versão sem tipo, idioma nem resolução:** o app monta o nome pela leitura técnica, no padrão das outras
+  versões (TÍTULO_FTR_ASPECTO_IDIOMA-LEGENDA_SOM_RES_CODEC). Vem desmarcada, com "confira": ajuste o idioma e a legenda.
+
+Edite o nome se quiser, marque e clique **Renomear**. Papel, master, conteúdo e decisões vão para o nome novo, e
+as medições não são refeitas. **Desfazer o último lote** volta os nomes. Nada dentro de DCP é renomeado (o CPL
+aponta os arquivos pelo nome), nem os quadros de sequência.
+
 ## Relatórios
 
 Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do idioma da janela):
@@ -174,7 +189,8 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
   Libras MXF/ProRes sem alfa, legendas SRT/XML por rolo, pastas e nomes no padrão e disco até 80 %.
 - **Atualizar a lista (⌘R) e continuar depois**: o projeto se grava sozinho em `_QC/`. Ao reabrir ou atualizar,
   o app mostra o que entrou, saiu ou mudou desde a análise; a reanálise só lê esses arquivos e mantém as
-  decisões. Análise interrompida continua de onde parou. ⌘S grava na hora; se não der para gravar, o app avisa ao fechar.
+  decisões. Arquivo renomeado ou movido (mesmo tamanho e data) é reconhecido: papel, master e decisões vão para o
+  nome novo e as medições não são refeitas. Análise interrompida continua de onde parou. ⌘S grava na hora; se não der para gravar, o app avisa ao fechar.
 - **Listagem de arquivos** (PDF e TXT): a árvore de pastas da entrega com o que é cada arquivo — DCP OV/VF e o que
   é ativável, legendas queimadas ou limpo, codec, som e canais, rolo, acessibilidade — para mandar junto do
   material. Em **Editar listagem…** dá para corrigir a descrição de cada item, esconder o que não vai e
@@ -194,14 +210,17 @@ exigidos por norma.
 
 | Área | Verificações |
 |---|---|
-| Inventário | arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias e ocultos que iriam junto na cópia, como a pasta .sync do Resilio e o .VolumeIcon.icns) |
+| Inventário | sequências DPX/EXR quadro a quadro (quadro faltando, vazio ou cortado, cabeçalho ou tamanho que muda, total de quadros dos rolos contra o master), arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias e ocultos que iriam junto na cópia, como a pasta .sync do Resilio e o .VolumeIcon.icns) |
 | Formato | contêiner × essência (extensão que não bate com o formato, MP4 com extensão .mov, frames do cabeçalho contra os contados, frame rate variável, trilha de imagem ou som desativada), idioma marcado nas faixas de som contra o nome, GOP longo, bitrate bem abaixo das versões irmãs, duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
-| Imagem | preto e congelamento de 2 s ou mais (plano muito escuro, com algum ponto claro, vira Info), flash frame, flicker (brilho pulsando frame a frame), níveis fora da faixa da EBU R103 (5–246 em 8 bits, até 1 % do quadro), área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
+| Imagem | Textless quadro a quadro contra o master com texto (onde difere: texto é Info com os trechos; imagem diferente, quadro isolado trocado ou corrompido e Textless igual ao master são Erro; cor diferente é Atenção), preto e congelamento de 2 s ou mais (plano muito escuro, com algum ponto claro, vira Info), flash frame, flicker (brilho pulsando frame a frame), níveis fora da faixa da EBU R103 (5–246 em 8 bits, até 1 % do quadro), área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
 | Som | loudness integrado (ITU-R BS.1770; com alvo medido pelo diálogo, como Netflix, Disney e ATSC, ficar fora dele é Atenção e não Erro, porque o app mede o programa inteiro), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio, tom de 1 kHz esquecido no programa, pop de sincronia (bipe de 1 kHz de um quadro) na cabeça ou na cauda, dual mono, DC offset, stems repetidos (dois arquivos com o mesmo áudio bit a bit e nomes diferentes, mesmo com cabeçalho diferente); som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais (trocados em par ou em qualquer ordem, como L←R, R←C, C←L) e sync |
 | Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (medida pela fração de branco na faixa de baixo e contada contra a SRT: faltando, sobrando ou numa versão sem legenda), idioma da legenda queimada (lida pelo OCR do macOS e comparada com cada SRT), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
 | Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração), guia de estilo por idioma (referência Netflix: CPS, 42 caracteres, 5/6 s a 7 s, 2 frames entre legendas), erros de digitação (corretor do macOS), nomes próprios escritos diferente entre idiomas, legenda para surdos (LSE/SDH) sem descrição de sons ou sem identificação de quem fala |
 | DCP (bitrate) | pico de bitrate de imagem acima de 250 Mbit/s (erro) ou entre 230 e 250 Mbit/s (atenção, como no DCP Validator) |
 | DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente, mais antigo ou de outro CPL (UUID diferente no JSON), resultado do relatório (Com erros vira erro), legenda pelo nome ISDCF (minúscula = queimada na imagem, maiúscula = faixa no CPL), canais 5.1 contra o master, AD no canal 8 e Libras no canal 15 (nomeados e com sinal), nível da AD contra o WAV entregue |
+| DCP (legenda e CCAP) | legenda e CCAP de dentro do DCP (Interop ou SMPTE, por rolo) contra a SRT do mesmo idioma da entrega (CCAP contra a LSE/SDH): deslocamento fixo, eventos faltando ou sobrando e texto diferente são Erro; entrada ou saída diferente em mais de 1 quadro é Atenção; legenda criptografada fica sem conferir (Info) |
+| Outro frame rate (24 ↔ 25) | versão em 25 fps de um master 24 ou 23,976 entra na família dele pela contagem de quadros. Aceleração (mesmos quadros) é Info; mantendo a duração (quadros repetidos) é Atenção; som não acelerado é Erro; tom do som acelerado sem correção (+0,71 semitom) é Atenção, tom preservado é Info; SRT da versão com evento fora do quadro da SRT do master é Atenção, e sem SRT própria, Info |
+| 2.0 × 5.1 | cada faixa 2.0 da família (nos vídeos e em WAV separado; M&E, AD e Libras ficam de fora) contra o 5.1 reduzido, na forma de onda: canal com fase invertida, L e R trocados, diálogo do central faltando e 2.0 deslocado são Erro; downmix Lo/Ro ou Lt/Rt certo e mixagem estéreo própria são Info |
 | Acessibilidade | Libras e audiodescrição com duração ou frame rate diferentes do master, Libras com alpha, AD-mix fora de sync com o master (procura até ±10 s) |
 
 Pretos, congelamentos e silêncios que já estão no master no mesmo ponto são do filme: o app aponta
