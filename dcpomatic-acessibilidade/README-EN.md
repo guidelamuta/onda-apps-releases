@@ -11,7 +11,7 @@
 ## Features
 
 - Downloads the DCP-o-matic 2 Player from the official site, checks its signature and applies the accessibility plugin
-- In the Player: sign language window (channel 15) and audio description mixed in or on its own, with volume
+- In the Player: sign language window (channel 15) and audio description mixed in or on its own, with volume; HI track, audio description meter and navigation between the parts with sign language
 - Notifies you when a new Player version is out; restores the original Player in one click
 - 23 languages, the same as the Player
 

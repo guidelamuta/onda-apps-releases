@@ -11,7 +11,7 @@
 ## Recursos
 
 - Baixa o DCP-o-matic 2 Player do site oficial, confere a assinatura e aplica o plugin de acessibilidade
-- No Player: janela de Libras (canal 15) e audiodescrição mixada ou isolada, com volume
+- No Player: janela de Libras (canal 15) e audiodescrição mixada ou isolada, com volume; trilha HI, medidor da audiodescrição e navegação pelos trechos com Libras
 - Avisa quando sai uma versão nova do Player; restaura o Player original com um clique
 - 23 idiomas, os mesmos do Player
 
