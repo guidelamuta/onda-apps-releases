@@ -1,5 +1,26 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- No Player, o menu Acessibilidade ganhou:
+  - **Deficiência auditiva (HI):** desligado, mixado ao som do filme ou só a trilha HI (⌥⌘7/8/9);
+  - **nível da audiodescrição** no trecho atual, no menu e num medidor no pé da janela de Libras;
+  - **posição da janela de Libras:** os quatro cantos da tela do Player, ou tela cheia no outro monitor (⇧⌥⌘F);
+  - **navegação pela Libras:** próximo trecho com Libras (⌥⌘→), anterior (⌥⌘←) e próximo trecho sem Libras (⇧⌥⌘→).
+- Depois de instalar ou restaurar, o app abre o Player escondido para conferir que ele abre, e avisa na hora se não abrir.
+- Restaurar o Player beta 2.19.3 original agora deixa um Player que abre. O pacote oficial dessa versão não abre sem o caminho das bibliotecas, então o app acrescenta esse caminho.
+- Testado com o Player estável 2.18.53 e o beta 2.19.3: Libras, audiodescrição, HI, medidor, navegação, posição da janela, DCP criptografado com e sem KDM e restauração.
+- Esta é a **2026.12.17**, de 17 de dezembro de 2026.
+- *In the Player, the Accessibility menu gains:*
+  - ***Hearing impaired (HI):** off, mixed with the film sound or the HI track only (⌥⌘7/8/9);*
+  - *the **audio description level** at the current point, in the menu and on a meter at the bottom of the sign language window;*
+  - ***sign language window position:** the four corners of the Player's screen, or full screen on the other display (⇧⌥⌘F);*
+  - ***sign language navigation:** next part with sign language (⌥⌘→), previous (⌥⌘←) and next part without sign language (⇧⌥⌘→).*
+- *After installing or restoring, the app opens the Player hidden to check that it opens, and tells you right away if it doesn't.*
+- *Restoring the original Player 2.19.3 beta now leaves a Player that opens. The official package for that version doesn't open without the library path, so the app adds that path.*
+- *Tested with Player 2.18.53 (stable) and 2.19.3 (beta): sign language, audio description, HI, meter, navigation, window position, encrypted DCP with and without KDM, and restore.*
+- *This is **2026.12.17**, from December 17, 2026.*
+
 ## 2026.12.16 — 2026-12-16
 
 - O Player beta 2.19.3 agora abre depois do patch. O pacote oficial dessa versão saiu com um defeito: uma biblioteca procura outra sem dizer onde, e o Player não abre nem sem o patch. O Patcher completa esse caminho ao instalar. Quem já instalou o 2.19.3 recebe a correção ao rodar o Patcher de novo.

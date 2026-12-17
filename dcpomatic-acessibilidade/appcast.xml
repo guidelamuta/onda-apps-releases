@@ -4,25 +4,37 @@
     <title>DCP-o-matic Player Patcher</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP-o-matic Player Patcher 2026.12.16</title>
-      <pubDate>Wed, 16 Dec 2026 21:47:17 +0000</pubDate>
-      <sparkle:version>2026.12.16</sparkle:version>
-      <sparkle:shortVersionString>2026.12.16</sparkle:shortVersionString>
+      <title>DCP-o-matic Player Patcher 2026.12.17</title>
+      <pubDate>Thu, 17 Dec 2026 09:30:46 +0000</pubDate>
+      <sparkle:version>2026.12.17</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>O Player beta 2.19.3 agora abre depois do patch. O pacote oficial dessa versão saiu com um defeito: uma biblioteca procura outra sem dizer onde, e o Player não abre nem sem o patch. O Patcher completa esse caminho ao instalar. Quem já instalou o 2.19.3 recebe a correção ao rodar o Patcher de novo.</li>
-<li>Testado com o Player estável 2.18.53 e o beta 2.19.3: Libras, audiodescrição e DCP criptografado com KDM.</li>
-<li>Esta é a **2026.12.16**, de 16 de dezembro de 2026.</li>
+<li>No Player, o menu Acessibilidade ganhou:</li>
+<li>**Deficiência auditiva (HI):** desligado, mixado ao som do filme ou só a trilha HI (⌥⌘7/8/9);</li>
+<li>**nível da audiodescrição** no trecho atual, no menu e num medidor no pé da janela de Libras;</li>
+<li>**posição da janela de Libras:** os quatro cantos da tela do Player, ou tela cheia no outro monitor (⇧⌥⌘F);</li>
+<li>**navegação pela Libras:** próximo trecho com Libras (⌥⌘→), anterior (⌥⌘←) e próximo trecho sem Libras (⇧⌥⌘→).</li>
+<li>Depois de instalar ou restaurar, o app abre o Player escondido para conferir que ele abre, e avisa na hora se não abrir.</li>
+<li>Restaurar o Player beta 2.19.3 original agora deixa um Player que abre. O pacote oficial dessa versão não abre sem o caminho das bibliotecas, então o app acrescenta esse caminho.</li>
+<li>Testado com o Player estável 2.18.53 e o beta 2.19.3: Libras, audiodescrição, HI, medidor, navegação, posição da janela, DCP criptografado com e sem KDM e restauração.</li>
+<li>Esta é a **2026.12.17**, de 17 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>*The Player 2.19.3 beta now opens after patching. The official package for that version shipped with a defect: one library looks for another without saying where, so the Player doesn&#x27;t open even without the patch. The Patcher adds that path when it installs. Anyone who already installed 2.19.3 gets the fix by running the Patcher again.*</li>
-<li>*Tested with Player 2.18.53 (stable) and 2.19.3 (beta): sign language, audio description and encrypted DCP with KDM.*</li>
-<li>*This is **2026.12.16**, from December 16, 2026.*</li>
+<li>*In the Player, the Accessibility menu gains:*</li>
+<li>***Hearing impaired (HI):** off, mixed with the film sound or the HI track only (⌥⌘7/8/9);*</li>
+<li>*the **audio description level** at the current point, in the menu and on a meter at the bottom of the sign language window;*</li>
+<li>***sign language window position:** the four corners of the Player&#x27;s screen, or full screen on the other display (⇧⌥⌘F);*</li>
+<li>***sign language navigation:** next part with sign language (⌥⌘→), previous (⌥⌘←) and next part without sign language (⇧⌥⌘→).*</li>
+<li>*After installing or restoring, the app opens the Player hidden to check that it opens, and tells you right away if it doesn&#x27;t.*</li>
+<li>*Restoring the original Player 2.19.3 beta now leaves a Player that opens. The official package for that version doesn&#x27;t open without the library path, so the app adds that path.*</li>
+<li>*Tested with Player 2.18.53 (stable) and 2.19.3 (beta): sign language, audio description, HI, meter, navigation, window position, encrypted DCP with and without KDM, and restore.*</li>
+<li>*This is **2026.12.17**, from December 17, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.16/dcpomatic-acessibilidade-2026.12.16.dmg" length="3271763" type="application/octet-stream"
-                 sparkle:edSignature="YmJywzIcYJ91pedFST6B8xM7IfsMvXMSW+/T/3p4+d6y4fcmO50YcRhYyy2VmiOL+i15++mZanBKFofwP4E9Dw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.17/dcpomatic-acessibilidade-2026.12.17.dmg" length="3349801" type="application/octet-stream"
+                 sparkle:edSignature="0MtE3TwiA29xur5tqNf9RtvJMHxIVIJAGdsYYmGVBbf8q2kjYiasajgJv+lD21gAxVGFLf/PoM3epmBhzjh8Cg=="/>
     </item>
   </channel>
 </rss>
