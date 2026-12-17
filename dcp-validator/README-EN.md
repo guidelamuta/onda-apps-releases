@@ -11,6 +11,7 @@
 ## Features
 
 - More than 40 tests: hashes, digital signature, XML schemas, JPEG 2000 frame by frame, sound, subtitles, sign language, audio description and ISDCF naming
+- KDM checked (CPL, keys, validity, signature and recipient), and what the DCP-o-matic verifier will say, with its false alarms explained
 - PDF report (plus HTML/JSON), in Portuguese or English, with the result in the file name
 - Several DCPs at once, VFs checked together with their OV and before × after report comparison
 - Watched folder and command line for automation

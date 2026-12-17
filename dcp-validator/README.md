@@ -11,6 +11,7 @@
 ## Recursos
 
 - Mais de 40 testes: hashes, assinatura digital, esquemas XML, JPEG 2000 quadro a quadro, som, legendas, Libras, audiodescrição e nome ISDCF
+- KDM conferida (CPL, chaves, validade, assinatura e destino) e o que o verificador do DCP-o-matic vai dizer, com os alarmes falsos explicados
 - Relatório em PDF (e HTML/JSON), em português ou inglês, com o resultado no nome do arquivo
 - Vários DCPs de uma vez, VF conferido junto com o OV e comparação de relatórios antes × depois
 - Pasta vigiada e linha de comando para automatizar
