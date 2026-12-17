@@ -45,9 +45,25 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
 3. Escolha a **Predefinição** (por exemplo **Master de arquivo**, ⌥⌘1) e clique em **Converter** (⌘↩),
    ou em **Pôr na fila** (⌘K) para converter vários títulos e discos de uma vez.
 
-Toda opção tem um **ⓘ** explicando para que serve, e as avançadas ficam recolhidas. **Prévia**
-(⌘Y) converte 10 s do meio da seleção e abre no QuickTime Player. Durante o trabalho, o ícone do
-Dock mostra a porcentagem.
+Toda opção tem um **ⓘ** explicando para que serve, e as avançadas ficam recolhidas. Durante o
+trabalho, o ícone do Dock mostra a porcentagem.
+
+## Prévia: antes e depois
+
+**Prévia** (⌘Y) converte 10 s com os ajustes atuais e abre uma janela com uma **cortina**: o disco à
+esquerda, o resultado à direita. Arraste a cortina para comparar. Os botões ‹ › (ou as setas) andam
+um quadro, e o espaço toca e pausa. O campo **Início** escolhe de onde a prévia parte (tempo do
+título), e os botões ±10 s andam pelo filme; **Prévia aqui** converte a partir daí, e **Prévia de
+novo** refaz os mesmos 10 s com os ajustes atuais.
+
+### Trechos com linhas
+
+Se sobrarem linhas num momento (olhos, cabelo, bordas em movimento), pare nesse quadro e clique em
+**Marcar linhas aqui** (M). Todos os quadros em volta são refeitos pelo QTGMC e limpos, na próxima
+prévia e na conversão. As marcas também podem ser digitadas em **Imagem → Trechos marcados**, com o
+tempo em que você viu as linhas num arquivo já convertido. Elas ficam guardadas por disco e título.
+Um arquivo já convertido não é remendado: a marca vale para a próxima conversão. Precisa do motor
+QTGMC.
 
 ## Predefinições
 
@@ -159,6 +175,11 @@ A predefinição **Master de arquivo** gera um conjunto completo para guardar:
   - **Na imagem**: desenhada na própria imagem, com as cores do disco. Só uma por vez: ligar outra
     desliga a anterior.
   Os tempos foram conferidos contra o disco, com diferença menor que 1 quadro.
+- **Revisar legendas** (no rodapé depois de converter, ou **Arquivo → Revisar legendas…**): mostra
+  cada legenda reconhecida ao lado da imagem original do disco, para corrigir o texto. O interruptor
+  **Só as prováveis leituras erradas** deixa só as suspeitas. **Salvar** (⌘S) grava o `.srt`; o texto
+  reconhecido antes fica guardado em `… .ocr.txt`. Vale para o `.srt` separado: as trilhas de texto
+  dentro do vídeo não mudam.
 - **Separado**: a trilha sai num arquivo próprio ao lado do vídeo,
   alinhado com a imagem, no formato escolhido: *Original* em `.ac3`, `.dts` ou `.mp2` sem
   recompressão (LPCM vira `.wav` 24-bit), *PCM* em `.wav` 24-bit, *AAC* em `.m4a`. O nome termina
@@ -228,6 +249,18 @@ partes GPL/LGPL está publicado ao lado dele, na mesma página de downloads (`dv
   confirmação; **Limpar concluídos** tira só os que já terminaram. Os arquivos convertidos não são
   apagados.
 - **Exportar relatório…** salva um CSV com o que foi feito em cada arquivo.
+- **Tempo restante**: cada item mostra quanto falta, e a fila mostra o total. A estimativa aprende
+  com as conversões anteriores feitas com os mesmos ajustes; antes disso, aparece só durante o
+  trabalho. Ao terminar, o Mac avisa com uma notificação.
+- **Abrir a bandeja depois da leitura** (ligado de fábrica): quando a fila já leu tudo o que precisa
+  de um disco, a bandeja abre para você pôr o próximo. A conversão continua da cópia no Mac.
+
+## Discos riscados
+
+Se um trecho não pode ser lido, o app tenta de novo, setor por setor. O que continua ilegível é
+preenchido com vazio, para o resto do título sair inteiro. A conversão termina com aviso, e o
+registro diz perto de que tempo fica cada trecho ilegível e o tamanho dele. Nesses pontos a imagem
+e o som pulam ou congelam por um instante.
 
 ## Velocidade
 

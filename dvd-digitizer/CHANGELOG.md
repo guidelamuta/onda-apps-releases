@@ -1,5 +1,22 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- **Prévia antes e depois:** uma janela com cortina compara a imagem do disco com o resultado, no mesmo quadro, para conferir desentrelaçamento e limpeza antes de converter o título inteiro.
+- **Trechos marcados:** marque trechos com linhas ou serrilhado e o app força o QTGMC e a limpeza só neles.
+- **Revisar legendas:** as legendas lidas por OCR do DVD podem ser conferidas e corrigidas imagem por imagem antes de salvar.
+- **Discos riscados:** o app relê setor por setor, pula o risco e volta a ler logo depois. O que não dá para ler é preenchido com zeros, e as notas dizem o tempo de cada trecho. Um disco ilegível para com erro em vez de gerar um arquivo vazio.
+- **Bandeja:** pode abrir sozinha depois da leitura, só quando nenhum item da fila ainda precisa do disco.
+- Tempo restante por item e da fila inteira.
+- Esta é a **2026.12.17**, de 17 de dezembro de 2026.
+- ***Before and after preview:** a window with a curtain compares the disc picture with the result on the same frame, to check deinterlacing and cleanup before converting the whole title.*
+- ***Marked stretches:** mark stretches with combing or jaggies and the app forces QTGMC and cleanup only there.*
+- ***Review subtitles:** subtitles read from the DVD by OCR can be checked and corrected image by image before saving.*
+- ***Scratched discs:** the app re-reads sector by sector, skips the scratch and resumes reading right after. What can't be read is filled with zeros, and the notes give the time of each stretch. An unreadable disc stops with an error instead of producing an empty file.*
+- ***Tray:** can open on its own after reading, only when no item in the queue still needs the disc.*
+- *Remaining time per item and for the whole queue.*
+- *This is **2026.12.17**, from December 17, 2026.*
+
 ## 2026.12.15 — 2026-12-15
 
 - Botão **Ver no BetterInfo**: abre a ficha técnica do arquivo convertido (aparece quando o BetterInfo está instalado).

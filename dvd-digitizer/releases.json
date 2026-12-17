@@ -1,13 +1,13 @@
 [
   {
     "name": "DVD Digitizer",
-    "version": "2026.12.15",
-    "short": "2026.12.15",
+    "version": "2026.12.17",
+    "short": "2026.12.17",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.15/dvd-digitizer-2026.12.15.dmg",
-    "length": 3241417,
-    "signature": "hgnYqIcvDy4A4wX/wjgisgnFQ4TIv3qSD4JVkZoU94G/2MaxpzNMri4hm15cfrrWchTeqNR+XAlMmNkCpWdhDA==",
-    "notes": "<ul>\n<li>Botão **Ver no BetterInfo**: abre a ficha técnica do arquivo convertido (aparece quando o BetterInfo está instalado).</li>\n<li>Esta é a **2026.12.15**, de 15 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>*A **Show in BetterInfo** button: opens the technical sheet of the converted file (shown when BetterInfo is installed).*</li>\n<li>*This is **2026.12.15**, from December 15, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Tue, 15 Dec 2026 16:42:06 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.17/dvd-digitizer-2026.12.17.dmg",
+    "length": 3397770,
+    "signature": "PgRcX5Ev9EQlQyODP3MNHbwnAxOL62gO0tw14dwphnT6v3BZAU5M62nRfOQjy9dLIVqr1Uh1RY9INo47rPUbAQ==",
+    "notes": "<ul>\n<li>**Prévia antes e depois:** uma janela com cortina compara a imagem do disco com o resultado, no mesmo quadro, para conferir desentrelaçamento e limpeza antes de converter o título inteiro.</li>\n<li>**Trechos marcados:** marque trechos com linhas ou serrilhado e o app força o QTGMC e a limpeza só neles.</li>\n<li>**Revisar legendas:** as legendas lidas por OCR do DVD podem ser conferidas e corrigidas imagem por imagem antes de salvar.</li>\n<li>**Discos riscados:** o app relê setor por setor, pula o risco e volta a ler logo depois. O que não dá para ler é preenchido com zeros, e as notas dizem o tempo de cada trecho. Um disco ilegível para com erro em vez de gerar um arquivo vazio.</li>\n<li>**Bandeja:** pode abrir sozinha depois da leitura, só quando nenhum item da fila ainda precisa do disco.</li>\n<li>Tempo restante por item e da fila inteira.</li>\n<li>Esta é a **2026.12.17**, de 17 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Before and after preview:** a window with a curtain compares the disc picture with the result on the same frame, to check deinterlacing and cleanup before converting the whole title.*</li>\n<li>***Marked stretches:** mark stretches with combing or jaggies and the app forces QTGMC and cleanup only there.*</li>\n<li>***Review subtitles:** subtitles read from the DVD by OCR can be checked and corrected image by image before saving.*</li>\n<li>***Scratched discs:** the app re-reads sector by sector, skips the scratch and resumes reading right after. What can&#x27;t be read is filled with zeros, and the notes give the time of each stretch. An unreadable disc stops with an error instead of producing an empty file.*</li>\n<li>***Tray:** can open on its own after reading, only when no item in the queue still needs the disc.*</li>\n<li>*Remaining time per item and for the whole queue.*</li>\n<li>*This is **2026.12.17**, from December 17, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 17 Dec 2026 09:30:01 +0000"
   }
 ]

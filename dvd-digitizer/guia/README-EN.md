@@ -44,9 +44,24 @@ whether to install it; it updates itself and opens again. To check right away: m
 3. Choose the **Preset** (for example **Archive master**, ⌥⌘1) and click **Convert** (⌘↩), or
    **Add to Queue** (⌘K) to convert several titles and discs in one go.
 
-Every option has an **ⓘ** explaining what it is for, and the advanced ones are collapsed.
-**Preview** (⌘Y) converts 10 s from the middle of the selection and opens it in QuickTime Player.
-While it works, the Dock icon shows the percentage.
+Every option has an **ⓘ** explaining what it is for, and the advanced ones are collapsed. While it
+works, the Dock icon shows the percentage.
+
+## Preview: before and after
+
+**Preview** (⌘Y) converts 10 s with the current settings and opens a window with a **curtain**: the
+disc on the left, the result on the right. Drag the curtain to compare. The ‹ › buttons (or the arrow
+keys) step one frame, and space plays and pauses. The **Start** field picks where the preview begins
+(title time), and the ±10 s buttons move through the film; **Preview Here** converts from there, and
+**Preview Again** redoes the same 10 s with the current settings.
+
+### Stretches with lines
+
+If lines are left at some moment (eyes, hair, moving edges), stop on that frame and click **Mark
+Lines Here** (M). Every frame around it is rebuilt by QTGMC and cleaned, in the next preview and in
+the conversion. Marks can also be typed in **Picture → Marked stretches**, with the time where you
+saw the lines in a file already converted. They are kept per disc and title. A file already
+converted is not patched: the mark applies to the next conversion. Needs the QTGMC engine.
 
 ## Presets
 
@@ -158,6 +173,11 @@ The **Archive master** preset makes a complete set to keep:
   - **In the picture**: drawn into the picture itself, with the disc's colours. Only one at a time:
     turning on another turns off the previous one.
   Timings were checked against the disc, within less than 1 frame.
+- **Review Subtitles** (in the footer after converting, or **File → Review Subtitles…**): shows each
+  recognised subtitle beside the disc's original picture, so you can correct the text. The **Only
+  likely misreadings** switch keeps just the suspicious ones. **Save** (⌘S) writes the `.srt`; the
+  text first recognised is kept in `… .ocr.txt`. It applies to the separate `.srt`: text tracks inside
+  the video do not change.
 - **Separate**: the track comes out in a file of its own next to the video, aligned with the picture, in the chosen format: *Original* as `.ac3`, `.dts` or
   `.mp2` with no recompression (LPCM becomes 24-bit `.wav`), *PCM* as 24-bit `.wav`, *AAC* as
   `.m4a`. The name ends with the language and channels, e.g. `… .PT-51.ac3` and `… .EN-20.ac3`.
@@ -223,6 +243,18 @@ GPL/LGPL parts is published beside it, on the same downloads page (`dvd-engines-
 - **Clear Queue** removes every item (also those waiting for a disc), after asking; **Clear
   finished** removes only the ones that are done. Converted files are not deleted.
 - **Export Report…** saves a CSV with what was done to each file.
+- **Time left**: each item shows how long it has to go, and the queue shows the total. The estimate
+  learns from earlier conversions with the same settings; before that, it shows only while working.
+  When it finishes, the Mac posts a notification.
+- **Open the tray after reading** (on by default): once the queue has read everything it needs from a
+  disc, the tray opens so you can put in the next one. The conversion goes on from the copy on the Mac.
+
+## Scratched discs
+
+If a stretch can't be read, the app tries again, sector by sector. What still can't be read is filled
+with blank, so the rest of the title comes out whole. The conversion ends with a warning, and the log
+says near which time each unreadable stretch is and how long it is. At those points the picture and
+sound jump or freeze for a moment.
 
 ## Speed
 
