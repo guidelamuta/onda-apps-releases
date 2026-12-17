@@ -1,18 +1,24 @@
 # DCP Tools
 
-**Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13) and .srt/.vtt subtitles as SMPTE XML.**
+**Prepares DCP accessibility: the sign language window for channel 15 (ISDCF Doc 13), subtitles and closed captions as SMPTE XML and audio description for channel 8 — and checks it all before you close the DCP.**
 
 *macOS 13 (Ventura) or later · Apple silicon Mac*
 
-Two tedious DCP accessibility jobs, without memorising command-line parameters. The window
+The tedious DCP accessibility jobs, without memorising command-line parameters. The window
 sidebar holds the tools:
 
 - **Sign Language** — takes the sign language window video and produces the WAV that goes on
   channel 15 of the sound, as the ISDCF spec requires.
-- **Subtitles** — takes an `.srt` or `.vtt` subtitle, fixes timing and line breaks, and writes the
-  DCP subtitle XML.
-- **Check** — plays, frame by frame, a sign language WAV (channel 15) or an already converted
-  VP9 video.
+- **Subtitles** — takes an `.srt`, `.vtt`, `.ass`, `.scc`, `.stl` subtitle or another DCP's XML,
+  fixes timing and line breaks, and writes the DCP subtitle XML.
+- **Audio description** — takes the narration audio and produces the channel 8 (VI-N) WAV, mono,
+  48 kHz, 24 bit, measuring the level without touching the sound.
+- **Verify** — checks a subtitle XML that came from elsewhere against DCP-o-matic's verifier rules
+  and the XML schema, changing nothing.
+- **Check** — plays the film with the sign language window in the corner and the subtitle drawn
+  over it, frame by frame.
+- **Package** — makes sign language, closed caption and audio description in one go, checks each
+  and delivers a PDF report.
 
 FFmpeg is downloaded by itself on first launch. The interface is in Portuguese and English (**DCP Tools → Settings…**
 (⌘,) → Idioma / Language), which also applies to the generated `.txt` reports.
@@ -46,10 +52,12 @@ whether to install it; it updates itself and opens again. To check right away: m
 
 ## How to use
 
-1. Pick the tool in the sidebar: **Sign Language** (⌘1) or **Subtitles** (⌘2).
-2. Add files to the list: drag from Finder anywhere onto the window (videos go to Sign Language,
-   `.srt`/`.vtt` to Subtitles, by themselves), use **Add…** (⌘O) or **Recent**, or drop them on
-   the Dock icon.
+1. Pick the tool in the sidebar (⌘1 to ⌘6).
+2. Add files to the list: drag from Finder anywhere onto the window, use **Add…** (⌘O) or
+   **Recent**, or drop them on the Dock icon. Each file goes to the right page by itself: videos to
+   Sign Language, subtitles to Subtitles, DCP XML to Verify, audio to Audio description, a finished
+   sign language WAV to Check. A whole **folder** works too: the app sorts what's inside. On the
+   Check and Package pages, what you drop stays there.
 3. Click **Convert** (⌘↩). Files are converted one after the other with the same options, and
    each row shows its status (queued, converting 40 %, ✓ done, ✕ error). A file with a problem
    does not stop the others.
@@ -61,7 +69,7 @@ Every field has an **ⓘ** next to it explaining what it does, and the advanced 
 collapsed. While converting, **Convert** turns into **Cancel** (⌘.); the footer shows the time
 left and the Dock icon shows the percentage.
 
-**Shortcuts:** ⌘1 Sign Language · ⌘2 Subtitles · ⌘O Add · ⌘↩ Convert · ⌘. Cancel · ⌘, Settings ·
+**Shortcuts:** ⌘1 Sign Language · ⌘2 Subtitles · ⌘3 Audio description · ⌘4 Verify · ⌘5 Check · ⌘6 Package · ⌘O Add · ⌘↩ Convert · ⌘. Cancel · ⌘, Settings ·
 ⌥⌘L full log.
 
 ## Presets
@@ -79,6 +87,8 @@ only set what the standard defines — **language, frame rate, title and appeara
 | ★ DCP standard — Open Caption (SMPTE Bv2.1) | same, as Open Caption (`-OCAP`) |
 | ★ DCP standard — Closed Caption (SMPTE Bv2.1) | Closed Caption (`-CCAP`) · 3 lines × 32 characters · never burnt in |
 | ★ ISDCF Doc 13 standard (sign language) | 2 s blocks · VP9 576 kbps · 24 fps · 480×640 · metadata guide |
+| ★ DCP standard — Audio description (channel 8, VI-N) | mono WAV, 48 kHz, 24 bit · sums the channels to mono |
+| ★ DCP-o-matic rules (SMPTE Bv2.1) | Verify: type from the file name · 24 frames/s for Interop |
 
 In the three subtitle presets: 15-frame minimum duration, 2-frame gap, nothing before 4 s, never
 two subtitles on screen at once and up to 20 characters per second — the rules of the **SMPTE RDD
@@ -125,7 +135,7 @@ also goes in the `.txt` next to the WAV.
 
 ## Subtitles
 
-Point it at the `.srt` (or `.vtt`), choose the output format and the app:
+Point it at the subtitle, choose the output format and the app:
 
 - snaps times to the film's frame grid;
 - enforces a minimum duration and a minimum gap between subtitles;
@@ -136,6 +146,12 @@ Point it at the `.srt` (or `.vtt`), choose the output format and the app:
 - flags (or extends) subtitles that are too fast to read.
 
 Output: the XML plus a text report listing **everything** that was changed and what is worth reviewing.
+
+**Input formats:** `.srt` (SubRip), `.vtt` (WebVTT), `.ass`/`.ssa` (SubStation, with italics, bold
+and colour), `.scc` (Scenarist, US TV CEA-608, with accented characters), `.stl` (EBU, European TV)
+and another DCP's subtitle XML (SMPTE or Interop), to rewrite it within the standard. TV subtitles
+that start at 01:00:00:00 (or 10:00:00:00) are brought back to the film's zero, and the report
+says so. Image (PNG) subtitles in Interop XML are left out: only text is read.
 
 - **Output format:** *SMPTE ST 428-7:2014* for current DCPs; *2010* or *Interop* only if the lab asks.
 - **Subtitle type:** regular subtitle, *Open Caption* (on screen for everyone) or *Closed
@@ -168,31 +184,85 @@ the report). Cuts always fall in a gap between subtitles and on an even second.
 
 DCP-o-matic re-reads the subtitle and builds the MXF when it makes the DCP, so the result stays compliant.
 
+## Audio description
+
+The narration for blind people goes on **channel 8 (VI-N)** of the DCP sound. Point it at the
+audio (WAV, AIFF, MP3, M4A, FLAC or a video with the track) and the app writes `…_AD_VI-N.wav`:
+**mono, 48 kHz, 24 bit**.
+
+- **Channels:** a stereo file can be summed to mono (default) or use only one side — handy when
+  the narration came on one side and the mix on the other.
+- **The sound is not processed:** no compressor, EQ or normalisation. The app only **measures**
+  loudness (LUFS), true peak and LRA, and warns about clipping, peaks above -1 dBTP or an almost
+  silent file.
+
+In DCP-o-matic: add the WAV and, in the **Audio** tab, route it to channel 8 (**VI**). Use a
+16-channel Main Sound.
+
+## Verify
+
+For a subtitle XML that **came from elsewhere** (a lab, another program or an old DCP): the app
+checks it with the same rules as DCP-o-matic's verifier (libdcp, SMPTE Bv2.1) and against the
+standard's XML schema, **changing nothing**, and shows **Passed**, **Passed with warnings** or
+**Failed**, with each problem explained.
+
+- **Check as:** from the file name (`CCAP`/`CC` in the name = closed caption, which has stricter
+  rules: 3 lines of 32 characters, 256 KB per reel), or choose by hand.
+- The app predicts DCP-o-matic's **false alarms** (its count goes wrong when a line has one word in
+  italics) and says when the problem isn't real.
+- **Fix in Subtitles** sends the XML to the Subtitles page with the same type and format, to
+  rewrite it within the standard. **View in Check** opens the subtitle over the picture. **Save as
+  SRT…** exports text and timings. **Save report…** writes the result as `.txt`.
+
 ## Check
 
-To watch a file that is **already converted**: drag the channel 15 sign language WAV or a VP9 video
-(`.mkv`/`.webm`) to the **Check** tab (or use **Open…**). The app builds an H.264 copy just for
-viewing (the macOS player can't play VP9) — the original file is untouched. The same player bar as
-the preview lets you find the exact spot, frame by frame. A WAV opened from the Finder or dropped
-on the Dock icon goes straight to this tab.
+To watch before closing the DCP. There are three slots, all optional:
+
+- **Sign language:** the channel 15 WAV or the already converted VP9 video (`.mkv`/`.webm`).
+- **Film:** the film (`.mov`, `.mp4`, `.mxf`…). With it, the sign language window shows in the
+  bottom-right corner, as in a theatre player, so you can check sync. If macOS can't play the file
+  (MXF, ProRes RAW…), the app makes a light H.264 copy just for watching.
+- **Subtitle:** DCP XML, `.srt`, `.vtt`, `.ass`, `.scc` or `.stl`. It is **drawn over the
+  picture** at the XML's position and size (the size follows DCP-o-matic's maths), to review line
+  breaks, italics and reading time. Without a film it shows on black.
+
+Original files are untouched. The player bar finds the exact spot, frame by frame. A sign language
+WAV opened from the Finder or dropped on the Dock icon goes straight to this page.
+
+## Package
+
+To deliver a film's accessibility in one go: drag the **folder** with the files (or each one) to
+the **Package** page. The app recognises the sign language video, the descriptive subtitle and the
+audio description audio by type and name, and you check the title, language and frame rate.
+
+**Build package** makes, in a "‹Title› Accessibility" folder:
+
+- the channel 15 sign language WAV (or just checks one that was already finished);
+- the closed caption XML (SMPTE Bv2.1, 3 × 32), already run through Verify;
+- the channel 8 audio description WAV, with its level measured;
+- **‹Title› — Accessibility report.pdf**: each
+  requirement, the measured value and whether it complies, plus the DCP-o-matic steps. Good to
+  send to the distributor or the exhibitor.
 
 ---
 
 ## Command line
 
-Both tools also run from the source code, without a window:
+The tools also run from the source code, without a window:
 
 ```
 python3 slvs.py   encode  window.mp4  -o window_ch15.wav  -l bzs
 python3 slvs.py   encode  green.mp4   -o window_ch15.wav  -l bzs --chroma
 python3 dcpsub.py convert subtitle.srt -o subtitle.xml --standard smpte2014 --rate 24 --type ccap --lang pt-BR
+python3 engine.py verify  subtitle_CCAP.xml
+python3 engine.py to-srt  subtitle.xml  subtitle.srt
 ```
 
 ## Where files are kept
 
 What the app keeps is in **Documents/DCP Tools**, easy to find, change or delete:
 
-- **Presets/Libras** and **Presets/Legendas:** your own presets, one .json file each. You can copy them to another Mac or delete them in the Finder; the app reads the folder again when it comes back to the front.
+- **Presets/Libras**, **Presets/Legendas**, **Presets/Audiodescrição** and **Presets/Verificar:** your own presets, one .json file each. You can copy them to another Mac or delete them in the Finder; the app reads the folder again when it comes back to the front.
 
 Downloaded programs (FFmpeg) are kept in `~/Library/Application Support/Onda Apps/Componentes`, because they serve all the Onda Apps. **Settings › Files** shows or deletes those folders.
 

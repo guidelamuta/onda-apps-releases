@@ -1,5 +1,15 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- DCP Tools 2026.12.17
+- **Audiodescrição:** o áudio da narração vira o WAV do canal 8 (VI-N), mono, 48 kHz, 24 bits. O som não é processado; o app só mede loudness, true peak e LRA.
+- **Verificar:** confere um XML de legenda que veio de fora com as regras do verificador do DCP-o-matic e o esquema XML, e manda corrigir no Legendas com um clique.
+- **Conferir:** o filme com a janela de Libras no canto e a legenda desenhada por cima, quadro a quadro.
+- **Pacote:** Libras, closed caption e audiodescrição numa pasta, conferidos, com relatório de acessibilidade em PDF.
+- **Legendas** lê também .ass, .scc, .stl e o XML de outro DCP.
+- Pastas inteiras e arquivos soltos no Dock vão sozinhos para a página certa.
+
 ## 2026.12.11 — 2026-12-11
 
 - **Closed caption sem o alarme falso do DCP-o-matic**: cada linha sai num só trecho de texto. Com uma palavra em itálico no meio da linha, o verificador do DCP-o-matic acusava “mais de 32 caracteres numa linha” sem existir (erro de contagem dele). Linha toda em itálico continua em itálico; formatação só em parte da linha é retirada, e o relatório diz quantas linhas mudaram.

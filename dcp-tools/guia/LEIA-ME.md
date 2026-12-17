@@ -1,18 +1,24 @@
 # DCP Tools
 
-**Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13) e legendas .srt/.vtt em XML SMPTE.**
+**Prepara a acessibilidade do DCP: a janela de Libras no canal 15 (ISDCF Doc 13), legendas e closed captions em XML SMPTE e a audiodescrição no canal 8 — e confere tudo antes de fechar.**
 
 *macOS 13 (Ventura) ou mais novo · Mac com chip Apple*
 
-Duas tarefas chatas de acessibilidade em DCP, sem decorar parâmetro de linha de comando. Na barra
+As tarefas chatas de acessibilidade em DCP, sem decorar parâmetro de linha de comando. Na barra
 lateral da janela ficam as ferramentas:
 
 - **Libras** — pega o vídeo da janela de Libras e devolve o WAV que entra no canal 15 do som, do
   jeito que a norma ISDCF pede.
-- **Legendas** — pega uma legenda `.srt` ou `.vtt`, arruma os tempos e as quebras de linha, e gera
-  o XML de legenda do DCP.
-- **Conferir** — assiste, quadro a quadro, a um WAV de Libras (canal 15) ou a um vídeo VP9 já
-  convertido.
+- **Legendas** — pega uma legenda `.srt`, `.vtt`, `.ass`, `.scc`, `.stl` ou o XML de outro DCP,
+  arruma os tempos e as quebras de linha, e gera o XML de legenda do DCP.
+- **Audiodescrição** — pega o áudio da narração e devolve o WAV do canal 8 (VI-N), mono, 48 kHz,
+  24 bits, medindo o nível sem mexer no som.
+- **Verificar** — confere um XML de legenda que chegou de fora com as regras do verificador do
+  DCP-o-matic e o esquema XML, sem alterar nada.
+- **Conferir** — assiste ao filme com a janela de Libras no canto e a legenda desenhada por cima,
+  quadro a quadro.
+- **Pacote** — faz Libras, closed caption e audiodescrição de uma vez, confere cada um e entrega
+  um relatório em PDF.
 
 O FFmpeg é baixado sozinho na primeira abertura. A interface é em português e inglês (**DCP Tools → Ajustes…** (⌘,)
 → Idioma / Language), e vale também para os relatórios `.txt` gerados.
@@ -47,10 +53,12 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
 
 ## Como usar
 
-1. Escolha a ferramenta na barra lateral: **Libras** (⌘1) ou **Legendas** (⌘2).
-2. Ponha os arquivos na lista: arraste do Finder para qualquer ponto da janela (vídeo vai para
-   Libras, `.srt`/`.vtt` para Legendas, sozinho), use **Adicionar…** (⌘O) ou **Recentes**, ou
-   solte no ícone do Dock.
+1. Escolha a ferramenta na barra lateral (⌘1 a ⌘6).
+2. Ponha os arquivos na lista: arraste do Finder para qualquer ponto da janela, use
+   **Adicionar…** (⌘O) ou **Recentes**, ou solte no ícone do Dock. Cada arquivo vai sozinho para a
+   página certa: vídeo para Libras, legenda para Legendas, XML de DCP para Verificar, áudio para
+   Audiodescrição, WAV de Libras pronto para Conferir. Uma **pasta** inteira também vale: o app
+   separa o que tem dentro. Nas páginas Conferir e Pacote, o que você solta fica nelas.
 3. Clique em **Converter** (⌘↩). Os arquivos são convertidos um depois do outro, com as mesmas
    opções, e cada linha mostra o estado (na fila, convertendo 40 %, ✓ pronto, ✕ erro). Um arquivo
    com problema não para os outros.
@@ -62,7 +70,7 @@ Cada campo tem um **ⓘ** do lado que explica para que serve, e as opções avan
 recolhidas. Durante a conversão, **Converter** vira **Cancelar** (⌘.); o rodapé mostra quanto
 falta e o ícone do Dock mostra a porcentagem.
 
-**Atalhos:** ⌘1 Libras · ⌘2 Legendas · ⌘O Adicionar · ⌘↩ Converter · ⌘. Cancelar · ⌘, Ajustes ·
+**Atalhos:** ⌘1 Libras · ⌘2 Legendas · ⌘3 Audiodescrição · ⌘4 Verificar · ⌘5 Conferir · ⌘6 Pacote · ⌘O Adicionar · ⌘↩ Converter · ⌘. Cancelar · ⌘, Ajustes ·
 ⌥⌘L registro completo.
 
 ## Predefinições
@@ -80,6 +88,8 @@ só o que a norma define — **idioma, quadros por segundo, título e aparência
 | ★ Padrão DCP — Open Caption (SMPTE Bv2.1) | idem, como Open Caption (`-OCAP`) |
 | ★ Padrão DCP — Closed Caption (SMPTE Bv2.1) | Closed Caption (`-CCAP`) · 3 linhas × 32 caracteres · nunca gravada no vídeo |
 | ★ Padrão ISDCF Doc 13 (Libras) | blocos de 2 s · VP9 576 kbps · 24 fps · 480×640 · guia de metadados |
+| ★ Padrão DCP — Audiodescrição (canal 8, VI-N) | WAV mono, 48 kHz, 24 bits · soma os canais em mono |
+| ★ Regras do DCP-o-matic (SMPTE Bv2.1) | Verificar: tipo pelo nome do arquivo · 24 quadros/s para Interop |
 
 Nas três de legenda: duração mínima de 15 quadros, folga de 2 quadros, nenhuma legenda antes de
 4 s, nada de duas legendas na tela ao mesmo tempo e até 20 caracteres por segundo — as regras do
@@ -128,7 +138,7 @@ no `.txt` gerado ao lado do WAV.
 
 ## Legendas
 
-Você aponta o `.srt` (ou `.vtt`), escolhe o formato de saída e o app:
+Você aponta a legenda, escolhe o formato de saída e o app:
 
 - encaixa os tempos na grade de quadros do filme;
 - garante uma duração mínima e uma folga mínima entre legendas;
@@ -139,6 +149,12 @@ Você aponta o `.srt` (ou `.vtt`), escolhe o formato de saída e o app:
 - avisa (ou estica o tempo) quando a legenda está rápida demais para ler.
 
 No fim sai o XML e um relatório em texto listando **tudo** o que foi mexido e o que vale revisar.
+
+**Formatos de entrada:** `.srt` (SubRip), `.vtt` (WebVTT), `.ass`/`.ssa` (SubStation, com itálico,
+negrito e cor), `.scc` (Scenarist, CEA-608 de TV americana, com os acentos do português), `.stl`
+(EBU, de TV europeia) e o XML de legenda de outro DCP (SMPTE ou Interop), para regravar dentro da
+norma. Legendas de TV que começam em 01:00:00:00 (ou 10:00:00:00) são trazidas para o zero do filme,
+e o relatório avisa. Legendas em imagem (PNG) de XML Interop ficam de fora: só o texto é lido.
 
 - **Formato de saída:** *SMPTE ST 428-7:2014* para DCPs de hoje; *2010* ou *Interop* só se o
   laboratório pedir.
@@ -172,31 +188,84 @@ saem na tela e no relatório). Os cortes caem sempre num intervalo sem legenda e
 
 O DCP-o-matic relê a legenda e gera o MXF na hora de fechar o DCP, então o resultado sai conforme.
 
+## Audiodescrição
+
+A narração para pessoas cegas vai no **canal 8 (VI-N)** do som do DCP. Aponte o áudio (WAV, AIFF,
+MP3, M4A, FLAC ou um vídeo com a faixa) e o app grava `…_AD_VI-N.wav`: **mono, 48 kHz, 24 bits**.
+
+- **Canais:** arquivo estéreo pode ser somado em mono (padrão) ou ter só um lado aproveitado —
+  útil quando a narração veio num lado e a mix no outro.
+- **O som não é processado:** nada de compressor, EQ ou normalização. O app só **mede** loudness
+  (LUFS), true peak e LRA, e avisa se houver clipe, picos acima de -1 dBTP ou um arquivo quase
+  mudo.
+
+No DCP-o-matic: adicione o WAV e, na aba **Audio**, mande-o para o canal 8 (**VI**). Use um Main
+Sound de 16 canais.
+
+## Verificar
+
+Para um XML de legenda que **chegou de fora** (de um laboratório, de outro programa ou de um DCP
+antigo): o app confere com as mesmas regras do verificador do DCP-o-matic (libdcp, SMPTE Bv2.1) e
+com o esquema XML da norma, **sem alterar nada**, e mostra **Aprovada**, **Aprovada com avisos**
+ou **Reprovada**, com cada problema explicado.
+
+- **Conferir como:** pelo nome do arquivo (`CCAP`/`CC` no nome = closed caption, que tem regras
+  mais duras: 3 linhas de 32 caracteres, 256 KB por rolo), ou escolha à mão.
+- O app prevê os **alarmes falsos** do DCP-o-matic (a contagem dele erra quando uma linha tem uma
+  palavra em itálico) e diz quando o problema não existe de verdade.
+- **Corrigir no Legendas** manda o XML para a página Legendas com o mesmo tipo e formato, para
+  regravar dentro da norma. **Ver no Conferir** abre a legenda sobre a imagem. **Salvar como SRT…**
+  exporta o texto e os tempos. **Salvar relatório…** grava o resultado em `.txt`.
+
 ## Conferir
 
-Para assistir a um arquivo **já convertido**: arraste para a aba **Conferir** (ou **Abrir…**) o WAV
-de Libras do canal 15 ou um vídeo VP9 (`.mkv`/`.webm`). O app monta uma cópia em H.264 só para
-assistir (o player do macOS não toca VP9) — o arquivo original não muda. A mesma barra do player
-da prévia permite achar o ponto exato, quadro a quadro. Um WAV aberto pelo Finder ou solto no
-ícone do Dock vai direto para esta aba.
+Para assistir antes de fechar o DCP. São três lugares, todos opcionais:
+
+- **Libras:** o WAV do canal 15 ou o vídeo VP9 (`.mkv`/`.webm`) já convertido.
+- **Filme:** o filme (`.mov`, `.mp4`, `.mxf`…). Com ele, a janela de Libras aparece no canto de
+  baixo à direita, como num player de sala, e dá para ver a sincronia. Se o macOS não tocar o
+  arquivo (MXF, ProRes RAW…), o app faz uma cópia leve em H.264 só para assistir.
+- **Legenda:** XML de DCP, `.srt`, `.vtt`, `.ass`, `.scc` ou `.stl`. Ela é **desenhada sobre a
+  imagem** na posição e no corpo do XML (o corpo segue a conta do DCP-o-matic), para revisar
+  quebras, itálicos e tempo de leitura. Sem filme, aparece sobre fundo preto.
+
+Os arquivos originais não mudam. A barra do player acha o ponto exato, quadro a quadro. Um WAV de
+Libras aberto pelo Finder ou solto no ícone do Dock vai direto para esta página.
+
+## Pacote
+
+Para entregar a acessibilidade de um filme de uma vez: arraste a **pasta** com os arquivos (ou cada
+um) para a página **Pacote**. O app reconhece o vídeo de Libras, a legenda descritiva e o áudio da
+audiodescrição pelo tipo e pelo nome, e você confere o título, o idioma e os quadros por segundo.
+
+**Gerar pacote** faz, numa pasta "‹Título› Acessibilidade":
+
+- o WAV de Libras do canal 15 (ou só confere o que já estava pronto);
+- o closed caption em XML (SMPTE Bv2.1, 3 × 32), já passado pelo Verificar;
+- o WAV da audiodescrição do canal 8, com o nível medido;
+- **‹Título› — Relatório de acessibilidade.pdf**: cada requisito, o valor medido e se está
+  conforme, mais o passo a passo no DCP-o-matic. Serve para mandar ao distribuidor ou à
+  exibidora.
 
 ---
 
 ## Pelo Terminal
 
-As duas ferramentas também rodam a partir do código-fonte, sem janela:
+As ferramentas também rodam a partir do código-fonte, sem janela:
 
 ```
 python3 slvs.py   encode  janela.mp4  -o janela_ch15.wav  -l bzs
 python3 slvs.py   encode  verde.mp4   -o janela_ch15.wav  -l bzs --chroma
 python3 dcpsub.py convert legenda.srt -o legenda.xml --standard smpte2014 --rate 24 --type ccap --lang pt-BR
+python3 engine.py verify  legenda_CCAP.xml
+python3 engine.py to-srt  legenda.xml  legenda.srt
 ```
 
 ## Onde ficam os arquivos
 
 O que o app guarda fica em **Documentos/DCP Tools**, fácil de achar, mudar ou apagar:
 
-- **Presets/Libras** e **Presets/Legendas:** as suas predefinições, um arquivo .json cada. Dá para copiar para outro Mac ou apagar no Finder; o app relê a pasta quando volta para a frente.
+- **Presets/Libras**, **Presets/Legendas**, **Presets/Audiodescrição** e **Presets/Verificar:** as suas predefinições, um arquivo .json cada. Dá para copiar para outro Mac ou apagar no Finder; o app relê a pasta quando volta para a frente.
 
 Os programas baixados (o FFmpeg) ficam em `~/Library/Application Support/Onda Apps/Componentes`, porque servem a todos os Onda Apps. Em **Ajustes › Arquivos** você mostra ou apaga essas pastas.
 
