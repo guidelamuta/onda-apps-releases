@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.16-3 — 2026-12-16
+
+- **Pop de sincronia nos rolos:** em entrega por rolos, o app acha o pop de cabeça e o de cauda de cada rolo e confere se estão em todos, na mesma posição e no mesmo nível. Com a imagem do rolo, confere também o pop contra o flash do "2" da ponta e diz quantos quadros o som está fora de sync.
+- Em arquivo de rolo, o pop na ponta agora conta como normal (Info), e não mais como Atenção.
+- Esta é a **2026.12.16-3**, de 16 de dezembro de 2026.
+- ***Reel sync pop:** in a reel delivery, the app finds each reel's head and tail pop and checks that they are in every reel, at the same position and the same level. With the reel's picture, it also checks the pop against the leader's "2" flash and says how many frames the sound is out of sync.*
+- *In a reel file, the pop on the leader now counts as normal (Info), no longer as a warning.*
+- *This is **2026.12.16-3**, from December 16, 2026.*
+
 ## 2026.12.16-2 — 2026-12-16
 
 - **Stems × printmaster (null test):** diálogo, música, efeitos e os outros stems somados têm de dar o printmaster, canal a canal. Quando a soma não fecha, o app diz o motivo: stem com a fase invertida, stem que não está no printmaster, stem com outro nível, stem fora de sync, printmaster com outro nível ou com latência de plug-in, ou um stem faltando.
