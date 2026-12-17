@@ -14,6 +14,7 @@
 - Drop the delivery folder: the app recognises the master, versions, DCPs, sound and subtitles and compares everything with the master
 - Format, picture and sound measured on every file: duration, frame rate, TC, colour, black, freeze, flash frames, loudness, true peak, phase
 - Comparison with the master: frames added or missing, different picture, burned-in subtitles, sync, gain and channels
+- Derived versions: textless frame by frame, 24↔25 fps versions (duration, pitch and SRT), 2.0 against the downmixed 5.1, and DCP subtitles against the SRTs
 - No rigid standard: you decide on each finding (fix, tell the client or intentional) until the delivery is validated
 - Player with real timecode: each finding opens at the right TC, and the M key adds notes with the frame
 - Error report (PDF, CSV and DaVinci Resolve markers) and validation certificate, with your company's name and logo
