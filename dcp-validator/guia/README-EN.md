@@ -63,13 +63,13 @@ errors* by the worst result. **Recommendations** are listed separately and do no
 | Group | Tests |
 |---|---|
 | Integrity | package files (missing, empty, extra), size against the PKL, **SHA-1 hash** of every file against the PKL and CPL, CPL × PKL |
-| Authenticity | **digital signature** of the CPL and PKL (digest and RSA), certificate chain, validity, dnQualifier |
-| Conformance | official **XML schema (XSD)**, XML format, **JPEG 2000** — header of every frame by the DCI rules (profile, tile, 12 bits, CPRL, levels, code-blocks, precincts, POC, TLM, tile-parts), frame decoding, bitrate against 250 Mbit/s, **audio buffers**, sound format |
+| Authenticity | **digital signature** of the CPL and PKL (digest and RSA), certificate chain, validity, dnQualifier, **KDM** (see below) |
+| Conformance | official **XML schema (XSD)**, XML format, **JPEG 2000** — header of every frame by the DCI rules (profile, tile, 12 bits, CPRL, levels, code-blocks, precincts, POC, TLM, tile-parts), frame decoding, bitrate against 250 Mbit/s, **audio buffers**, sound format, **what DCP-o-matic will say** (see below) |
 | Composition | CPL structure, durations and entry points, frame rate, markers (FFOC/LFOC/FFEC/FFMC), Bv2.1 metadata, **metadata extensions** from the ISDCF registry (RDD 52 profile, IAB profile, sign language, D-BOX, Dolby EDR, EPIQ) and **DCI HDR**, RFC 5646 languages, encryption |
 | Picture | DCI container size, 3D, HDR (ST 2084) |
 | Sound | declared × active channels, MCA labels CPL × MXF, **position of each channel** per ISDCF Doc 4 / RDD 52, even channel count (max. 16), MCA only in SMPTE, levels and clipping, loudness (informative) |
-| Subtitles | subtitles in every reel, language, Bv2.1 timing (start ≥ 4 s, ≥ 15 frames, gap ≥ 2 frames, nothing outside the reel), lines and characters, size (CC ≤ 256 KB), fonts and images, **characters present in the font** |
-| Accessibility | audio description (VI-N) with narration, HI track, **sign language (SLVS)** on channel 15 |
+| Subtitles | subtitles in every reel, language, Bv2.1 timing (start ≥ 4 s, ≥ 15 frames, gap ≥ 2 frames, nothing outside the reel), lines and characters, **position on screen** (outside the image, on the black bar, stuck to the edge, small font), size (CC ≤ 256 KB), fonts and images, **characters present in the font** |
+| Accessibility | audio description (VI-N) with narration, HI track, **sign language (SLVS)** on channel 15 (480×640, 24 fps, VP9 4:2:0, 2 s blocks) |
 | Name | ISDCF naming convention and **name × content** (resolution, aspect, audio, languages, CCAP, 3D, standard, OV/VF) |
 
 The **Choose tests…** button turns tests on and off one by one.
@@ -168,6 +168,35 @@ When you point to a folder with several DCPs, the app shows the list and asks:
 
 Encrypted DCPs work: whatever needs a KDM shows as *N/A*, and the rest is tested normally.
 
+## KDM
+
+Point to the KDM in the **KDM** field (the `.xml`, or a folder with several), drop it on the app
+icon or leave it inside the DCP folder, where it is picked up automatically. The **Key (KDM)** test
+says:
+
+- whether it is **for this CPL** (in a batch, KDMs for other DCPs are only mentioned);
+- whether it carries the **key for every encrypted track**, with the right type;
+- the **validity window**: valid now (and for how long), not started yet or expired;
+- whether the **signature** checks out and whether the ContentAuthenticator belongs to a
+  certificate that signs the CPL (if not, the cinema may reject it);
+- **which device** it was made for (the target certificate name) and the forensic marking.
+
+The keys themselves are encrypted for the cinema's device, so nobody else can open them.
+
+## What DCP-o-matic will say
+
+If DCP-o-matic 2 is installed on the Mac, the app runs its verifier (libdcp, which many
+distributors use) and shows its verdict in the **What DCP-o-matic will say** test. It takes a second
+or two, because it runs without hashes and without reading the frames (DCP Validator already checks
+both). It points out:
+
+- the **known false alarms**, such as “more than 32 characters” in a closed caption when the text
+  has italics (a libdcp counting bug);
+- where DCP Validator uses **a different criterion**, such as a closed caption without LoadFont (it
+  plays normally, but DCP-o-matic marks it as an error).
+
+It helps you answer when a client or lab sends you DCP-o-matic's report.
+
 ## Command line
 
 ```
@@ -175,7 +204,7 @@ Encrypted DCPs work: whatever needs a KDM shows as *N/A*, and the rest is tested
 ```
 
 Accepts several folders (or a folder with several DCPs). Main options: `-o <folder>`, `--html`,
-`--json`, `--csv`, `--relatorio-unico` (single report), `--vf`, `--ov <folder>`,
+`--json`, `--csv`, `--relatorio-unico` (single report), `--vf`, `--ov <folder>`, `--kdm <file or folder>`,
 `--hash rapido|nao`, `--disco hd`, `--decodificar todos|nao`, `--amostra N`,
 `--bv21 informar|ignorar`, `--so-problemas`, `--pdf-escuro`, `--idioma en`,
 `--conferido-por "Name"`, `--pular <IDs>`, `--comparar BEFORE.json AFTER.json`,

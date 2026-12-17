@@ -1,5 +1,22 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- **KDM**: aponte a KDM no campo novo **KDM** (ou arraste para o ícone do app, ou deixe na pasta do DCP) e o relatório diz se ela é deste CPL, se traz a chave de todas as faixas, se está dentro da janela de validade (e por quanto tempo), se a assinatura confere e para qual equipamento foi feita. Também avisa quando a sala pode recusar a KDM porque o ContentAuthenticator não é de um certificado que assina o CPL.
+- **O que o DCP-o-matic vai dizer**: se o DCP-o-matic 2 estiver instalado, o app roda o verificador dele (leva um ou dois segundos) e mostra o veredito no relatório. Aponta os alarmes falsos conhecidos, como o de "mais de 32 caracteres" na closed caption com itálico, e onde o critério é diferente, como a closed caption sem LoadFont. Ajuda a responder quando um cliente manda o relatório do DCP-o-matic.
+- **Posição da legenda na tela**: avisa quando uma linha sai da imagem, cai na tarja preta de uma imagem menor que o container (a máscara da sala pode cortar), fica colada na borda ou tem letra pequena demais (menos de 24 pt).
+- **Libras**: confere também os blocos de 2 segundos e a cor 4:2:0 pedidos pelo ISDCF Doc 13, e avisa se há buracos entre os blocos.
+- **Outras conferências**: os rótulos de canais do CPL têm de bater com os do MXF do som; e um JPEG 2000 2K com menos de 5 níveis de decomposição agora tem aviso, porque a norma aceita mas o DCP-o-matic recusa.
+- **Testes automáticos**: um DCP de teste com um defeito de cada vez passa por todas as regras antes de cada versão, para nenhuma conferência parar de funcionar sem a gente ver.
+- Esta é a **2026.12.17**, de 17 de dezembro de 2026.
+- ***KDM**: point to the KDM in the new **KDM** field (or drop it on the app icon, or leave it in the DCP folder) and the report says whether it is for this CPL, whether it carries the key for every track, whether it is inside its validity window (and for how long), whether the signature checks out and which device it was made for. It also warns when the cinema may reject the KDM because the ContentAuthenticator is not from a certificate that signs the CPL.*
+- ***What DCP-o-matic will say**: if DCP-o-matic 2 is installed, the app runs its verifier (it takes a second or two) and shows its verdict in the report. It points out the known false alarms, such as "more than 32 characters" in a closed caption with italics, and where the criterion differs, such as a closed caption without LoadFont. It helps you answer when a client sends DCP-o-matic's report.*
+- ***Subtitle position on screen**: warns when a line goes outside the image, falls on the black bar of an image smaller than the container (the cinema's masking may cut it), sits right at the edge or uses a font that is too small (under 24 pt).*
+- ***Sign language (Libras)**: also checks the 2-second blocks and the 4:2:0 colour required by ISDCF Doc 13, and warns about gaps between blocks.*
+- ***Other checks**: the CPL channel labels must match the sound MXF; and a 2K JPEG 2000 with fewer than 5 decomposition levels now gets a warning, because the standard allows it but DCP-o-matic rejects it.*
+- ***Automated tests**: a test DCP with one defect at a time goes through every rule before each release, so no check stops working without us noticing.*
+- *This is **2026.12.17**, from December 17, 2026.*
+
 ## 2026.12.16 — 2026-12-16
 
 - **Três conferências novas, as últimas que faltavam do verificador do DCP-o-matic (libdcp)**:

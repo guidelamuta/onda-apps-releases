@@ -65,13 +65,13 @@ mudam o resultado.
 | Grupo | Testes |
 |---|---|
 | Integridade | arquivos do pacote (faltando, vazios, sobrando), tamanho contra o PKL, **hash SHA-1** de cada arquivo contra o PKL e o CPL, CPL × PKL |
-| Autenticidade | **assinatura digital** do CPL e do PKL (digest e RSA), cadeia de certificados, validade, dnQualifier |
-| Conformidade | **esquema XML (XSD)** oficial, formato do XML, **JPEG 2000** — cabeçalho de todos os quadros pelas regras DCI (perfil, tile, 12 bits, CPRL, níveis, code-blocks, precincts, POC, TLM, tile-parts), decodificação de quadros, bitrate contra 250 Mbit/s, **buffers de áudio**, formato do som |
+| Autenticidade | **assinatura digital** do CPL e do PKL (digest e RSA), cadeia de certificados, validade, dnQualifier, **KDM** (veja abaixo) |
+| Conformidade | **esquema XML (XSD)** oficial, formato do XML, **JPEG 2000** — cabeçalho de todos os quadros pelas regras DCI (perfil, tile, 12 bits, CPRL, níveis, code-blocks, precincts, POC, TLM, tile-parts), decodificação de quadros, bitrate contra 250 Mbit/s, **buffers de áudio**, formato do som, **o que o DCP-o-matic vai dizer** (veja abaixo) |
 | Composição | estrutura do CPL, durações e entry points, frame rate, marcadores (FFOC/LFOC/FFEC/FFMC), metadados Bv2.1, **extensões de metadados** pelo registro ISDCF (perfil RDD 52, perfil IAB, Libras, D-BOX, Dolby EDR, EPIQ) e **HDR do DCI**, idiomas RFC 5646, criptografia |
 | Imagem | tamanho do container DCI, 3D, HDR (ST 2084) |
 | Som | canais declarados × com sinal, rótulos MCA do CPL × MXF, **posição de cada canal** pelo ISDCF Doc 4 / RDD 52, número par de canais (máx. 16), MCA só em SMPTE, níveis e clip, loudness (informativo) |
-| Legendas | legenda em todos os rolos, idioma, tempos Bv2.1 (início ≥ 4 s, ≥ 15 quadros, intervalo ≥ 2 quadros, nada fora do rolo), linhas e caracteres, tamanho (CC ≤ 256 KB), fontes e imagens, **caracteres que existem na fonte** |
-| Acessibilidade | audiodescrição (VI-N) com narração, faixa HI, **Libras (SLVS)** no canal 15 |
+| Legendas | legenda em todos os rolos, idioma, tempos Bv2.1 (início ≥ 4 s, ≥ 15 quadros, intervalo ≥ 2 quadros, nada fora do rolo), linhas e caracteres, **posição na tela** (fora da imagem, na tarja preta, colada na borda, letra pequena), tamanho (CC ≤ 256 KB), fontes e imagens, **caracteres que existem na fonte** |
+| Acessibilidade | audiodescrição (VI-N) com narração, faixa HI, **Libras (SLVS)** no canal 15 (480×640, 24 fps, VP9 4:2:0, blocos de 2 s) |
 | Nome | convenção ISDCF e **nome × conteúdo** (resolução, proporção, áudio, idiomas, CCAP, 3D, padrão, OV/VF) |
 
 O botão **Escolher testes…** liga e desliga testes um por um.
@@ -174,6 +174,34 @@ Ao apontar uma pasta com vários DCPs, o app mostra a lista e pergunta:
 DCP criptografado funciona: o que precisa de KDM aparece como *N/A*, e o resto é testado
 normalmente.
 
+## KDM
+
+Aponte a KDM no campo **KDM** (o `.xml`, ou uma pasta com várias), arraste-a para o ícone do app
+ou deixe-a dentro da pasta do DCP, que ela entra sozinha. O teste **Chave (KDM)** diz:
+
+- se ela é **deste CPL** (num lote, as KDMs de outros DCPs só são lembradas);
+- se traz a **chave de todas as faixas** criptografadas, com o tipo certo;
+- a **janela de validade**: válida agora (e por quanto tempo), ainda não começou ou já venceu;
+- se a **assinatura** confere e se o ContentAuthenticator é de um certificado que assina o CPL
+  (se não for, a sala pode recusar);
+- **para qual equipamento** foi feita (o nome do certificado de destino) e a marca forense.
+
+As chaves em si vêm cifradas para o equipamento da sala, então ninguém além dele consegue abri-las.
+
+## O que o DCP-o-matic vai dizer
+
+Se o DCP-o-matic 2 estiver instalado no Mac, o app roda o verificador dele (a libdcp, que muitas
+distribuidoras usam) e mostra o veredito no teste **O que o DCP-o-matic vai dizer**. Leva um ou dois
+segundos, porque roda sem hashes e sem ler os quadros (o DCP Validator já confere os dois). Ele
+aponta:
+
+- os **alarmes falsos conhecidos**, como o de “mais de 32 caracteres” na closed caption quando há
+  itálico no texto (é um erro de contagem da libdcp);
+- onde o DCP Validator tem **outro critério**, como a closed caption sem LoadFont (toca normalmente,
+  mas o DCP-o-matic marca como erro).
+
+Ajuda a responder quando um cliente ou laboratório manda o relatório do DCP-o-matic.
+
 ## Pelo Terminal
 
 ```
@@ -181,7 +209,7 @@ normalmente.
 ```
 
 Aceita várias pastas (ou uma pasta com vários DCPs). Opções principais: `-o <pasta>`, `--html`,
-`--json`, `--csv`, `--relatorio-unico`, `--vf`, `--ov <pasta>`, `--hash rapido|nao`,
+`--json`, `--csv`, `--relatorio-unico`, `--vf`, `--ov <pasta>`, `--kdm <arquivo ou pasta>`, `--hash rapido|nao`,
 `--disco hd`, `--decodificar todos|nao`, `--amostra N`, `--bv21 informar|ignorar`,
 `--so-problemas`, `--pdf-escuro`, `--idioma en`, `--conferido-por "Nome"`, `--pular <IDs>`,
 `--comparar ANTERIOR.json NOVO.json`, `--listar-testes`, `--ajuda`. O código de saída é 1 se algum
