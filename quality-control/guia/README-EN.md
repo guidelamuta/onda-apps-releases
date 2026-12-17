@@ -109,8 +109,11 @@ what already existed is moved. If your Documents folder syncs with iCloud, the a
 
 The player plays straight from the file, with no preview: ProRes and H.264/HEVC through macOS itself, and
 DCP, MXF and MKV decoded while playing (4K DCP at half resolution, 2K; at 2× and 4×, at 1K). Note frames
-always come from the original, at full resolution. The analysis reads up to two files per drive at once,
-and versions on different drives are read together.
+always come from the original, at full resolution. The analysis reads up to two light files (H.264, WAV)
+per drive at once; a heavy file (ProRes master, DCP, DPX) reads the drive alone, because two large reads on the
+same RAID are several times slower. Versions on different drives are read together. The queue also holds between
+the analysis and the copy check, and between two analyses running at the same time; a queued file shows as
+"waiting for the drive".
 
 ### Review keys
 

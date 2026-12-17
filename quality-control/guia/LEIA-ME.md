@@ -109,8 +109,11 @@ existia é movido. Se a sua pasta Documentos sincroniza com o iCloud, o app avis
 
 O player toca direto do arquivo, sem prévia: ProRes e H.264/HEVC pelo próprio macOS, e DCP, MXF e MKV
 decodificados enquanto tocam (o DCP 4K em meia resolução, 2K; em 2× e 4×, em 1K). O frame das notas sai
-sempre do original, em resolução cheia. A análise lê até dois arquivos por disco ao mesmo tempo, e
-versões em discos diferentes são lidas juntas.
+sempre do original, em resolução cheia. A análise lê até dois arquivos leves (H.264, WAV) por disco
+ao mesmo tempo; arquivo pesado (master ProRes, DCP, DPX) lê o disco sozinho, porque duas leituras grandes no
+mesmo RAID ficam várias vezes mais lentas. Versões em discos diferentes são lidas juntas. A fila vale também
+entre a análise e a conferência de cópia e entre duas análises abertas ao mesmo tempo; o arquivo que está na fila
+aparece como "esperando o disco".
 
 ### Teclas da Revisão
 

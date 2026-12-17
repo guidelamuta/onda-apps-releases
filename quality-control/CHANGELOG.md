@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- **Uma leitura pesada por vez em cada disco:** arquivos grandes de taxa alta (ProRes de master, DCP) e sequências DPX/EXR leem o disco sozinhos, porque duas leituras grandes no mesmo RAID se atrapalham e ficam bem mais lentas. Arquivos leves (H.264, WAV, legendas) continuam dois por disco, e discos diferentes trabalham juntos.
+- A fila vale também entre duas análises abertas ao mesmo tempo e na conferência de cópia. Enquanto espera, o arquivo mostra "esperando o disco".
+- Esta é a **2026.12.17**, de 17 de dezembro de 2026.
+- ***One heavy read at a time per drive:** large high-bitrate files (ProRes masters, DCPs) and DPX/EXR sequences read the drive alone, because two large reads on the same RAID get in each other's way and become much slower. Light files (H.264, WAV, subtitles) still go two per drive, and different drives work together.*
+- *The queue also holds between two analyses open at the same time and in the copy check. While it waits, the file shows "waiting for the drive".*
+- *This is **2026.12.17**, from December 17, 2026.*
+
 ## 2026.12.16-3 — 2026-12-16
 
 - **Pop de sincronia nos rolos:** em entrega por rolos, o app acha o pop de cabeça e o de cauda de cada rolo e confere se estão em todos, na mesma posição e no mesmo nível. Com a imagem do rolo, confere também o pop contra o flash do "2" da ponta e diz quantos quadros o som está fora de sync.
