@@ -1,5 +1,16 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.16-2 — 2026-12-16
+
+- **Stems × printmaster (null test):** diálogo, música, efeitos e os outros stems somados têm de dar o printmaster, canal a canal. Quando a soma não fecha, o app diz o motivo: stem com a fase invertida, stem que não está no printmaster, stem com outro nível, stem fora de sync, printmaster com outro nível ou com latência de plug-in, ou um stem faltando.
+- Aceita um WAV por stem (5.1, 2.0…) ou um WAV mono por canal (…_DX_L.wav, …_DX_R.wav…).
+- Os stems não entram mais na conferência do 2.0 contra o 5.1 reduzido.
+- Esta é a **2026.12.16-2**, de 16 de dezembro de 2026.
+- ***Stems × printmaster (null test):** dialogue, music, effects and the other stems summed must give the printmaster, channel by channel. When the sum doesn't match, the app says why: a stem with inverted phase, a stem that isn't in the printmaster, a stem at another level, a stem out of sync, a printmaster at another level or with plug-in latency, or a missing stem.*
+- *Takes one WAV per stem (5.1, 2.0…) or one mono WAV per channel (…_DX_L.wav, …_DX_R.wav…).*
+- *Stems are no longer included in the 2.0 vs downmixed 5.1 check.*
+- *This is **2026.12.16-2**, from December 16, 2026.*
+
 ## 2026.12.16 — 2026-12-16
 
 - **Versões em outro frame rate (24↔25):** o app reconhece a versão acelerada ou desacelerada, confere a duração pela razão, o pitch do som e as legendas SRT na velocidade certa.
