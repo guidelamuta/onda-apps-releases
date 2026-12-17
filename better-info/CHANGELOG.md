@@ -1,5 +1,12 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- **Copiar resumo curto** (⌥⌘C): copia uma linha com o nome, o codec, a resolução, o frame rate, o áudio, a duração e o TC inicial, pronta para colar num e-mail ou numa planilha. Por exemplo: "Filme.mov — ProRes 422 HQ · 1920×1080 · 23,976p · PCM 5.1 · 01:32:10,005 · TC 01:00:00:00". Com vários arquivos escolhidos, sai uma linha por arquivo. Fica no menu, num botão no cabeçalho da Ficha e no botão direito da lista de Arquivos.
+- Esta é a **2026.12.17**, de 17 de dezembro de 2026.
+- ***Copy short summary** (⌥⌘C): copies one line with the name, codec, resolution, frame rate, audio, duration and start TC, ready to paste in an e-mail or a spreadsheet. For example: "Film.mov — ProRes 422 HQ · 1920×1080 · 23.976p · PCM 5.1 · 01:32:10.005 · TC 01:00:00:00". With several files selected, you get one line per file. It's in the menu, in a button on the Report header and in the right-click menu of the Files list.*
+- *This is **2026.12.17**, from December 17, 2026.*
+
 ## 2026.12.15 — 2026-12-15
 
 - Árvore com seções que abrem e fecham, e busca que destaca o que achou; o Texto também vem em seções.

@@ -1,13 +1,13 @@
 [
   {
     "name": "BetterInfo",
-    "version": "2026.12.15",
-    "short": "2026.12.15",
+    "version": "2026.12.17",
+    "short": "2026.12.17",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.15/better-info-2026.12.15.dmg",
-    "length": 7136491,
-    "signature": "F+9d4RiS4+TF/hNqFUa9ZrV3VZePmWXnChhKHZ/LZEos5+vQNrNmdYJFVCfU5FjBUK2dE9VrpOlO0guHZaSCBg==",
-    "notes": "<ul>\n<li>Árvore com seções que abrem e fecham, e busca que destaca o que achou; o Texto também vem em seções.</li>\n<li>Menu Campos: escolha o que aparece no Resumo; o relatório segue a escolha.</li>\n<li>Preto e silêncio (⌘B): onde a imagem entra e sai, preto no meio do programa e trechos de silêncio, com timecode; no cartão, no PDF/HTML/JSON e em colunas do CSV.</li>\n<li>DCP e IMF: loudness e preto e silêncio pedem os arquivos MXF (a CPL sozinha não tem o áudio e a imagem).</li>\n<li>Corrigido: cancelar a medição de loudness num momento exato podia fechar o app.</li>\n<li>Esta é a **2026.12.15**, de 15 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>*Tree with sections that open and close, and a search that highlights what it finds; the Text also comes in sections.*</li>\n<li>*Fields menu: pick what shows in the Summary; the report follows the choice.*</li>\n<li>*Black and silence (⌘B): where the picture starts and ends, black inside the programme and silent stretches, with timecode; on the card, in PDF/HTML/JSON and as CSV columns.*</li>\n<li>*DCP and IMF: loudness and black and silence need the MXF files (the CPL alone has no audio or picture).*</li>\n<li>*Fixed: cancelling the loudness measurement at an exact moment could close the app.*</li>\n<li>*This is **2026.12.15**, from December 15, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Tue, 15 Dec 2026 16:41:55 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.17/better-info-2026.12.17.dmg",
+    "length": 7142671,
+    "signature": "qeCqdkqEw4PuY87FOPqKyTrGUL7MWfYzC7dEw2Bmn6Cw4mkQA384svxuBHPI16+qHukr/2EjX/BlovuOo5JWCg==",
+    "notes": "<ul>\n<li>**Copiar resumo curto** (⌥⌘C): copia uma linha com o nome, o codec, a resolução, o frame rate, o áudio, a duração e o TC inicial, pronta para colar num e-mail ou numa planilha. Por exemplo: &quot;Filme.mov — ProRes 422 HQ · 1920×1080 · 23,976p · PCM 5.1 · 01:32:10,005 · TC 01:00:00:00&quot;. Com vários arquivos escolhidos, sai uma linha por arquivo. Fica no menu, num botão no cabeçalho da Ficha e no botão direito da lista de Arquivos.</li>\n<li>Esta é a **2026.12.17**, de 17 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Copy short summary** (⌥⌘C): copies one line with the name, codec, resolution, frame rate, audio, duration and start TC, ready to paste in an e-mail or a spreadsheet. For example: &quot;Film.mov — ProRes 422 HQ · 1920×1080 · 23.976p · PCM 5.1 · 01:32:10.005 · TC 01:00:00:00&quot;. With several files selected, you get one line per file. It&#x27;s in the menu, in a button on the Report header and in the right-click menu of the Files list.*</li>\n<li>*This is **2026.12.17**, from December 17, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 17 Dec 2026 09:38:51 +0000"
   }
 ]

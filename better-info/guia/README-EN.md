@@ -53,6 +53,9 @@ in work order:
      each audio track with its channels (L R C LFE Ls Rs), Subtitles, Chapters and Loudness.
      The **Fields** menu picks the lines the cards show (the report follows the same choice);
      right-click a line → **Hide this field**. **Back to default** shows everything again.
+     **Copy short summary** (⌥⌘C, also in the right-click menu of the Files list) copies the name and a line
+     like “ProRes 422 HQ · 1920×1080 · 23.976p · PCM 5.1 · 00:00:03.003 · TC 01:00:00:00”, ready to paste
+     in an e-mail or a spreadsheet; with several files selected, one line each.
    - **Tree:** every MediaInfo field, one section per track that opens and closes with a click
      (**Expand all** / **Collapse all**). The search filters and highlights. **Complete** shows every
      parameter. Right-click a field to copy its value.

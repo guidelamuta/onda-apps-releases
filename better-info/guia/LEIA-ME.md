@@ -54,6 +54,9 @@ barra lateral (⌘1 a ⌘4), na ordem do trabalho:
      de áudio, cada faixa de áudio com os canais (L R C LFE Ls Rs), Legendas, Capítulos e Loudness.
      O menu **Campos** escolhe as linhas que aparecem nos cartões (o relatório segue a mesma escolha);
      botão direito numa linha → **Ocultar este campo**. **Voltar ao padrão** mostra tudo de novo.
+     **Copiar resumo curto** (⌥⌘C, também no botão direito da lista de Arquivos) copia o nome e uma linha
+     como “ProRes 422 HQ · 1920×1080 · 23,976p · PCM 5.1 · 00:00:03,003 · TC 01:00:00:00”, pronta para
+     colar num e-mail ou numa planilha; com vários arquivos escolhidos, uma linha para cada.
    - **Árvore:** todos os campos do MediaInfo, uma seção por faixa, que abre e fecha com um clique
      (**Abrir tudo** / **Fechar tudo**). A busca filtra e destaca. **Completo** mostra todos os
      parâmetros. Botão direito num campo copia o valor.
