@@ -13,7 +13,7 @@
 - **Libras:** o vídeo da janela de Libras vira o WAV do canal 15, como pede o ISDCF Doc 13, com recorte de fundo verde
 - **Legendas:** .srt, .vtt, .ass, .scc, .stl ou o XML de outro DCP viram XML SMPTE (ou Interop), com tempos e quebras de linha dentro das regras Bv2.1
 - **Conferir:** assista ao WAV de Libras ou ao vídeo VP9 quadro a quadro antes de fechar o DCP
-- **Audiodescrição** no canal 8 (VI-N), **Verificar** um XML de fora pelas regras do DCP-o-matic e **Pacote** com tudo conferido e relatório em PDF
+- **Audiodescrição** no canal 8 (VI-N) e **Verificar** um XML de fora pelas regras do DCP-o-matic
 - Fila de arquivos, predefinições ★ pelas normas e passo a passo para fechar no DCP-o-matic
 
 ## Baixar e instalar
