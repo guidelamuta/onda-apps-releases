@@ -60,7 +60,12 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    against its own content (duration, speech, burned-in subtitles), AD and sign language against theirs, and a
    separate WAV only against the content it is in. You can also open **a single file** (the *Open a single
    file…* button, or drop the file on the window): the app analyses just that file, with no master.
-   Click **Analyse** (⌘↩).
+   Below each content, the **expected versions matrix** crosses language × format (h264 2K, h264 HD,
+   DCP 2K…) of what was delivered, leaving out the reference master. Click an empty cell to mark that
+   version as **not ordered**; add a language or format that was ordered and did not come; and turn on
+   **Matrix confirmed**. Unconfirmed, each empty cell is Attention ("Possible missing version"). Confirmed,
+   it is an Error ("Missing version"). A not-ordered one leaves the findings list at once. Click
+   **Analyse** (⌘↩).
 3. **Presets (⌘2):** choose what the analysis checks, with which values, and what goes in the report.
    Each group of checks has two switches, **Check** and **In the report**. Under **Values** you adjust
    the group's limits (required loudness and true peak, maximum chroma, macroblocking, blur, silence,
@@ -86,13 +91,39 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    findings list. The side list shows the file's findings, with filters (Error, Attention, Info, notes;
    open or decided); a click goes straight to the TC. **Safe areas** shows the action (93%) and title
    (90%) guides, and **Out of range** paints red, with the player paused, the pixels outside legal range.
-6. Fixed something? **Re-analyse**. The app only reads again what changed, shows what was **fixed**
-   and what is **new**, and keeps your decisions.
+6. Fixed something? **Re-analyse**. The app only reads again what changed and keeps your decisions. See
+   **Rounds** just below.
 7. **Colour tags (⌘5):** after the analysis the page already lists the delivery's videos; SDR files with
    the wrong tag (for example 1-2-1) are set to 1-1-1 without re-encoding. It also works on its own,
    with no delivery or analysis (see below).
 8. **Rename (⌘6):** names outside the convention, with the suggestion; renames in a batch and undoes (see below).
 9. **Report (⌘7):** choose what to generate and click **Generate reports**.
+
+### Rounds
+
+When the vendor sends the corrected delivery, the app compares the new round with the previous one and shows,
+in the **Round 2 vs round 1** card on the Findings page:
+
+- **fixed:** what was in the previous round and is gone. Anything that disappeared without being marked to fix
+  shows as "not requested";
+- **requested, not fixed:** what was marked **Fix** and is still there, with a "not fixed" tag in the list;
+- **new:** what was not there before;
+- **files:** the replaced, added and removed files, and new versions (the same name with another _v02 or
+  another date).
+
+Click a number to show only those in the list; the **Round** filter does the same. Decisions and notes follow
+the finding, even if it moved up to 1 s (a re-exported subtitle) or the file came back with another version
+number.
+
+There are two ways to get there:
+
+- **Same folder:** replace the files and click **Re-analyse**. The round only moves on if a file changed;
+  re-analysing with nothing changed (another preset, for example) keeps the round.
+- **New folder:** analyse the new folder and click **Compare with the previous round…** in the Findings
+  summary. Choose the previous delivery's folder (or its _QC); the previous one is not changed.
+
+The error report opens with the round summary, tags each new or not-fixed finding and lists the fixed ones
+with the decision they had. The CSV gains a "round" column.
 
 To try it without a delivery at hand: **Help › Open the sample delivery** generates a synthetic 40 s
 delivery with known errors and opens it. With notifications on in Settings, macOS tells you when the

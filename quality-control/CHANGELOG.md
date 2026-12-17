@@ -1,5 +1,16 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.17-2 — 2026-12-17
+
+- **Comparar rodadas:** quando a entrega volta corrigida, o app compara com a análise anterior e mostra o que foi corrigido, o que continua sem correção e o que é novo. Acha o mesmo problema mesmo que ele tenha andado um pouco no tempo, ou que o arquivo tenha voltado como nova versão (_v02, rev…). As decisões vão junto. "Comparar com a rodada anterior…" lê a análise de outra pasta sem mudar nada nela. O relatório traz a rodada e a coluna "Antes".
+- **Versões esperadas:** na página Entrega, uma grade de idiomas × formatos de cada filme. Marque o que não foi pedido, acrescente idiomas e formatos e confirme a grade: uma versão que falta vira Erro ("Versão faltando") e o que não foi pedido sai da lista e do relatório.
+- Arquivo que já está no cache não espera mais o disco.
+- Esta é a **2026.12.17-2**, de 17 de dezembro de 2026.
+- ***Compare rounds:** when the delivery comes back fixed, the app compares it with the previous analysis and shows what was fixed, what is still not fixed and what is new. It finds the same problem even if it moved a little in time, or if the file came back as a new version (_v02, rev…). Decisions carry over. "Compare with the previous round…" reads the analysis from another folder without changing anything there. The report shows the round and a "Before" column.*
+- ***Expected versions:** on the Delivery page, a grid of languages × formats for each film. Mark what wasn't ordered, add languages and formats and confirm the grid: a missing version becomes an Error ("Missing version"), and what wasn't ordered leaves the list and the report.*
+- *A file that is already in the cache no longer waits for the drive.*
+- *This is **2026.12.17-2**, from December 17, 2026.*
+
 ## 2026.12.17 — 2026-12-17
 
 - **Uma leitura pesada por vez em cada disco:** arquivos grandes de taxa alta (ProRes de master, DCP) e sequências DPX/EXR leem o disco sozinhos, porque duas leituras grandes no mesmo RAID se atrapalham e ficam bem mais lentas. Arquivos leves (H.264, WAV, legendas) continuam dois por disco, e discos diferentes trabalham juntos.

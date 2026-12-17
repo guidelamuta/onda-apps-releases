@@ -59,8 +59,12 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    *Mudar a categoria* no menu do botão direito. A análise segue esses grupos: cada legenda é conferida
    contra o conteúdo dela (duração, fala, legenda queimada), a AD e a Libras contra o seu, e o WAV separado
    só contra o conteúdo em que está. Também dá para abrir **um arquivo só** (botão
-   *Abrir um arquivo só…* ou soltando o arquivo na janela): o app analisa só ele, sem master. Clique
-   em **Analisar** (⌘↩).
+   *Abrir um arquivo só…* ou soltando o arquivo na janela): o app analisa só ele, sem master.
+   Abaixo de cada conteúdo, a **matriz de versões esperadas** cruza idioma × formato (h264 2K, h264 HD,
+   DCP 2K…) do que chegou, tirando o master de referência. Clique numa célula vazia para marcar a versão
+   como **não pedida**; acrescente um idioma ou formato pedido que não veio; e ligue **Matriz confirmada**.
+   Sem confirmar, cada célula vazia é Atenção ("Possível versão faltando"). Confirmada, é Erro ("Versão
+   faltando"). A não pedida sai da lista de achados na hora. Clique em **Analisar** (⌘↩).
 3. **Presets (⌘2):** escolha o que a análise testa, com que valores, e o que sai no relatório. Cada
    grupo de verificações tem dois interruptores, **Testar** e **No relatório**. Em **Valores** você
    ajusta os limites do grupo (loudness e true peak exigidos, croma máximo, macroblocos, borrão,
@@ -86,13 +90,40 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    A lista ao lado mostra os achados do arquivo, com filtros (Erro, Atenção, Info, notas; abertos ou
    decididos); o clique leva direto ao TC. **Áreas seguras** mostra as guias de ação (93 %) e título
    (90 %), e **Fora da faixa** pinta de vermelho, com o player parado, os pixels fora da faixa legal.
-6. Arrumou alguma coisa? **Reanalisar**. O app só lê de novo o que mudou, mostra o que foi
-   **corrigido** e o que é **novo**, e mantém as decisões.
+6. Arrumou alguma coisa? **Reanalisar**. O app só lê de novo o que mudou e mantém as decisões. Veja
+   **Rodadas** logo abaixo.
 7. **Tags de cor (⌘5):** depois da análise, a página já vem com os vídeos da entrega; os SDR com a tag
    errada (por exemplo 1-2-1) são padronizados em 1-1-1 sem recodificar. Também funciona sozinha, sem
    entrega nem análise (veja abaixo).
 8. **Renomear (⌘6):** nomes fora do padrão, com a sugestão; renomeia em lote e desfaz (veja abaixo).
 9. **Relatório (⌘7):** escolha o que gerar e clique em **Gerar relatórios**.
+
+### Rodadas
+
+Quando o fornecedor manda a entrega corrigida, o app compara a rodada nova com a anterior e mostra, no
+cartão **Rodada 2 × rodada 1** da página Achados:
+
+- **corrigidos:** o que estava na rodada anterior e sumiu. O que sumiu sem ter sido marcado para arrumar
+  aparece como "sem pedido";
+- **pedidos e não corrigidos:** o que estava marcado **Arrumar** e continua lá, com a marca "não corrigido"
+  na lista;
+- **novos:** o que não existia antes;
+- **arquivos:** os trocados, os novos, os removidos e as novas versões (o mesmo nome com outro _v02 ou outra
+  data).
+
+Clique num número para ver só aqueles na lista; o filtro **Rodada** faz o mesmo. As decisões e notas vão
+junto com o achado, mesmo que ele tenha andado até 1 s (uma legenda reexportada) ou que o arquivo tenha
+voltado com outro número de versão.
+
+Há dois jeitos de chegar lá:
+
+- **Mesma pasta:** troque os arquivos e clique em **Reanalisar**. A rodada só avança se algum arquivo mudou;
+  reanalisar sem mudar nada (outro preset, por exemplo) mantém a rodada.
+- **Pasta nova:** analise a pasta nova e clique em **Comparar com a rodada anterior…** no resumo da página
+  Achados. Escolha a pasta da entrega anterior (ou a _QC dela); a anterior não é alterada.
+
+O relatório de erros abre com o resumo da rodada, marca cada achado novo ou não corrigido e lista os
+corrigidos com a decisão de antes. O CSV ganha a coluna "rodada".
 
 Para experimentar sem ter uma entrega à mão: **Ajuda › Abrir a entrega de exemplo** gera uma entrega
 sintética de 40 s, com erros conhecidos, e abre no app. Com os avisos ligados nos Ajustes, o macOS avisa
