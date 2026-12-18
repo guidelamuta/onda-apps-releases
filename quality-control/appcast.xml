@@ -4,27 +4,31 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.17-2</title>
-      <pubDate>Thu, 17 Dec 2026 09:23:24 +0000</pubDate>
-      <sparkle:version>2026.12.17.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17-2</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.18</title>
+      <pubDate>Fri, 18 Dec 2026 19:31:14 +0000</pubDate>
+      <sparkle:version>2026.12.18</sparkle:version>
+      <sparkle:shortVersionString>2026.12.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Comparar rodadas:** quando a entrega volta corrigida, o app compara com a análise anterior e mostra o que foi corrigido, o que continua sem correção e o que é novo. Acha o mesmo problema mesmo que ele tenha andado um pouco no tempo, ou que o arquivo tenha voltado como nova versão (_v02, rev…). As decisões vão junto. &quot;Comparar com a rodada anterior…&quot; lê a análise de outra pasta sem mudar nada nela. O relatório traz a rodada e a coluna &quot;Antes&quot;.</li>
-<li>**Versões esperadas:** na página Entrega, uma grade de idiomas × formatos de cada filme. Marque o que não foi pedido, acrescente idiomas e formatos e confirme a grade: uma versão que falta vira Erro (&quot;Versão faltando&quot;) e o que não foi pedido sai da lista e do relatório.</li>
-<li>Arquivo que já está no cache não espera mais o disco.</li>
-<li>Esta é a **2026.12.17-2**, de 17 de dezembro de 2026.</li>
+<li>**Sync da legenda pela fala:** acha a legenda feita para outro frame rate (deriva ao longo do filme) e os trechos deslocados, com o TC de cada um.</li>
+<li>**Legenda forçada:** acha as falas e os textos na tela em outra língua e confere se a forçada cobre o que a legenda completa traduz, sem contar músicas nem o que já vem legendado na imagem.</li>
+<li>**Entrelaçamento** lido na própria imagem, em três pontos do filme, e não só na marcação do arquivo.</li>
+<li>**Audiodescrição:** confere se a faixa traz só a narração, se a narração passa do fim do filme e onde ela cai por cima das falas. Confere também o fim da legenda LSE.</li>
+<li>A lista &quot;O que ainda falta&quot; agora é organizada por tema, com a dificuldade de cada item.</li>
+<li>Esta é a **2026.12.18**, de 18 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Compare rounds:** when the delivery comes back fixed, the app compares it with the previous analysis and shows what was fixed, what is still not fixed and what is new. It finds the same problem even if it moved a little in time, or if the file came back as a new version (_v02, rev…). Decisions carry over. &quot;Compare with the previous round…&quot; reads the analysis from another folder without changing anything there. The report shows the round and a &quot;Before&quot; column.*</li>
-<li>***Expected versions:** on the Delivery page, a grid of languages × formats for each film. Mark what wasn&#x27;t ordered, add languages and formats and confirm the grid: a missing version becomes an Error (&quot;Missing version&quot;), and what wasn&#x27;t ordered leaves the list and the report.*</li>
-<li>*A file that is already in the cache no longer waits for the drive.*</li>
-<li>*This is **2026.12.17-2**, from December 17, 2026.*</li>
+<li>***Subtitle sync against the speech:** finds a subtitle made for another frame rate (drift along the film) and stretches that are shifted, with the TC of each one.*</li>
+<li>***Forced subtitles:** finds speech and on-screen text in another language and checks that the forced file covers what the full subtitle translates, leaving out songs and anything already subtitled in the picture.*</li>
+<li>***Interlacing** read from the picture itself, at three points of the film, not only from the file&#x27;s tag.*</li>
+<li>***Audio description:** checks that the track holds only the narration, whether the narration runs past the end of the film and where it falls over dialogue. It also checks the end of the SDH subtitle.*</li>
+<li>*The &quot;What&#x27;s still missing&quot; list is now organised by theme, with the effort of each item.*</li>
+<li>*This is **2026.12.18**, from December 18, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.17-2/quality-control-2026.12.17-2.dmg" length="19472106" type="application/octet-stream"
-                 sparkle:edSignature="1lhUV6o82e8yGj4PB3H+PqqF4WF5Gx6wDYH9TLg/B5h7hNeC36UTNRQug13tck3LQYhsseLWyF7o/DZlrCiSAQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.18/quality-control-2026.12.18.dmg" length="19590063" type="application/octet-stream"
+                 sparkle:edSignature="05pYfMoyJha0OaSH31ModcfdZpganyZB5G8OYn3tDU/Bc/+ty6TS0c9/cGuodeOrDQqiUh3Wc2+IAtvb1A+jAA=="/>
     </item>
   </channel>
 </rss>

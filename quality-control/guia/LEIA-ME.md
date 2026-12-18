@@ -215,6 +215,24 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
   MXF e XML (nada é gravado dentro do DCP).
 - **Fala (Whisper)**: o app ouve o som do master no próprio Mac, sem rede, e aponta fala sem legenda (com o
   texto ouvido), legenda atrasada ou adiantada (atraso medido), legenda sem fala perto e som em outro idioma.
+  Também acha a legenda feita para outro frame rate, que vai escorregando ao longo do filme (SRT de 25 ou de
+  23,976 num filme de 24: diz de qual fps veio e quanto erra no fim; Erro a partir de 1 s, Atenção abaixo, e
+  nada abaixo de 0,5 s, como num curta de 10 min em 23,976), e o trecho fora do lugar quando o resto
+  está certo (legenda de outro corte), com o TC de onde começa e termina. Trechos curtos (menos de uns 3 min) ou
+  com menos de 1,5 s de diferença ficam abaixo da precisão do Whisper.
+  O app também acha as falas em outra língua (o inglês ou o francês de uma cena de um filme brasileiro) e as
+  mostra com o texto na língua original. Fala estrangeira sem legenda forçada nem legenda queimada no master é
+  Erro na forçada que não a cobre quando a legenda completa na língua do filme tem uma legenda ali (se nem a
+  completa traduz a letra da música, o rádio ao fundo ou a camiseta, a forçada também não precisa); sem legenda
+  completa na língua do filme, é Atenção. Entrega sem legenda forçada é uma Atenção. A forçada com o mesmo erro
+  de tempo da completa (outro fps, atraso) é conferida já corrigida, com uma Atenção; e uma forçada que
+  cai em fala na língua do filme (a legenda completa entregue como forçada) é Atenção. A língua da transcrição
+  vem do nome do master (PT-XX → português); sem ela, o Whisper escolhe sozinho.
+  Os textos na tela entram na mesma conta: o app lê a imagem do master (2 quadros por segundo, OCR do macOS) e
+  acha cartelas, placas, cartas e mensagens de celular em outra língua. Texto estrangeiro sem legenda forçada nem
+  tradução queimada no master entra na mesma regra das falas. Créditos, logos, TC de janela, nomes próprios,
+  textos curtos ("STOP") e os na língua do filme ficam de fora. A leitura roda junto com o Whisper e leva uns
+  6 min num longa 4K na 1ª análise (depois fica guardada).
   Na 1ª análise com o grupo Fala, o app pergunta se pode baixar o componente Whisper (≈ 540 MB, uma vez só);
   "Agora não" pula a Fala até você abrir o app de novo.
 - **★ Cinemateca Brasileira (depósito legal)**: confere a entrega contra o manual de depósito legal (2025):
@@ -245,7 +263,7 @@ exigidos por norma.
 | Área | Verificações |
 |---|---|
 | Inventário | sequências DPX/EXR quadro a quadro (quadro faltando, vazio ou cortado, cabeçalho ou tamanho que muda, total de quadros dos rolos contra o master), arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias e ocultos que iriam junto na cópia, como a pasta .sync do Resilio e o .VolumeIcon.icns) |
-| Formato | contêiner × essência (extensão que não bate com o formato, MP4 com extensão .mov, frames do cabeçalho contra os contados, frame rate variável, trilha de imagem ou som desativada), idioma marcado nas faixas de som contra o nome, GOP longo, bitrate bem abaixo das versões irmãs, duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento, tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
+| Formato | contêiner × essência (extensão que não bate com o formato, MP4 com extensão .mov, frames do cabeçalho contra os contados, frame rate variável, trilha de imagem ou som desativada), idioma marcado nas faixas de som contra o nome, GOP longo, bitrate bem abaixo das versões irmãs, duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento (lido na imagem, não só na tag: imagem entrelaçada sem tag ou marcada como progressiva é Erro quando as três amostras, a 25, 50 e 75 % do filme, concordam, e Atenção quando só uma parte é entrelaçada, como um trecho de arquivo num documentário; tag entrelaçada com imagem progressiva é só Info), tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
 | Imagem | Textless quadro a quadro contra o master com texto (onde difere: texto é Info com os trechos; imagem diferente, quadro isolado trocado ou corrompido e Textless igual ao master são Erro; cor diferente é Atenção), preto e congelamento de 2 s ou mais (plano muito escuro, com algum ponto claro, vira Info), flash frame, flicker (brilho pulsando frame a frame), níveis fora da faixa da EBU R103 (5–246 em 8 bits, até 1 % do quadro), área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
 | Som | loudness integrado (ITU-R BS.1770; com alvo medido pelo diálogo, como Netflix, Disney e ATSC, ficar fora dele é Atenção e não Erro, porque o app mede o programa inteiro), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio, tom de 1 kHz esquecido no programa, pop de sincronia (bipe de 1 kHz de um quadro) na cabeça ou na cauda, dual mono, DC offset, stems repetidos (dois arquivos com o mesmo áudio bit a bit e nomes diferentes, mesmo com cabeçalho diferente); som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais (trocados em par ou em qualquer ordem, como L←R, R←C, C←L) e sync |
 | Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (medida pela fração de branco na faixa de baixo e contada contra a SRT: faltando, sobrando ou numa versão sem legenda), idioma da legenda queimada (lida pelo OCR do macOS e comparada com cada SRT), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
@@ -257,7 +275,7 @@ exigidos por norma.
 | 2.0 × 5.1 | cada faixa 2.0 da família (nos vídeos e em WAV separado; M&E, AD e Libras ficam de fora) contra o 5.1 reduzido, na forma de onda: canal com fase invertida, L e R trocados, diálogo do central faltando e 2.0 deslocado são Erro; downmix Lo/Ro ou Lt/Rt certo e mixagem estéreo própria são Info |
 | Stems × printmaster | null test: os stems da família (DX, MX, FX, Foley, BG, narração; M&E só quando não há MX e FX), em WAV intercalado ou um WAV mono por canal (…_DX_L.wav), somados contra o printmaster no mesmo formato, canal a canal e sem reamostrar. Stem com fase invertida, stem que não está no printmaster, stem com outro nível, stem ou printmaster deslocado e soma que não fecha (stem faltando) são Erro; diferença pequena sem explicação (processamento no master) é Atenção; soma certa é Info |
 | Pop de sincronia nos rolos | entrega em 2+ rolos: o pop de cabeça (2-pop) e de cauda de cada arquivo de som de rolo, procurado nos 12 s de cada ponta e medido ao milissegundo. Pop fora da posição dos outros rolos (1 quadro ou mais) e som fora de sync com o flash do "2" na imagem do mesmo rolo são Erro; pop faltando num rolo, pop com outro nível (ganho do rolo) e deslocamento menor que um quadro são Atenção; pops iguais em todos os rolos são Info |
-| Acessibilidade | Libras e audiodescrição com duração ou frame rate diferentes do master, Libras com alpha, AD-mix fora de sync com o master (procura até ±10 s) |
+| Acessibilidade | Libras e audiodescrição com duração ou frame rate diferentes do master, Libras com alpha, AD-mix fora de sync com o master (procura até ±10 s); na faixa só da narração da AD: narração depois do fim do filme (Atenção: pode ser uma cabeça na faixa de AD que o master não tem) e faixa que na verdade é a AD-mix (Info); LSE que acaba mais de 1 min antes do som do filme, como créditos com música sem legenda (Atenção); com o grupo Fala, a lista das narrações que caem em cima de fala clara, palavra a palavra pelo Whisper, com o texto da narração e o da fala (Info, para ouvir no player: multidão e conversa de fundo são aceitáveis, e sem a faixa só do diálogo o app não separa a fala principal do fundo) |
 
 Pretos, congelamentos e silêncios que já estão no master no mesmo ponto são do filme: o app aponta
 só no master e, nas versões, só o que for diferente.

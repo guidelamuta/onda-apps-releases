@@ -216,7 +216,26 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
   folder, listing the MXF and XML (nothing is written inside the DCP).
 - **Speech (Whisper)**: the app listens to the master's sound on this Mac, offline, and flags speech without a
   subtitle (with the text heard), late or early subtitles (delay measured), subtitles with no speech nearby and
-  sound in another language. On the first analysis with the Speech group, the app asks before downloading the
+  sound in another language. It also finds a subtitle timed for another frame rate, which slides through the
+  film (a 25 or 23.976 SRT on a 24 film: it says which fps it came from and how far off it ends; an Error from 1 s, a
+  Warning below, and nothing under 0.5 s, as in a 10-min short at 23.976), and a stretch
+  out of place while the rest is right (a subtitle from another cut), with the TC where it starts and ends.
+  Short stretches (under about 3 min) or under 1.5 s off are below Whisper's accuracy. The app also finds the
+  lines in another language (the English or French of a scene in a Brazilian film) and shows them with the text in
+  the original language. A foreign line with neither a forced subtitle nor a subtitle burned into the master is an
+  Error in the forced subtitle that misses it when the full subtitle in the film's language has a subtitle there
+  (if not even the full one translates the song lyrics, the radio in the background or the T-shirt, the forced one
+  needn't either); with no full subtitle in the film's language it is a Warning. A delivery with no forced subtitle
+  is a Warning. A forced subtitle with the same timing error as the full one (another fps, a delay) is checked
+  already corrected, with a Warning; a forced
+  subtitle that falls on speech in the film's language (the full subtitle delivered as forced) is a Warning. The
+  transcription language comes from the master's name (PT-XX → Portuguese); without it, Whisper picks one itself.
+  On-screen text counts too: the app reads the master's picture (2 frames per second, macOS OCR) and finds cards,
+  signs, letters and phone messages in another language. Foreign text with neither a forced subtitle nor a
+  translation burned into the master follows the same rule as the lines. Credits, logos, window
+  burn-in TC, proper names, short words ("STOP") and text in the film's language are left out. The reading runs
+  alongside Whisper and takes about 6 min on a 4K feature on the first analysis (then it is cached).
+  On the first analysis with the Speech group, the app asks before downloading the
   Whisper component (≈ 540 MB, once only); "Not now" skips Speech until you reopen the app.
 - **★ Cinemateca Brasileira (legal deposit)**: checks the delivery against the 2025 legal deposit manual:
   per-reel DPX/EXR/TIFF sequence master (or FFV1 MKV for TV), DCI container, 24 fps, start picture
@@ -248,7 +267,7 @@ certifications required by regulation.
 | Area | Checks |
 |---|---|
 | Inventory | DPX/EXR sequences frame by frame (missing, empty or cut frames, header or size that changes, reel frame total against the master), empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies and hidden items that would be copied along, like Resilio's .sync folder and .VolumeIcon.icns) |
-| Format | container vs essence (extension that doesn't match the format, MP4 with a .mov extension, header frames vs counted frames, variable frame rate, disabled picture or sound track), sound track language tag vs the name, long GOP, bitrate far below sibling versions, duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing, colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
+| Format | container vs essence (extension that doesn't match the format, MP4 with a .mov extension, header frames vs counted frames, variable frame rate, disabled picture or sound track), sound track language tag vs the name, long GOP, bitrate far below sibling versions, duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing (read in the picture, not just the tag: an interlaced picture with no tag or tagged progressive is an Error when the three samples, at 25, 50 and 75 % of the film, agree, and a Warning when only part is interlaced, such as archive footage in a documentary; an interlaced tag on a progressive picture is just Info), colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
 | Picture | Textless frame by frame against the texted master (where it differs: text is Info with the stretches; different picture, an isolated swapped or corrupt frame and a Textless identical to the master are Error; different colour is Attention), black and freeze of 2 s or more (a very dark shot with some bright point becomes Info), flash frames, flicker (brightness pulsing frame to frame), levels outside the EBU R103 range (5–246 in 8-bit, up to 1% of the frame), active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
 | Sound | integrated loudness (ITU-R BS.1770; with a dialogue-measured target such as Netflix, Disney and ATSC, being outside it is Attention rather than Error, because the app measures the whole programme), LRA, true peak, silent channel, silent LFE, inverted phase, silence, 1 kHz tone left in the programme, sync pop (one-frame 1 kHz beep) at the head or tail, dual mono, DC offset, repeated stems (two files with bit-identical audio under different names, even with different headers); sound in a separate file (WAV) vs the master track with the same channels: gain, channels (swapped in a pair or in any order, like L←R, R←C, C←L) and sync |
 | Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area |
@@ -260,7 +279,7 @@ certifications required by regulation.
 | 2.0 × 5.1 | every 2.0 track in the family (in videos and separate WAVs; M&E, AD and sign language left out) against the folded-down 5.1, on the waveform: a channel with inverted phase, L and R swapped, centre dialogue missing and an offset 2.0 are Error; a correct Lo/Ro or Lt/Rt downmix and a separate stereo mix are Info |
 | Stems × printmaster | null test: the family's stems (DX, MX, FX, Foley, BG, narration; M&E only when there is no MX and FX), as interleaved WAVs or one mono WAV per channel (…_DX_L.wav), summed against the printmaster in the same format, channel by channel and without resampling. A stem with inverted phase, a stem not in the printmaster, a stem at another level, an offset stem or printmaster and a sum that does not close (missing stem) are Error; a small unexplained difference (processing on the master) is Attention; a correct sum is Info |
 | Sync pop across reels | delivery in 2+ reels: the head (2-pop) and tail pop of every reel sound file, searched in the 12 s at each edge and measured to the millisecond. A pop out of place against the other reels (1 frame or more) and sound out of sync with the "2" flash in the same reel's picture are Error; a missing pop in a reel, a pop at another level (reel gain) and an offset under one frame are Attention; identical pops in every reel are Info |
-| Accessibility | sign language and audio description with duration or frame rate different from the master, sign language with alpha, AD mix out of sync with the master (searched up to ±10 s) |
+| Accessibility | sign language and audio description with duration or frame rate different from the master, sign language with alpha, AD mix out of sync with the master (searched up to ±10 s); on the narration-only AD track: narration after the end of the film (Warning: the AD track may have a head the master does not) and a track that is actually the AD mix (Info); SDH that ends more than 1 min before the film's sound, such as credits with music and no subtitle (Warning); with the Speech group, the list of narrations that fall over clear dialogue, word by word with Whisper, with the narration's and the dialogue's text (Info, to listen to in the player: crowds and background chatter are acceptable, and without the dialogue-only track the app cannot tell the main dialogue from the background) |
 
 Black, freezes and silences that are already in the master at the same point belong to the film:
 the app flags them only in the master and, in the versions, only what differs.

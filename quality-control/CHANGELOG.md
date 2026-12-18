@@ -1,5 +1,20 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.18 — 2026-12-18
+
+- **Sync da legenda pela fala:** acha a legenda feita para outro frame rate (deriva ao longo do filme) e os trechos deslocados, com o TC de cada um.
+- **Legenda forçada:** acha as falas e os textos na tela em outra língua e confere se a forçada cobre o que a legenda completa traduz, sem contar músicas nem o que já vem legendado na imagem.
+- **Entrelaçamento** lido na própria imagem, em três pontos do filme, e não só na marcação do arquivo.
+- **Audiodescrição:** confere se a faixa traz só a narração, se a narração passa do fim do filme e onde ela cai por cima das falas. Confere também o fim da legenda LSE.
+- A lista "O que ainda falta" agora é organizada por tema, com a dificuldade de cada item.
+- Esta é a **2026.12.18**, de 18 de dezembro de 2026.
+- ***Subtitle sync against the speech:** finds a subtitle made for another frame rate (drift along the film) and stretches that are shifted, with the TC of each one.*
+- ***Forced subtitles:** finds speech and on-screen text in another language and checks that the forced file covers what the full subtitle translates, leaving out songs and anything already subtitled in the picture.*
+- ***Interlacing** read from the picture itself, at three points of the film, not only from the file's tag.*
+- ***Audio description:** checks that the track holds only the narration, whether the narration runs past the end of the film and where it falls over dialogue. It also checks the end of the SDH subtitle.*
+- *The "What's still missing" list is now organised by theme, with the effort of each item.*
+- *This is **2026.12.18**, from December 18, 2026.*
+
 ## 2026.12.17-2 — 2026-12-17
 
 - **Comparar rodadas:** quando a entrega volta corrigida, o app compara com a análise anterior e mostra o que foi corrigido, o que continua sem correção e o que é novo. Acha o mesmo problema mesmo que ele tenha andado um pouco no tempo, ou que o arquivo tenha voltado como nova versão (_v02, rev…). As decisões vão junto. "Comparar com a rodada anterior…" lê a análise de outra pasta sem mudar nada nela. O relatório traz a rodada e a coluna "Antes".
