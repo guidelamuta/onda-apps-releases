@@ -14,6 +14,7 @@
 - Solte a pasta da entrega: o app reconhece master, versões, DCPs, som e legendas e compara tudo com o master
 - Formato, imagem e som medidos em cada arquivo: duração, frame rate, TC, cor, preto, congelamento, flash frame, loudness, true peak, fase
 - Comparação com o master: frames a mais ou a menos, imagem diferente, legenda queimada, sync, ganho e canais
+- Fala e acessibilidade: sync da legenda pela fala (deriva e trechos deslocados), legenda forçada contra as falas e os textos na tela em outra língua, audiodescrição só com a narração e entrelaçamento lido na imagem
 - Versões derivadas: textless quadro a quadro, versões em 24↔25 fps (duração, pitch e SRT), 2.0 contra o 5.1 reduzido, legendas do DCP contra as SRTs, stems contra o printmaster (null test) e pop de sincronia nos rolos
 - Rodadas: compara a entrega corrigida com a análise anterior (corrigido, não corrigido, novo) e confere a grade de versões esperadas (idioma × formato)
 - Sem padrão rígido: você decide cada achado (arrumar, informar ao cliente ou intencional) até a entrega ficar validada

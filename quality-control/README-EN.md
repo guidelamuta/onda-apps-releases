@@ -14,6 +14,7 @@
 - Drop the delivery folder: the app recognises the master, versions, DCPs, sound and subtitles and compares everything with the master
 - Format, picture and sound measured on every file: duration, frame rate, TC, colour, black, freeze, flash frames, loudness, true peak, phase
 - Comparison with the master: frames added or missing, different picture, burned-in subtitles, sync, gain and channels
+- Speech and accessibility: subtitle sync against the speech (drift and shifted stretches), forced subtitles against speech and on-screen text in another language, audio description with narration only, and interlacing read from the picture
 - Derived versions: textless frame by frame, 24↔25 fps versions (duration, pitch and SRT), 2.0 against the downmixed 5.1, DCP subtitles against the SRTs, stems against the printmaster (null test), and the sync pop in reels
 - Rounds: compares the fixed delivery with the previous analysis (fixed, not fixed, new) and checks the grid of expected versions (language × format)
 - No rigid standard: you decide on each finding (fix, tell the client or intentional) until the delivery is validated
