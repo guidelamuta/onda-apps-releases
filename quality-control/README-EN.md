@@ -17,9 +17,12 @@
 - Speech and accessibility: subtitle sync against the speech (drift and shifted stretches), forced subtitles against speech and on-screen text in another language, audio description with narration only, and interlacing read from the picture
 - Derived versions: textless frame by frame, 24↔25 fps versions (duration, pitch and SRT), 2.0 against the downmixed 5.1, DCP subtitles against the SRTs, stems against the printmaster (null test), and the sync pop in reels
 - Rounds: compares the fixed delivery with the previous analysis (fixed, not fixed, new) and checks the grid of expected versions (language × format)
+- Corrected copies that never touch the original: loudness (gain only), levels and gamut, pixel aspect and field order
+- More formats and checks: EBU STL, SCC and TTML subtitles, embedded closed captions, TV MXF (XDCAM and AS-11), KDM, burned-in TC and watermark, slate, bars and tone, cadence, gamut and stuck pixel
+- Deliveries in series: the client's spreadsheet, house rules, the destination's file policy, a delivery queue and a watched folder
 - No rigid standard: you decide on each finding (fix, tell the client or intentional) until the delivery is validated
 - Player with real timecode: each finding opens at the right TC, and the M key adds notes with the frame
-- Error report (PDF, CSV and DaVinci Resolve markers) and validation certificate, with your company's name and logo
+- Error report (PDF, HTML, CSV, JSON/XML and DaVinci Resolve markers) and a verifiable validation certificate, with your company's name and logo
 
 ## Download and install
 

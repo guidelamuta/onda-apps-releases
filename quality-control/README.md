@@ -17,9 +17,12 @@
 - Fala e acessibilidade: sync da legenda pela fala (deriva e trechos deslocados), legenda forçada contra as falas e os textos na tela em outra língua, audiodescrição só com a narração e entrelaçamento lido na imagem
 - Versões derivadas: textless quadro a quadro, versões em 24↔25 fps (duração, pitch e SRT), 2.0 contra o 5.1 reduzido, legendas do DCP contra as SRTs, stems contra o printmaster (null test) e pop de sincronia nos rolos
 - Rodadas: compara a entrega corrigida com a análise anterior (corrigido, não corrigido, novo) e confere a grade de versões esperadas (idioma × formato)
+- Cópias corrigidas sem mexer no original: loudness (só ganho), níveis e gamut, proporção de pixel e ordem de campo
+- Mais formatos e conferências: legendas EBU STL, SCC e TTML, closed caption embutido, MXF de TV (XDCAM e AS-11), KDM, TC e marca d'água queimados, claquete, barras e tom, cadência, gamut e pixel travado
+- Entregas em série: planilha do cliente, regras da casa, política de arquivo do destino, fila de entregas e pasta vigiada
 - Sem padrão rígido: você decide cada achado (arrumar, informar ao cliente ou intencional) até a entrega ficar validada
 - Player com timecode real: cada achado abre no TC certo, e a tecla M cria notas com o frame
-- Relatório de erros (PDF, CSV e marcadores do DaVinci Resolve) e certificado de validação, com o nome e a logo da sua empresa
+- Relatório de erros (PDF, HTML, CSV, JSON/XML e marcadores do DaVinci Resolve) e certificado de validação verificável, com o nome e a logo da sua empresa
 
 ## Baixar e instalar
 
