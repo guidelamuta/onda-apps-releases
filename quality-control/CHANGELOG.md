@@ -1,5 +1,24 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.22 — 2026-12-22
+
+- **Cópias corrigidas, sem mexer no original:** loudness (só ganho, até o true peak), níveis e gamut, proporção de pixel e ordem de campo. Ficam em `_QC/copias`.
+- **Formatos novos:** legendas EBU STL, SCC e TTML/IMSC, closed caption embutido (CEA-608/708), MXF de TV (XDCAM HD422 e AS-11) e KDM dos DCPs.
+- **Imagem:** TC e marca d'água queimados, claquete, barras e tom na cabeça, textless no fim do master, cadência, gamut, pixel travado e perda de qualidade contra o master (SSIM/PSNR).
+- **Fala:** idioma de cada faixa, M&E e sync da dublagem pela fala; legenda contra a fala e contra os cortes.
+- **Entrega:** importar a planilha do cliente, regras da casa por cliente, política de arquivo do destino, perfil ★ Cinema nacional, fila de entregas e pasta vigiada.
+- **Relatórios:** visual novo com versão em HTML, Ficha de Análise Técnica no formato do laudo da Cinemateca, certificado verificável (impressão digital, QR e manifesto), achados em JSON e XML, e valor medido que pode ser editado à mão.
+- **Player:** ferramentas de conferência visual (forma de onda e vetor, medidores, quatro cantos, cortina A/B, áreas seguras).
+- Esta é a **2026.12.22**, de 22 de dezembro de 2026.
+- ***Corrected copies, never touching the original:** loudness (gain only, up to the true peak), levels and gamut, pixel aspect and field order. They go to `_QC/copias`.*
+- ***New formats:** EBU STL, SCC and TTML/IMSC subtitles, embedded closed captions (CEA-608/708), TV MXF (XDCAM HD422 and AS-11) and the KDMs of DCPs.*
+- ***Picture:** burned-in TC and watermark, slate, bars and tone at the head, textless at the end of the master, cadence, gamut, stuck pixel and quality loss against the master (SSIM/PSNR).*
+- ***Speech:** language of each track, M&E and dub sync by the speech; subtitles against the speech and against the cuts.*
+- ***Delivery:** import the client's spreadsheet, house rules per client, the destination's file policy, a ★ national cinema profile, a delivery queue and a watched folder.*
+- ***Reports:** new look with an HTML version, a technical analysis sheet in the format of the Cinemateca report, a verifiable certificate (fingerprint, QR and manifest), findings in JSON and XML, and measured values you can edit by hand.*
+- ***Player:** visual checking tools (waveform and vectorscope, meters, four corners, A/B wipe, safe areas).*
+- *This is **2026.12.22**, from December 22, 2026.*
+
 ## 2026.12.18 — 2026-12-18
 
 - **Sync da legenda pela fala:** acha a legenda feita para outro frame rate (deriva ao longo do filme) e os trechos deslocados, com o TC de cada um.

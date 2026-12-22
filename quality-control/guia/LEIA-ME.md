@@ -64,24 +64,50 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    DCP 2K…) do que chegou, tirando o master de referência. Clique numa célula vazia para marcar a versão
    como **não pedida**; acrescente um idioma ou formato pedido que não veio; e ligue **Matriz confirmada**.
    Sem confirmar, cada célula vazia é Atenção ("Possível versão faltando"). Confirmada, é Erro ("Versão
-   faltando"). A não pedida sai da lista de achados na hora. Clique em **Analisar** (⌘↩).
+   faltando"). A não pedida sai da lista de achados na hora. Várias entregas para a noite? **Fila de
+   entregas…** (ao lado de "Abrir um arquivo só…") põe as pastas numa fila: cada uma é aberta, analisada
+   com o preset atual e, com **Gerar os relatórios** ligado, ganha os relatórios marcados na página
+   Relatório; o _QC de cada uma fica na pasta dela. Fala sem o Whisper baixado fica de fora, sem perguntar.
+   No mesmo cartão, **Vigiar uma pasta…**: cada subpasta nova que chegar dentro dela, depois de parar de
+   crescer (cópia terminada), entra na fila e roda sozinha, enquanto o app estiver aberto. O que já estava
+   lá quando você escolheu a pasta não entra.
+   Tem a planilha de entrega do cliente?
+   **Importar planilha…** (CSV, TSV ou XLSX) lê as linhas que citam um formato (codec ou DCP, com
+   resolução) e o idioma (PT-EN, "legendado em inglês", "sem legenda") e preenche a matriz, com o que a
+   planilha não cita como não pedido; confira e marque **Matriz confirmada**. Linha sem idioma, de trailer ou de
+   especificação fica de fora. Loudness, true peak, LRA, caracteres por segundo e por linha que
+   estiverem escritos vão para o preset (fica Customizada; salve com nome na aba Presets). A linha do
+   master fica de fora, como na matriz. Clique em **Analisar** (⌘↩).
 3. **Presets (⌘2):** escolha o que a análise testa, com que valores, e o que sai no relatório. Cada
    grupo de verificações tem dois interruptores, **Testar** e **No relatório**. Em **Valores** você
    ajusta os limites do grupo (loudness e true peak exigidos, croma máximo, macroblocos, borrão,
    silêncio, CPS e caracteres por linha, bitrate mínimo e mídia de entrega do edital — FAT32 e capacidade do
-   pen ou HD…) e lê os valores fixos, que não mudam. Os presets com ★ vêm
+   pen ou HD…) e lê os valores fixos, que não mudam. Em Formato fica a **política de arquivo** do
+   destino: codec, ProRes mínimo, GOP máximo, croma, bits, resolução, frame rate e faixas de som das
+   versões (o master de referência fica de fora); cada item fora dela é Erro. Netflix e Disney já trazem
+   ProRes 422 HQ, o pedido usual para entrega em arquivo (fora do IMF); confira na spec do cliente.
+   Em DCP, **KDM: validade mínima a partir de hoje**: os KDMs da entrega (XML) são achados sozinhos e conferidos
+   contra a CPL do DCP (abre a CPL certa e tem todas as chaves), a data (vencido é Erro) e, com o certificado do
+   servidor (.pem/.crt) na entrega, o destinatário. DCP criptografado não tem imagem e som medidos.
+   Em Comparação, **Exigir textless no fim do master**: sem textless no fim e sem um arquivo textless, é Erro.
+   Com ou sem a opção, o textless no fim do master é achado sozinho e listado com o lugar de cada plano no
+   programa; o textless mais curto que o plano, ou sem par no programa, é Atenção. Os presets com ★ vêm
    com o app: Completo, Rápido, Só arquivo e formato e um por destino (Netflix, EBU, TV aberta BR,
-   Onda…), que já trazem o loudness exigido e as regras daquele destino. Não existe "alvo" à parte: o
+   Cinema…), que já trazem o loudness exigido e as regras daquele destino. Não existe "alvo" à parte: o
    destino é o próprio preset. Mude o que quiser e use **Salvar…** para guardar o seu em
    `Documentos/QC Validator/Presets`, um arquivo por preset.
 4. **Achados (⌘3):** cada achado tem nível (**Erro**, **Atenção**, **Info**), arquivo, TC, o que é e
    por que importa. Decida: **Arrumar**, **Informar** (ao cliente) ou **Intencional**, com uma nota
    se quiser. O ▶︎ abre o achado no player. Decisão que se repete em toda entrega (por exemplo o DCP
    3 dB abaixo, de propósito)? Marque como Intencional e clique no marcador: vira **regra da casa** e,
-   nas próximas análises, esse tipo de achado já chega como Intencional. A lista fica nos Ajustes.
+   nas próximas análises, esse tipo de achado já chega como Intencional. Com **Cliente / destino**
+   preenchido no cabeçalho da entrega, a regra vale só para esse cliente; sem cliente, para todas. A
+   lista fica nos Ajustes, onde cada regra passa de "só um cliente" para "todos" e volta.
    Pelo teclado: ↑ ↓ escolhem o achado e **1**, **2** e **3** decidem (Arrumar, Informar, Intencional),
    pulando para o próximo. Alerta que não vale (falso positivo, arquivo que não é da entrega)? Apague
-   pela lixeira; **Restaurar apagados** traz de volta. O botão direito, nos achados e nos arquivos,
+   pela lixeira; **Restaurar apagados** traz de volta. Valor medido errado (o loudness medido em outro
+   aparelho, uma contagem que você conferiu)? O **lápis** corrige à mão: o relatório mostra
+   "Editado: valor — medido: …", com quem e quando no qc.json. O botão direito, nos achados e nos arquivos,
    tem Mostrar no Finder, Copiar TC, Copiar caminho, Decidir e o resto. Com o BetterInfo instalado,
    **Ver no BetterInfo** abre a ficha técnica completa de um arquivo de mídia.
 5. **Revisão (⌘4):** o player abre pausado no arquivo e no frame do achado; ao tocar, o trecho fica em laço, começando 2 s antes.
@@ -146,6 +172,28 @@ mesmo RAID ficam várias vezes mais lentas. Versões em discos diferentes são l
 entre a análise e a conferência de cópia e entre duas análises abertas ao mesmo tempo; o arquivo que está na fila
 aparece como "esperando o disco".
 
+### Ferramentas do player
+
+Na linha embaixo do nome do arquivo, cada ferramenta liga e desliga com um clique:
+
+- **Forma de onda e vetor:** forma de onda da luma (valores de código 0–255, linhas em 16 e 235) e vetorscópio
+  (Cb × Cr, com os alvos das barras de 75 %) do quadro na tela, parado ou tocando.
+- **Medidores:** loudness momentâneo (400 ms, BS.1770, os mesmos números do ffmpeg), true peak e nível de cada
+  canal do arquivo, não da mixagem que sai no Mac. Clique no nome do canal (L, R, C, LFE…) para ouvir só ele
+  (**solo**); de novo, para ouvir todos. Um achado de som de um canal (DC offset, canal mudo…) já abre com
+  ele em solo.
+- **Quatro cantos:** os quatro cantos do quadro ampliados, em resolução cheia, por cima do vídeo: bordas,
+  logo, legenda fora do lugar, pixel morto.
+- **Wipe A/B:** numa versão, o master fica à esquerda da divisória e a versão à direita, no mesmo frame (o atraso
+  medido na Comparação já vem descontado). Arraste a divisória. Precisa dos dois arquivos tocando pelo macOS
+  (MOV, MP4) e de uma análise com a Comparação.
+- **Gráficos:** embaixo da linha do tempo, a luma mínima e máxima (risco vermelho = fora de 16–235), a saturação
+  e a mudança de brilho entre frames ao longo do arquivo inteiro, da última análise. Clique para ir ao ponto.
+
+**Conferência** (no alto, à direita) abre a lista do QC visual do arquivo: imagem, som, legendas e
+acessibilidade, cada item OK, Problema ou Não se aplica, em modo linear ou por amostragem. Fica guardada no
+projeto de QC e sai no relatório de erros, no bloco "Conferência visual", com quem marcou e quando.
+
 ### Teclas da Revisão
 
 | Tecla | Faz |
@@ -190,20 +238,59 @@ Edite o nome se quiser, marque e clique **Renomear**. Papel, master, conteúdo e
 as medições não são refeitas. **Desfazer o último lote** volta os nomes. Nada dentro de DCP é renomeado (o CPL
 aponta os arquivos pelo nome), nem os quadros de sequência.
 
+## Corrigir o loudness
+
+No achado de loudness fora do alvo do preset, o botão do alto-falante gera uma **cópia com o loudness corrigido**:
+só ganho, faixa a faixa, até o alvo (ITU-R BS.1770), sem compressor nem limitador, então a mixagem não muda. Se o
+ganho todo levaria o true peak acima do máximo do preset (−1 dBTP quando o preset não tem máximo), ele para no
+limite e o app diz quanto faltou: chegar ao alvo pede um limitador na mixagem. A imagem é copiada sem recodificar;
+o som é regravado no mesmo formato (PCM igual; AAC, AC-3 e E-AC-3 com o mesmo bitrate, uma geração a mais de
+perda). A cópia vai para `_QC/copias/` (fora da entrega, para a próxima leitura não a contar como versão), com o alvo no nome (ex.: `_-27LUFS`), e é medida de novo antes de valer;
+o original não é tocado. Alvos medidos só no diálogo (Netflix, Disney 5.1) ficam de fora: a medição do programa
+inteiro não serve para calcular o ganho.
+
+## Corrigir níveis, gamut, proporção de pixel e ordem de campo
+
+Os achados que têm conserto mecânico ganham o botão da **varinha**, que gera uma cópia corrigida em `_QC/copias/`
+(o original não é tocado):
+
+- **Níveis fora da faixa e gamut** (ProRes, H.264, H.265; SDR, sem alfa): a imagem passa por RGB e volta, o que
+  estava fora de 0–100 % em R, G ou B é cortado e os níveis ficam em 16–235 (croma 16–240), como num legalizador de
+  broadcast: realce estourado não volta. A imagem é recodificada no mesmo codec (ProRes no mesmo perfil; H.264 e
+  H.265 em qualidade alta); som, legendas e TC são copiados. A cópia (sufixo `_LEGAL`) é medida antes de valer: em
+  H.264/H.265, ruído e grão podem passar de novo um pouco do limite na recodificação, e o app avisa quanto sobrou.
+  A saturação acima do limite do QCTools não entra: cor saturada dentro do RGB válido não é erro de gamut.
+- **Pixel não quadrado** num quadro de tamanho padrão (MOV e MP4) e **ordem de campo** marcada errada (ProRes em
+  MOV): só a tag muda, sem recodificar (sufixo `_TAG`), e a cópia é lida de volta antes de valer. Em H.264 a ordem
+  de campo fica no próprio vídeo e não dá para trocar sem recodificar.
+
 ## Relatórios
 
 Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do idioma da janela):
 
-- **Relatório de erros** (PDF): os pontos abertos primeiro, depois os informados ao cliente e os
-  intencionais, com TC, nível, descrição, nota e frame de evidência. Junto saem um **CSV** e, em
+- **Relatório de erros** (PDF e HTML, com o mesmo conteúdo): abre com uma faixa escura com o ícone, o nome
+  da entrega e o selo do resultado (Aprovado, Com avisos ou Com erros), e as informações gerais com a tabela
+  de contagens ao lado. Depois os pontos abertos, os informados ao cliente e os intencionais, agrupados pela
+  conferência que os achou (Formato, Loudness, Legendas…), com TC, selo do nível, descrição, nota e frame de
+  evidência; no fim, as conferências que rodaram e passaram sem problema. Os outros relatórios (cliente,
+  certificado, ficha técnica, loudness, storyboard e legendas) abrem com a mesma faixa. Junto saem um **CSV** e, em
   `relatorios/marcadores/`, os **marcadores** de cada arquivo para o DaVinci Resolve (EDL: *Timeline ›
   Importar › Marcadores da timeline*), o Premiere (XML: *Arquivo › Importar*) e o Avid (TXT: *Marcadores ›
   Importar*).
 - **Relatório para o cliente** (PDF): só os pontos marcados como Informar, com TC, nota e frame.
 - **Certificado de validação técnica** (PDF): só quando a entrega está validada. Lista os arquivos
-  com MD5, as observações informadas ao cliente, o que foi conferido e o que ficou de fora.
+  com MD5, as observações informadas ao cliente, o que foi conferido e o que ficou de fora. É
+  **verificável**: traz a impressão digital da entrega (SHA-256 do manifesto MD5 de todos os arquivos) e um QR
+  com título, data, número de arquivos e a impressão digital; o manifesto (`…_manifesto.md5`) sai ao lado do PDF.
+  Quem recebe confere cada arquivo com `md5sum -c` (no macOS, `md5 -r` dá o hash no mesmo formato) e o manifesto com `shasum -a 256`; arquivo sem hash (DCP, sequência de imagens) fica fora, e o certificado diz quais. O PDF não leva assinatura
+  digital (precisaria do certificado digital de quem assina).
 - **Anexos**: ficha técnica (com bitrate, GOP, gráfico do bitrate e os hashes) e loudness (com as
   referências de mercado como comparação).
+- **Ficha de Análise Técnica** (PDF), no formato do laudo da Cinemateca Brasileira (depósito legal): um bloco por
+  material (matriz de imagem, cópia de som, DCP, cópias de exibição e acesso, audiodescrição, Libras, legendas),
+  com resolução do arquivo e da imagem, máscara, bits, espaço de cor, TC de entrada e saída, som e, no DCP, o
+  endereçamento canal a canal com o nível medido de cada canal (AD no 8, Libras no 15). Serve para conferir
+  antes de enviar; não substitui o laudo da Cinemateca.
 - **Storyboard** (PDF): um frame por plano do master, com o TC.
 - **Capítulos**: os capítulos que o arquivo já tem ou, sem eles, pontos sugeridos em cortes de cena a cada
   10 min, com TC (`chapters.txt` e `.xml`) e uma imagem de cada.
@@ -233,12 +320,31 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
   tradução queimada no master entra na mesma regra das falas. Créditos, logos, TC de janela, nomes próprios,
   textos curtos ("STOP") e os na língua do filme ficam de fora. A leitura roda junto com o Whisper e leva uns
   6 min num longa 4K na 1ª análise (depois fica guardada).
+  Outras conferências pela fala: o idioma de cada faixa de som de cada versão (3 trechos de 20 s por faixa,
+  Atenção quando 2 dos 3 trechos falam outra língua que a do nome do arquivo ou a marcada na faixa: dublagem
+  trocada, PT × ES); fala no M&E que também está no diálogo do master no mesmo ponto (Atenção, com a lista dos
+  trechos: diálogo vazado fica por baixo da voz dublada; música com letra é normal no M&E); e cada versão
+  dublada contra o original pelos começos das falas (a boca abre no começo da fala), com a dublagem inteira
+  atrasada ou adiantada ou um trecho fora do lugar (dublagem montada sobre outro
+  corte), sempre como Atenção. Legenda na mesma língua do som (SDH, LSE, PT sobre PT) é comparada palavra a palavra com o que o
+  Whisper ouve, e as sequências de 3 ou mais legendas que não batem vão para uma lista de revisão (Info:
+  o Whisper erra em diálogo sobreposto e multidão).
   Na 1ª análise com o grupo Fala, o app pergunta se pode baixar o componente Whisper (≈ 540 MB, uma vez só);
   "Agora não" pula a Fala até você abrir o app de novo.
 - **★ Cinemateca Brasileira (depósito legal)**: confere a entrega contra o manual de depósito legal (2025):
   matriz em sequência DPX/EXR/TIFF por rolo (ou MKV FFV1 para TV), contêiner DCI, 24 fps, start picture
   86400 × rolo, WAV 48/96 kHz 24 bits, DCP SMPTE sem criptografia 5.1/7.1 de 150 a 250 Mbit/s, AD mono,
   Libras MXF/ProRes sem alfa, legendas SRT/XML por rolo, pastas e nomes no padrão e disco até 80 %.
+- **★ Cinema nacional (distribuição e fomento)**: exige na entrega as três acessibilidades que a ANCINE e os
+  editais com recurso público pedem (audiodescrição, Libras e legenda descritiva em português; vale arquivo
+  separado, faixa de AD numa versão, canais 8 e 15 do DCP ou CCAP em português) e lê os créditos do master
+  procurando o número do CPB, a ANCINE, o FSA e a classificação indicativa. Sem o CPB lido é ponto de atenção:
+  letra pequena pode escapar ao OCR, então confira no player.
+- **Cabeça: barras e tom** (aba Presets, grupo Preto, congelado, flash e flicker): o app acha barras de cor padrão
+  (SMPTE, EBU, ARIB) e o tom de 1 kHz na cabeça, mede o nível do tom e vê a claquete. Sem nada escolhido, mostra
+  um resumo da cabeça. Com **exigir**, falta de barras, tom fora das barras, barras mais curtas que o pedido, tom
+  fora do nível pedido (±1 dB) e barras depois da claquete são erro. Com **proibir** (o ★ Netflix já vem assim),
+  barras ou tom na cabeça são erro. Preto logo depois das barras conta como cabeça, não como preto no programa.
 - **Atualizar a lista (⌘R) e continuar depois**: o projeto se grava sozinho em `_QC/`. Ao reabrir ou atualizar,
   o app mostra o que entrou, saiu ou mudou desde a análise; a reanálise só lê esses arquivos e mantém as
   decisões. Arquivo renomeado ou movido (mesmo tamanho e data) é reconhecido: papel, master e decisões vão para o
@@ -264,10 +370,12 @@ exigidos por norma.
 |---|---|
 | Inventário | sequências DPX/EXR quadro a quadro (quadro faltando, vazio ou cortado, cabeçalho ou tamanho que muda, total de quadros dos rolos contra o master), arquivos vazios, só na nuvem, que não abrem, duplicados (mesmo tamanho), regravados depois, nomes fora do padrão, versões que parecem faltar, lixo (temporários, cópias e ocultos que iriam junto na cópia, como a pasta .sync do Resilio e o .VolumeIcon.icns) |
 | Formato | contêiner × essência (extensão que não bate com o formato, MP4 com extensão .mov, frames do cabeçalho contra os contados, frame rate variável, trilha de imagem ou som desativada), idioma marcado nas faixas de som contra o nome, GOP longo, bitrate bem abaixo das versões irmãs, duração e frames contra o master, frame rate (23,976 × 24 é registrado, não é erro), TC inicial, TC inválido, conflitante ou não contínuo, resolução, proporção, entrelaçamento (lido na imagem, não só na tag: imagem entrelaçada sem tag ou marcada como progressiva é Erro quando as três amostras, a 25, 50 e 75 % do filme, concordam, e Atenção quando só uma parte é entrelaçada, como um trecho de arquivo num documentário; tag entrelaçada com imagem progressiva é só Info), tags de cor (ausentes, diferentes, contraditórias), HDR sem metadado, canais de áudio, áudio mais curto ou mais longo que o vídeo |
-| Imagem | Textless quadro a quadro contra o master com texto (onde difere: texto é Info com os trechos; imagem diferente, quadro isolado trocado ou corrompido e Textless igual ao master são Erro; cor diferente é Atenção), preto e congelamento de 2 s ou mais (plano muito escuro, com algum ponto claro, vira Info), flash frame, flicker (brilho pulsando frame a frame), níveis fora da faixa da EBU R103 (5–246 em 8 bits, até 1 % do quadro), área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão) |
+| Imagem | Textless quadro a quadro contra o master com texto (onde difere: texto é Info com os trechos; imagem diferente, quadro isolado trocado ou corrompido e Textless igual ao master são Erro; cor diferente é Atenção), preto e congelamento de 2 s ou mais (plano muito escuro, com algum ponto claro, vira Info), flash frame, flicker (brilho pulsando frame a frame), níveis fora da faixa da EBU R103 (5–246 em 8 bits, até 1 % do quadro), área ativa, bordas pretas de scale errado (preto nos quatro lados, filete na borda, barras desiguais, proporção fora do padrão); TC de janela queimado (Erro) e marca de cópia de trabalho ("TEMP", "WIP", "PREVIEW", "NOT FOR DISTRIBUTION": Atenção) lidos pelo OCR do macOS em 12 quadros, e texto fixo o filme todo (logo, marca d'água: Info), menos em arquivo com REF, PREVIEW, WIP ou TC no nome; claquete lida na cabeça (até 60 s) com título e duração contra o nome e o arquivo (Atenção); cadência (6 trechos de 10 s): pulldown 3:2 feito repetindo frames, frame rate convertido repetindo 1 frame a cada N (Atenção), animação em 2s ou frames repetidos soltos (Info); gamut RGB fora de −5 % a 105 % em mais de 1 % da área (EBU R103, 16 quadros reduzidos) e pixel sempre aceso ou apagado em 16 quadros espalhados (Atenção, com a posição); TC do início dos créditos finais e dos letreiros da abertura (texto claro sobre fundo escuro, sem cor), que as plataformas pedem para o "Pular abertura" e o "Próximo episódio" (Info, e na ficha técnica e na da Cinemateca; crédito sobre imagem não é reconhecido) |
 | Som | loudness integrado (ITU-R BS.1770; com alvo medido pelo diálogo, como Netflix, Disney e ATSC, ficar fora dele é Atenção e não Erro, porque o app mede o programa inteiro), LRA, true peak, canal mudo, LFE mudo, fase invertida, silêncio, tom de 1 kHz esquecido no programa, pop de sincronia (bipe de 1 kHz de um quadro) na cabeça ou na cauda, dual mono, DC offset, stems repetidos (dois arquivos com o mesmo áudio bit a bit e nomes diferentes, mesmo com cabeçalho diferente); som em arquivo separado (WAV) contra a faixa do master com os mesmos canais: ganho, canais (trocados em par ou em qualquer ordem, como L←R, R←C, C←L) e sync |
-| Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (medida pela fração de branco na faixa de baixo e contada contra a SRT: faltando, sobrando ou numa versão sem legenda), idioma da legenda queimada (lida pelo OCR do macOS e comparada com cada SRT), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente |
-| Legendas (SRT, WebVTT) | codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração), guia de estilo por idioma (referência Netflix: CPS, 42 caracteres, 5/6 s a 7 s, 2 frames entre legendas), erros de digitação (corretor do macOS), nomes próprios escritos diferente entre idiomas, legenda para surdos (LSE/SDH) sem descrição de sons ou sem identificação de quem fala |
+| Comparação com o master | frames a mais ou a menos na cabeça e na cauda, imagem diferente, legenda queimada (medida pela fração de branco na faixa de baixo e contada contra a SRT: faltando, sobrando ou numa versão sem legenda), idioma da legenda queimada (lida pelo OCR do macOS e comparada com cada SRT), sync, ganho, canais trocados, loudness diferente entre versões irmãs, área ativa diferente, compressão contra o master (SSIM e PSNR em 10 trechos de 2 s, sem o terço de baixo: Atenção abaixo de SSIM 0,93 ou 32 dB na mediana; um trecho muito pior que o resto é Info) |
+| Legendas (SRT, WebVTT, EBU STL, SCC, TTML/IMSC/DFXP) | os formatos de fita e de broadcast são lidos e conferidos como a SRT (STL desconta o TCP do cabeçalho; SCC e TTML, o TC de 01:00:00:00; SCC com linha acima de 32 caracteres é Erro; IMSC em imagem só tem os tempos conferidos); codificação, sobreposição, legenda fora do filme, legibilidade (CPS, linhas, duração), legenda que entra ou sai a 1–11 frames de um corte de cena (Info, lista para revisão; cortes pela análise de imagem do master), guia de estilo por idioma (referência Netflix: CPS, 42 caracteres, 5/6 s a 7 s, 2 frames entre legendas), erros de digitação (corretor do macOS), nomes próprios escritos diferente entre idiomas, legenda para surdos (LSE/SDH) sem descrição de sons ou sem identificação de quem fala |
+| Closed caption embutido | trilha CEA-608 (c608) no MOV/MP4, ANC SMPTE 436M no MXF ou A53 dentro do vídeo (só os primeiros 10 min, porque pede decodificar): presente, vazio, linha acima de 32 caracteres, idioma do texto contra o som da versão e a etiqueta da trilha, sync e cobertura contra a legenda do mesmo idioma ao lado (a LSE primeiro); com a opção de preset, versão sem closed caption e sem .scc é Erro (Atenção em H.264, H.265 e MPEG-2, onde um A53 que só começa mais tarde não aparece na leitura) |
+| MXF de TV | com a opção de preset "MXF de TV": XDCAM HD422 50 (MXF OP1a, MPEG-2 4:2:2 a 50 Mb/s com GOP longo, 1920×1080 ou 1280×720, som PCM 24 bits 48 kHz em até 8 trilhas mono, timecode) ou AS-11 UK DPP. Os metadados AS-11 são lidos de qualquer MXF que os tenha: shim, títulos e partes (Info); campo obrigatório faltando, partes fora de 1 a N, total de partes ou duração diferente da soma, closed caption marcado e ausente (ou o contrário) são Erro; idioma principal diferente do nome é Atenção |
 | DCP (bitrate) | pico de bitrate de imagem acima de 250 Mbit/s (erro) ou entre 230 e 250 Mbit/s (atenção, como no DCP Validator) |
 | DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente, mais antigo ou de outro CPL (UUID diferente no JSON), resultado do relatório (Com erros vira erro), legenda pelo nome ISDCF (minúscula = queimada na imagem, maiúscula = faixa no CPL), canais 5.1 contra o master, AD no canal 8 e Libras no canal 15 (nomeados e com sinal), nível da AD contra o WAV entregue |
 | DCP (legenda e CCAP) | legenda e CCAP de dentro do DCP (Interop ou SMPTE, por rolo) contra a SRT do mesmo idioma da entrega (CCAP contra a LSE/SDH): deslocamento fixo, eventos faltando ou sobrando e texto diferente são Erro; entrada ou saída diferente em mais de 1 quadro é Atenção; legenda criptografada fica sem conferir (Info) |

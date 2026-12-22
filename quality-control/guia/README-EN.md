@@ -64,25 +64,50 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    DCP 2K…) of what was delivered, leaving out the reference master. Click an empty cell to mark that
    version as **not ordered**; add a language or format that was ordered and did not come; and turn on
    **Matrix confirmed**. Unconfirmed, each empty cell is Attention ("Possible missing version"). Confirmed,
-   it is an Error ("Missing version"). A not-ordered one leaves the findings list at once. Click
-   **Analyse** (⌘↩).
+   it is an Error ("Missing version"). A not-ordered one leaves the findings list at once. Several
+   deliveries for overnight? **Delivery queue…** (next to "Open a single file…") queues the folders: each
+   is opened, analysed with the current preset and, with **Make the reports** on, gets the reports ticked
+   on the Report page; each one's _QC stays in its own folder. Speech without Whisper downloaded is left
+   out, without asking. On the same card, **Watch a folder…**: each new subfolder arriving inside it, once
+   it stops growing (copy finished), joins the queue and runs on its own while the app is open. What was
+   already there when you chose the folder is left out. Have the
+   client's delivery spreadsheet? **Import spreadsheet…** (CSV, TSV or XLSX) reads the rows that name a
+   format (codec or DCP, with resolution) and the language (PT-EN, "EN subs", "textless") and fills in the
+   matrix, with what the sheet doesn't name as not ordered; check it and tick **Matrix confirmed**. A row with no
+   language, for a trailer or with a specification is left out. Loudness, true peak, LRA, characters
+   per second and per line written there go into the preset (it becomes Custom; save it with a name in
+   the Presets tab). The master's row is left out, as in the matrix. Click **Analyse** (⌘↩).
 3. **Presets (⌘2):** choose what the analysis checks, with which values, and what goes in the report.
    Each group of checks has two switches, **Check** and **In the report**. Under **Values** you adjust
    the group's limits (required loudness and true peak, maximum chroma, macroblocking, blur, silence,
    CPS and characters per line, the funding call's minimum bitrate and delivery media — FAT32 and pen
-   drive or disk capacity…) and read the fixed values, which don't change. Presets with ★ come
+   drive or disk capacity…) and read the fixed values, which don't change. Under Format sits the
+   destination's **file policy**: codec, minimum ProRes, maximum GOP, chroma, bit depth, resolution, frame
+   rate and sound tracks of the versions (the reference master is left out); each item outside it is an
+   Error. Netflix and Disney already carry ProRes 422 HQ, the usual ask for file delivery (outside IMF);
+   check the client's spec. Under DCP, **KDM: minimum validity from today**: the delivery's KDMs (XML) are
+   found on their own and checked against the DCP's CPL (opens the right CPL and has every key), the date
+   (expired is an Error) and, with the server certificate (.pem/.crt) in the delivery, the recipient. An
+   encrypted DCP has no picture and sound measured. Under Comparison, **Require textless at the end of the master**: no textless at
+   the end and no textless file is an Error. With or without it, textless at the end of the master is found
+   on its own and listed with each shot's place in the programme; textless shorter than its shot, or with no
+   match in the programme, is a Warning. Presets with ★ come
    with the app: Complete, Fast, File and format only and one per destination (Netflix, EBU, Brazil
-   free-to-air TV, Onda…), which already carry that destination's required loudness and rules. There
+   free-to-air TV, Cinema…), which already carry that destination's required loudness and rules. There
    is no separate "target": the destination is the preset itself. Change what you like and use
    **Save…** to keep yours in `Documents/QC Validator/Presets`, one file per preset.
 4. **Findings (⌘3):** each finding has a level (**Error**, **Attention**, **Info**), file, TC, what it
    is and why it matters. Decide: **Fix**, **Tell client** or **Intentional**, with a note if you
    like. The ▶︎ opens the finding in the player. A decision you repeat on every delivery (say, the DCP
    3 dB lower on purpose)? Mark it Intentional and click the bookmark: it becomes a **house rule** and,
-   in later analyses, that kind of finding comes in already marked Intentional. The list is in Settings.
+   in later analyses, that kind of finding comes in already marked Intentional. With **Client /
+   destination** filled in the delivery header, the rule applies only to that client; with no client, to
+   all. The list is in Settings, where each rule switches between "one client only" and "all".
    With the keyboard: ↑ ↓ pick a finding and **1**, **2** and **3** decide (Fix, Tell client,
    Intentional), moving to the next. An alert that doesn't apply (false positive, a file that isn't part
-   of the delivery)? Delete it with the trash button; **Restore deleted** brings it back. Right-click on
+   of the delivery)? Delete it with the trash button; **Restore deleted** brings it back. A wrong measured
+   value (loudness measured on another system, a count you checked)? The **pencil** corrects it by hand: the
+   report shows "Edited: value — measured: …", with who and when in qc.json. Right-click on
    findings and files for Show in Finder, Copy TC, Copy path, Decide and more. With BetterInfo installed,
    **Show in BetterInfo** opens the full technical sheet of a media file.
 5. **Review (⌘4):** the player opens paused on the finding's file and frame; when you play, the section loops, starting 2 s early.
@@ -146,6 +171,28 @@ same RAID are several times slower. Versions on different drives are read togeth
 the analysis and the copy check, and between two analyses running at the same time; a queued file shows as
 "waiting for the drive".
 
+### Player tools
+
+On the row under the file name, each tool turns on and off with a click:
+
+- **Waveform and vector:** luma waveform (code values 0–255, lines at 16 and 235) and vectorscope (Cb × Cr,
+  with the 75 % bar targets) of the frame on screen, paused or playing.
+- **Meters:** momentary loudness (400 ms, BS.1770, the same numbers as ffmpeg), true peak and the level of each
+  channel in the file, not of the mix the Mac plays. Click a channel name (L, R, C, LFE…) to hear only it
+  (**solo**); again to hear all. A sound finding about one channel (DC offset, silent channel…) opens with that
+  channel soloed.
+- **Four corners:** the four corners of the frame magnified, at full resolution, over the video: edges, logos,
+  misplaced subtitles, dead pixels.
+- **Wipe A/B:** on a version, the master is left of the divider and the version on the right, on the same frame
+  (the offset measured by Comparison is already taken out). Drag the divider. Needs both files playing through
+  macOS (MOV, MP4) and an analysis with Comparison.
+- **Graphs:** under the timeline, minimum and maximum luma (red tick = outside 16–235), saturation and brightness
+  change between frames along the whole file, from the last analysis. Click to go there.
+
+**Check** (top right) opens the visual QC checklist for the file: picture, sound, subtitles and accessibility,
+each item OK, Problem or N/A, in linear or sampling mode. It is kept in the QC project and goes into the errors
+report, in the "Visual check" block, with who marked it and when.
+
 ### Review keys
 
 | Key | Does |
@@ -191,20 +238,60 @@ Edit the name if you like, tick it and click **Rename**. Role, master, content a
 and the measurements are not redone. **Undo the last batch** restores the names. Nothing inside a DCP is renamed
 (the CPL points to the files by name), nor sequence frames.
 
+## Fix loudness
+
+On a loudness finding outside the preset's target, the speaker button makes a **copy with corrected loudness**:
+gain only, track by track, up to the target (ITU-R BS.1770), with no compressor or limiter, so the mix doesn't
+change. If the full gain would push the true peak above the preset's maximum (−1 dBTP when the preset has none), it
+stops at the limit and the app says how far short it is: reaching the target needs a limiter in the mix. The
+picture is copied without re-encoding; the sound is rewritten in the same format (same PCM; AAC, AC-3 and E-AC-3
+at the same bitrate, one more generation of loss). The copy goes to `_QC/copias/` (outside the delivery, so the next scan doesn't count it as a version), with the target in its
+name (e.g. `_-27LUFS`), and is measured again before it counts; the original is not touched. Targets measured on
+dialogue only (Netflix, Disney 5.1) are left out: the whole-programme reading can't set the gain.
+
+## Fix levels, gamut, pixel aspect and field order
+
+Findings with a mechanical fix get the **wand** button, which makes a corrected copy in `_QC/copias/` (the
+original is not touched):
+
+- **Out-of-range levels and gamut** (ProRes, H.264, H.265; SDR, no alpha): the picture goes through RGB and back,
+  whatever was outside 0–100% in R, G or B is clipped and levels end up in 16–235 (chroma 16–240), like a broadcast
+  legalizer: blown highlights don't come back. The picture is re-encoded in the same codec (ProRes in the same
+  profile; H.264 and H.265 at high quality); sound, subtitles and TC are copied. The copy (suffix `_LEGAL`) is
+  measured before it counts: in H.264/H.265, noise and grain can go slightly over the limit again in the re-encode,
+  and the app says how much is left. Saturation above the QCTools limit is not included: saturated colour inside
+  valid RGB is not a gamut error.
+- **Non-square pixels** in a standard frame size (MOV and MP4) and **field order** tagged wrong (ProRes in MOV):
+  only the tag changes, with no re-encode (suffix `_TAG`), and the copy is read back before it counts. In H.264 the
+  field order lives in the video itself and can't be changed without re-encoding.
+
 ## Reports
 
 Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of the window language):
 
-- **Error report** (PDF): open points first, then those reported to the client and the intentional
-  ones, with TC, level, description, note and evidence frame. It comes with a **CSV** and, in
+- **Error report** (PDF and HTML, with the same content): it opens with a dark band with the icon, the
+  delivery's name and the result seal (Passed, With warnings or With errors), and the general information with
+  the counts table beside it. Then the open points, those reported to the client and the intentional ones,
+  grouped by the check that found them (Format, Loudness, Subtitles…), with TC, level seal, description, note
+  and evidence frame; at the end, the checks that ran and passed with no problem. The other reports (client,
+  certificate, technical sheet, loudness, storyboard and subtitles) open with the same band. It comes with a **CSV** and, in
   `relatorios/markers/` (`marcadores/` in Portuguese), each file's **markers** for DaVinci Resolve (EDL:
   *Timeline › Import › Timeline Markers from EDL*), Premiere (XML: *File › Import*) and Avid (TXT:
   *Markers › Import*).
 - **Client report** (PDF): only the points marked Tell client, with TC, note and frame.
 - **Technical validation certificate** (PDF): only when the delivery is validated. Lists the files
-  with MD5, the notes reported to the client, what was checked and what was not.
+  with MD5, the notes reported to the client, what was checked and what was not. It is **verifiable**: it
+  carries the delivery fingerprint (SHA-256 of the MD5 manifest of every file) and a QR with title, date, number
+  of files and the fingerprint; the manifest (`…_manifesto.md5`) comes next to the PDF. The recipient checks each
+  file with `md5sum -c` (on macOS, `md5 -r` gives the hash in the same format) and the manifest with `shasum -a 256`; a file with no hash (DCP, image sequence) is left out, and the certificate says which. The PDF carries no digital signature (it would need
+  the signer's digital certificate).
 - **Annexes**: technical sheet (with bitrate, GOP, a bitrate graph and the hashes) and loudness (with
   market references for comparison).
+- **Technical Analysis Sheet** (PDF), in the layout of the Cinemateca Brasileira report (legal deposit): one
+  block per material (picture master, sound copy, DCP, exhibition and access copies, audio description, sign
+  language, subtitles), with file and picture resolution, mask, bit depth, colour space, TC in and out, sound and,
+  for the DCP, the channel-by-channel assignment with the measured level of each channel (AD on 8, sign language
+  on 15). It is for checking before sending; it does not replace the Cinemateca report.
 - **Storyboard** (PDF): one frame per shot of the master, with the TC.
 - **Chapters**: the file's own chapters or, without them, points suggested at scene cuts every 10 min,
   with TC (`chapters.txt` and `.xml`) and a picture of each.
@@ -235,12 +322,32 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
   translation burned into the master follows the same rule as the lines. Credits, logos, window
   burn-in TC, proper names, short words ("STOP") and text in the film's language are left out. The reading runs
   alongside Whisper and takes about 6 min on a 4K feature on the first analysis (then it is cached).
+  More speech checks: the language of every sound track of every version (3 stretches of 20 s per track, a
+  Warning when 2 of the 3 speak another language than the file name's or the track's tag: a swapped dub, PT × ES);
+  speech in the M&E that is also in the master's dialogue at the same point (a Warning, with the list of
+  stretches: leaked dialogue stays under the dubbed voice; songs with lyrics are normal in an M&E); and each
+  dubbed version against the original by where the lines start (the mouth opens when the line starts), with
+  the whole dub late or early or a stretch out of place (a dub cut against another edit), always as a Warning. A
+  subtitle in the sound's own language (SDH, LSE, PT over PT) is compared word by word with what Whisper hears,
+  and runs of 3 or more subtitles that don't match go to a review list (Info: Whisper gets overlapping dialogue
+  and crowds wrong).
   On the first analysis with the Speech group, the app asks before downloading the
   Whisper component (≈ 540 MB, once only); "Not now" skips Speech until you reopen the app.
 - **★ Cinemateca Brasileira (legal deposit)**: checks the delivery against the 2025 legal deposit manual:
   per-reel DPX/EXR/TIFF sequence master (or FFV1 MKV for TV), DCI container, 24 fps, start picture
   86400 × reel, 48/96 kHz 24-bit WAV, unencrypted SMPTE 5.1/7.1 DCP at 150–250 Mbit/s, mono AD,
   MXF/ProRes sign language without alpha, per-reel SRT/XML subtitles, folder and file naming, drive up to 80%.
+- **★ Brazilian cinema (distribution and funding)**: requires the three accessibility features that ANCINE and
+  publicly funded calls ask for (audio description, Libras sign language and Portuguese SDH; a separate file, an AD
+  track in a version, DCP channels 8 and 15 or a Portuguese CCAP all count) and reads the master's credits looking
+  for the CPB (Brazilian Product Certificate) number, ANCINE, FSA and the age rating. No CPB read is a warning:
+  small type can escape OCR, so check in the player.
+- **Head: bars and tone** (Presets tab, Black, freeze, flash and flicker group): the app finds standard colour bars
+  (SMPTE, EBU, ARIB) and the 1 kHz tone at the head, measures the tone level and looks for the slate. With nothing
+  chosen, it shows a summary of the head. With **require**, missing bars, tone outside the bars, bars shorter than
+  asked, tone off the asked level (±1 dB) and bars after the slate are errors. With **forbid** (★ Netflix comes set
+  that way), bars or tone at the head are errors. Black right after the bars counts as head, not as black in the
+  programme.
 - **Refresh the list (⌘R) and pick up later**: the project saves itself in `_QC/`. When reopened or refreshed,
   the app shows what was added, removed or changed since the analysis; re-analysis only reads those files and
   keeps the decisions. A renamed or moved file (same size and date) is recognised: role, master and decisions follow
@@ -268,10 +375,12 @@ certifications required by regulation.
 |---|---|
 | Inventory | DPX/EXR sequences frame by frame (missing, empty or cut frames, header or size that changes, reel frame total against the master), empty files, cloud-only files, files that won't open, duplicates (same size), files written later, non-standard names, versions that seem missing, junk (temporary files, copies and hidden items that would be copied along, like Resilio's .sync folder and .VolumeIcon.icns) |
 | Format | container vs essence (extension that doesn't match the format, MP4 with a .mov extension, header frames vs counted frames, variable frame rate, disabled picture or sound track), sound track language tag vs the name, long GOP, bitrate far below sibling versions, duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing (read in the picture, not just the tag: an interlaced picture with no tag or tagged progressive is an Error when the three samples, at 25, 50 and 75 % of the film, agree, and a Warning when only part is interlaced, such as archive footage in a documentary; an interlaced tag on a progressive picture is just Info), colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
-| Picture | Textless frame by frame against the texted master (where it differs: text is Info with the stretches; different picture, an isolated swapped or corrupt frame and a Textless identical to the master are Error; different colour is Attention), black and freeze of 2 s or more (a very dark shot with some bright point becomes Info), flash frames, flicker (brightness pulsing frame to frame), levels outside the EBU R103 range (5–246 in 8-bit, up to 1% of the frame), active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio) |
+| Picture | Textless frame by frame against the texted master (where it differs: text is Info with the stretches; different picture, an isolated swapped or corrupt frame and a Textless identical to the master are Error; different colour is Attention), black and freeze of 2 s or more (a very dark shot with some bright point becomes Info), flash frames, flicker (brightness pulsing frame to frame), levels outside the EBU R103 range (5–246 in 8-bit, up to 1% of the frame), active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio); window burn-in TC (Error) and work-copy marks ("TEMP", "WIP", "PREVIEW", "NOT FOR DISTRIBUTION": Warning) read by macOS OCR in 12 frames, and text fixed through the whole film (logo, watermark: Info), except in files with REF, PREVIEW, WIP or TC in the name; slate read at the head (up to 60 s) with title and duration against the name and the file (Warning); cadence (6 stretches of 10 s): 3:2 pulldown made by repeating frames, frame rate converted by repeating 1 frame every N (Warning), animation on 2s or stray repeated frames (Info); RGB gamut outside −5% to 105% on over 1% of the area (EBU R103, 16 downscaled frames) and a pixel always lit or dark in 16 frames spread through the film (Warning, with its position); TC where the end credits start and of the opening titles (light text on a dark, colourless background), which platforms ask for "Skip intro" and "Next episode" (Info, and in the technical sheet and the Cinemateca sheet; credits over picture are not recognised) |
 | Sound | integrated loudness (ITU-R BS.1770; with a dialogue-measured target such as Netflix, Disney and ATSC, being outside it is Attention rather than Error, because the app measures the whole programme), LRA, true peak, silent channel, silent LFE, inverted phase, silence, 1 kHz tone left in the programme, sync pop (one-frame 1 kHz beep) at the head or tail, dual mono, DC offset, repeated stems (two files with bit-identical audio under different names, even with different headers); sound in a separate file (WAV) vs the master track with the same channels: gain, channels (swapped in a pair or in any order, like L←R, R←C, C←L) and sync |
-| Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area |
-| Subtitles (SRT, WebVTT) | encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration), style guide per language (Netflix reference: CPS, 42 characters, 5/6 s to 7 s, 2 frames between subtitles), typos (macOS spell checker), proper names spelled differently across languages, SDH without sound descriptions or speaker identification |
+| Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area, compression against the master (SSIM and PSNR in 10 stretches of 2 s, without the lower third: Warning below SSIM 0.93 or 32 dB on the median; one stretch much worse than the rest is Info) |
+| Subtitles (SRT, WebVTT, EBU STL, SCC, TTML/IMSC/DFXP) | the tape and broadcast formats are read and checked like SRT (STL takes off the header's TCP; SCC and TTML, the 01:00:00:00 timecode; an SCC line over 32 characters is an Error; image IMSC only has its timing checked); encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration), subtitles that come in or go out 1–11 frames from a shot change (Info, review list; shot changes from the master's picture analysis), style guide per language (Netflix reference: CPS, 42 characters, 5/6 s to 7 s, 2 frames between subtitles), typos (macOS spell checker), proper names spelled differently across languages, SDH without sound descriptions or speaker identification |
+| Embedded closed captions | CEA-608 track (c608) in MOV/MP4, SMPTE 436M ANC in MXF or A53 inside the video (first 10 min only, since it needs decoding): present, empty, lines over 32 characters, text language against the version's sound and the track tag, sync and coverage against the sidecar subtitle in the same language (SDH first); with the preset option, a version with no closed captions and no .scc is an Error (a Warning in H.264, H.265 and MPEG-2, where A53 that only starts later doesn't show in the read) |
+| Broadcast MXF | with the "Broadcast MXF" preset option: XDCAM HD422 50 (MXF OP1a, MPEG-2 4:2:2 at 50 Mb/s long GOP, 1920×1080 or 1280×720, 24-bit 48 kHz PCM in up to 8 mono tracks, timecode) or AS-11 UK DPP. AS-11 metadata is read from any MXF that has it: shim, titles and parts (Info); a missing required field, parts not numbered 1 to N, a part total or duration that doesn't add up, captions flagged but missing (or the other way round) are Errors; a primary language different from the name is a Warning |
 | DCP (bitrate) | picture bitrate peak above 250 Mbit/s (error) or between 230 and 250 Mbit/s (warning, as in DCP Validator) |
 | DCP | Interop, encryption, non-DCI container, DCP Validator report missing, older or for another CPL (different UUID in the JSON), the report's result (With errors becomes an error), subtitles by the ISDCF name (lowercase = burned into the picture, uppercase = track in the CPL), 5.1 channels vs the master, AD on channel 8 and sign language on channel 15 (named and carrying signal), AD level vs the delivered WAV |
 | DCP (subtitles and CCAP) | subtitles and CCAP inside the DCP (Interop or SMPTE, per reel) against the delivery SRT in the same language (CCAP against the SDH): fixed shift, missing or extra events and different text are Error; in or out more than 1 frame apart is Attention; encrypted subtitles are not checked (Info) |
