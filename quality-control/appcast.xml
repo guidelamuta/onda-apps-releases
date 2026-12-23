@@ -4,35 +4,45 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.22</title>
-      <pubDate>Tue, 22 Dec 2026 12:08:07 +0000</pubDate>
-      <sparkle:version>2026.12.22</sparkle:version>
-      <sparkle:shortVersionString>2026.12.22</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.23</title>
+      <pubDate>Wed, 23 Dec 2026 21:54:53 +0000</pubDate>
+      <sparkle:version>2026.12.23</sparkle:version>
+      <sparkle:shortVersionString>2026.12.23</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Cópias corrigidas, sem mexer no original:** loudness (só ganho, até o true peak), níveis e gamut, proporção de pixel e ordem de campo. Ficam em `_QC/copias`.</li>
-<li>**Formatos novos:** legendas EBU STL, SCC e TTML/IMSC, closed caption embutido (CEA-608/708), MXF de TV (XDCAM HD422 e AS-11) e KDM dos DCPs.</li>
-<li>**Imagem:** TC e marca d&#x27;água queimados, claquete, barras e tom na cabeça, textless no fim do master, cadência, gamut, pixel travado e perda de qualidade contra o master (SSIM/PSNR).</li>
-<li>**Fala:** idioma de cada faixa, M&amp;E e sync da dublagem pela fala; legenda contra a fala e contra os cortes.</li>
-<li>**Entrega:** importar a planilha do cliente, regras da casa por cliente, política de arquivo do destino, perfil ★ Cinema nacional, fila de entregas e pasta vigiada.</li>
-<li>**Relatórios:** visual novo com versão em HTML, Ficha de Análise Técnica no formato do laudo da Cinemateca, certificado verificável (impressão digital, QR e manifesto), achados em JSON e XML, e valor medido que pode ser editado à mão.</li>
-<li>**Player:** ferramentas de conferência visual (forma de onda e vetor, medidores, quatro cantos, cortina A/B, áreas seguras).</li>
-<li>Esta é a **2026.12.22**, de 22 de dezembro de 2026.</li>
+<li>**Correção importante:** quando a análise de um arquivo falhava, o relatório ainda podia dizer &quot;0 erros&quot;. Agora a falha aparece como erro</li>
+<li>**Som:** quedas e estalos, 5.1 e 2.0 na mesma faixa de 8 canais, diferenças de codec e bits entre versões e loudness de 5.1 ou 2.0 entregues em WAVs mono</li>
+<li>**Fala:** diálogo baixo demais contra música e efeitos, loudness só do diálogo, audiodescrição por cima da fala e sincronia labial medida pela boca</li>
+<li>**Legendas:** completa e forçada trocadas, números, datas e horas diferentes entre idiomas, legendas fora do lugar, tradução comparada com o original e legenda queimada colorida</li>
+<li>**Créditos:** conferência contra a lista oficial, cartelas obrigatórias e sua ordem, e o que mudou desde a última rodada</li>
+<li>**Imagem:** flashes e padrões de risco para epilepsia fotossensível (pré-conferência, não substitui o laudo oficial), degraus de cor (banding), telecine 3:2 por campos e quadros pulados com regularidade</li>
+<li>**HDR, Atmos e IMF:** metadados HDR10, XML de Dolby Vision, Atmos em ADM BWF e DAMF (o loudness é o declarado, não medido) e pacote IMF com hashes, durações e idiomas (imagem e som dentro do IMF não são medidos)</li>
+<li>**Ler documento…:** lê a especificação ou o edital e propõe os valores do preset, cada um com a página e a frase de onde veio</li>
+<li>Presets novos: Prime Video, Apple TV e TV aberta do Brasil</li>
+<li>**Assinar…:** assina o PDF com um certificado digital do Acesso às Chaves</li>
+<li>Exportação opcional das medições por frame para o QCTools</li>
+<li>Menos alarmes falsos em flashes, créditos, stems, legendas repetidas, WAVs mono por canal e no idioma de faixas só com música</li>
+<li>Esta é a **2026.12.23**, de 23 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Corrected copies, never touching the original:** loudness (gain only, up to the true peak), levels and gamut, pixel aspect and field order. They go to `_QC/copias`.*</li>
-<li>***New formats:** EBU STL, SCC and TTML/IMSC subtitles, embedded closed captions (CEA-608/708), TV MXF (XDCAM HD422 and AS-11) and the KDMs of DCPs.*</li>
-<li>***Picture:** burned-in TC and watermark, slate, bars and tone at the head, textless at the end of the master, cadence, gamut, stuck pixel and quality loss against the master (SSIM/PSNR).*</li>
-<li>***Speech:** language of each track, M&amp;E and dub sync by the speech; subtitles against the speech and against the cuts.*</li>
-<li>***Delivery:** import the client&#x27;s spreadsheet, house rules per client, the destination&#x27;s file policy, a ★ national cinema profile, a delivery queue and a watched folder.*</li>
-<li>***Reports:** new look with an HTML version, a technical analysis sheet in the format of the Cinemateca report, a verifiable certificate (fingerprint, QR and manifest), findings in JSON and XML, and measured values you can edit by hand.*</li>
-<li>***Player:** visual checking tools (waveform and vectorscope, meters, four corners, A/B wipe, safe areas).*</li>
-<li>*This is **2026.12.22**, from December 22, 2026.*</li>
+<li>*Important fix: when the analysis of a file failed, the report could still say &quot;0 errors&quot;. The failure now shows as an error*</li>
+<li>*Sound: dropouts and clicks, 5.1 and 2.0 in the same 8-channel track, codec and bit-depth differences between versions, and loudness of 5.1 or 2.0 delivered as mono WAVs*</li>
+<li>*Speech: dialogue too low against music and effects, dialogue-only loudness, audio description over speech, and lip sync measured from the mouth*</li>
+<li>*Subtitles: full and forced swapped, numbers, dates and times that differ between languages, subtitles out of place, translation compared with the original, and coloured burned-in subtitles*</li>
+<li>*Credits: checked against the official list, mandatory cards and their order, and what changed since the last round*</li>
+<li>*Picture: flashes and patterns that are a risk for photosensitive epilepsy (a pre-check, not a replacement for the official report), banding, field-based 3:2 telecine and regularly skipped frames*</li>
+<li>*HDR, Atmos and IMF: HDR10 metadata, Dolby Vision XML, Atmos in ADM BWF and DAMF (loudness is the declared value, not measured) and IMF packages with hashes, durations and languages (picture and sound inside the IMF are not measured)*</li>
+<li>*Read document…: reads the specification or tender and proposes the preset values, each with the page and sentence it came from*</li>
+<li>*New presets: Prime Video, Apple TV and Brazilian broadcast TV*</li>
+<li>*Sign…: signs the PDF with a digital certificate from Keychain Access*</li>
+<li>*Optional export of per-frame measurements for QCTools*</li>
+<li>*Fewer false alarms in flashes, credits, stems, duplicated subtitles, per-channel mono WAVs and the language of music-only tracks*</li>
+<li>*This is **2026.12.23**, from December 23, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.22/quality-control-2026.12.22.dmg" length="20030018" type="application/octet-stream"
-                 sparkle:edSignature="py6tWvgVOUHFzJEL65zGJNMhw3fZQZ0Zx5v6x5cZpJLEMwu2psQ4hRyT1va10NbG60BlTTMFbqFwT4G1l9IWDQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.23/quality-control-2026.12.23.dmg" length="20319869" type="application/octet-stream"
+                 sparkle:edSignature="orn2h5TteWYrOnJO7vbMhkQPm9aphYkztTGlki23gO+b9XLVeQ369u/J1TfEXSR4Vtd47uZg1j57Xra3t7LuCw=="/>
     </item>
   </channel>
 </rss>

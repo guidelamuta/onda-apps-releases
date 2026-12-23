@@ -1,5 +1,34 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.23 — 2026-12-23
+
+- **Correção importante:** quando a análise de um arquivo falhava, o relatório ainda podia dizer "0 erros". Agora a falha aparece como erro
+- **Som:** quedas e estalos, 5.1 e 2.0 na mesma faixa de 8 canais, diferenças de codec e bits entre versões e loudness de 5.1 ou 2.0 entregues em WAVs mono
+- **Fala:** diálogo baixo demais contra música e efeitos, loudness só do diálogo, audiodescrição por cima da fala e sincronia labial medida pela boca
+- **Legendas:** completa e forçada trocadas, números, datas e horas diferentes entre idiomas, legendas fora do lugar, tradução comparada com o original e legenda queimada colorida
+- **Créditos:** conferência contra a lista oficial, cartelas obrigatórias e sua ordem, e o que mudou desde a última rodada
+- **Imagem:** flashes e padrões de risco para epilepsia fotossensível (pré-conferência, não substitui o laudo oficial), degraus de cor (banding), telecine 3:2 por campos e quadros pulados com regularidade
+- **HDR, Atmos e IMF:** metadados HDR10, XML de Dolby Vision, Atmos em ADM BWF e DAMF (o loudness é o declarado, não medido) e pacote IMF com hashes, durações e idiomas (imagem e som dentro do IMF não são medidos)
+- **Ler documento…:** lê a especificação ou o edital e propõe os valores do preset, cada um com a página e a frase de onde veio
+- Presets novos: Prime Video, Apple TV e TV aberta do Brasil
+- **Assinar…:** assina o PDF com um certificado digital do Acesso às Chaves
+- Exportação opcional das medições por frame para o QCTools
+- Menos alarmes falsos em flashes, créditos, stems, legendas repetidas, WAVs mono por canal e no idioma de faixas só com música
+- Esta é a **2026.12.23**, de 23 de dezembro de 2026.
+- *Important fix: when the analysis of a file failed, the report could still say "0 errors". The failure now shows as an error*
+- *Sound: dropouts and clicks, 5.1 and 2.0 in the same 8-channel track, codec and bit-depth differences between versions, and loudness of 5.1 or 2.0 delivered as mono WAVs*
+- *Speech: dialogue too low against music and effects, dialogue-only loudness, audio description over speech, and lip sync measured from the mouth*
+- *Subtitles: full and forced swapped, numbers, dates and times that differ between languages, subtitles out of place, translation compared with the original, and coloured burned-in subtitles*
+- *Credits: checked against the official list, mandatory cards and their order, and what changed since the last round*
+- *Picture: flashes and patterns that are a risk for photosensitive epilepsy (a pre-check, not a replacement for the official report), banding, field-based 3:2 telecine and regularly skipped frames*
+- *HDR, Atmos and IMF: HDR10 metadata, Dolby Vision XML, Atmos in ADM BWF and DAMF (loudness is the declared value, not measured) and IMF packages with hashes, durations and languages (picture and sound inside the IMF are not measured)*
+- *Read document…: reads the specification or tender and proposes the preset values, each with the page and sentence it came from*
+- *New presets: Prime Video, Apple TV and Brazilian broadcast TV*
+- *Sign…: signs the PDF with a digital certificate from Keychain Access*
+- *Optional export of per-frame measurements for QCTools*
+- *Fewer false alarms in flashes, credits, stems, duplicated subtitles, per-channel mono WAVs and the language of music-only tracks*
+- *This is **2026.12.23**, from December 23, 2026.*
+
 ## 2026.12.22 — 2026-12-22
 
 - **Cópias corrigidas, sem mexer no original:** loudness (só ganho, até o true peak), níveis e gamut, proporção de pixel e ordem de campo. Ficam em `_QC/copias`.
