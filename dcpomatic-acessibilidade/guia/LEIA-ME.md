@@ -83,7 +83,7 @@ O app (o instalador) é software livre, sob a GNU Affero General Public License 
 
 O app inclui software de terceiros (o Sparkle, para as atualizações); os textos estão em **Ajuda → Licenças**.
 
-O plugin que o app instala dentro do Player é software livre, sob a GNU GPL versão 2 ou posterior (a mesma licença do DCP-o-matic), sem nenhuma garantia. O código-fonte completo dele vai publicado junto de cada versão, em https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-plugin-source.zip").
+O plugin que o app instala dentro do Player é software livre, sob a GNU GPL versão 2 ou posterior (a mesma licença do DCP-o-matic), sem nenhuma garantia. O código-fonte completo dele vai publicado junto de cada versão, em https://github.com/guidelamuta/onda-apps-releases/releases (arquivo "…-source.zip", pasta "DCP-o-matic Acessibilidade/src", com a licença em COPYING).
 
 O DCP-o-matic é software livre de Carl Hetherington (https://dcpomatic.com). Este app e o plugin não são afiliados ao projeto DCP-o-matic nem endossados por ele; o nome só indica o programa com que funcionam. O app baixa o Player do site oficial e o modifica no seu Mac; ele não redistribui o DCP-o-matic.
 

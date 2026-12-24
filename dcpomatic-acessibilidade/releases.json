@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP-o-matic Player Patcher",
-    "version": "2026.12.24",
-    "short": "2026.12.24",
+    "version": "2026.12.24.2",
+    "short": "2026.12.24-2",
     "minos": "11.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.24/dcpomatic-acessibilidade-2026.12.24.dmg",
-    "length": 3356523,
-    "signature": "HVMTNwd+/MjwIN1Ixkm+f3Ui5xdWntQj9At+Oh4qkLBzdbdaMf+etaoYGJYWewDU8d000OkKlSLraNUNK5zWBA==",
-    "notes": "<ul>\n<li>No Player, o menu Acessibilidade ganhou **Salvar quadro da Libras…** (⇧⌥⌘S): grava em PNG o quadro do intérprete que está na tela, com o título do filme e o tempo no nome do arquivo</li>\n<li>Testado também com o Player beta 2.19.4 e com um DCP de dois rolos (a navegação pela Libras funciona entre rolos)</li>\n<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>*In the Player, the Accessibility menu gains **Save sign language frame…** (⇧⌥⌘S): saves the interpreter frame on screen as a PNG, with the film title and the time in the file name*</li>\n<li>*Also tested with the Player 2.19.4 beta and with a two-reel DCP (sign language navigation works across reels)*</li>\n<li>*This is **2026.12.24**, from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>",
-    "date": "Thu, 24 Dec 2026 10:22:24 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/v-dcpomatic-acessibilidade-v2026.12.24-2/dcpomatic-acessibilidade-2026.12.24-2.dmg",
+    "length": 3360410,
+    "signature": "P28y5paFXy1kY7XLEZwKktLMkjjdwR7SmLqovDzVnNkdAQhCAvAZX2gUwkLdrhmx4Qu8hdQPwinbB3ACCoKYBQ==",
+    "notes": "<ul>\n<li>**Player para macOS 26 ou anterior:** esta edição do DCP-o-matic Player passou pela bateria de testes completa pela primeira vez, rodando como Intel num Mac com Apple Silicon. Nada precisou mudar no plugin</li>\n<li>**Licenças e guia:** corrigido o nome do arquivo que traz o código-fonte do plugin. Ele vai dentro do &quot;…-source.zip&quot; de cada versão</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Player for macOS 26 or earlier:** this edition of the DCP-o-matic Player went through the full test set for the first time, running as Intel on an Apple Silicon Mac. Nothing had to change in the plugin*</li>\n<li>***Licences and guide:** corrected the name of the file that carries the plugin&#x27;s source code. It is inside each release&#x27;s &quot;…-source.zip&quot;*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie o DCP-o-matic / Support DCP-o-matic:** doação ao autor do Player, Carl Hetherington / donate to the Player&#x27;s author: https://dcpomatic.com/donate</p>",
+    "date": "Thu, 24 Dec 2026 11:17:20 +0000"
   }
 ]

@@ -1,5 +1,14 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **Player para macOS 26 ou anterior:** esta edição do DCP-o-matic Player passou pela bateria de testes completa pela primeira vez, rodando como Intel num Mac com Apple Silicon. Nada precisou mudar no plugin
+- **Licenças e guia:** corrigido o nome do arquivo que traz o código-fonte do plugin. Ele vai dentro do "…-source.zip" de cada versão
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***Player for macOS 26 or earlier:** this edition of the DCP-o-matic Player went through the full test set for the first time, running as Intel on an Apple Silicon Mac. Nothing had to change in the plugin*
+- ***Licences and guide:** corrected the name of the file that carries the plugin's source code. It is inside each release's "…-source.zip"*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - No Player, o menu Acessibilidade ganhou **Salvar quadro da Libras…** (⇧⌥⌘S): grava em PNG o quadro do intérprete que está na tela, com o título do filme e o tempo no nome do arquivo
