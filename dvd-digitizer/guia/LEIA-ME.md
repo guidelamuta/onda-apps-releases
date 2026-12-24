@@ -177,7 +177,7 @@ deixe desligado.
 ## Ângulos de câmera
 
 Discos com vários ângulos (shows, making-of) mostram cada ângulo como um título próprio:
-**Título 3 · ângulo 2**. Cada um converte só a própria imagem e o próprio som, e o nome do arquivo
+**Título 3 · ângulo 1**, **Título 3 · ângulo 2**. Cada um converte só a própria imagem e o próprio som, e o nome do arquivo
 ganha `-A2`. Na primeira análise ou conversão de um ângulo, o app lê o mapa das partes desse ângulo
 no disco, o que leva alguns segundos a mais. Se um risco impedir essa leitura, a conversão para e
 avisa, em vez de sair com um pedaço faltando.

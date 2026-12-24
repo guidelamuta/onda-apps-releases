@@ -173,7 +173,7 @@ the disc's frame, leave it off.
 ## Camera angles
 
 Discs with several angles (concerts, making-ofs) show each angle as a title of its own:
-**Title 3 · angle 2**. Each one converts only its own picture and sound, and the file name gets
+**Title 3 · angle 1**, **Title 3 · angle 2**. Each one converts only its own picture and sound, and the file name gets
 `-A2`. The first time an angle is analysed or converted, the app reads the map of that angle's
 pieces on the disc, which takes a few seconds more. If a scratch stops that read, the conversion
 stops and says so, instead of coming out with a piece missing.

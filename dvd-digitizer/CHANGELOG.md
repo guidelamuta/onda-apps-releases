@@ -1,5 +1,16 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **Abrir pelo Finder:** um .iso ou uma pasta de DVD aberta com o app fechado agora abre o disco; antes não abria nada
+- **Fechar o app:** com uma imagem de disco aberta, o app podia travar ao fechar. Agora fecha na hora e solta a imagem
+- **Ângulos de câmera:** todos aparecem com o número na lista ("Título 1 · ângulo 1", "Título 1 · ângulo 2"), e o registro do arquivo guarda qual é
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***Opening from the Finder:** an .iso or a DVD folder opened while the app is closed now opens the disc; before, nothing opened*
+- ***Quitting the app:** with a disc image open, the app could hang when quitting. It now quits at once and releases the image*
+- ***Camera angles:** all of them show their number in the list ("Title 1 · angle 1", "Title 1 · angle 2"), and the file's record says which one it is*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - **Imagens de disco:** abre arquivos .iso direto, sem precisar montar antes
