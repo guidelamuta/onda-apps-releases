@@ -1,5 +1,16 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **Pausa curta:** quando a arte para na tela por menos de 1 segundo, o app avisa ao lado do campo, porque não dá tempo de ler. É só um aviso, não muda o vídeo
+- **Barra de baixo:** mudar uma opção depois de gerar volta para "Vai gerar…"; antes continuava em "Pronto"
+- **Arte salva por cima:** PSD e JPEG ainda sendo gravados esperam ficar completos. Se a arte nova não abre, o app avisa e mantém a anterior
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***Short hold:** when the artwork stops on screen for less than 1 second, the app says so next to the field, since there is no time to read it. It is only a warning and does not change the video*
+- ***Bottom bar:** changing an option after rendering goes back to what will be made; before, it kept saying it was done*
+- ***Artwork saved again:** PSD and JPEG files still being written wait until they are complete. If the new artwork does not open, the app says so and keeps the previous one*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - **Arte salva por cima:** salvou a arte de novo com o mesmo nome? O app recarrega sozinho, mantém formato, velocidade, paradas e ajustes, e diz o que mudou na altura e na duração

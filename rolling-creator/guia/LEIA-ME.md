@@ -115,6 +115,7 @@ Quando a arte para na tela, logo abaixo do Movimento você escolhe onde ela fica
   de pixels, então o texto não treme. A 1 px/frame a parada já é a mais suave possível, e no tempo exato
   com passos alternados ela fica seca.
 - **Pausa no início / no fim (s):** segundos com a arte parada antes e depois da rolagem.
+  Com menos de 1 s de pausa numa parada, o app avisa ao lado: não dá tempo de ler o que ficou na tela.
 
 ## Fundo
 

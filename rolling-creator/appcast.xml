@@ -4,25 +4,27 @@
     <title>Rolling Creator</title>
     <language>pt-BR</language>
     <item>
-      <title>Rolling Creator 2026.12.24</title>
-      <pubDate>Thu, 24 Dec 2026 10:21:18 +0000</pubDate>
-      <sparkle:version>2026.12.24</sparkle:version>
-      <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
+      <title>Rolling Creator 2026.12.24-2</title>
+      <pubDate>Thu, 24 Dec 2026 11:16:16 +0000</pubDate>
+      <sparkle:version>2026.12.24.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.24-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Arte salva por cima:** salvou a arte de novo com o mesmo nome? O app recarrega sozinho, mantém formato, velocidade, paradas e ajustes, e diz o que mudou na altura e na duração</li>
-<li>**Conferência do arquivo:** depois de gerar, o app lê o vídeo pronto e mede em cada frame se a arte está na linha certa. Se achar um erro, diz onde e não põe no Resolve. Dá para pular ou desligar</li>
-<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>
+<li>**Pausa curta:** quando a arte para na tela por menos de 1 segundo, o app avisa ao lado do campo, porque não dá tempo de ler. É só um aviso, não muda o vídeo</li>
+<li>**Barra de baixo:** mudar uma opção depois de gerar volta para &quot;Vai gerar…&quot;; antes continuava em &quot;Pronto&quot;</li>
+<li>**Arte salva por cima:** PSD e JPEG ainda sendo gravados esperam ficar completos. Se a arte nova não abre, o app avisa e mantém a anterior</li>
+<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>*Artwork saved again: saved the artwork over the same file? The app reloads it by itself, keeps the format, speed, stops and adjustments, and tells you what changed in height and duration*</li>
-<li>*File check: after rendering, the app reads the finished video and measures on every frame whether the artwork is on the right line. If it finds an error, it tells you where and does not place it in Resolve. You can skip it or turn it off*</li>
-<li>*This is **2026.12.24**, from December 24, 2026.*</li>
+<li>***Short hold:** when the artwork stops on screen for less than 1 second, the app says so next to the field, since there is no time to read it. It is only a warning and does not change the video*</li>
+<li>***Bottom bar:** changing an option after rendering goes back to what will be made; before, it kept saying it was done*</li>
+<li>***Artwork saved again:** PSD and JPEG files still being written wait until they are complete. If the new artwork does not open, the app says so and keeps the previous one*</li>
+<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.24/rolling-creator-2026.12.24.dmg" length="2736026" type="application/octet-stream"
-                 sparkle:edSignature="a+5S6yiJy8/f3FEaltUQFWAY0d/sk/h9NY4d6eUqWiPLd4zaLwVYrnAU4OaQ78USrQiEju3o57IjgVV9FPELDQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.24-2/rolling-creator-2026.12.24-2.dmg" length="2738269" type="application/octet-stream"
+                 sparkle:edSignature="sVdAai1xWVj2rWvM4TDtearwVB1J7JczmaWJabftzF0Rg/s7PUFIBnJR0ASk4DpPz6acWn9HS0h4R0BygFW8Ag=="/>
     </item>
   </channel>
 </rss>

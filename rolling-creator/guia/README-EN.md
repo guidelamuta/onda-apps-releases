@@ -114,6 +114,7 @@ When the artwork stops on screen, right under Movement you choose where it sits 
   never judders. At 1 px/frame the stop is already as gentle as it gets, and with alternating steps (exact
   duration) it stays sharp.
 - **Hold at the start / end (s):** seconds with the artwork still before and after the roll.
+  With a hold under 1 s at a stop, the app says so next to it: there is no time to read what stays on screen.
 
 ## Background
 
