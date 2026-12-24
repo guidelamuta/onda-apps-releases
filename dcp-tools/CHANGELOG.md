@@ -1,5 +1,14 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **Conferir, erro na audiodescrição:** a linha do arquivo agora diz o motivo (por exemplo, "Esse arquivo não tem nenhuma faixa de áudio"), em vez de só mandar ver o registro
+- **Conferir, Libras com audiodescrição e sem filme:** a narração toca inteira. Antes era cortada no fim da janela de Libras
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***Check, audio description error:** the file's row now says why (for example, that the file has no audio track), instead of only pointing to the log*
+- ***Check, sign language with audio description and no film:** the narration plays in full. Before, it was cut at the end of the sign language window*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - **Verificar aceita WAV pronto:** o de Libras é conferido pela ISDCF Doc 13 (formato, blocos de 2 s e o vídeo de dentro) e o de audiodescrição pelo formato e pelo nível (avisa de clipe e de arquivo quase mudo)

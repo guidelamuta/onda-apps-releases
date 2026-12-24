@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Tools",
-    "version": "2026.12.24",
-    "short": "2026.12.24",
+    "version": "2026.12.24.2",
+    "short": "2026.12.24-2",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.24/dcp-tools-2026.12.24.dmg",
-    "length": 12585045,
-    "signature": "+hDE8pC6hMobehMOKXZfp3L84ZjA3xGh1RavVt8xsw3xlNzJoI1v8vfRBVG4UHAuohDO7ZEMryZQ0REdrxs/AQ==",
-    "notes": "<ul>\n<li>**Verificar aceita WAV pronto:** o de Libras é conferido pela ISDCF Doc 13 (formato, blocos de 2 s e o vídeo de dentro) e o de audiodescrição pelo formato e pelo nível (avisa de clipe e de arquivo quase mudo)</li>\n<li>**Conferir com audiodescrição:** ouça a narração junto com o filme, só a narração ou só o filme, e veja se ela cai nas pausas dos diálogos. Avisa quando a narração e o filme têm durações diferentes</li>\n<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>*Verify accepts finished WAVs: sign language WAVs are checked against ISDCF Doc 13 (format, 2-second blocks and the video inside), and audio description WAVs by format and level (it warns about clipping and nearly silent files)*</li>\n<li>*Check with audio description: listen to the narration with the film, the narration alone or the film alone, and see whether it falls in the dialogue pauses. It warns when the narration and the film have different lengths*</li>\n<li>*This is **2026.12.24**, from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 24 Dec 2026 10:23:04 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.24-2/dcp-tools-2026.12.24-2.dmg",
+    "length": 12592307,
+    "signature": "a15l62CHMRvlXxJaagTBPfPLRLegoSt2YGDOREURBhPBzmQ5iozdL2yP8iRnK2yQbK7wvwRizFc6IP6WKjebCw==",
+    "notes": "<ul>\n<li>**Conferir, erro na audiodescrição:** a linha do arquivo agora diz o motivo (por exemplo, &quot;Esse arquivo não tem nenhuma faixa de áudio&quot;), em vez de só mandar ver o registro</li>\n<li>**Conferir, Libras com audiodescrição e sem filme:** a narração toca inteira. Antes era cortada no fim da janela de Libras</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Check, audio description error:** the file&#x27;s row now says why (for example, that the file has no audio track), instead of only pointing to the log*</li>\n<li>***Check, sign language with audio description and no film:** the narration plays in full. Before, it was cut at the end of the sign language window*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 24 Dec 2026 11:49:14 +0000"
   }
 ]
