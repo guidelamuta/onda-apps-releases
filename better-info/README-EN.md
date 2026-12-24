@@ -12,7 +12,7 @@
 
 - A summary in finishing terms: codec and profile, exact frame rate, scan, colour and HDR, timecode and reel, the audio map channel by channel, and subtitles
 - The Fields menu picks what shows in the Summary; the Tree has every MediaInfo field in sections, with search, plus the classic text
-- Many files in one table with the columns you pick, with sorting and a filter; DCP and IMF folders read through the CPL
+- Many files in one table with the columns you pick, with sorting and a filter; DCP and IMF folders read through the CPL, with the reels joined into one programme
 - Compare files side by side, with the differences highlighted
 - Black and silence: where the picture starts and ends, black inside the programme and silent stretches, in timecode
 - EBU R128 loudness (integrated, LRA, true peak), with the programme measured together when the audio comes as mono tracks

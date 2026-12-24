@@ -12,7 +12,7 @@
 
 - Resumo em linguagem de finalização: codec e perfil, frame rate exato, varredura, cor e HDR, timecode e rolo, mapa de áudio canal por canal e legendas
 - O menu Campos escolhe o que aparece no Resumo; a Árvore traz todos os campos do MediaInfo em seções, com busca, e o texto clássico
-- Vários arquivos numa tabela com as colunas à escolha, que ordena e filtra; pastas de DCP e IMF lidas pela CPL
+- Vários arquivos numa tabela com as colunas à escolha, que ordena e filtra; pastas de DCP e IMF lidas pela CPL, com os rolos juntados num programa só
 - Comparar arquivos lado a lado, com as diferenças em destaque
 - Preto e silêncio: onde a imagem entra e sai, preto no meio do programa e trechos de silêncio, em timecode
 - Loudness EBU R128 (integrado, LRA, true peak), com o programa medido junto quando o áudio vem em faixas mono
