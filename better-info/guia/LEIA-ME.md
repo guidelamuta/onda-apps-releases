@@ -48,12 +48,16 @@ barra lateral (⌘1 a ⌘4), na ordem do trabalho:
 
 1. **Arquivos:** a tabela, um arquivo por linha. Em **Colunas** você escolhe o que aparece (codec,
    resolução, fps, cor, timecode, áudio, loudness…). Dois cliques abrem a ficha; ⌘ e ⇧ escolhem vários.
+   Clique no título de uma coluna para **ordenar** (outro clique inverte, o terceiro volta à ordem de
+   entrada). O **filtro** mostra só os arquivos com todas as palavras, no nome ou na ficha: `prores 25 fps`,
+   `1920x1080`, `rec.709`. Embaixo aparecem a duração e o tamanho somados.
 2. **Ficha:** um arquivo em três vistas (⌥⌘1 a ⌥⌘3):
    - **Resumo:** quadros do arquivo, observações (frame rate variável, vídeo sem etiqueta de cor, áudio
      mais curto que o vídeo, áudio fora de 48 kHz…) e os cartões: Arquivo, Timecode, Vídeo, HDR, Mapa
      de áudio, cada faixa de áudio com os canais (L R C LFE Ls Rs), Legendas, Capítulos e Loudness.
      O menu **Campos** escolhe as linhas que aparecem nos cartões (o relatório segue a mesma escolha);
      botão direito numa linha → **Ocultar este campo**. **Voltar ao padrão** mostra tudo de novo.
+     Clique num dos **quadros** para vê-lo grande, com o timecode; ← e → passam para os outros.
      **Copiar resumo curto** (⌥⌘C, também no botão direito da lista de Arquivos) copia o nome e uma linha
      como “ProRes 422 HQ · 1920×1080 · 23,976p · PCM 5.1 · 00:00:03,003 · TC 01:00:00:00”, pronta para
      colar num e-mail ou numa planilha; com vários arquivos escolhidos, uma linha para cada.
@@ -93,6 +97,11 @@ mostra, em timecode do próprio arquivo:
 
 O resultado entra no relatório (PDF, HTML, JSON) e pode virar coluna da tabela e do CSV.
 
+## Medições guardadas
+
+O loudness e o preto e silêncio ficam guardados: ao abrir o mesmo arquivo de novo, o resultado já aparece, com
+a data da medição. Mudar o arquivo de pasta não perde nada; se ele for salvo de novo ou renomeado, é preciso medir outra vez.
+
 ## Pelo Terminal
 
 O mesmo app funciona sem janela:
@@ -110,6 +119,7 @@ atrás de arquivos de mídia. `--text` dá o texto do MediaInfo (`--complete` co
 
 - **FFmpeg** (loudness): na pasta comum dos Onda Apps, `~/Library/Application Support/Onda Apps/Componentes`.
   Os Ajustes mostram e apagam.
+- **Medições:** em `Documentos/BetterInfo/Measurements`, um arquivo pequeno por mídia. Pode apagar quando quiser.
 - Relatórios e exportações vão para onde você escolher (ou para a pasta de saída dos Ajustes).
 
 ## Requisitos

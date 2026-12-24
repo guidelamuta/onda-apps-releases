@@ -1,5 +1,20 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- **Tabela de arquivos:** clique no título da coluna para ordenar, filtre por palavras (`prores 25 fps`, `1920x1080`) e veja a duração e o tamanho somados. Listas com centenas de arquivos ficaram rápidas
+- **Medições guardadas:** loudness e preto e silêncio ficam salvos em Documentos/BetterInfo; ao abrir o mesmo arquivo de novo, o resultado já aparece, com a data. O macOS pode pedir acesso à pasta Documentos
+- **Quadros ampliados:** clique num quadro da ficha para vê-lo grande, com o timecode; as setas passam para os outros
+- **Timecode drop-frame** agora é exato (29,97 e 59,94)
+- **Correções:** miniaturas que não carregavam ao passar direto de um vídeo a outro, exportação em JSON de arquivo mudo, quadro repetido em arquivos curtos e avisos falsos de cor e timecode em DCP
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- ***File table:** click a column title to sort, filter by words (`prores 25 fps`, `1920x1080`) and see the total duration and size. Lists with hundreds of files are now fast*
+- ***Saved measurements:** loudness and black and silence are kept in Documents/BetterInfo; open the same file again and the result is already there, with its date. macOS may ask for access to the Documents folder*
+- ***Larger frames:** click a frame on the info page to see it large, with its timecode; the arrow keys move to the others*
+- ***Drop-frame timecode** is now exact (29.97 and 59.94)*
+- ***Fixes:** thumbnails that did not load when going straight from one video to another, JSON export of silent files, repeated frames in short files, and false colour and timecode warnings in DCPs*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.17 — 2026-12-17
 
 - **Copiar resumo curto** (⌥⌘C): copia uma linha com o nome, o codec, a resolução, o frame rate, o áudio, a duração e o TC inicial, pronta para colar num e-mail ou numa planilha. Por exemplo: "Filme.mov — ProRes 422 HQ · 1920×1080 · 23,976p · PCM 5.1 · 01:32:10,005 · TC 01:00:00:00". Com vários arquivos escolhidos, sai uma linha por arquivo. Fica no menu, num botão no cabeçalho da Ficha e no botão direito da lista de Arquivos.

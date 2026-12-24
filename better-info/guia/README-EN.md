@@ -47,12 +47,16 @@ in work order:
 
 1. **Files:** the table, one file per row. **Columns** picks what shows (codec, resolution, fps, colour,
    timecode, audio, loudness…). Double-click opens the sheet; ⌘ and ⇧ pick several.
+   Click a column title to **sort** (another click reverses it, the third goes back to the order the files
+   were added). The **filter** shows only the files that have every word, in the name or in the sheet:
+   `prores 25 fps`, `1920x1080`, `rec.709`. The total duration and size are shown below.
 2. **Sheet:** one file in three views (⌥⌘1 to ⌥⌘3):
    - **Summary:** frames from the file, notes (variable frame rate, video without colour tags, audio
      shorter than the video, audio not at 48 kHz…) and the cards: File, Timecode, Video, HDR, Audio map,
      each audio track with its channels (L R C LFE Ls Rs), Subtitles, Chapters and Loudness.
      The **Fields** menu picks the lines the cards show (the report follows the same choice);
      right-click a line → **Hide this field**. **Back to default** shows everything again.
+     Click one of the **frames** to see it large, with its timecode; ← and → go to the others.
      **Copy short summary** (⌥⌘C, also in the right-click menu of the Files list) copies the name and a line
      like “ProRes 422 HQ · 1920×1080 · 23.976p · PCM 5.1 · 00:00:03.003 · TC 01:00:00:00”, ready to paste
      in an e-mail or a spreadsheet; with several files selected, one line each.
@@ -92,6 +96,11 @@ and shows, in the file's own timecode:
 
 The result goes into the report (PDF, HTML, JSON) and can be a column of the table and the CSV.
 
+## Saved measurements
+
+Loudness and black and silence are kept: open the same file again and the result is already there, with the date
+it was measured. Moving the file to another folder loses nothing; if it is saved again or renamed, measure it once more.
+
 ## From Terminal
 
 The same app works without the window:
@@ -109,6 +118,7 @@ searched for media files. `--text` gives MediaInfo's text (`--complete` with eve
 
 - **FFmpeg** (loudness): in the Onda Apps' shared folder, `~/Library/Application Support/Onda Apps/Componentes`.
   Settings shows and deletes it.
+- **Measurements:** in `Documents/BetterInfo/Measurements`, one small file per media file. Delete them whenever you like.
 - Reports and exports go wherever you choose (or to the output folder in Settings).
 
 ## Requirements
