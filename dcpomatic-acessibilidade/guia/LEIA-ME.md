@@ -56,6 +56,8 @@ Para voltar ao Player original, use **Restaurar o Player original**.
 No DCP-o-matic 2 Player, abra o menu **Acessibilidade**:
 
 - **Janela de Libras** (⌥⌘L);
+- **Salvar quadro da Libras…** (⇧⌥⌘S): grava em PNG o quadro do intérprete que está na tela, com o
+  título do filme e o tempo no nome do arquivo (para um relatório de QC ou para mandar ao intérprete);
 - **Opacidade** da janela de Libras (o tamanho e a posição ficam memorizados);
 - **Posição da janela de Libras:** um dos quatro cantos da tela do Player, ou **Tela cheia no outro
   monitor** (⇧⌥⌘F), para uma sala com projetor ou segundo monitor;

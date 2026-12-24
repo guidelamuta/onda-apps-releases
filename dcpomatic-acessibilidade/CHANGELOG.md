@@ -1,5 +1,14 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- No Player, o menu Acessibilidade ganhou **Salvar quadro da Libras…** (⇧⌥⌘S): grava em PNG o quadro do intérprete que está na tela, com o título do filme e o tempo no nome do arquivo
+- Testado também com o Player beta 2.19.4 e com um DCP de dois rolos (a navegação pela Libras funciona entre rolos)
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- *In the Player, the Accessibility menu gains **Save sign language frame…** (⇧⌥⌘S): saves the interpreter frame on screen as a PNG, with the film title and the time in the file name*
+- *Also tested with the Player 2.19.4 beta and with a two-reel DCP (sign language navigation works across reels)*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.17 — 2026-12-17
 
 - No Player, o menu Acessibilidade ganhou:

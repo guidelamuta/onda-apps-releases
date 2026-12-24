@@ -55,6 +55,8 @@ To go back to the original Player, use **Restore the original Player**.
 In the DCP-o-matic 2 Player, open the **Accessibility** menu:
 
 - **Sign language window** (⌥⌘L);
+- **Save sign language frame…** (⇧⌥⌘S): saves the interpreter frame on screen as a PNG, with the film
+  title and the time in the file name (for a QC report or to send to the interpreter);
 - **Opacity** of the sign language window (size and position are remembered);
 - **Sign language window position:** one of the four corners of the Player's screen, or **Full screen
   on the other display** (⇧⌥⌘F), for a room with a projector or a second monitor;
