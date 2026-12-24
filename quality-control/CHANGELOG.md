@@ -1,5 +1,30 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.24-3 — 2026-12-24
+
+- **Cor do DCP contra o master:** acusa DCP sem a conversão para XYZ, com níveis errados, com gama fora do normal ou com a cor diferente da do master
+- **Gerar ASC MHL:** na página Relatório, grava a lista de hashes no padrão da ASC dentro da entrega, só quando você pede e depois de mostrar onde. Pedir de novo confere tudo contra a primeira vez
+- **Copiar mensagem:** nos Achados, um texto pronto para e-mail ou WhatsApp com o que está como Arrumar ou Informar, em português ou inglês, por arquivo e com o TC
+- **Histórico por cliente ou fornecedor:** os erros que mais se repetem entre as entregas. Fica só neste Mac, fora dos relatórios e da pasta da entrega, e pode ser desligado
+- **IMF por dentro:** loudness e canal mudo de cada faixa de som e, contra o master da mesma duração, a imagem e o sincronismo. O IAB (Atmos) não é lido
+- **Legenda queimada fora da área segura:** apontada sozinha, com o TC (o DCP não entra)
+- **Master ampliado:** avisa, como Info, quando um 4K parece feito de HD
+- **PSE em DCP e em sequência de imagens,** e menos alarme falso em movimento rápido. Continua sendo uma pré-análise: confirme no Harding ou em outra ferramenta homologada
+- **Wipe A/B** também com DCP, MXF e sequência de imagens
+- Uma nota aguda curta no stem de música não é mais apontada como tom de 1 kHz
+- Esta é a **2026.12.24-3**, a terceira de 24 de dezembro de 2026.
+- ***DCP color against the master:** flags a DCP without the XYZ conversion, with wrong levels, unusual gamma or color different from the master*
+- ***Make ASC MHL:** on the Report page, writes the hash list in the ASC standard inside the delivery, only when you ask and after showing where. Asking again checks everything against the first time*
+- ***Copy message:** in Findings, ready-made text for e-mail or WhatsApp with everything marked Fix or Tell client, in Portuguese or English, by file and with TC*
+- ***History per client or vendor:** the errors that come up most across deliveries. It stays on this Mac, out of the reports and the delivery folder, and can be turned off*
+- ***Inside the IMF:** loudness and silent channels of each sound track and, against a master of the same duration, picture and sync. IAB (Atmos) is not read*
+- ***Burned-in subtitles outside the safe area:** flagged automatically, with TC (DCPs are left out)*
+- ***Upscaled master:** an Info note when a 4K looks made from HD*
+- ***PSE on DCPs and image sequences,** and fewer false alarms on fast movement. It is still a pre-check: confirm with Harding or another approved tool*
+- ***A/B wipe** now with DCP, MXF and image sequences too*
+- *A short high note in the music stem is no longer flagged as a 1 kHz tone*
+- *This is **2026.12.24-3**, the third one from December 24, 2026.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **Medições para o QCTools:** corrigidas. O arquivo saía num formato que o QCTools não lê (abriria sem gráficos e com tudo no tempo zero). As exportações antigas são refeitas ao gerar de novo. Conferido pelas regras do código do QCTools, ainda não no programa

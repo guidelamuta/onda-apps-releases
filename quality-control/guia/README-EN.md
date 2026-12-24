@@ -115,6 +115,9 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    report shows "Edited: value — measured: …", with who and when in qc.json. Right-click on
    findings and files for Show in Finder, Copy TC, Copy path, Decide and more. With BetterInfo installed,
    **Show in BetterInfo** opens the full technical sheet of a media file.
+   **Copy message** (next to the filters) copies ready-made text for e-mail or WhatsApp with everything marked Fix
+   (a request to correct) or Tell client (a notice), in Portuguese or English, by file, with TC and your note.
+   The note goes as you wrote it, untranslated.
 5. **Review (⌘4):** the player opens paused on the finding's file and frame; when you play, the section loops, starting 2 s early.
    Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
    the note is tied to the TC (or to the section between I and O), with the frame, and joins the
@@ -189,8 +192,10 @@ On the row under the file name, each tool turns on and off with a click:
 - **Four corners:** the four corners of the frame magnified, at full resolution, over the video: edges, logos,
   misplaced subtitles, dead pixels.
 - **Wipe A/B:** on a version, the master is left of the divider and the version on the right, on the same frame
-  (the offset measured by Comparison is already taken out). Drag the divider. Needs both files playing through
-  macOS (MOV, MP4) and an analysis with Comparison.
+  (the offset measured by Comparison is already taken out). Drag the divider. Works with MOV, MP4, MXF,
+  image sequences and DCP, on both sides; on a DCP, the master shows at its exact place inside the frame (1.78 in a
+  1.85 DCP, for example). When paused, both sides show the same frame; when playing, they may differ by 1 or 2. Needs
+  an analysis with Comparison.
 - **Graphs:** under the timeline, minimum and maximum luma (red tick = outside 16–235), saturation and brightness
   change between frames along the whole file, from the last analysis. Click to go there.
 
@@ -369,13 +374,24 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
   "for screening" and "for storage"; edits are kept in the project. The TXT can be edited too.
 - **Hash per folder** (optional): one `.md5` inside each first-level folder, covering everything in it
   (documents and DPX frames included), for funding calls that want one per medium (HD1, HD2, pen drive).
-  Loose files at the root go into `<delivery>.md5`. The two hash items are the only ones written outside
-  `_QC`.
+  Loose files at the root go into `<delivery>.md5`. The two hash items and the ASC MHL are the only ones written
+  outside `_QC`.
 
 **Check the copy:** after copying the delivery to the client's drive (or when receiving one), *Check*
 recomputes each file and compares it with the `.md5`, `.sha1` and `.xxhash` files in the folder, with
 the ASC MHL and with the analysis hashes. The result shows on screen and in a `.txt` in
 `_QC/relatorios/`.
+
+**Make an ASC MHL:** the *Make ASC MHL…* button writes the hash list in the ASC standard, which other copy programs can
+check. The app shows where first: an `ascmhl` folder inside the delivery (with the two hash items above, it is all
+the app writes outside `_QC`, always at your request). Every file is included, except `_QC` and hidden system files. Asking again
+adds a generation: everything is read again and compared with the first hashes, and what changed or is gone shows in the log.
+If an old manifest was changed, or a subfolder has its own ASC MHL, the app does not write.
+
+**History:** *History…*, on the Findings page and in the View menu, shows the errors that come up most per client or per
+vendor, counting Errors not marked as intentional and Warnings marked to fix or report. The client comes from the
+report header; the vendor is typed there. It stays on this Mac, in `Documentos/QC Validator/Histórico`: it goes
+neither into the reports, the certificate nor the delivery folder. You can turn it off, remove a delivery or delete everything.
 
 The certificate states what the app checked and does not replace the destination platform's QC or
 certifications required by regulation.
@@ -388,15 +404,17 @@ certifications required by regulation.
 | Format | container vs essence (extension that doesn't match the format, MP4 with a .mov extension, header frames vs counted frames, variable frame rate, disabled picture or sound track), sound track language tag vs the name, long GOP, bitrate far below sibling versions, duration and frames vs the master, frame rate (23.976 × 24 is recorded, not an error), start TC, invalid, conflicting or non-continuous TC, resolution, aspect ratio, interlacing (read in the picture, not just the tag: an interlaced picture with no tag or tagged progressive is an Error when the three samples, at 25, 50 and 75 % of the film, agree, and a Warning when only part is interlaced, such as archive footage in a documentary; an interlaced tag on a progressive picture is just Info), colour tags (missing, different, contradictory), HDR without metadata, audio channels, audio shorter or longer than the video |
 | Picture | Textless frame by frame against the texted master (where it differs: text is Info with the stretches; different picture, an isolated swapped or corrupt frame and a Textless identical to the master are Error; different colour is Attention), black and freeze of 2 s or more (a very dark shot with some bright point becomes Info), flash frames (a frame from another shot is an Error; a flash showing the same shot as its neighbours, such as a torch or lightning, is a Warning), flicker (brightness pulsing frame to frame), levels outside the EBU R103 range (5–246 in 8-bit, up to 1% of the frame), active area, black borders from a wrong scale (black on all four sides, thin edge line, unequal bars, non-standard ratio); window burn-in TC (Error) and work-copy marks ("TEMP", "WIP", "PREVIEW", "NOT FOR DISTRIBUTION": Warning) read by macOS OCR in 12 frames, and text fixed through the whole film (logo, watermark: Info), except in files with REF, PREVIEW, WIP or TC in the name; slate read at the head (up to 60 s) with title and duration against the name and the file (Warning); cadence (6 stretches of 10 s): 3:2 pulldown made by repeating frames, frame rate converted by repeating 1 frame every N (Warning), animation on 2s or stray repeated frames (Info); RGB gamut outside −5% to 105% on over 1% of the area (EBU R103, 16 downscaled frames) and a pixel always lit or dark in 16 frames spread through the film (Warning, with its position); TC where the end credits start and of the opening titles (light text on a dark, colourless background), which platforms ask for "Skip intro" and "Next episode" (Info, and in the technical sheet and the Cinemateca sheet; credits over picture are not recognised) |
 | Sound | integrated loudness (ITU-R BS.1770; a 5.1 or 2.0 in mono WAVs, one per channel, is measured as a set; with a dialogue-measured target such as Netflix, Disney and ATSC, being outside it is Attention rather than Error, because the app measures the whole programme), LRA, true peak, silent channel, silent LFE, inverted phase, silence, 1 kHz tone left in the programme, sync pop (one-frame 1 kHz beep) at the head or tail, dual mono, DC offset, repeated stems (two files with bit-identical audio under different names, even with different headers); sound in a separate file (WAV) vs the master track with the same channels: gain, channels (swapped in a pair or in any order, like L←R, R←C, C←L) and sync |
-| Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles; yellow or grey subtitles are found by reading the text, without a count), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area, compression against the master (SSIM and PSNR in 10 stretches of 2 s, without the lower third: Warning below SSIM 0.93 or 32 dB on the median; one stretch much worse than the rest is Info) |
+| Comparison with the master | frames added or missing at head and tail, different picture, burned-in subtitles (measured by the white fraction in the bottom band and counted against the SRT: missing, extra, or in a version without subtitles; yellow or grey subtitles are found by reading the text, without a count), burned-in subtitle language (read by macOS OCR and compared with each SRT), sync, gain, swapped channels, loudness different between sibling versions, different active area, compression against the master (SSIM and PSNR in 10 stretches of 2 s, without the lower third: Warning below SSIM 0.93 or 32 dB on the median; one stretch much worse than the rest is Info), DCP colour (12 frames, without the lower third, against what each conversion would give from the master: no XYZ conversion or swapped levels is an Error; Rec.709 read as P3, DCI white, gamma outside 2.15 to 2.65 or colour that no conversion explains is a Warning; HDR or DPX/EXR-only masters and encrypted DCPs are left out) |
 | Subtitles (SRT, WebVTT, EBU STL, SCC, TTML/IMSC/DFXP) | the tape and broadcast formats are read and checked like SRT (STL takes off the header's TCP; SCC and TTML, the 01:00:00:00 timecode; an SCC line over 32 characters is an Error; image IMSC only has its timing checked); encoding, overlaps, subtitles outside the film, readability (CPS, lines, duration), subtitles that come in or go out 1–11 frames from a shot change (Info, review list; shot changes from the master's picture analysis), style guide per language (Netflix reference: CPS, 42 characters, 5/6 s to 7 s, 2 frames between subtitles), typos (macOS spell checker), proper names spelled differently across languages, SDH without sound descriptions or speaker identification |
 | Embedded closed captions | CEA-608 track (c608) in MOV/MP4, SMPTE 436M ANC in MXF or A53 inside the video (first 10 min only, since it needs decoding): present, empty, lines over 32 characters, text language against the version's sound and the track tag, sync and coverage against the sidecar subtitle in the same language (SDH first); with the preset option, a version with no closed captions and no .scc is an Error (a Warning in H.264, H.265 and MPEG-2, where A53 that only starts later doesn't show in the read) |
 | Credits and cards | end credits read by OCR against the official list, a TXT, CSV, XLSX, DOCX, RTF or PDF in the delivery with "créditos", "credits" or "ficha técnica" in its name: names spelled differently and missing names (an institution, company or title that wasn't read is only Info, as it is usually a logo); with "cartelas" or "logos" in the name, required cards that are missing or out of order; and what changed in the credits since the previous round. Small type can escape OCR: check in the player |
-| PSE (photosensitive epilepsy) | flashes, saturated red and stripes with the ITU-R BT.1702 and Ofcom maths, on a video master only (image sequences and DCPs are not measured), with TC; in PQ and HLG, by the signal's own light level. Always a Warning: the app's maths hasn't been compared with an official report yet, and that report is what fails a film |
+| PSE (photosensitive epilepsy) | flashes, saturated red and stripes with the ITU-R BT.1702 and Ofcom maths, on the master only (a DCP is measured as if shown on a TV, with a 200 cd/m² white; for an image sequence, the video that goes with it or the frames themselves, if there is another version to compare with; on its own it is not measured), with TC; fast motion does not count as a flash; in PQ and HLG, by the signal's own light level. Always a Warning: the app's maths hasn't been compared with an official report yet, and that report is what fails a film |
+| Subtitle safe area | burned-in subtitles less than 2.5% from the frame edge in 3 or more subtitles and a quarter of those read (Warning); reads up to 16 per version with OCR; DCPs are left out |
+| Upscaling | a master that looks made from a lower resolution, such as 4K from HD (Info): the detail ends abruptly before the file's limit. It misses small upscales (2.8K to 4K), bilinear ones and those with grain added afterwards |
 | Banding and fine cadence | colour steps (Info; Warning in a version worse than the master); field-based 3:2 telecine and frames skipped at a regular interval (Warning) |
 | HDR and Dolby Vision | HDR in the name of an SDR file (and the reverse), bit depth, gamut, MaxCLL and MaxFALL against the declared peak, different metadata between versions; Dolby Vision XML with gaps between shots, or a duration or frame rate that doesn't match the video or the IMF |
 | Atmos (ADM BWF) | WAV with no ADM or cut short, non-standard bed, ADM tracks against the file's, 48 kHz, duration, Dolby metadata and declared loudness; level of each track, silent tracks and sync against the master's sound (an extra head is a Warning, or Info when the timecode or slate explains it). For the Renderer master (DAMF), checks that its three files are together |
-| IMF | package read through ASSETMAP, PKL and CPL: missing file, wrong size or SHA-1, ranges outside the file, picture and sound of different lengths, language and supplemental version. With Java and Photon installed by the user, Photon runs too |
+| IMF | package read through ASSETMAP, PKL and CPL: missing file, wrong size or SHA-1, ranges outside the file, picture and sound of different lengths, language and supplemental version. Inside: loudness and silent channels of each sound track and, if there is a single master with the same duration and frame rate, picture stretches that differ and sound out of sync. IAB (Atmos) sound is not read. With Java and Photon installed by the user, Photon runs too |
 | Sound: dropouts, codec and speech | digital dropouts and clicks; a single 8-channel track with 5.1 + 2.0 (each mix with its own loudness); compressed sound in a ProRes or DNx and sound codec or bit depth that differs between versions; sound that starts after the picture. With the Speech group: speech too low against music and effects (with the dialogue stem and the subtitle, also a line so buried that Whisper never heard it), loudness measured on speech only, AD over the main dialogue (with the dialogue stem) and lip sync from the mouth (needs some 60 stretches with a face talking to camera; accurate to 2–3 frames) |
 | Subtitles across versions | full and partial (forced) subtitles swapped between files in the same language (an Error only when the names say both; a Warning otherwise; the gap must be 60 s and 20 subtitles), and numbers, dates and times that differ between languages at the same moment |
 | Broadcast MXF | with the "Broadcast MXF" preset option: XDCAM HD422 50 (MXF OP1a, MPEG-2 4:2:2 at 50 Mb/s long GOP, 1920×1080 or 1280×720, 24-bit 48 kHz PCM in up to 8 mono tracks, timecode) or AS-11 UK DPP. AS-11 metadata is read from any MXF that has it: shim, titles and parts (Info); a missing required field, parts not numbered 1 to N, a part total or duration that doesn't add up, captions flagged but missing (or the other way round) are Errors; a primary language different from the name is a Warning |
@@ -413,8 +431,8 @@ Black, freezes and silences that are already in the master at the same point bel
 the app flags them only in the master and, in the versions, only what differs.
 
 **Not covered:** official PSE certification requires an approved tool (the app runs the standard's maths and flags the
-stretches); Atmos loudness is the value the file declares, because the app does not render objects; picture and sound
-inside an IMF are not measured; DCP package
+stretches); Atmos loudness is the value the file declares, because the app does not render objects, and IAB
+inside an IMF is not read; DCP package
 validation is done in DCP Validator; translation and editorial content are left to the review in the
 player (for spelling the app only flags likely typos).
 
