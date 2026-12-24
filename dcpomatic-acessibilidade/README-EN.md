@@ -24,7 +24,7 @@
 - **Support DCP-o-matic:** the Player is free and made by volunteers; donate to its author, Carl Hetherington: [dcpomatic.com/donate](https://dcpomatic.com/donate)
 - **Terms:** free and provided as is, without warranty; not affiliated with the DCP-o-matic project, and the trademarks mentioned belong to their owners. [Terms of use and trademarks](../README-EN.md#terms-of-use-and-trademarks)
 
-The plugin installed in the Player is free software (GNU GPL 2.0 or later); its complete source ships with each release as `…-plugin-source.zip`. DCP-o-matic is free software by Carl Hetherington (https://dcpomatic.com); this app is not affiliated with or endorsed by the DCP-o-matic project.
+The plugin installed in the Player is free software (GNU GPL 2.0 or later); its complete source ships with each release, inside `…-source.zip`. DCP-o-matic is free software by Carl Hetherington (https://dcpomatic.com); this app is not affiliated with or endorsed by the DCP-o-matic project.
 
 The `.dmg` contains the app, the Applications shortcut, the Portuguese (`LEIA-ME.md`) and English (`README-EN.md`) guides.
 `appcast.xml` in this folder is the feed the app checks for updates.

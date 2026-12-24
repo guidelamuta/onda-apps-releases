@@ -24,7 +24,7 @@
 - **Apoie o DCP-o-matic:** o Player é gratuito e feito por voluntários; doe ao autor, Carl Hetherington: [dcpomatic.com/donate](https://dcpomatic.com/donate)
 - **Termos:** gratuito e fornecido como está, sem garantia; não afiliado ao projeto DCP-o-matic, e as marcas citadas são dos seus donos. [Termos de uso e marcas](../README.md#termos-de-uso-e-marcas)
 
-O plugin instalado no Player é software livre (GNU GPL 2.0 ou posterior); o código-fonte completo vai junto de cada versão, como `…-plugin-source.zip`. O DCP-o-matic é software livre de Carl Hetherington (https://dcpomatic.com); este app não é afiliado ao projeto DCP-o-matic nem endossado por ele.
+O plugin instalado no Player é software livre (GNU GPL 2.0 ou posterior); o código-fonte completo vai junto de cada versão, dentro do `…-source.zip`. O DCP-o-matic é software livre de Carl Hetherington (https://dcpomatic.com); este app não é afiliado ao projeto DCP-o-matic nem endossado por ele.
 
 O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e em inglês (`README-EN.md`).
 `appcast.xml` nesta pasta é o feed que o app consulta para se atualizar.
