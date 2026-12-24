@@ -39,7 +39,9 @@ whether to install it; it updates itself and opens again. To check right away: m
    drag a VIDEO_TS folder onto the window or the Dock icon, or use **File → Open VIDEO_TS Folder**
    (⌘O). The first time, macOS asks whether the app may access the DVD. The drive's tray opens and
    closes with the **Open** and **Close** buttons at the bottom of the sidebar (or ⌘E and ⇧⌘E): with
-   a disc inside, Open ejects it.
+   a disc inside, Open ejects it. **.iso** disc images open too (⌘O, drag and drop or Open With):
+   the app mounts the image read-only, hidden from the Finder, and unmounts it when it quits. A
+   saved queue with a disc from an image mounts the image again when the app opens.
 2. Pick the title on the left and click **Analyze** (⌘R). The analysis says what kind of picture it is.
 3. Choose the **Preset** (for example **Archive master**, ⌥⌘1) and click **Convert** (⌘↩), or
    **Add to Queue** (⌘K) to convert several titles and discs in one go.
@@ -154,6 +156,27 @@ The **Archive master** preset makes a complete set to keep:
   format film archives use).
 - **Audio**: *Original from the disc* (the AC-3/DTS without re-encoding), *PCM 24-bit* or *AAC*.
 - The **Archive** section shows the estimated size of each file and the free space in the output folder.
+- **Access copy volume**: *As on the disc*, *TV (−23 LUFS)* or *Web and phones (−16 LUFS)*. The app
+  measures each whole track and applies one gain, so the film keeps its dynamics, with a limiter on
+  the peaks. The master keeps the disc's sound.
+
+## Black bars
+
+**Remove black bars** (in Picture) measures the black bars at the top and bottom (a widescreen film
+recorded in 4:3) or at the sides, and cuts them off without distorting the picture. It looks at the
+whole title and keeps the narrowest bar, so no picture is ever cut. Dark scenes and fades don't count,
+and a dark area on one side only (a night sky) is not taken for a bar. With no bars the picture stays
+whole. With subtitles burned into the picture, or the disc's own subtitles inside an MKV, the bars stay
+(the subtitles may sit in them). The record gives the final size. For an archive master that should keep
+the disc's frame, leave it off.
+
+## Camera angles
+
+Discs with several angles (concerts, making-ofs) show each angle as a title of its own:
+**Title 3 · angle 2**. Each one converts only its own picture and sound, and the file name gets
+`-A2`. The first time an angle is analysed or converted, the app reads the map of that angle's
+pieces on the disc, which takes a few seconds more. If a scratch stops that read, the conversion
+stops and says so, instead of coming out with a piece missing.
 
 ## Audio and subtitles
 
@@ -270,7 +293,8 @@ per second in SD.
 "/Applications/DVD Digitizer.app/Contents/MacOS/DVD Digitizer" --convert "/Volumes/MY_DVD" 1 ~/Movies 60
 ```
 
-In `--convert`, the last number limits the conversion to that many seconds.
+In `--convert`, the last number limits the conversion to that many seconds. An `.iso` image can take
+the disc's place. Angle 2 of a title is its number plus 1000 (title 3, angle 2 = `1003`).
 
 ## Where files are kept
 

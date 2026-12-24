@@ -4,33 +4,31 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 2026.12.17</title>
-      <pubDate>Thu, 17 Dec 2026 09:30:01 +0000</pubDate>
-      <sparkle:version>2026.12.17</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17</sparkle:shortVersionString>
+      <title>DVD Digitizer 2026.12.24</title>
+      <pubDate>Thu, 24 Dec 2026 10:22:11 +0000</pubDate>
+      <sparkle:version>2026.12.24</sparkle:version>
+      <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Prévia antes e depois:** uma janela com cortina compara a imagem do disco com o resultado, no mesmo quadro, para conferir desentrelaçamento e limpeza antes de converter o título inteiro.</li>
-<li>**Trechos marcados:** marque trechos com linhas ou serrilhado e o app força o QTGMC e a limpeza só neles.</li>
-<li>**Revisar legendas:** as legendas lidas por OCR do DVD podem ser conferidas e corrigidas imagem por imagem antes de salvar.</li>
-<li>**Discos riscados:** o app relê setor por setor, pula o risco e volta a ler logo depois. O que não dá para ler é preenchido com zeros, e as notas dizem o tempo de cada trecho. Um disco ilegível para com erro em vez de gerar um arquivo vazio.</li>
-<li>**Bandeja:** pode abrir sozinha depois da leitura, só quando nenhum item da fila ainda precisa do disco.</li>
-<li>Tempo restante por item e da fila inteira.</li>
-<li>Esta é a **2026.12.17**, de 17 de dezembro de 2026.</li>
+<li>**Imagens de disco:** abre arquivos .iso direto, sem precisar montar antes</li>
+<li>**Ângulos de câmera:** cada ângulo do DVD aparece como um título (&quot;Título 3 · ângulo 2&quot;) e é convertido separado</li>
+<li>**Tirar as faixas pretas:** opção que mede as faixas de cima e de baixo (ou dos lados) e corta só elas, sem mudar a proporção da imagem. Vem desligada</li>
+<li>**Volume da cópia de acesso:** opção de levar o som para o padrão de TV (−23 LUFS) ou de web e celular (−16 LUFS). O master fica com o som do disco</li>
+<li>Testado em discos de teste gerados aqui; se um DVD comercial com ângulos ou tarjas sair errado, avise</li>
+<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***Before and after preview:** a window with a curtain compares the disc picture with the result on the same frame, to check deinterlacing and cleanup before converting the whole title.*</li>
-<li>***Marked stretches:** mark stretches with combing or jaggies and the app forces QTGMC and cleanup only there.*</li>
-<li>***Review subtitles:** subtitles read from the DVD by OCR can be checked and corrected image by image before saving.*</li>
-<li>***Scratched discs:** the app re-reads sector by sector, skips the scratch and resumes reading right after. What can&#x27;t be read is filled with zeros, and the notes give the time of each stretch. An unreadable disc stops with an error instead of producing an empty file.*</li>
-<li>***Tray:** can open on its own after reading, only when no item in the queue still needs the disc.*</li>
-<li>*Remaining time per item and for the whole queue.*</li>
-<li>*This is **2026.12.17**, from December 17, 2026.*</li>
+<li>***Disc images:** opens .iso files directly, no need to mount them first*</li>
+<li>***Camera angles:** each angle of the DVD shows as a title (&quot;Title 3 · angle 2&quot;) and is converted on its own*</li>
+<li>***Remove black bars:** an option that measures the bars at the top and bottom (or the sides) and cuts only those, keeping the shape of the picture. Off by default*</li>
+<li>***Access copy volume:** an option to bring the sound to the TV standard (−23 LUFS) or web and phones (−16 LUFS). The master keeps the disc&#x27;s sound*</li>
+<li>*Tested on test discs made here; if a commercial DVD with angles or black bars comes out wrong, let us know*</li>
+<li>*This is **2026.12.24**, from December 24, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.17/dvd-digitizer-2026.12.17.dmg" length="3397770" type="application/octet-stream"
-                 sparkle:edSignature="PgRcX5Ev9EQlQyODP3MNHbwnAxOL62gO0tw14dwphnT6v3BZAU5M62nRfOQjy9dLIVqr1Uh1RY9INo47rPUbAQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.24/dvd-digitizer-2026.12.24.dmg" length="3430730" type="application/octet-stream"
+                 sparkle:edSignature="OpNyfstlKVHRQ5dZGUuX3vVGE3/SGkYF5KLilIrecFhAyijlYbvzNN5Zbfrz2LwerKC2EbZvw9TqEU3AEudhCQ=="/>
     </item>
   </channel>
 </rss>

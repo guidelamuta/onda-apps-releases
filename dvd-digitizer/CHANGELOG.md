@@ -1,5 +1,20 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- **Imagens de disco:** abre arquivos .iso direto, sem precisar montar antes
+- **Ângulos de câmera:** cada ângulo do DVD aparece como um título ("Título 3 · ângulo 2") e é convertido separado
+- **Tirar as faixas pretas:** opção que mede as faixas de cima e de baixo (ou dos lados) e corta só elas, sem mudar a proporção da imagem. Vem desligada
+- **Volume da cópia de acesso:** opção de levar o som para o padrão de TV (−23 LUFS) ou de web e celular (−16 LUFS). O master fica com o som do disco
+- Testado em discos de teste gerados aqui; se um DVD comercial com ângulos ou tarjas sair errado, avise
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- ***Disc images:** opens .iso files directly, no need to mount them first*
+- ***Camera angles:** each angle of the DVD shows as a title ("Title 3 · angle 2") and is converted on its own*
+- ***Remove black bars:** an option that measures the bars at the top and bottom (or the sides) and cuts only those, keeping the shape of the picture. Off by default*
+- ***Access copy volume:** an option to bring the sound to the TV standard (−23 LUFS) or web and phones (−16 LUFS). The master keeps the disc's sound*
+- *Tested on test discs made here; if a commercial DVD with angles or black bars comes out wrong, let us know*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.17 — 2026-12-17
 
 - **Prévia antes e depois:** uma janela com cortina compara a imagem do disco com o resultado, no mesmo quadro, para conferir desentrelaçamento e limpeza antes de converter o título inteiro.

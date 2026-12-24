@@ -40,7 +40,10 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    arrastar uma pasta VIDEO_TS para a janela ou para o ícone do Dock, ou usar
    **Arquivo → Abrir pasta VIDEO_TS** (⌘O). Na primeira vez, o macOS pergunta se o app pode
    acessar o DVD. A bandeja do drive abre e fecha pelos botões **Abrir** e **Fechar** no rodapé da
-   barra lateral (ou ⌘E e ⇧⌘E): com disco dentro, Abrir ejeta o disco.
+   barra lateral (ou ⌘E e ⇧⌘E): com disco dentro, Abrir ejeta o disco. Imagens de disco **.iso**
+   também abrem (⌘O, arrastando ou com Abrir com): o app monta a imagem só para leitura, sem
+   aparecer no Finder, e desmonta ao sair. Uma fila salva com um disco de imagem monta a imagem
+   de novo quando o app abre.
 2. Escolha o título à esquerda e clique em **Analisar** (⌘R). A análise diz que tipo de imagem é.
 3. Escolha a **Predefinição** (por exemplo **Master de arquivo**, ⌥⌘1) e clique em **Converter** (⌘↩),
    ou em **Pôr na fila** (⌘K) para converter vários títulos e discos de uma vez.
@@ -157,6 +160,27 @@ A predefinição **Master de arquivo** gera um conjunto completo para guardar:
   cinematecas).
 - **Áudio**: *Original do disco* (o AC-3/DTS sem recompressão), *PCM 24-bit* ou *AAC*.
 - A seção **Arquivo** mostra o tamanho estimado de cada arquivo e o espaço livre na pasta de saída.
+- **Volume da cópia de acesso**: *Como no disco*, *TV (−23 LUFS)* ou *Web e celular (−16 LUFS)*. O
+  app mede cada trilha inteira e aplica um ganho único, para o filme manter a dinâmica, com um
+  limitador nos picos. O master continua com o som do disco.
+
+## Faixas pretas
+
+**Tirar as faixas pretas** (em Imagem) mede as faixas pretas em cima e embaixo (filme widescreen
+gravado em 4:3) ou dos lados, e corta, sem deformar a imagem. A medição olha o título inteiro e
+fica com a faixa mais estreita, para nunca cortar imagem. Cenas escuras e fusões não contam, e uma
+parte escura de um lado só (um céu à noite) não é tratada como faixa. Sem faixas, a imagem fica
+inteira. Com legenda gravada na imagem, ou com as legendas originais do disco dentro do MKV, as
+faixas ficam (a legenda pode estar nelas). O registro diz o tamanho final. Num master de arquivo que deve guardar o quadro do disco,
+deixe desligado.
+
+## Ângulos de câmera
+
+Discos com vários ângulos (shows, making-of) mostram cada ângulo como um título próprio:
+**Título 3 · ângulo 2**. Cada um converte só a própria imagem e o próprio som, e o nome do arquivo
+ganha `-A2`. Na primeira análise ou conversão de um ângulo, o app lê o mapa das partes desse ângulo
+no disco, o que leva alguns segundos a mais. Se um risco impedir essa leitura, a conversão para e
+avisa, em vez de sair com um pedaço faltando.
 
 ## Áudio e legendas
 
@@ -276,7 +300,8 @@ acesso sai na mesma passada do master. Num Mac com chip M3 Ultra, o ProRes HQ po
 "/Applications/DVD Digitizer.app/Contents/MacOS/DVD Digitizer" --convert "/Volumes/MEU_DVD" 1 ~/Movies 60
 ```
 
-No `--convert`, o último número limita a conversão a esse tanto de segundos.
+No `--convert`, o último número limita a conversão a esse tanto de segundos. No lugar do disco
+pode ir uma imagem `.iso`. O ângulo 2 de um título é o número dele mais 1000 (título 3, ângulo 2 = `1003`).
 
 ## Onde ficam os arquivos
 
