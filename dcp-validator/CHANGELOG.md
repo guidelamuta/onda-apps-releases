@@ -1,5 +1,14 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- **KDM no relatório:** a validade, as chaves de cada faixa e a assinatura voltam a aparecer quando a KDM só tem observações; antes essas linhas sumiam
+- **O que o DCP-o-matic vai dizer:** texto do veredito mais claro, conferido com o DCP-o-matic 2.18.51
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- *KDM in the report: the validity window, the keys for each track and the signature show again when the KDM only has notes; those lines used to disappear*
+- *What DCP-o-matic will say: clearer verdict text, checked with DCP-o-matic 2.18.51*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.17 — 2026-12-17
 
 - **KDM**: aponte a KDM no campo novo **KDM** (ou arraste para o ícone do app, ou deixe na pasta do DCP) e o relatório diz se ela é deste CPL, se traz a chave de todas as faixas, se está dentro da janela de validade (e por quanto tempo), se a assinatura confere e para qual equipamento foi feita. Também avisa quando a sala pode recusar a KDM porque o ContentAuthenticator não é de um certificado que assina o CPL.
