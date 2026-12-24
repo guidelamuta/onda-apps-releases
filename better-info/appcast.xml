@@ -4,31 +4,27 @@
     <title>BetterInfo</title>
     <language>pt-BR</language>
     <item>
-      <title>BetterInfo 2026.12.24</title>
-      <pubDate>Thu, 24 Dec 2026 10:23:18 +0000</pubDate>
-      <sparkle:version>2026.12.24</sparkle:version>
-      <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
+      <title>BetterInfo 2026.12.24-2</title>
+      <pubDate>Thu, 24 Dec 2026 11:17:59 +0000</pubDate>
+      <sparkle:version>2026.12.24.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.24-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Tabela de arquivos:** clique no título da coluna para ordenar, filtre por palavras (`prores 25 fps`, `1920x1080`) e veja a duração e o tamanho somados. Listas com centenas de arquivos ficaram rápidas</li>
-<li>**Medições guardadas:** loudness e preto e silêncio ficam salvos em Documentos/BetterInfo; ao abrir o mesmo arquivo de novo, o resultado já aparece, com a data. O macOS pode pedir acesso à pasta Documentos</li>
-<li>**Quadros ampliados:** clique num quadro da ficha para vê-lo grande, com o timecode; as setas passam para os outros</li>
-<li>**Timecode drop-frame** agora é exato (29,97 e 59,94)</li>
-<li>**Correções:** miniaturas que não carregavam ao passar direto de um vídeo a outro, exportação em JSON de arquivo mudo, quadro repetido em arquivos curtos e avisos falsos de cor e timecode em DCP</li>
-<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>
+<li>**DCP e IMF com vários rolos:** aparecem como um programa só, com a duração certa. Antes cada rolo virava outro vídeo, e a duração era a do rolo mais longo</li>
+<li>**Ficha:** diz quantos rolos ou segmentos há e avisa se eles não forem iguais entre si</li>
+<li>**Tabela:** ⇧ + clique parte sempre da última linha clicada, como no Finder</li>
+<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***File table:** click a column title to sort, filter by words (`prores 25 fps`, `1920x1080`) and see the total duration and size. Lists with hundreds of files are now fast*</li>
-<li>***Saved measurements:** loudness and black and silence are kept in Documents/BetterInfo; open the same file again and the result is already there, with its date. macOS may ask for access to the Documents folder*</li>
-<li>***Larger frames:** click a frame on the info page to see it large, with its timecode; the arrow keys move to the others*</li>
-<li>***Drop-frame timecode** is now exact (29.97 and 59.94)*</li>
-<li>***Fixes:** thumbnails that did not load when going straight from one video to another, JSON export of silent files, repeated frames in short files, and false colour and timecode warnings in DCPs*</li>
-<li>*This is **2026.12.24**, from December 24, 2026.*</li>
+<li>***DCPs and IMFs with several reels:** they show as one programme, with the right length. Before, each reel became another video, and the length was that of the longest reel*</li>
+<li>***Sheet:** says how many reels or segments there are and warns when they are not all alike*</li>
+<li>***Table:** ⇧-click always starts from the last row clicked, as in Finder*</li>
+<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.24/better-info-2026.12.24.dmg" length="7223800" type="application/octet-stream"
-                 sparkle:edSignature="TKqU83r1Bo/YQQq2nj6xdlpS71Aau5tIIdzwatLF94NpFu9BNWKk9xyFvm0h9FnXkDcfQ9zJDM4VO93mvKhSDw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.24-2/better-info-2026.12.24-2.dmg" length="7250032" type="application/octet-stream"
+                 sparkle:edSignature="osQShWEGIU+LluIv5/hE8U/PVrY6tYUsy0gAhh50ROAGkwnGVSINp5JlG2CCjwwwyoVUmhbxQVMsbXJo/YjHDw=="/>
     </item>
   </channel>
 </rss>

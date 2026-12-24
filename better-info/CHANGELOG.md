@@ -1,5 +1,16 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **DCP e IMF com vários rolos:** aparecem como um programa só, com a duração certa. Antes cada rolo virava outro vídeo, e a duração era a do rolo mais longo
+- **Ficha:** diz quantos rolos ou segmentos há e avisa se eles não forem iguais entre si
+- **Tabela:** ⇧ + clique parte sempre da última linha clicada, como no Finder
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***DCPs and IMFs with several reels:** they show as one programme, with the right length. Before, each reel became another video, and the length was that of the longest reel*
+- ***Sheet:** says how many reels or segments there are and warns when they are not all alike*
+- ***Table:** ⇧-click always starts from the last row clicked, as in Finder*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - **Tabela de arquivos:** clique no título da coluna para ordenar, filtre por palavras (`prores 25 fps`, `1920x1080`) e veja a duração e o tamanho somados. Listas com centenas de arquivos ficaram rápidas

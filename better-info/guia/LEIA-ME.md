@@ -43,7 +43,9 @@ no alto da janela.
 ## Como usar
 
 Arraste arquivos ou pastas para a janela, para o ícone no Dock, ou use **⌘O**. Pastas são vasculhadas
-atrás de arquivos de mídia; uma pasta de DCP ou de IMF é lida pela CPL. A janela tem quatro páginas na
+atrás de arquivos de mídia; uma pasta de DCP ou de IMF é lida pela CPL, com os
+rolos juntados: a Ficha mostra a duração do programa e quantos rolos há, e avisa se eles não são iguais entre si
+(a Árvore e o Texto mostram cada arquivo do pacote). A janela tem quatro páginas na
 barra lateral (⌘1 a ⌘4), na ordem do trabalho:
 
 1. **Arquivos:** a tabela, um arquivo por linha. Em **Colunas** você escolhe o que aparece (codec,

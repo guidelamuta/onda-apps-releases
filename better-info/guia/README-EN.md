@@ -42,7 +42,9 @@ of the window.
 ## How to use
 
 Drag files or folders into the window or onto the Dock icon, or use **⌘O**. Folders are searched for media
-files; a DCP or IMF folder is read through its CPL. The window has four pages in the sidebar (⌘1 to ⌘4),
+files; a DCP or IMF folder is read through its CPL, with the reels
+joined: the Sheet shows the length of the programme and how many reels there are, and warns when they are not all
+alike (Tree and Text show each file of the package). The window has four pages in the sidebar (⌘1 to ⌘4),
 in work order:
 
 1. **Files:** the table, one file per row. **Columns** picks what shows (codec, resolution, fps, colour,
