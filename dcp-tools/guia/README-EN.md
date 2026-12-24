@@ -13,10 +13,10 @@ sidebar holds the tools:
   fixes timing and line breaks, and writes the DCP subtitle XML.
 - **Audio description** — takes the narration audio and produces the channel 8 (VI-N) WAV, mono,
   48 kHz, 24 bit, measuring the level without touching the sound.
-- **Verify** — checks a subtitle XML that came from elsewhere against DCP-o-matic's verifier rules
-  and the XML schema, changing nothing.
+- **Verify** — checks what came finished from elsewhere, changing nothing: the subtitle XML
+  (DCP-o-matic's verifier rules and the XML schema) and the sign language or audio description WAV.
 - **Check** — plays the film with the sign language window in the corner and the subtitle drawn
-  over it, frame by frame.
+  over it, frame by frame, with the audio description alongside.
 
 FFmpeg is downloaded by itself on first launch. The interface is in Portuguese and English (**DCP Tools → Settings…**
 (⌘,) → Idioma / Language), which also applies to the generated `.txt` reports.
@@ -55,7 +55,7 @@ whether to install it; it updates itself and opens again. To check right away: m
    **Recent**, or drop them on the Dock icon. Each file goes to the right page by itself: videos to
    Sign Language, subtitles to Subtitles, DCP XML to Verify, audio to Audio description, a finished
    sign language WAV to Check. A whole **folder** works too: the app sorts what's inside. On the
-   Check page, what you drop stays there.
+   Check and Verify (XML and WAV) pages, what you drop stays there.
 3. Click **Convert** (⌘↩). Files are converted one after the other with the same options, and
    each row shows its status (queued, converting 40 %, ✓ done, ✕ error). A file with a problem
    does not stop the others.
@@ -212,9 +212,20 @@ standard's XML schema, **changing nothing**, and shows **Passed**, **Passed with
   rewrite it within the standard. **View in Check** opens the subtitle over the picture. **Save as
   SRT…** exports text and timings. **Save report…** writes the result as `.txt`.
 
+It also takes a **finished WAV** someone sent:
+
+- **Sign language WAV (channel 15):** checks ISDCF Doc 13 — mono, 48 kHz, 24-bit WAV, 2 s blocks
+  and, inside them, VP9 video at 480 × 640, 24 frames/s, up to 1 Mbit/s — and whether the window
+  lasts as long as the WAV. **View in Check** opens the window to watch.
+- **Audio description WAV (channel 8, VI-N):** checks it is mono, 48 kHz, 24 bit and measures the
+  level (loudness, true peak, LRA), warning about clipping or a nearly silent file. If it's off
+  format, **Convert in Audio description** sends the file to that page.
+
+The app tells the two apart by the sign language blocks inside the WAV.
+
 ## Check
 
-To watch before closing the DCP. There are three slots, all optional:
+To watch before closing the DCP. There are four slots, all optional:
 
 - **Sign language:** the channel 15 WAV or the already converted VP9 video (`.mkv`/`.webm`).
 - **Film:** the film (`.mov`, `.mp4`, `.mxf`…). With it, the sign language window shows in the
@@ -223,6 +234,10 @@ To watch before closing the DCP. There are three slots, all optional:
 - **Subtitle:** DCP XML, `.srt`, `.vtt`, `.ass`, `.scc` or `.stl`. It is **drawn over the
   picture** at the XML's position and size (the size follows DCP-o-matic's maths), to review line
   breaks, italics and reading time. Without a film it shows on black.
+- **Audio description:** the channel 8 WAV (or the narration audio). It plays along from the start
+  of the film, as in the DCP. Under **Sound** choose **Film and narration** (as in the theatre
+  headphones), **Narration only** or **Film only** — it switches instantly, keeping your place. If
+  the narration and the film have different durations, the app warns you: it may be another cut.
 
 Original files are untouched. The player bar finds the exact spot, frame by frame. A sign language
 WAV opened from the Finder or dropped on the Dock icon goes straight to this page.

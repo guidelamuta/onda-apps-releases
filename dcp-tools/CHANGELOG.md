@@ -1,5 +1,14 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- **Verificar aceita WAV pronto:** o de Libras é conferido pela ISDCF Doc 13 (formato, blocos de 2 s e o vídeo de dentro) e o de audiodescrição pelo formato e pelo nível (avisa de clipe e de arquivo quase mudo)
+- **Conferir com audiodescrição:** ouça a narração junto com o filme, só a narração ou só o filme, e veja se ela cai nas pausas dos diálogos. Avisa quando a narração e o filme têm durações diferentes
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- *Verify accepts finished WAVs: sign language WAVs are checked against ISDCF Doc 13 (format, 2-second blocks and the video inside), and audio description WAVs by format and level (it warns about clipping and nearly silent files)*
+- *Check with audio description: listen to the narration with the film, the narration alone or the film alone, and see whether it falls in the dialogue pauses. It warns when the narration and the film have different lengths*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.17-3 — 2026-12-17
 
 - **A página Pacote saiu.** Libras, closed caption e audiodescrição continuam, cada um na sua página.

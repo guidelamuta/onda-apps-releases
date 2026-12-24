@@ -4,43 +4,25 @@
     <title>DCP Tools</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Tools 2026.12.17-3</title>
-      <pubDate>Thu, 17 Dec 2026 11:25:20 +0000</pubDate>
-      <sparkle:version>2026.12.17.3</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17-3</sparkle:shortVersionString>
+      <title>DCP Tools 2026.12.24</title>
+      <pubDate>Thu, 24 Dec 2026 10:23:04 +0000</pubDate>
+      <sparkle:version>2026.12.24</sparkle:version>
+      <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**A página Pacote saiu.** Libras, closed caption e audiodescrição continuam, cada um na sua página.</li>
-<li>**Audiodescrição:** o áudio da narração vira o WAV do canal 8 (VI-N), mono, 48 kHz, 24 bits. O som não é processado; o app só mede loudness, true peak e LRA.</li>
-<li>**Verificar:** confere um XML de legenda que veio de fora com as regras do verificador do DCP-o-matic e o esquema XML, e manda corrigir no Legendas com um clique.</li>
-<li>**Conferir:** o filme com a janela de Libras no canto e a legenda desenhada por cima, quadro a quadro.</li>
-<li>**Legendas** lê também .ass, .scc, .stl e o XML de outro DCP.</li>
-<li>Pastas inteiras e arquivos soltos no Dock vão sozinhos para a página certa.</li>
-<li>**Correções desta versão:**</li>
-<li>SCC em timecode não-drop começando em 01:00:00:00 saía 3,6 s atrasado. Agora o SCC usa o tempo nominal, como o STL, e bate com o DCP em 24 fps de um filme telecinado.</li>
-<li>XML de legenda em ISO-8859-1 ou Windows-1252 perdia os acentos, e XML indentado dava contagem de caracteres errada no Verificar.</li>
-<li>&quot;Corrigir&quot; num XML do rolo 2 em diante mantém o rolo e o tempo das primeiras legendas.</li>
-<li>.ass mantém itálico, negrito e cor na segunda linha; legendas roll-up do SCC não criam mais um trecho curtinho entre as frases.</li>
-<li>Esta é a **2026.12.17-3**, de 17 de dezembro de 2026.</li>
+<li>**Verificar aceita WAV pronto:** o de Libras é conferido pela ISDCF Doc 13 (formato, blocos de 2 s e o vídeo de dentro) e o de audiodescrição pelo formato e pelo nível (avisa de clipe e de arquivo quase mudo)</li>
+<li>**Conferir com audiodescrição:** ouça a narração junto com o filme, só a narração ou só o filme, e veja se ela cai nas pausas dos diálogos. Avisa quando a narração e o filme têm durações diferentes</li>
+<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>***The Package page is gone.** Sign language, closed caption and audio description stay, each on its own page.*</li>
-<li>***Audio description:** the narration audio becomes the channel 8 (VI-N) WAV, mono, 48 kHz, 24-bit. The sound is not processed; the app only measures loudness, true peak and LRA.*</li>
-<li>***Verify:** checks a subtitle XML from elsewhere against the DCP-o-matic verifier&#x27;s rules and the XML schema, and sends it to Subtitles to fix with one click.*</li>
-<li>***Check:** the film with the sign language window in the corner and the subtitle drawn on top, frame by frame.*</li>
-<li>***Subtitles** also reads .ass, .scc, .stl and another DCP&#x27;s XML.*</li>
-<li>*Whole folders and loose files dropped on the Dock go to the right page by themselves.*</li>
-<li>***Fixes in this version:***</li>
-<li>*SCC in non-drop timecode starting at 01:00:00:00 came out 3.6 s late. SCC now uses nominal time, like STL, and matches the 24 fps DCP of a telecined film.*</li>
-<li>*Subtitle XML in ISO-8859-1 or Windows-1252 lost its accents, and indented XML gave a wrong character count in Verify.*</li>
-<li>*&quot;Fix&quot; on an XML from reel 2 onwards keeps the reel and the timing of the first subtitles.*</li>
-<li>*.ass keeps italic, bold and colour on the second line; SCC roll-up captions no longer create a tiny cue between sentences.*</li>
-<li>*This is **2026.12.17-3**, from December 17, 2026.*</li>
+<li>*Verify accepts finished WAVs: sign language WAVs are checked against ISDCF Doc 13 (format, 2-second blocks and the video inside), and audio description WAVs by format and level (it warns about clipping and nearly silent files)*</li>
+<li>*Check with audio description: listen to the narration with the film, the narration alone or the film alone, and see whether it falls in the dialogue pauses. It warns when the narration and the film have different lengths*</li>
+<li>*This is **2026.12.24**, from December 24, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.17-3/dcp-tools-2026.12.17-3.dmg" length="12534945" type="application/octet-stream"
-                 sparkle:edSignature="LIxqSskZv2WqasrNkAo2yKQ9bthXp3VH4ZPtwGO+1oLGikDLJzrvClTIT0/ydKjoGdRCJ+exu8jztwtd+mSqBQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.24/dcp-tools-2026.12.24.dmg" length="12585045" type="application/octet-stream"
+                 sparkle:edSignature="+hDE8pC6hMobehMOKXZfp3L84ZjA3xGh1RavVt8xsw3xlNzJoI1v8vfRBVG4UHAuohDO7ZEMryZQ0REdrxs/AQ=="/>
     </item>
   </channel>
 </rss>

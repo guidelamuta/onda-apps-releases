@@ -13,10 +13,10 @@ lateral da janela ficam as ferramentas:
   arruma os tempos e as quebras de linha, e gera o XML de legenda do DCP.
 - **Audiodescrição** — pega o áudio da narração e devolve o WAV do canal 8 (VI-N), mono, 48 kHz,
   24 bits, medindo o nível sem mexer no som.
-- **Verificar** — confere um XML de legenda que chegou de fora com as regras do verificador do
-  DCP-o-matic e o esquema XML, sem alterar nada.
+- **Verificar** — confere o que chegou pronto de fora, sem alterar nada: o XML de legenda (regras
+  do verificador do DCP-o-matic e esquema XML) e o WAV de Libras ou de audiodescrição.
 - **Conferir** — assiste ao filme com a janela de Libras no canto e a legenda desenhada por cima,
-  quadro a quadro.
+  quadro a quadro, e ouve a audiodescrição junto.
 
 O FFmpeg é baixado sozinho na primeira abertura. A interface é em português e inglês (**DCP Tools → Ajustes…** (⌘,)
 → Idioma / Language), e vale também para os relatórios `.txt` gerados.
@@ -56,7 +56,7 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    **Adicionar…** (⌘O) ou **Recentes**, ou solte no ícone do Dock. Cada arquivo vai sozinho para a
    página certa: vídeo para Libras, legenda para Legendas, XML de DCP para Verificar, áudio para
    Audiodescrição, WAV de Libras pronto para Conferir. Uma **pasta** inteira também vale: o app
-   separa o que tem dentro. Na página Conferir, o que você solta fica nela.
+   separa o que tem dentro. Nas páginas Conferir e Verificar (XML e WAV), o que você solta fica nelas.
 3. Clique em **Converter** (⌘↩). Os arquivos são convertidos um depois do outro, com as mesmas
    opções, e cada linha mostra o estado (na fila, convertendo 40 %, ✓ pronto, ✕ erro). Um arquivo
    com problema não para os outros.
@@ -215,9 +215,20 @@ ou **Reprovada**, com cada problema explicado.
   regravar dentro da norma. **Ver no Conferir** abre a legenda sobre a imagem. **Salvar como SRT…**
   exporta o texto e os tempos. **Salvar relatório…** grava o resultado em `.txt`.
 
+Também aceita o **WAV pronto** que alguém mandou:
+
+- **WAV de Libras (canal 15):** confere a norma ISDCF Doc 13 — WAV mono, 48 kHz, 24 bits, blocos
+  de 2 s e, dentro deles, vídeo VP9 de 480 × 640 a 24 quadros/s, até 1 Mbit/s — e se a janela
+  dura o mesmo que o WAV. **Ver no Conferir** abre a janela para assistir.
+- **WAV de audiodescrição (canal 8, VI-N):** confere se é mono, 48 kHz, 24 bits e mede o nível
+  (loudness, true peak, LRA), avisando de clipe ou de arquivo quase mudo. Fora do formato,
+  **Converter na Audiodescrição** manda o arquivo para aquela página.
+
+O app sabe qual dos dois é pelos blocos de Libras dentro do WAV.
+
 ## Conferir
 
-Para assistir antes de fechar o DCP. São três lugares, todos opcionais:
+Para assistir antes de fechar o DCP. São quatro lugares, todos opcionais:
 
 - **Libras:** o WAV do canal 15 ou o vídeo VP9 (`.mkv`/`.webm`) já convertido.
 - **Filme:** o filme (`.mov`, `.mp4`, `.mxf`…). Com ele, a janela de Libras aparece no canto de
@@ -226,6 +237,10 @@ Para assistir antes de fechar o DCP. São três lugares, todos opcionais:
 - **Legenda:** XML de DCP, `.srt`, `.vtt`, `.ass`, `.scc` ou `.stl`. Ela é **desenhada sobre a
   imagem** na posição e no corpo do XML (o corpo segue a conta do DCP-o-matic), para revisar
   quebras, itálicos e tempo de leitura. Sem filme, aparece sobre fundo preto.
+- **Audiodescrição:** o WAV do canal 8 (ou o áudio da narração). Ele toca junto, a partir do
+  começo do filme, como no DCP. Em **Som** escolha **Filme e narração** (como no fone da sala),
+  **Só a narração** ou **Só o filme** — a troca é na hora, sem perder o ponto. Se a narração e o
+  filme tiverem durações diferentes, o app avisa: pode ser outra versão do corte.
 
 Os arquivos originais não mudam. A barra do player acha o ponto exato, quadro a quadro. Um WAV de
 Libras aberto pelo Finder ou solto no ícone do Dock vai direto para esta página.
