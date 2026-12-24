@@ -1,13 +1,13 @@
 [
   {
     "name": "XML Conformer",
-    "version": "2026.12.24",
-    "short": "2026.12.24",
+    "version": "2026.12.24.2",
+    "short": "2026.12.24-2",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.24/xml-conformer-2026.12.24.dmg",
-    "length": 17800071,
-    "signature": "laFbF+qggt/2NoJ2tpEKLOGwDivBgJsxLaiPx4U0rWHhXWN4jPL1dv8CYKUmKXahnaHgYiCSs2USkD9bV/PjCQ==",
-    "notes": "<ul>\n<li>**Abrir no Resolve**, corrigido depois de testar num projeto real (DaVinci Resolve 21.2.2):</li>\n<li>**Resolve recém-aberto:** a importação travava num projeto que nunca foi salvo. Agora ela termina, e o registro lembra de salvar o projeto</li>\n<li>**Conferência com o export:** apontava &quot;slip de -2&quot; onde não havia; agora usa o frame rate exato da timeline</li>\n<li>**Mídia HDV 24p (.m2t):** não recebe mais marcadores vermelhos falsos e já entra com o Pixel Aspect Ratio certo (1.33), sem a imagem achatada</li>\n<li>**Guia:** como converter projetos juntados pelo Project Manager do Premiere, usando a Pasta das brutas</li>\n<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Open in Resolve**, fixed after testing on a real project (DaVinci Resolve 21.2.2):*</li>\n<li>***Freshly opened Resolve:** the import hung on a project that had never been saved. It now finishes, and the log reminds you to save the project*</li>\n<li>***Check against the export:** it reported &quot;slip -2&quot; where there was none; it now uses the timeline&#x27;s exact frame rate*</li>\n<li>***HDV 24p media (.m2t):** no more false red markers, and it comes in with the right Pixel Aspect Ratio (1.33), without the squashed picture*</li>\n<li>***Guide:** how to convert projects gathered by Premiere&#x27;s Project Manager, using the Originals folder*</li>\n<li>*This is **2026.12.24**, from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 24 Dec 2026 10:21:31 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.24-2/xml-conformer-2026.12.24-2.dmg",
+    "length": 17804499,
+    "signature": "6EI4avxtPrDqOUbQk/+OA6s7sErE5lLQicQwtq4/9at6AnfiY2mhsTBYr1hzloTUBs7sMss6iBMiRA1w9Y9jDA==",
+    "notes": "<ul>\n<li>**Procurar numa pasta:** duas cópias iguais do mesmo arquivo não contam mais como dúvida; o app usa uma delas</li>\n<li>**Cópias do Project Manager do Premiere:** quando só elas existem na pasta, o registro explica como converter de novo com a Pasta das brutas, que escolhe a cópia certa pelo timecode</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Search a Folder:** two identical copies of the same file no longer count as a doubt; the app uses one of them*</li>\n<li>***Copies made by Premiere&#x27;s Project Manager:** when only those exist in the folder, the log explains how to convert again with the Originals folder, which picks the right copy by timecode*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 24 Dec 2026 11:16:31 +0000"
   }
 ]

@@ -1,5 +1,14 @@
 # XML Conformer — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **Procurar numa pasta:** duas cópias iguais do mesmo arquivo não contam mais como dúvida; o app usa uma delas
+- **Cópias do Project Manager do Premiere:** quando só elas existem na pasta, o registro explica como converter de novo com a Pasta das brutas, que escolhe a cópia certa pelo timecode
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***Search a Folder:** two identical copies of the same file no longer count as a doubt; the app uses one of them*
+- ***Copies made by Premiere's Project Manager:** when only those exist in the folder, the log explains how to convert again with the Originals folder, which picks the right copy by timecode*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - **Abrir no Resolve**, corrigido depois de testar num projeto real (DaVinci Resolve 21.2.2):
