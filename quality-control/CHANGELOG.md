@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- **Epilepsia fotossensível:** a pré-conferência agora acha também o flash em que uma parte da tela acende enquanto a outra apaga; antes só usava o brilho médio do quadro e perdia esses trechos (continua sem substituir o laudo oficial)
+- **Nitidez contra o master:** quando a versão começa em outro ponto, a comparação é feita plano a plano; some o alarme falso de "imagem mais borrada" em versões com a cabeça diferente
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- *Photosensitive epilepsy: the pre-check now also finds flashes where one part of the screen lights up while another goes dark; it used to rely on the average brightness of the frame and missed them (it still does not replace the official report)*
+- *Sharpness against the master: when a version starts at a different point, the comparison is made shot by shot; this removes the false "blurrier picture" alarm in versions with a different head*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.23 — 2026-12-23
 
 - **Correção importante:** quando a análise de um arquivo falhava, o relatório ainda podia dizer "0 erros". Agora a falha aparece como erro

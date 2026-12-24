@@ -413,7 +413,7 @@ Black, freezes and silences that are already in the master at the same point bel
 the app flags them only in the master and, in the versions, only what differs.
 
 **Not covered:** official PSE certification requires an approved tool (the app runs the standard's maths and flags the
-stretches, and misses a flash where half the screen lights up while the other half goes dark); Atmos loudness is the value the file declares, because the app does not render objects; picture and sound
+stretches); Atmos loudness is the value the file declares, because the app does not render objects; picture and sound
 inside an IMF are not measured; DCP package
 validation is done in DCP Validator; translation and editorial content are left to the review in the
 player (for spelling the app only flags likely typos).

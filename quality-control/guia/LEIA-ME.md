@@ -408,7 +408,7 @@ Pretos, congelamentos e silêncios que já estão no master no mesmo ponto são 
 só no master e, nas versões, só o que for diferente.
 
 **O que fica de fora:** o laudo oficial de PSE exige ferramenta homologada (o app faz a conta da norma e aponta os
-trechos, e não acha o flash em que metade da tela acende enquanto a outra apaga); o loudness do Atmos é o que o arquivo declara, porque o app não renderiza objetos; a imagem e o som de
+trechos); o loudness do Atmos é o que o arquivo declara, porque o app não renderiza objetos; a imagem e o som de
 dentro do IMF não são medidos; a validação
 do pacote DCP é feita no DCP Validator; tradução e conteúdo editorial ficam para a revisão no player (a
 ortografia o app só aponta erros de digitação prováveis).

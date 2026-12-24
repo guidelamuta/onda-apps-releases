@@ -4,45 +4,25 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.23</title>
-      <pubDate>Wed, 23 Dec 2026 21:54:53 +0000</pubDate>
-      <sparkle:version>2026.12.23</sparkle:version>
-      <sparkle:shortVersionString>2026.12.23</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.24</title>
+      <pubDate>Thu, 24 Dec 2026 10:21:58 +0000</pubDate>
+      <sparkle:version>2026.12.24</sparkle:version>
+      <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Correção importante:** quando a análise de um arquivo falhava, o relatório ainda podia dizer &quot;0 erros&quot;. Agora a falha aparece como erro</li>
-<li>**Som:** quedas e estalos, 5.1 e 2.0 na mesma faixa de 8 canais, diferenças de codec e bits entre versões e loudness de 5.1 ou 2.0 entregues em WAVs mono</li>
-<li>**Fala:** diálogo baixo demais contra música e efeitos, loudness só do diálogo, audiodescrição por cima da fala e sincronia labial medida pela boca</li>
-<li>**Legendas:** completa e forçada trocadas, números, datas e horas diferentes entre idiomas, legendas fora do lugar, tradução comparada com o original e legenda queimada colorida</li>
-<li>**Créditos:** conferência contra a lista oficial, cartelas obrigatórias e sua ordem, e o que mudou desde a última rodada</li>
-<li>**Imagem:** flashes e padrões de risco para epilepsia fotossensível (pré-conferência, não substitui o laudo oficial), degraus de cor (banding), telecine 3:2 por campos e quadros pulados com regularidade</li>
-<li>**HDR, Atmos e IMF:** metadados HDR10, XML de Dolby Vision, Atmos em ADM BWF e DAMF (o loudness é o declarado, não medido) e pacote IMF com hashes, durações e idiomas (imagem e som dentro do IMF não são medidos)</li>
-<li>**Ler documento…:** lê a especificação ou o edital e propõe os valores do preset, cada um com a página e a frase de onde veio</li>
-<li>Presets novos: Prime Video, Apple TV e TV aberta do Brasil</li>
-<li>**Assinar…:** assina o PDF com um certificado digital do Acesso às Chaves</li>
-<li>Exportação opcional das medições por frame para o QCTools</li>
-<li>Menos alarmes falsos em flashes, créditos, stems, legendas repetidas, WAVs mono por canal e no idioma de faixas só com música</li>
-<li>Esta é a **2026.12.23**, de 23 de dezembro de 2026.</li>
+<li>**Epilepsia fotossensível:** a pré-conferência agora acha também o flash em que uma parte da tela acende enquanto a outra apaga; antes só usava o brilho médio do quadro e perdia esses trechos (continua sem substituir o laudo oficial)</li>
+<li>**Nitidez contra o master:** quando a versão começa em outro ponto, a comparação é feita plano a plano; some o alarme falso de &quot;imagem mais borrada&quot; em versões com a cabeça diferente</li>
+<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>
 </ul>
 <ul>
-<li>*Important fix: when the analysis of a file failed, the report could still say &quot;0 errors&quot;. The failure now shows as an error*</li>
-<li>*Sound: dropouts and clicks, 5.1 and 2.0 in the same 8-channel track, codec and bit-depth differences between versions, and loudness of 5.1 or 2.0 delivered as mono WAVs*</li>
-<li>*Speech: dialogue too low against music and effects, dialogue-only loudness, audio description over speech, and lip sync measured from the mouth*</li>
-<li>*Subtitles: full and forced swapped, numbers, dates and times that differ between languages, subtitles out of place, translation compared with the original, and coloured burned-in subtitles*</li>
-<li>*Credits: checked against the official list, mandatory cards and their order, and what changed since the last round*</li>
-<li>*Picture: flashes and patterns that are a risk for photosensitive epilepsy (a pre-check, not a replacement for the official report), banding, field-based 3:2 telecine and regularly skipped frames*</li>
-<li>*HDR, Atmos and IMF: HDR10 metadata, Dolby Vision XML, Atmos in ADM BWF and DAMF (loudness is the declared value, not measured) and IMF packages with hashes, durations and languages (picture and sound inside the IMF are not measured)*</li>
-<li>*Read document…: reads the specification or tender and proposes the preset values, each with the page and sentence it came from*</li>
-<li>*New presets: Prime Video, Apple TV and Brazilian broadcast TV*</li>
-<li>*Sign…: signs the PDF with a digital certificate from Keychain Access*</li>
-<li>*Optional export of per-frame measurements for QCTools*</li>
-<li>*Fewer false alarms in flashes, credits, stems, duplicated subtitles, per-channel mono WAVs and the language of music-only tracks*</li>
-<li>*This is **2026.12.23**, from December 23, 2026.*</li>
+<li>*Photosensitive epilepsy: the pre-check now also finds flashes where one part of the screen lights up while another goes dark; it used to rely on the average brightness of the frame and missed them (it still does not replace the official report)*</li>
+<li>*Sharpness against the master: when a version starts at a different point, the comparison is made shot by shot; this removes the false &quot;blurrier picture&quot; alarm in versions with a different head*</li>
+<li>*This is **2026.12.24**, from December 24, 2026.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.23/quality-control-2026.12.23.dmg" length="20319869" type="application/octet-stream"
-                 sparkle:edSignature="orn2h5TteWYrOnJO7vbMhkQPm9aphYkztTGlki23gO+b9XLVeQ369u/J1TfEXSR4Vtd47uZg1j57Xra3t7LuCw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.24/quality-control-2026.12.24.dmg" length="20325197" type="application/octet-stream"
+                 sparkle:edSignature="qLdtl9NnNYcOTooPK1M5/r5o1ddHRnuPz+QUtdGXg+nrXapeU3DRLQDjN/PVs4Sn2MleYr09Mr4SDkX+uXOtDA=="/>
     </item>
   </channel>
 </rss>
