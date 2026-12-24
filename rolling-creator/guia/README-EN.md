@@ -130,9 +130,20 @@ and the file format.
 
 - **ProRes 422 HQ** when the artwork has no transparency; **ProRes 4444 with alpha** when it does (the
   credits go over the picture). You can choose under **Output → Advanced**.
-- Rec. 709 colour, at the exact frame size. The artwork is never resized.
+- Rec. 709 colour, at the exact frame size. The artwork is only resized by the exact multiple (see
+  **The artwork**).
 - The file goes next to the artwork, with the format in its name (for example,
   `End Credits - 4096x1716 24p.mov`), or in the folder chosen in **Settings**.
+
+### Check
+
+After creating the file, the app reads the finished video and measures, on every frame, whether the artwork is
+on the right row. At the end, the bottom bar says **checked: N frames in the right place**. If a frame is out of
+place, repeated or missing, the app says how many, where the first one is and how many pixels it is off, and
+does not place the file in Resolve.
+
+It usually takes much less time than creating the file. You can skip it (the file stays) or switch it off in
+**Output → Advanced → Check the file**. With motion blur, it measures from each frame to the next.
 
 ## In DaVinci Resolve
 
@@ -162,6 +173,9 @@ Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
   gives the row of the first one; at 2 px or more it does not happen.
 - A transparent background (PNG, TIFF or PSD) puts the credits over the picture; a single-colour background
   (black or any other), over that colour.
+- **Last-minute corrections:** save the artwork over itself, with the same name. The app notices, reloads it and
+  keeps the format, speed, stops and nudges, and tells you if the height or the length changed. Then just create
+  the file again.
 - Prefer RGB. CMYK artwork is converted, but colours may shift.
 - PSD: the app uses the flattened image (save with "Maximize compatibility").
 

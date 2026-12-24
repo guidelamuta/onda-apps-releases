@@ -1,5 +1,14 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- **Arte salva por cima:** salvou a arte de novo com o mesmo nome? O app recarrega sozinho, mantém formato, velocidade, paradas e ajustes, e diz o que mudou na altura e na duração
+- **Conferência do arquivo:** depois de gerar, o app lê o vídeo pronto e mede em cada frame se a arte está na linha certa. Se achar um erro, diz onde e não põe no Resolve. Dá para pular ou desligar
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- *Artwork saved again: saved the artwork over the same file? The app reloads it by itself, keeps the format, speed, stops and adjustments, and tells you what changed in height and duration*
+- *File check: after rendering, the app reads the finished video and measures on every frame whether the artwork is on the right line. If it finds an error, it tells you where and does not place it in Resolve. You can skip it or turn it off*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.17 — 2026-12-17
 
 - **Arte em outra largura, por múltiplo exato:** arte de 2K num quadro 4K, de HD em UHD ou de 4K em 2K agora é ajustada à largura do quadro antes de rolar, com o movimento sempre em pixels inteiros. As paradas e os blocos acompanham a escala. Na página Arte, a opção "Ajustar à largura do quadro" vem ligada quando se aplica.

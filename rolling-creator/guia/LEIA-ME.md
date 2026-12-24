@@ -130,9 +130,19 @@ velocidades pares) e o formato do arquivo.
 
 - **ProRes 422 HQ** quando a arte não tem transparência; **ProRes 4444 com alfa** quando tem (os
   créditos ficam sobre o vídeo). Dá para escolher em **Destino → Avançado**.
-- Cor Rec. 709, no tamanho exato do quadro. A arte nunca é redimensionada.
+- Cor Rec. 709, no tamanho exato do quadro. A arte só muda de tamanho pelo múltiplo exato (veja
+  **A arte**).
 - O arquivo fica ao lado da arte, com o formato no nome (por exemplo,
   `Creditos Finais - 4096x1716 24p.mov`), ou na pasta escolhida em **Ajustes**.
+
+### Conferência
+
+Depois de gerar, o app lê o vídeo pronto e mede, em cada frame, se a arte está na linha certa. No fim, a barra
+de baixo diz **conferido: N frames no lugar certo**. Se um frame estiver fora do lugar, repetido ou faltando, o
+app diz quantos, onde está o primeiro e quantos pixels ele errou, e não põe o arquivo no Resolve.
+
+Costuma levar bem menos tempo que gerar. Dá para pular (o arquivo fica) ou desligar em
+**Destino → Avançado → Conferir o arquivo**. Com motion blur, a medida é de um frame para o seguinte.
 
 ## No DaVinci Resolve
 
@@ -162,6 +172,8 @@ marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
   linha do primeiro; com 2 px ou mais não acontece.
 - Fundo transparente (PNG, TIFF ou PSD) deixa os créditos sobre o vídeo; fundo de uma cor só (preto ou
   outra), sobre essa cor.
+- **Correções de última hora:** salve a arte por cima, com o mesmo nome. O app percebe, recarrega e mantém
+  formato, velocidade, paradas e ajustes, e avisa se a altura ou a duração mudou. Depois é só gerar de novo.
 - Prefira RGB. Arte em CMYK é convertida, mas as cores podem mudar.
 - PSD: o app usa a imagem achatada (salve com "Maximizar compatibilidade").
 
