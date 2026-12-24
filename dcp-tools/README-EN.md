@@ -12,8 +12,8 @@
 
 - **Sign language:** the sign language window video becomes the channel 15 WAV, as ISDCF Doc 13 requires, with green screen keying
 - **Subtitles:** .srt, .vtt, .ass, .scc, .stl or another DCP's XML become SMPTE (or Interop) XML, with timing and line breaks within the Bv2.1 rules
-- **Check:** the film with the sign language window in the corner and the subtitle drawn on top, frame by frame, before making the DCP
-- **Audio description** on channel 8 (VI-N) and **Verify** an outside XML against the DCP-o-matic rules
+- **Check:** the film with the sign language window in the corner and the subtitle drawn on top, frame by frame, with the audio description mixed in or on its own, before making the DCP
+- **Audio description** on channel 8 (VI-N) and **Verify** what comes in finished: subtitle XML against the DCP-o-matic rules, sign language and audio description WAVs
 - File queue, ★ presets that follow the standards and a step-by-step for DCP-o-matic
 
 ## Download and install

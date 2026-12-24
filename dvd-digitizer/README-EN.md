@@ -15,6 +15,7 @@
 - Disc subtitles become .srt (macOS text recognition); audio and subtitles track by track
 - Optional QTGMC and Real-ESRGAN engines, downloaded by the app itself; multi-disc queue
 - Before/after preview with a curtain, marked stretches with forced QTGMC, subtitle review and sector-by-sector reading of scratched discs
+- Opens .iso images, converts each camera angle on its own, removes black bars (optional) and brings the access copy's volume to TV or web level
 
 ## Download and install
 

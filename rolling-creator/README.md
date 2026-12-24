@@ -17,6 +17,7 @@
 - Prévia com a posição exata de cada frame; entra e sai, entra e para, ou começa na tela
 - Arte de outra largura por múltiplo exato (HD em UHD, 2K em 4K) ajustada ao quadro; aviso de traço fino que tremula; guias e prévia em tela cheia no tamanho e na velocidade reais
 - ProRes 422 HQ, ou ProRes 4444 com alfa quando a arte tem transparência, em Rec. 709
+- Depois de gerar, lê o vídeo pronto e confere a posição da arte em cada frame; arte salva por cima é recarregada sozinha, com os mesmos ajustes
 - Com o DaVinci Resolve Studio aberto, coloca o arquivo na timeline, no ponto da agulha, numa trilha nova
 
 ## Baixar e instalar

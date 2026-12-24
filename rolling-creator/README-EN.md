@@ -17,6 +17,7 @@
 - Preview with each frame's exact position; in and out, in and stop, or starts on screen
 - Artwork at another width by an exact multiple (HD in UHD, 2K in 4K) fitted to the frame; a warning for thin strokes that twinkle; guides and a full-screen preview at real size and speed
 - ProRes 422 HQ, or ProRes 4444 with alpha when the artwork has transparency, in Rec. 709
+- After rendering, it reads the finished video and checks the artwork's position on every frame; artwork saved again is reloaded by itself, with the same settings
 - With DaVinci Resolve Studio open, places the file on the timeline, at the playhead, on a new track
 
 ## Download and install

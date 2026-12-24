@@ -15,6 +15,7 @@
 - Legendas do disco viram .srt (reconhecimento de texto do macOS); áudios e legendas faixa a faixa
 - Motores opcionais QTGMC e Real-ESRGAN, baixados pelo próprio app; fila de vários discos
 - Prévia antes e depois com cortina, trechos marcados com QTGMC forçado, revisão das legendas e leitura de discos riscados setor por setor
+- Abre imagens .iso, converte cada ângulo de câmera em separado, tira as faixas pretas (opcional) e ajusta o volume da cópia de acesso para TV ou web
 
 ## Baixar e instalar
 
