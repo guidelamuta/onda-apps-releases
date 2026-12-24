@@ -1,5 +1,20 @@
 # XML Conformer — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- **Abrir no Resolve**, corrigido depois de testar num projeto real (DaVinci Resolve 21.2.2):
+  - **Resolve recém-aberto:** a importação travava num projeto que nunca foi salvo. Agora ela termina, e o registro lembra de salvar o projeto
+  - **Conferência com o export:** apontava "slip de -2" onde não havia; agora usa o frame rate exato da timeline
+  - **Mídia HDV 24p (.m2t):** não recebe mais marcadores vermelhos falsos e já entra com o Pixel Aspect Ratio certo (1.33), sem a imagem achatada
+- **Guia:** como converter projetos juntados pelo Project Manager do Premiere, usando a Pasta das brutas
+- Esta é a **2026.12.24**, de 24 de dezembro de 2026.
+- ***Open in Resolve**, fixed after testing on a real project (DaVinci Resolve 21.2.2):*
+  - ***Freshly opened Resolve:** the import hung on a project that had never been saved. It now finishes, and the log reminds you to save the project*
+  - ***Check against the export:** it reported "slip -2" where there was none; it now uses the timeline's exact frame rate*
+  - ***HDV 24p media (.m2t):** no more false red markers, and it comes in with the right Pixel Aspect Ratio (1.33), without the squashed picture*
+- ***Guide:** how to convert projects gathered by Premiere's Project Manager, using the Originals folder*
+- *This is **2026.12.24**, from December 24, 2026.*
+
 ## 2026.12.17 — 2026-12-17
 
 - **Abrir no Resolve** agora faz mais depois de importar (conferido no DaVinci Resolve 21.2.2):

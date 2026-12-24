@@ -66,9 +66,11 @@ Imports the generated XML into the open DaVinci Resolve project with the right s
 - **Project with timelines at the same FPS:** the timeline gets its own settings (the XML's resolution and Input Scaling); the project resolution is put back. A repeated name gets “ 2”, “ 3”…
 - **Project at another FPS:** Resolve can't change the FPS of a project that has timelines, and the edit would come out wrong. The app asks to create a new project named after the timeline (saving the current one first).
 - **Media not reachable:** when importing by script, Resolve drops clips whose media doesn't exist (they don't come in offline). So the app lists the missing media and asks first:
-  - **Search a Folder…** looks for the files by name, in subfolders too (with two of the same name, it prefers the one in a folder named like the original). The generated XML doesn't change: Resolve gets a copy with the paths found.
+  - **Search a Folder…** looks for the files by name, in subfolders too. With two of the same name (the C0001.MP4 on every card), it keeps the one in the same parent folders as the original (card, reel); if it can't tell, it doesn't relink and says so. The generated XML doesn't change: Resolve gets a copy with the paths found.
+  - Project gathered by Premiere's **Project Manager**: the trimmed copies get another name (`X.mov.mov`, `X.mov_001.mov`) and another TC, and a search by name can't find them. Convert again with the **Originals folder** pointing to the collect folder: it links each clip to the right copy by TC.
   - **Import without them:** those clips are left out, and the log names them.
 - **Rendering:** if Resolve is rendering, the app touches nothing and asks you to try later.
+- **Project never saved** (the “Untitled Project” of a freshly opened Resolve): the app imports but doesn't save (Resolve would ask for a name in a window); the log reminds you to save.
 
 After importing, the app also:
 
@@ -80,7 +82,8 @@ After importing, the app also:
   - **cyan:** approximated transition (Push, Slide, Zoom and Morph Cut become Cross Dissolve).
   
   A marker from the original edit is not replaced: the new one goes on the next frame.
-- **Checks the source** of each clip in Resolve. A clip that came in at the wrong frame gets a red marker.
+- **Sets Pixel Aspect Ratio 1.33** on HDV 24p media (.m2t), which Resolve reads as 1.778 (squashed image).
+- **Checks the source** of each clip in Resolve. A clip that came in at the wrong frame gets a red marker. Media that Resolve reads at another FPS (HDV 24p comes in at 29.97) is left out of this check.
 
 With the reference export in the conversion, it also does the following (each one can be turned off in **When opening in Resolve** on the Result page):
 

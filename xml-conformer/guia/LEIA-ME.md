@@ -64,9 +64,11 @@ Importa o XML gerado no projeto aberto do DaVinci Resolve, já com as configura�
 - **Projeto com timelines no mesmo FPS:** a timeline entra com configuração própria (resolução e Input Scaling do XML); a resolução do projeto volta ao que era. Nome repetido ganha “ 2”, “ 3”…
 - **Projeto em outro FPS:** o Resolve não deixa mudar o FPS de um projeto com timelines, e a montagem sairia errada. O app pergunta se pode criar um projeto novo com o nome da timeline (salva o atual antes).
 - **Mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Por isso o app lista as mídias que faltam e pergunta antes:
-  - **Procurar numa pasta…** procura os arquivos pelo nome, nas subpastas também (com dois de mesmo nome, prefere o que está numa pasta de mesmo nome que a original). O XML gerado não muda: o Resolve recebe uma cópia com os caminhos achados.
+  - **Procurar numa pasta…** procura os arquivos pelo nome, nas subpastas também. Com dois de mesmo nome (o C0001.MP4 de cada cartão), fica o que está nas mesmas pastas de cima que o original (cartão, rolo); se não der para saber, não religa e avisa. O XML gerado não muda: o Resolve recebe uma cópia com os caminhos achados.
+  - Projeto juntado pelo **Project Manager** do Premiere: as cópias recortadas ganham outro nome (`X.mov.mov`, `X.mov_001.mov`) e outro TC, e a busca pelo nome não as acha. Converta de novo com a **Pasta das brutas** apontando para a pasta do collect: ela liga cada clipe à cópia certa pelo TC.
   - **Importar sem eles:** esses clipes ficam de fora, e o registro diz quais.
 - **Renderizando:** se o Resolve estiver renderizando, o app não mexe em nada e pede para tentar depois.
+- **Projeto nunca salvo** (o “Untitled Project” do Resolve recém-aberto): o app importa, mas não salva (o Resolve pediria um nome numa janela); o registro lembra de salvar.
 
 Depois de importar, o app ainda:
 
@@ -78,7 +80,8 @@ Depois de importar, o app ainda:
   - **ciano:** transição aproximada (Push, Slide, Zoom e Morph Cut viram Cross Dissolve).
   
   Um marcador da montagem original não é trocado: o novo vai para o quadro seguinte.
-- **Confere a origem** de cada clipe no Resolve. Um clipe que entrou no quadro errado ganha um marcador vermelho.
+- **Põe Pixel Aspect Ratio 1.33** nas mídias HDV 24p (.m2t), que o Resolve lê como 1.778 (imagem achatada).
+- **Confere a origem** de cada clipe no Resolve. Um clipe que entrou no quadro errado ganha um marcador vermelho. Mídia que o Resolve lê em outro FPS (o HDV 24p entra a 29,97) fica de fora dessa conta.
 
 Com o export de referência na conversão, também (cada um se desliga na seção **Ao abrir no Resolve** da página Resultado):
 
