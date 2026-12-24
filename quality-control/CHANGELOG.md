@@ -1,5 +1,16 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **Medições para o QCTools:** corrigidas. O arquivo saía num formato que o QCTools não lê (abriria sem gráficos e com tudo no tempo zero). As exportações antigas são refeitas ao gerar de novo. Conferido pelas regras do código do QCTools, ainda não no programa
+- **PSE (flashes):** quando um arquivo BT.2020 não diz se é PQ ou HLG, o relatório avisa que a medição foi feita como SDR
+- **Guia:** o PSE mede só o master em vídeo; sequência de imagens e DCP não entram
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***Measurements for QCTools:** fixed. The file came out in a form QCTools does not read (it would open with no graphs and everything at time zero). Old exports are redone when you generate again. Checked against the rules in the QCTools source code, not yet in the program itself*
+- ***PSE (flashes):** when a BT.2020 file does not say whether it is PQ or HLG, the report says it was measured as SDR*
+- ***Guide:** PSE measures the video master only; image sequences and DCPs are not included*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - **Epilepsia fotossensível:** a pré-conferência agora acha também o flash em que uma parte da tela acende enquanto a outra apaga; antes só usava o brilho médio do quadro e perdia esses trechos (continua sem substituir o laudo oficial)

@@ -1,13 +1,13 @@
 [
   {
     "name": "QC Validator",
-    "version": "2026.12.24",
-    "short": "2026.12.24",
+    "version": "2026.12.24.2",
+    "short": "2026.12.24-2",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.24/quality-control-2026.12.24.dmg",
-    "length": 20325197,
-    "signature": "qLdtl9NnNYcOTooPK1M5/r5o1ddHRnuPz+QUtdGXg+nrXapeU3DRLQDjN/PVs4Sn2MleYr09Mr4SDkX+uXOtDA==",
-    "notes": "<ul>\n<li>**Epilepsia fotossensível:** a pré-conferência agora acha também o flash em que uma parte da tela acende enquanto a outra apaga; antes só usava o brilho médio do quadro e perdia esses trechos (continua sem substituir o laudo oficial)</li>\n<li>**Nitidez contra o master:** quando a versão começa em outro ponto, a comparação é feita plano a plano; some o alarme falso de &quot;imagem mais borrada&quot; em versões com a cabeça diferente</li>\n<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>*Photosensitive epilepsy: the pre-check now also finds flashes where one part of the screen lights up while another goes dark; it used to rely on the average brightness of the frame and missed them (it still does not replace the official report)*</li>\n<li>*Sharpness against the master: when a version starts at a different point, the comparison is made shot by shot; this removes the false &quot;blurrier picture&quot; alarm in versions with a different head*</li>\n<li>*This is **2026.12.24**, from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 24 Dec 2026 10:21:58 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.24-2/quality-control-2026.12.24-2.dmg",
+    "length": 20329778,
+    "signature": "E48UYmlNKRe9c5anlY0zVeiI+idgC7QdbZN96M3bOmy6kZMFgNj7iDC+dMuPANtwRGlo9x+F3bQvhKakPT51Ag==",
+    "notes": "<ul>\n<li>**Medições para o QCTools:** corrigidas. O arquivo saía num formato que o QCTools não lê (abriria sem gráficos e com tudo no tempo zero). As exportações antigas são refeitas ao gerar de novo. Conferido pelas regras do código do QCTools, ainda não no programa</li>\n<li>**PSE (flashes):** quando um arquivo BT.2020 não diz se é PQ ou HLG, o relatório avisa que a medição foi feita como SDR</li>\n<li>**Guia:** o PSE mede só o master em vídeo; sequência de imagens e DCP não entram</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Measurements for QCTools:** fixed. The file came out in a form QCTools does not read (it would open with no graphs and everything at time zero). Old exports are redone when you generate again. Checked against the rules in the QCTools source code, not yet in the program itself*</li>\n<li>***PSE (flashes):** when a BT.2020 file does not say whether it is PQ or HLG, the report says it was measured as SDR*</li>\n<li>***Guide:** PSE measures the video master only; image sequences and DCPs are not included*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 24 Dec 2026 11:16:58 +0000"
   }
 ]
