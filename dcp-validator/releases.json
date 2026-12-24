@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Validator",
-    "version": "2026.12.24",
-    "short": "2026.12.24",
+    "version": "2026.12.24.2",
+    "short": "2026.12.24-2",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.24/dcp-validator-2026.12.24.dmg",
-    "length": 32324198,
-    "signature": "Vj4EfLCR2mQOP6CAeEqyV4M8akgemehfK0xmExl6EaA6IS29LkAKtN4A8On7WB1YVcEYr3qcKcXLWH//7e0xBQ==",
-    "notes": "<ul>\n<li>**KDM no relatório:** a validade, as chaves de cada faixa e a assinatura voltam a aparecer quando a KDM só tem observações; antes essas linhas sumiam</li>\n<li>**O que o DCP-o-matic vai dizer:** texto do veredito mais claro, conferido com o DCP-o-matic 2.18.51</li>\n<li>Esta é a **2026.12.24**, de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>*KDM in the report: the validity window, the keys for each track and the signature show again when the KDM only has notes; those lines used to disappear*</li>\n<li>*What DCP-o-matic will say: clearer verdict text, checked with DCP-o-matic 2.18.51*</li>\n<li>*This is **2026.12.24**, from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 24 Dec 2026 10:22:50 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.24-2/dcp-validator-2026.12.24-2.dmg",
+    "length": 32323717,
+    "signature": "zRGn4huUSH5EO/VgxLr7ldtcNnagU6cGvRg3bvQAQZTjzHCwr3HXBy92i1qFFM0Dh2wlMltzTdUSVQ/xqmesBw==",
+    "notes": "<ul>\n<li>**Arquivo cortado, vazio ou trocado:** o relatório agora diz o motivo. Antes uma imagem cortada aparecia como &quot;criptografada&quot;, e alguns testes de som davam OK sem ter lido o som</li>\n<li>**VOLINDEX:** aviso novo quando o arquivo falta (SMPTE ST 429-9). Um DCP sem ele ganha um aviso que antes não tinha</li>\n<li>**KDM na pasta do DCP:** não conta mais como arquivo sobrando</li>\n<li>**CPL ou PKL ausente:** a mensagem diz qual arquivo falta ou está vazio</li>\n<li>**Hash:** quando o arquivo bate com o PKL e só o CPL está errado, o texto diz isso</li>\n<li>**Verificador do DCP-o-matic:** o erro aparece completo, sem o caminho da pasta; se ele travar, o relatório avisa</li>\n<li>**PDF:** título de grupo não fica sozinho no pé da página</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Truncated, empty or swapped file:** the report now says why. Before, a truncated picture showed as &quot;encrypted&quot;, and some sound tests said OK without having read the sound*</li>\n<li>***VOLINDEX:** new warning when the file is missing (SMPTE ST 429-9). A DCP without it gets a warning it did not have before*</li>\n<li>***KDM in the DCP folder:** no longer counts as an extra file*</li>\n<li>***Missing CPL or PKL:** the message says which file is missing or empty*</li>\n<li>***Hash:** when the file matches the PKL and only the CPL is wrong, the text says so*</li>\n<li>***DCP-o-matic verifier:** its error shows in full, without the folder path; if it crashes, the report says so*</li>\n<li>***PDF:** a group title is not left alone at the bottom of a page*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Thu, 24 Dec 2026 11:17:36 +0000"
   }
 ]

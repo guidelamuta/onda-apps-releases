@@ -1,5 +1,24 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- **Arquivo cortado, vazio ou trocado:** o relatório agora diz o motivo. Antes uma imagem cortada aparecia como "criptografada", e alguns testes de som davam OK sem ter lido o som
+- **VOLINDEX:** aviso novo quando o arquivo falta (SMPTE ST 429-9). Um DCP sem ele ganha um aviso que antes não tinha
+- **KDM na pasta do DCP:** não conta mais como arquivo sobrando
+- **CPL ou PKL ausente:** a mensagem diz qual arquivo falta ou está vazio
+- **Hash:** quando o arquivo bate com o PKL e só o CPL está errado, o texto diz isso
+- **Verificador do DCP-o-matic:** o erro aparece completo, sem o caminho da pasta; se ele travar, o relatório avisa
+- **PDF:** título de grupo não fica sozinho no pé da página
+- Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.
+- ***Truncated, empty or swapped file:** the report now says why. Before, a truncated picture showed as "encrypted", and some sound tests said OK without having read the sound*
+- ***VOLINDEX:** new warning when the file is missing (SMPTE ST 429-9). A DCP without it gets a warning it did not have before*
+- ***KDM in the DCP folder:** no longer counts as an extra file*
+- ***Missing CPL or PKL:** the message says which file is missing or empty*
+- ***Hash:** when the file matches the PKL and only the CPL is wrong, the text says so*
+- ***DCP-o-matic verifier:** its error shows in full, without the folder path; if it crashes, the report says so*
+- ***PDF:** a group title is not left alone at the bottom of a page*
+- *This is **2026.12.24-2**, the second one from December 24, 2026.*
+
 ## 2026.12.24 — 2026-12-24
 
 - **KDM no relatório:** a validade, as chaves de cada faixa e a assinatura voltam a aparecer quando a KDM só tem observações; antes essas linhas sumiam

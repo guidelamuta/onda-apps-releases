@@ -64,7 +64,7 @@ mudam o resultado.
 
 | Grupo | Testes |
 |---|---|
-| Integridade | arquivos do pacote (faltando, vazios, sobrando), tamanho contra o PKL, **hash SHA-1** de cada arquivo contra o PKL e o CPL, CPL × PKL |
+| Integridade | arquivos do pacote (faltando, vazios, sobrando, sem VOLINDEX), tamanho contra o PKL, **hash SHA-1** de cada arquivo contra o PKL e o CPL, CPL × PKL |
 | Autenticidade | **assinatura digital** do CPL e do PKL (digest e RSA), cadeia de certificados, validade, dnQualifier, **KDM** (veja abaixo) |
 | Conformidade | **esquema XML (XSD)** oficial, formato do XML, **JPEG 2000** — cabeçalho de todos os quadros pelas regras DCI (perfil, tile, 12 bits, CPRL, níveis, code-blocks, precincts, POC, TLM, tile-parts), decodificação de quadros, bitrate contra 250 Mbit/s, **buffers de áudio**, formato do som, **o que o DCP-o-matic vai dizer** (veja abaixo) |
 | Composição | estrutura do CPL, durações e entry points, frame rate, marcadores (FFOC/LFOC/FFEC/FFMC), metadados Bv2.1, **extensões de metadados** pelo registro ISDCF (perfil RDD 52, perfil IAB, Libras, D-BOX, Dolby EDR, EPIQ) e **HDR do DCI**, idiomas RFC 5646, criptografia |

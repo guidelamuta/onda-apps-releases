@@ -62,7 +62,7 @@ errors* by the worst result. **Recommendations** are listed separately and do no
 
 | Group | Tests |
 |---|---|
-| Integrity | package files (missing, empty, extra), size against the PKL, **SHA-1 hash** of every file against the PKL and CPL, CPL × PKL |
+| Integrity | package files (missing, empty, extra, no VOLINDEX), size against the PKL, **SHA-1 hash** of every file against the PKL and CPL, CPL × PKL |
 | Authenticity | **digital signature** of the CPL and PKL (digest and RSA), certificate chain, validity, dnQualifier, **KDM** (see below) |
 | Conformance | official **XML schema (XSD)**, XML format, **JPEG 2000** — header of every frame by the DCI rules (profile, tile, 12 bits, CPRL, levels, code-blocks, precincts, POC, TLM, tile-parts), frame decoding, bitrate against 250 Mbit/s, **audio buffers**, sound format, **what DCP-o-matic will say** (see below) |
 | Composition | CPL structure, durations and entry points, frame rate, markers (FFOC/LFOC/FFEC/FFMC), Bv2.1 metadata, **metadata extensions** from the ISDCF registry (RDD 52 profile, IAB profile, sign language, D-BOX, Dolby EDR, EPIQ) and **DCI HDR**, RFC 5646 languages, encryption |
