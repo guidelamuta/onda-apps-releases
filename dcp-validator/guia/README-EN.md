@@ -66,11 +66,20 @@ errors* by the worst result. **Recommendations** are listed separately and do no
 | Authenticity | **digital signature** of the CPL and PKL (digest and RSA), certificate chain, validity, dnQualifier, **KDM** (see below) |
 | Conformance | official **XML schema (XSD)**, XML format, **JPEG 2000** — header of every frame by the DCI rules (profile, tile, 12 bits, CPRL, levels, code-blocks, precincts, POC, TLM, tile-parts), frame decoding, bitrate against 250 Mbit/s, **audio buffers**, sound format, **what DCP-o-matic will say** (see below) |
 | Composition | CPL structure, durations and entry points, frame rate, markers (FFOC/LFOC/FFEC/FFMC), Bv2.1 metadata, **metadata extensions** from the ISDCF registry (RDD 52 profile, IAB profile, sign language, D-BOX, Dolby EDR, EPIQ) and **DCI HDR**, RFC 5646 languages, encryption |
-| Picture | DCI container size, 3D, HDR (ST 2084) |
-| Sound | declared × active channels, MCA labels CPL × MXF, **position of each channel** per ISDCF Doc 4 / RDD 52, even channel count (max. 16), MCA only in SMPTE, levels and clipping, loudness (informative) |
+| Picture | DCI container size, 3D, HDR (ST 2084), **black bars in the picture** (informative) |
+| Sound | declared × active channels, MCA labels CPL × MXF, **position of each channel** per ISDCF Doc 4 / RDD 52, even channel count (max. 16), MCA only in SMPTE, levels and clipping, loudness (informative), **channel content** (informative) |
 | Subtitles | subtitles in every reel, language, Bv2.1 timing (start ≥ 4 s, ≥ 15 frames, gap ≥ 2 frames, nothing outside the reel), lines and characters, **position on screen** (outside the image, on the black bar, stuck to the edge, small font), size (CC ≤ 256 KB), fonts and images, **characters present in the font** |
 | Accessibility | audio description (VI-N) with narration, HI track, **sign language (SLVS)** on channel 15 (480×640, 24 fps, VP9 4:2:0, 2 s blocks) |
 | Name | ISDCF naming convention and **name × content** (resolution, aspect, audio, languages, CCAP, 3D, standard, OV/VF) |
+
+Two tests measure the content and are **informative**: they never change the result, because what they
+point out may be a choice of the film.
+
+- **Black bars in the picture**: measures the part of the frame that really has picture and compares it with
+  the aspect ratio in the name and the active area in the CPL (for example, a name with “F” and a 2.39:1
+  picture). It also points out bars on all four sides and an off-center picture.
+- **Channel content**: channels with the same sound, L and R with inverted phase, high-pitched sound in the
+  LFE and sound in the voice range in L and R instead of the center.
 
 The **Choose tests…** button turns tests on and off one by one.
 
@@ -124,13 +133,26 @@ stores your own (test options only, never folder or language). Everything is rem
 
 ## Shortcuts
 
-- ⌘O chooses the DCP folder, ⌘↩ generates the report (or compares, on the other page), ⌘. cancels,
-  ⇧⌘O opens the last report, ⌘1/⌘2 switch pages.
+- ⌘O chooses the DCP folder, ⌘↩ generates the report (or compares, or verifies the copy, depending on the page), ⌘. cancels,
+  ⇧⌘O opens the last report, ⌘1/⌘2/⌘3 switch pages.
 - **File → Open Recent** and the *DCP folder* field bring back the last folders analysed.
 - While it works, the Dock icon shows the percentage; with the app in the background, a “✓” says
   it finished.
 - **Compare reports** (⌘2): choose the JSON report from before and from after a fix; you get an
   HTML with only what changed. To get the JSON, turn on *JSON* in Report → Formats.
+
+## Verify the copy on the delivery drive
+
+On the **Verify copy** page (⌘3), choose the **original** folder and the **copy** and click **Verify** (⌘↩).
+The app reads both sides in full, compares them byte by byte and writes a **PDF receipt** with the hash of
+each file, next to the original folder (or in *Save to*). It only reads: nothing changes in either folder.
+
+- For the copy you can choose the **whole drive**: the app uses the folder with the same name inside it.
+- The result is *Identical*, *Different* (with the list of what is missing, extra or changed) or *Identical,
+  with a note*, when the copy is right but the original itself no longer matches the hash in the PKL.
+- **Before verifying, eject the drive and plug it in again.** Right after copying, the Mac may answer with
+  what is still in memory, not with what was written to the disk.
+- The receipt shows only the names of the folders and disks, not the full path.
 
 ## VF (version file)
 
@@ -154,6 +176,13 @@ When you point to a folder with several DCPs, the app shows the list and asks:
 - **A single report with every DCP** — it starts with the **batch summary** (worst result, how
   many passed, with warnings and with errors, with a link to each) and then has each DCP's full
   report, each on a new page. Name: `DCP Validator batch report <date time> (Passed).pdf`.
+
+## What to fix
+
+When there is an error or a warning, the report starts with **What to fix (and how)**: each problem, from
+most to least serious, with the fix in simple language, ready to send to whoever made the DCP. Below it,
+**Worth checking** lists what the informative tests found. In a DCP with nothing to point out, this part
+does not appear. You can turn it off in Report → Sections.
 
 ## What else is in the report
 
@@ -207,8 +236,9 @@ Accepts several folders (or a folder with several DCPs). Main options: `-o <fold
 `--json`, `--csv`, `--relatorio-unico` (single report), `--vf`, `--ov <folder>`, `--kdm <file or folder>`,
 `--hash rapido|nao`, `--disco hd`, `--decodificar todos|nao`, `--amostra N`,
 `--bv21 informar|ignorar`, `--so-problemas`, `--pdf-escuro`, `--idioma en`,
-`--conferido-por "Name"`, `--pular <IDs>`, `--comparar BEFORE.json AFTER.json`,
-`--listar-testes`, `--ajuda`. The exit code is 1 if any DCP has an error.
+`--conferido-por "Name"`, `--pular <IDs>`, `--comparar BEFORE.json AFTER.json`, `--conferir-copia ORIGINAL COPY`,
+`--listar-testes`, `--ajuda`. The exit code is 1 if any DCP has an error
+or if the copy is different.
 
 ## Where files are kept
 

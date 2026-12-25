@@ -68,11 +68,20 @@ mudam o resultado.
 | Autenticidade | **assinatura digital** do CPL e do PKL (digest e RSA), cadeia de certificados, validade, dnQualifier, **KDM** (veja abaixo) |
 | Conformidade | **esquema XML (XSD)** oficial, formato do XML, **JPEG 2000** — cabeçalho de todos os quadros pelas regras DCI (perfil, tile, 12 bits, CPRL, níveis, code-blocks, precincts, POC, TLM, tile-parts), decodificação de quadros, bitrate contra 250 Mbit/s, **buffers de áudio**, formato do som, **o que o DCP-o-matic vai dizer** (veja abaixo) |
 | Composição | estrutura do CPL, durações e entry points, frame rate, marcadores (FFOC/LFOC/FFEC/FFMC), metadados Bv2.1, **extensões de metadados** pelo registro ISDCF (perfil RDD 52, perfil IAB, Libras, D-BOX, Dolby EDR, EPIQ) e **HDR do DCI**, idiomas RFC 5646, criptografia |
-| Imagem | tamanho do container DCI, 3D, HDR (ST 2084) |
-| Som | canais declarados × com sinal, rótulos MCA do CPL × MXF, **posição de cada canal** pelo ISDCF Doc 4 / RDD 52, número par de canais (máx. 16), MCA só em SMPTE, níveis e clip, loudness (informativo) |
+| Imagem | tamanho do container DCI, 3D, HDR (ST 2084), **tarjas na imagem** (informativo) |
+| Som | canais declarados × com sinal, rótulos MCA do CPL × MXF, **posição de cada canal** pelo ISDCF Doc 4 / RDD 52, número par de canais (máx. 16), MCA só em SMPTE, níveis e clip, loudness (informativo), **conteúdo dos canais** (informativo) |
 | Legendas | legenda em todos os rolos, idioma, tempos Bv2.1 (início ≥ 4 s, ≥ 15 quadros, intervalo ≥ 2 quadros, nada fora do rolo), linhas e caracteres, **posição na tela** (fora da imagem, na tarja preta, colada na borda, letra pequena), tamanho (CC ≤ 256 KB), fontes e imagens, **caracteres que existem na fonte** |
 | Acessibilidade | audiodescrição (VI-N) com narração, faixa HI, **Libras (SLVS)** no canal 15 (480×640, 24 fps, VP9 4:2:0, blocos de 2 s) |
 | Nome | convenção ISDCF e **nome × conteúdo** (resolução, proporção, áudio, idiomas, CCAP, 3D, padrão, OV/VF) |
+
+Dois testes medem o conteúdo e são **informativos**: nunca mudam o resultado, porque o que eles
+apontam pode ser uma escolha do filme.
+
+- **Tarjas na imagem**: mede a parte do quadro que tem imagem de verdade e compara com a proporção do
+  nome e com a área ativa do CPL (por exemplo, nome “F” com imagem 2,39:1). Avisa também de tarja nos
+  quatro lados e de imagem fora do centro.
+- **Conteúdo dos canais**: canais com o mesmo som, L e R com a fase invertida, som agudo no LFE e som na
+  faixa da voz em L e R em vez do central.
 
 O botão **Escolher testes…** liga e desliga testes um por um.
 
@@ -128,13 +137,26 @@ guardado para a próxima vez.
 
 ## Atalhos
 
-- ⌘O escolhe a pasta do DCP, ⌘↩ gera o relatório (ou compara, na outra página), ⌘. cancela,
-  ⇧⌘O abre o último relatório, ⌘1/⌘2 trocam de página.
+- ⌘O escolhe a pasta do DCP, ⌘↩ gera o relatório (ou compara, ou confere a cópia, conforme a página),
+  ⌘. cancela, ⇧⌘O abre o último relatório, ⌘1/⌘2/⌘3 trocam de página.
 - **Arquivo → Abrir recente** e o campo *Pasta do DCP* trazem as últimas pastas analisadas.
 - Enquanto analisa, o ícone do Dock mostra a porcentagem; com o app em segundo plano, um “✓”
   avisa que terminou.
 - **Comparar relatórios** (⌘2): escolha o relatório JSON de antes e o de depois de uma correção;
   sai um HTML só com o que mudou. Para ter o JSON, ligue *JSON* em Relatório → Formatos.
+
+## Conferir a cópia no HD de entrega
+
+Na página **Conferir cópia** (⌘3), aponte a pasta **original** e a **cópia** e clique em **Conferir**
+(⌘↩). O app lê os dois lados inteiros, compara byte a byte e grava um **comprovante em PDF** com o hash
+de cada arquivo, ao lado da pasta original (ou em *Salvar em*). Ele só lê: nada muda nas duas pastas.
+
+- Na cópia, dá para apontar o **HD inteiro**: o app usa a pasta de mesmo nome dentro dele.
+- O resultado é *Idêntica*, *Diferente* (com a lista do que falta, sobra ou mudou) ou *Idêntica, com
+  ressalva*, quando a cópia está certa, mas o próprio original já não confere com o hash do PKL.
+- **Antes de conferir, ejete o HD e ligue de novo.** Logo depois de copiar, o Mac pode responder com o
+  que ainda está na memória, e não com o que foi gravado no disco.
+- O comprovante mostra só o nome das pastas e dos discos, sem o caminho completo.
 
 ## VF (version file)
 
@@ -159,6 +181,13 @@ Ao apontar uma pasta com vários DCPs, o app mostra a lista e pergunta:
   quantos aprovados, com avisos e com erros, com link para cada um) e depois traz o relatório
   completo de cada DCP, cada um numa página nova. Nome:
   `Relatório do lote DCP Validator <data hora> (Aprovado).pdf`.
+
+## O que corrigir
+
+Quando há erro ou aviso, o relatório traz logo no começo **O que corrigir (e como)**: cada problema, do
+mais grave para o menos grave, com o conserto em linguagem simples, pronto para mandar a quem fez o DCP.
+Embaixo, **Vale conferir** lista o que os testes informativos acharam. Num DCP sem nada a apontar, essa
+parte não aparece. Ela pode ser desligada em Relatório → Seções.
 
 ## O que mais vem no relatório
 
@@ -212,8 +241,8 @@ Aceita várias pastas (ou uma pasta com vários DCPs). Opções principais: `-o 
 `--json`, `--csv`, `--relatorio-unico`, `--vf`, `--ov <pasta>`, `--kdm <arquivo ou pasta>`, `--hash rapido|nao`,
 `--disco hd`, `--decodificar todos|nao`, `--amostra N`, `--bv21 informar|ignorar`,
 `--so-problemas`, `--pdf-escuro`, `--idioma en`, `--conferido-por "Nome"`, `--pular <IDs>`,
-`--comparar ANTERIOR.json NOVO.json`, `--listar-testes`, `--ajuda`. O código de saída é 1 se algum
-DCP tiver erro.
+`--comparar ANTERIOR.json NOVO.json`, `--conferir-copia ORIGINAL CÓPIA`, `--listar-testes`, `--ajuda`. O código de saída é 1 se algum
+DCP tiver erro ou se a cópia for diferente.
 
 ## Onde ficam os arquivos
 

@@ -1,5 +1,16 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- **Conferir cópia** (⌘3): compara a pasta original com a cópia no HD de entrega, byte a byte, e grava um comprovante em PDF com o hash de cada arquivo. Só lê: nada muda nas duas pastas.
+- **O que corrigir (e como)**: quando há erro ou aviso, o relatório começa pelos problemas, do mais grave para o menos grave, com o conserto em linguagem simples.
+- **Tarjas na imagem** (informativo): mede a parte do quadro que tem imagem e compara com o nome do DCP e com o CPL.
+- **Conteúdo dos canais** (informativo): canais com o mesmo som, L e R com a fase invertida, som agudo no LFE e voz fora do canal central.
+- *__Verify copy__ (⌘3): compares the original folder with the copy on the delivery drive, byte by byte, and writes a PDF receipt with the hash of each file. It only reads: nothing changes in either folder.*
+- *__What to fix (and how)__: when there is an error or a warning, the report starts with the problems, from most to least serious, with the fix in simple language.*
+- *__Black bars in the picture__ (informative): measures the part of the frame that has picture and compares it with the DCP name and the CPL.*
+- *__Channel content__ (informative): channels with the same sound, L and R with inverted phase, high-pitched sound in the LFE and voice outside the center channel.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **Arquivo cortado, vazio ou trocado:** o relatório agora diz o motivo. Antes uma imagem cortada aparecia como "criptografada", e alguns testes de som davam OK sem ter lido o som
