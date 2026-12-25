@@ -1,5 +1,14 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- **Conferir**: avisa quando a Libras tem duração diferente do filme ou quando há legendas depois do fim dele, sinais de outra versão do corte.
+- **Anterior** e **Próxima** levam ao começo da legenda de antes ou de depois.
+- **Teclado no player**: espaço toca e pausa, as setas andam um quadro e, com ⇧, um segundo.
+- *__Check__: warns when the sign language video runs a different length from the film, or when subtitles start after it ends, signs of another cut.*
+- *__Previous__ and __Next__ jump to the start of the subtitle before or after.*
+- *__Player keyboard__: space plays and pauses, the arrows move one frame and, with ⇧, one second.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **Conferir, erro na audiodescrição:** a linha do arquivo agora diz o motivo (por exemplo, "Esse arquivo não tem nenhuma faixa de áudio"), em vez de só mandar ver o registro

@@ -115,7 +115,8 @@ A **Prévia do enquadramento** mostra o vídeo já encaixado na janela 480×640 
 (**Gerar do vídeo**) ou a partir do WAV pronto (**Do resultado**, que roda sozinho ao terminar).
 Confira sempre antes de converter. Embaixo do vídeo fica a barra do player: tocar/pausar (ou clique
 no vídeo), um quadro para trás/frente, voltar ao início, a trilha para arrastar até o ponto e o
-tempo em minutos:segundos:quadros (24 fps).
+tempo em minutos:segundos:quadros (24 fps). No teclado: espaço toca e pausa; as setas andam um quadro
+(com ⇧, um segundo).
 
 Velocidade: num Mac com chip M3 Ultra, ~35–45× o tempo real em 1080p (um longa de 2 h em uns 3
 minutos). Base: ISDCF Document 13, *Sign Language Video Encoding for Digital Cinema*.
@@ -242,7 +243,12 @@ Para assistir antes de fechar o DCP. São quatro lugares, todos opcionais:
   **Só a narração** ou **Só o filme** — a troca é na hora, sem perder o ponto. Se a narração e o
   filme tiverem durações diferentes, o app avisa: pode ser outra versão do corte.
 
-Os arquivos originais não mudam. A barra do player acha o ponto exato, quadro a quadro. Um WAV de
+Com o filme aberto, o app também avisa, na linha de cada arquivo, quando a Libras dura diferente
+do filme ou quando há legendas que começam depois do fim dele — sinais de outra versão do corte.
+
+Os arquivos originais não mudam. A barra do player acha o ponto exato, quadro a quadro. Pelo
+teclado: **espaço** toca e pausa, **←** e **→** andam um quadro, **⇧←** e **⇧→** um segundo. Com
+legenda, **Anterior** e **Próxima** levam ao começo da legenda de antes ou de depois. Um WAV de
 Libras aberto pelo Finder ou solto no ícone do Dock vai direto para esta página.
 
 ---

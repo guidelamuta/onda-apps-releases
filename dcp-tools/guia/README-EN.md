@@ -113,7 +113,8 @@ The **Framing preview** shows the video fitted into the 480×640 window — befo
 (**From video**) or from the finished WAV (**From result**, which runs by itself when it ends).
 Always check before converting. Under the video is the player bar: play/pause (or click the
 video), one frame back/forward, back to start, a track to drag to the spot, and the time in
-minutes:seconds:frames (24 fps).
+minutes:seconds:frames (24 fps). On the keyboard: space plays and pauses; the arrows move one frame
+(with ⇧, one second).
 
 Speed: on an M3 Ultra Mac, about 35–45× real time at 1080p (a 2-hour feature in roughly 3
 minutes). Based on ISDCF Document 13, *Sign Language Video Encoding for Digital Cinema*.
@@ -239,8 +240,13 @@ To watch before closing the DCP. There are four slots, all optional:
   headphones), **Narration only** or **Film only** — it switches instantly, keeping your place. If
   the narration and the film have different durations, the app warns you: it may be another cut.
 
-Original files are untouched. The player bar finds the exact spot, frame by frame. A sign language
-WAV opened from the Finder or dropped on the Dock icon goes straight to this page.
+With the film open, the app also warns, on each file's row, when the sign language video runs a
+different length from the film or when subtitles start after the film ends — signs of another cut.
+
+Original files are untouched. The player bar finds the exact spot, frame by frame. From the
+keyboard: **space** plays and pauses, **←** and **→** move one frame, **⇧←** and **⇧→** one second.
+With subtitles, **Previous** and **Next** jump to the start of the subtitle before or after. A sign
+language WAV opened from the Finder or dropped on the Dock icon goes straight to this page.
 
 ---
 

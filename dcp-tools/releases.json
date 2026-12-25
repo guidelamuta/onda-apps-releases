@@ -1,13 +1,13 @@
 [
   {
     "name": "DCP Tools",
-    "version": "2026.12.24.2",
-    "short": "2026.12.24-2",
+    "version": "2026.12.25",
+    "short": "2026.12.25",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.24-2/dcp-tools-2026.12.24-2.dmg",
-    "length": 12592307,
-    "signature": "a15l62CHMRvlXxJaagTBPfPLRLegoSt2YGDOREURBhPBzmQ5iozdL2yP8iRnK2yQbK7wvwRizFc6IP6WKjebCw==",
-    "notes": "<ul>\n<li>**Conferir, erro na audiodescrição:** a linha do arquivo agora diz o motivo (por exemplo, &quot;Esse arquivo não tem nenhuma faixa de áudio&quot;), em vez de só mandar ver o registro</li>\n<li>**Conferir, Libras com audiodescrição e sem filme:** a narração toca inteira. Antes era cortada no fim da janela de Libras</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Check, audio description error:** the file&#x27;s row now says why (for example, that the file has no audio track), instead of only pointing to the log*</li>\n<li>***Check, sign language with audio description and no film:** the narration plays in full. Before, it was cut at the end of the sign language window*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 24 Dec 2026 11:49:14 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.25/dcp-tools-2026.12.25.dmg",
+    "length": 12591712,
+    "signature": "Xbh5HX+OkTuMIlLGOhueC+tqJiDdyj2k6+aALw8QmXWvoC1qQlfS45TUK4vRyKoWAsrutgvBv5LYl7nQRXcEDw==",
+    "notes": "<ul>\n<li>**Conferir**: avisa quando a Libras tem duração diferente do filme ou quando há legendas depois do fim dele, sinais de outra versão do corte.</li>\n<li>**Anterior** e **Próxima** levam ao começo da legenda de antes ou de depois.</li>\n<li>**Teclado no player**: espaço toca e pausa, as setas andam um quadro e, com ⇧, um segundo.</li>\n</ul>\n<ul>\n<li>*__Check__: warns when the sign language video runs a different length from the film, or when subtitles start after it ends, signs of another cut.*</li>\n<li>*__Previous__ and __Next__ jump to the start of the subtitle before or after.*</li>\n<li>*__Player keyboard__: space plays and pauses, the arrows move one frame and, with ⇧, one second.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Fri, 25 Dec 2026 10:46:03 +0000"
   }
 ]
