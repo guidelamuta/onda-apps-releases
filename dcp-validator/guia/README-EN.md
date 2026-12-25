@@ -147,6 +147,8 @@ On the **Verify copy** page (⌘3), choose the **original** folder and the **cop
 The app reads both sides in full, compares them byte by byte and writes a **PDF receipt** with the hash of
 each file, next to the original folder (or in *Save to*). It only reads: nothing changes in either folder.
 
+- You can **drag** the folders: drop each one on its own field or, outside the fields, first the original
+  and then the copy.
 - For the copy you can choose the **whole drive**: the app uses the folder with the same name inside it.
 - The result is *Identical*, *Different* (with the list of what is missing, extra or changed) or *Identical,
   with a note*, when the copy is right but the original itself no longer matches the hash in the PKL.

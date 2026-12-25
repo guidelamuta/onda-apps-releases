@@ -151,6 +151,8 @@ Na página **Conferir cópia** (⌘3), aponte a pasta **original** e a **cópia*
 (⌘↩). O app lê os dois lados inteiros, compara byte a byte e grava um **comprovante em PDF** com o hash
 de cada arquivo, ao lado da pasta original (ou em *Salvar em*). Ele só lê: nada muda nas duas pastas.
 
+- Dá para **arrastar** as pastas: solte cada uma em cima do seu campo ou, fora dos campos, primeiro o
+  original e depois a cópia.
 - Na cópia, dá para apontar o **HD inteiro**: o app usa a pasta de mesmo nome dentro dele.
 - O resultado é *Idêntica*, *Diferente* (com a lista do que falta, sobra ou mudou) ou *Idêntica, com
   ressalva*, quando a cópia está certa, mas o próprio original já não confere com o hash do PKL.
