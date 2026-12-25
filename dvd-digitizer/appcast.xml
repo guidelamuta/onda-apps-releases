@@ -4,27 +4,29 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 2026.12.24-2</title>
-      <pubDate>Thu, 24 Dec 2026 11:17:09 +0000</pubDate>
-      <sparkle:version>2026.12.24.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.24-2</sparkle:shortVersionString>
+      <title>DVD Digitizer 2026.12.25</title>
+      <pubDate>Fri, 25 Dec 2026 10:35:31 +0000</pubDate>
+      <sparkle:version>2026.12.25</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Abrir pelo Finder:** um .iso ou uma pasta de DVD aberta com o app fechado agora abre o disco; antes não abria nada</li>
-<li>**Fechar o app:** com uma imagem de disco aberta, o app podia travar ao fechar. Agora fecha na hora e solta a imagem</li>
-<li>**Ângulos de câmera:** todos aparecem com o número na lista (&quot;Título 1 · ângulo 1&quot;, &quot;Título 1 · ângulo 2&quot;), e o registro do arquivo guarda qual é</li>
-<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>
+<li>**Imagem do disco (.iso)**: Arquivo → Salvar imagem do disco copia o DVD do drive inteiro, com menus e extras, com um SHA-256 ao lado. Os setores ilegíveis ficam listados num arquivo de texto.</li>
+<li>**Legenda oculta (CC)**: o app acha a legenda da &quot;linha 21&quot; dos DVDs NTSC e a coloca no arquivo ou num .srt, sem reconhecimento de texto.</li>
+<li>**Legendas forçadas**: as trilhas que o disco marca como forçadas saem marcadas no MP4 e no MKV. **Falas forçadas à parte** separa as falas forçadas de uma trilha mista.</li>
+<li>O Finder oferece &quot;Abrir com&quot; também para .img, .cdr e .udf.</li>
+<li>Correção: conversões e masters grandes usam muito menos memória, principalmente ao calcular o SHA-256.</li>
 </ul>
 <ul>
-<li>***Opening from the Finder:** an .iso or a DVD folder opened while the app is closed now opens the disc; before, nothing opened*</li>
-<li>***Quitting the app:** with a disc image open, the app could hang when quitting. It now quits at once and releases the image*</li>
-<li>***Camera angles:** all of them show their number in the list (&quot;Title 1 · angle 1&quot;, &quot;Title 1 · angle 2&quot;), and the file&#x27;s record says which one it is*</li>
-<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>
+<li>*__Disc image (.iso)__: File → Save Disc Image copies the whole DVD in the drive, menus and extras included, with a SHA-256 beside it. Unreadable sectors are listed in a text file.*</li>
+<li>*__Closed captions (CC)__: the app finds the &quot;line 21&quot; captions of NTSC DVDs and puts them in the file or in an .srt, with no text recognition.*</li>
+<li>*__Forced subtitles__: tracks the disc marks as forced come out flagged in MP4 and MKV. __Forced lines apart__ separates the forced lines of a mixed track.*</li>
+<li>*The Finder also offers &quot;Open With&quot; for .img, .cdr and .udf.*</li>
+<li>*Fix: large conversions and masters use much less memory, mainly when computing the SHA-256.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.24-2/dvd-digitizer-2026.12.24-2.dmg" length="3432899" type="application/octet-stream"
-                 sparkle:edSignature="pZA6GCDa+sEIvP0mftBNlgjtJYsYCBMnqYzaRQIypDv2kK/wLYwbGXSB0ICOou/JY07HAPmD9OqgD2OaGY+FBQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.25/dvd-digitizer-2026.12.25.dmg" length="3482150" type="application/octet-stream"
+                 sparkle:edSignature="7OS9cAPLA5Q8h6m0CoAaR45UoDOcQsEtuMbKNgcTAfEZQy0pblOrGKLlH/1wKr4Egl2AQ0H1ofCvqd8TGFJzAQ=="/>
     </item>
   </channel>
 </rss>

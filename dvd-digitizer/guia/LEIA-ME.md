@@ -41,7 +41,7 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
    **Arquivo → Abrir pasta VIDEO_TS** (⌘O). Na primeira vez, o macOS pergunta se o app pode
    acessar o DVD. A bandeja do drive abre e fecha pelos botões **Abrir** e **Fechar** no rodapé da
    barra lateral (ou ⌘E e ⇧⌘E): com disco dentro, Abrir ejeta o disco. Imagens de disco **.iso**
-   também abrem (⌘O, arrastando ou com Abrir com): o app monta a imagem só para leitura, sem
+   (e .img, .cdr, .udf) também abrem (⌘O, arrastando ou com Abrir com): o app monta a imagem só para leitura, sem
    aparecer no Finder, e desmonta ao sair. Uma fila salva com um disco de imagem monta a imagem
    de novo quando o app abre.
 2. Escolha o título à esquerda e clique em **Analisar** (⌘R). A análise diz que tipo de imagem é.
@@ -164,6 +164,17 @@ A predefinição **Master de arquivo** gera um conjunto completo para guardar:
   app mede cada trilha inteira e aplica um ganho único, para o filme manter a dinâmica, com um
   limitador nos picos. O master continua com o som do disco.
 
+## Imagem do disco (.iso)
+
+**Arquivo → Salvar imagem do disco (.iso)…** copia o DVD do drive inteiro, setor por setor, com
+menus, extras e o sistema de arquivos: a cópia de preservação mais fiel, que abre no próprio app,
+no VLC ou em qualquer programa de DVD. Ao lado sai um `.sha256` para conferir depois
+(`shasum -a 256 -c "disco.iso.sha256"`). Um disco riscado é lido com cuidado, como na conversão: o
+que fica ilegível vira zeros e a lista desses setores sai num `… .unreadable.txt` ao lado. Se quase
+nada puder ser lido (proteção contra cópia que o Mac não abre, ou um disco muito danificado), a
+cópia para e nenhuma imagem é salva. Só aparece para um disco no drive; uma pasta VIDEO_TS ou uma
+imagem já são arquivos.
+
 ## Faixas pretas
 
 **Tirar as faixas pretas** (em Imagem) mede as faixas pretas em cima e embaixo (filme widescreen
@@ -199,6 +210,18 @@ avisa, em vez de sair com um pedaço faltando.
   - **Na imagem**: desenhada na própria imagem, com as cores do disco. Só uma por vez: ligar outra
     desliga a anterior.
   Os tempos foram conferidos contra o disco, com diferença menor que 1 quadro.
+- **Legenda oculta (CC)**: muitos DVDs NTSC americanos trazem a legenda para surdos escondida
+  dentro da própria imagem (a "linha 21"). O app procura por ela ao abrir o disco e, quando acha,
+  mostra uma linha **Legenda oculta (CC)** na tabela. Ela já é texto: vai **No arquivo** como trilha
+  selecionável e **Separada** como `… .cc.srt`, sem reconhecimento de texto. Não pode ir na imagem.
+  Fica desligada até você ligar. Em discos que guardam a legenda por grupo de quadros, o horário
+  pode adiantar até meio segundo.
+- **Legendas forçadas**: são as falas que aparecem mesmo com a legenda desligada (uma placa, uma
+  fala em outra língua). Uma trilha que o disco marca inteira como forçada aparece como
+  "Inglês · forçada" e sai marcada assim no MP4 e no MKV (no MOV, só pelo nome da trilha), e o
+  `.srt` separado termina em `.forced.srt`. Com **Falas forçadas à parte** ligado, quando uma trilha
+  normal mistura falas forçadas, elas também saem numa trilha só delas, marcada como forçada, e
+  num `… .forced.srt`.
 - **Revisar legendas** (no rodapé depois de converter, ou **Arquivo → Revisar legendas…**): mostra
   cada legenda reconhecida ao lado da imagem original do disco, para corrigir o texto. O interruptor
   **Só as prováveis leituras erradas** deixa só as suspeitas. **Salvar** (⌘S) grava o `.srt`; o texto
@@ -302,6 +325,7 @@ acesso sai na mesma passada do master. Num Mac com chip M3 Ultra, o ProRes HQ po
 
 No `--convert`, o último número limita a conversão a esse tanto de segundos. No lugar do disco
 pode ir uma imagem `.iso`. O ângulo 2 de um título é o número dele mais 1000 (título 3, ângulo 2 = `1003`).
+`--save-image "/Volumes/MEU_DVD" ~/Movies/MEU_DVD.iso` salva a imagem 1:1 do disco.
 
 ## Onde ficam os arquivos
 

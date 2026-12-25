@@ -1,5 +1,18 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- **Imagem do disco (.iso)**: Arquivo → Salvar imagem do disco copia o DVD do drive inteiro, com menus e extras, com um SHA-256 ao lado. Os setores ilegíveis ficam listados num arquivo de texto.
+- **Legenda oculta (CC)**: o app acha a legenda da "linha 21" dos DVDs NTSC e a coloca no arquivo ou num .srt, sem reconhecimento de texto.
+- **Legendas forçadas**: as trilhas que o disco marca como forçadas saem marcadas no MP4 e no MKV. **Falas forçadas à parte** separa as falas forçadas de uma trilha mista.
+- O Finder oferece "Abrir com" também para .img, .cdr e .udf.
+- Correção: conversões e masters grandes usam muito menos memória, principalmente ao calcular o SHA-256.
+- *__Disc image (.iso)__: File → Save Disc Image copies the whole DVD in the drive, menus and extras included, with a SHA-256 beside it. Unreadable sectors are listed in a text file.*
+- *__Closed captions (CC)__: the app finds the "line 21" captions of NTSC DVDs and puts them in the file or in an .srt, with no text recognition.*
+- *__Forced subtitles__: tracks the disc marks as forced come out flagged in MP4 and MKV. __Forced lines apart__ separates the forced lines of a mixed track.*
+- *The Finder also offers "Open With" for .img, .cdr and .udf.*
+- *Fix: large conversions and masters use much less memory, mainly when computing the SHA-256.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **Abrir pelo Finder:** um .iso ou uma pasta de DVD aberta com o app fechado agora abre o disco; antes não abria nada

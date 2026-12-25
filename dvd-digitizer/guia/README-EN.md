@@ -39,7 +39,7 @@ whether to install it; it updates itself and opens again. To check right away: m
    drag a VIDEO_TS folder onto the window or the Dock icon, or use **File → Open VIDEO_TS Folder**
    (⌘O). The first time, macOS asks whether the app may access the DVD. The drive's tray opens and
    closes with the **Open** and **Close** buttons at the bottom of the sidebar (or ⌘E and ⇧⌘E): with
-   a disc inside, Open ejects it. **.iso** disc images open too (⌘O, drag and drop or Open With):
+   a disc inside, Open ejects it. **.iso** disc images (and .img, .cdr, .udf) open too (⌘O, drag and drop or Open With):
    the app mounts the image read-only, hidden from the Finder, and unmounts it when it quits. A
    saved queue with a disc from an image mounts the image again when the app opens.
 2. Pick the title on the left and click **Analyze** (⌘R). The analysis says what kind of picture it is.
@@ -160,6 +160,17 @@ The **Archive master** preset makes a complete set to keep:
   measures each whole track and applies one gain, so the film keeps its dynamics, with a limiter on
   the peaks. The master keeps the disc's sound.
 
+## Disc image (.iso)
+
+**File → Save Disc Image (.iso)…** copies the whole DVD in the drive, sector by sector, with menus,
+extras and the file system: the most faithful preservation copy, which opens in the app itself, in
+VLC or in any DVD program. A `.sha256` comes beside it for checking later
+(`shasum -a 256 -c "disc.iso.sha256"`). A scratched disc is read carefully, as in a conversion: what
+stays unreadable becomes zeros, and those sectors are listed in a `… .unreadable.txt` beside it. If
+almost nothing can be read (copy protection the Mac cannot open, or a badly damaged disc), the copy
+stops and no image is saved. It is offered only for a disc in the drive; a VIDEO_TS folder or an
+image already are files.
+
 ## Black bars
 
 **Remove black bars** (in Picture) measures the black bars at the top and bottom (a widescreen film
@@ -196,6 +207,17 @@ stops and says so, instead of coming out with a piece missing.
   - **In the picture**: drawn into the picture itself, with the disc's colours. Only one at a time:
     turning on another turns off the previous one.
   Timings were checked against the disc, within less than 1 frame.
+- **Closed captions (CC)**: many American NTSC DVDs carry captions for the deaf hidden inside the
+  picture itself ("line 21"). The app looks for them when the disc opens and, when it finds them,
+  shows a **Closed captions (CC)** line in the table. They already are text: **In the file** as a
+  selectable track and **Separate** as `… .cc.srt`, with no text recognition. They cannot be burned
+  in. They stay off until you turn them on. On discs that store the captions per group of pictures,
+  the timing can be up to half a second early.
+- **Forced subtitles**: the lines shown even with subtitles off (a sign, a line in another
+  language). A track the disc marks as all forced shows as "English · forced" and comes out flagged
+  so in MP4 and MKV (in MOV, only by the track's name), and its separate `.srt` ends in `.forced.srt`.
+  With **Forced lines apart** on, when a normal track mixes in forced lines, they also come out as a
+  track of their own, flagged forced, and as a `… .forced.srt`.
 - **Review Subtitles** (in the footer after converting, or **File → Review Subtitles…**): shows each
   recognised subtitle beside the disc's original picture, so you can correct the text. The **Only
   likely misreadings** switch keeps just the suspicious ones. **Save** (⌘S) writes the `.srt`; the
@@ -295,6 +317,7 @@ per second in SD.
 
 In `--convert`, the last number limits the conversion to that many seconds. An `.iso` image can take
 the disc's place. Angle 2 of a title is its number plus 1000 (title 3, angle 2 = `1003`).
+`--save-image "/Volumes/MY_DVD" ~/Movies/MY_DVD.iso` saves the disc's 1:1 image.
 
 ## Where files are kept
 
