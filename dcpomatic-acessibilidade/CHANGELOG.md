@@ -1,5 +1,12 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- No Player, o menu Acessibilidade ganhou **Tamanho da janela de Libras** (1/4, 1/3 ou 1/2 da altura da tela) e **Primeiro trecho com Libras** (⌥⌘↑) e **Último trecho com Libras** (⌥⌘↓).
+- O Player agora abre como você o deixou: a audiodescrição e o HI no mesmo modo, e a janela de Libras aberta se ela estava aberta.
+- In the Player, the Accessibility menu gains **Sign language window size** (1/4, 1/3 or 1/2 of the screen height) and **First part with sign language** (⌥⌘↑) and **Last part with sign language** (⌥⌘↓).
+- The Player now opens the way you left it: audio description and HI in the same mode, and the sign language window open if it was open.
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **Player para macOS 26 ou anterior:** esta edição do DCP-o-matic Player passou pela bateria de testes completa pela primeira vez, rodando como Intel num Mac com Apple Silicon. Nada precisou mudar no plugin

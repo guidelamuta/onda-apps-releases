@@ -55,18 +55,22 @@ Para voltar ao Player original, use **Restaurar o Player original**.
 
 No DCP-o-matic 2 Player, abra o menu **Acessibilidade**:
 
-- **Janela de Libras** (⌥⌘L);
+- **Janela de Libras** (⌥⌘L); se ela estava aberta quando o Player fechou, ela abre de novo sozinha;
 - **Salvar quadro da Libras…** (⇧⌥⌘S): grava em PNG o quadro do intérprete que está na tela, com o
   título do filme e o tempo no nome do arquivo (para um relatório de QC ou para mandar ao intérprete);
 - **Opacidade** da janela de Libras (o tamanho e a posição ficam memorizados);
+- **Tamanho da janela de Libras:** 1/4, 1/3 ou 1/2 da altura da tela, para conferir sempre na mesma medida;
 - **Posição da janela de Libras:** um dos quatro cantos da tela do Player, ou **Tela cheia no outro
   monitor** (⇧⌥⌘F), para uma sala com projetor ou segundo monitor;
 - **Próximo trecho com Libras** (⌥⌘→), **Trecho anterior com Libras** (⌥⌘←) e **Próximo trecho sem
-  Libras** (⇧⌥⌘→), para achar onde o intérprete entra e sai sem procurar na mão;
+  Libras** (⇧⌥⌘→), para achar onde o intérprete entra e sai sem procurar na mão, e **Primeiro trecho com
+  Libras** (⌥⌘↑) e **Último trecho com Libras** (⌥⌘↓), para conferir a sincronia no começo e no fim do filme;
 - **Audiodescrição:** desligada (⌥⌘0), mixada ao som do filme (⌥⌘1) ou só a audiodescrição (⌥⌘2);
 - **Volume da audiodescrição** (−6 a +12 dB) e o nível dela no trecho atual (também num medidor no pé
   da janela de Libras), para ver se o canal tem som mesmo com a audiodescrição desligada;
 - **Deficiência auditiva (HI):** desligado (⌥⌘7), mixado ao som do filme (⌥⌘8) ou só a trilha HI (⌥⌘9).
+
+A audiodescrição e o HI ficam como você deixou da última vez que usou o Player.
 
 O menu Acessibilidade segue o idioma do próprio Player. DCPs criptografados funcionam depois que a
 KDM é carregada no Player.

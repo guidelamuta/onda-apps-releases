@@ -54,18 +54,22 @@ To go back to the original Player, use **Restore the original Player**.
 
 In the DCP-o-matic 2 Player, open the **Accessibility** menu:
 
-- **Sign language window** (⌥⌘L);
+- **Sign language window** (⌥⌘L); if it was open when the Player quit, it opens again by itself;
 - **Save sign language frame…** (⇧⌥⌘S): saves the interpreter frame on screen as a PNG, with the film
   title and the time in the file name (for a QC report or to send to the interpreter);
 - **Opacity** of the sign language window (size and position are remembered);
+- **Sign language window size:** 1/4, 1/3 or 1/2 of the screen height, to always check at the same size;
 - **Sign language window position:** one of the four corners of the Player's screen, or **Full screen
   on the other display** (⇧⌥⌘F), for a room with a projector or a second monitor;
 - **Next part with sign language** (⌥⌘→), **Previous part with sign language** (⌥⌘←) and **Next part
-  without sign language** (⇧⌥⌘→), to find where the interpreter comes in and out without searching by hand;
+  without sign language** (⇧⌥⌘→), to find where the interpreter comes in and out without searching by hand, and **First part with
+  sign language** (⌥⌘↑) and **Last part with sign language** (⌥⌘↓), to check sync at the start and end of the film;
 - **Audio description:** off (⌥⌘0), mixed with the film sound (⌥⌘1) or audio description only (⌥⌘2);
 - **Audio description volume** (−6 to +12 dB) and its level at the current point (also on a meter at the
   bottom of the sign language window), to see whether the channel has sound even with audio description off;
 - **Hearing impaired (HI):** off (⌥⌘7), mixed with the film sound (⌥⌘8) or the HI track only (⌥⌘9).
+
+Audio description and HI stay as you left them the last time you used the Player.
 
 The Accessibility menu follows the Player's own language. Encrypted DCPs work once the KDM is
 loaded in the Player.
