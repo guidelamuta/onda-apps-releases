@@ -82,6 +82,11 @@ Type the length the credits must have (`4:00`, `00:04:00:00` or `240s`). The app
 - **Alternating steps:** alternates two step sizes (for example, 6 and 7 px) to fill almost all the
   time. Nearly smooth, but not quite as perfect as a whole speed.
 
+Below them, the app says how much to change the **artwork's height** to fill the exact time at a whole speed,
+with nothing left over (for example, `+212 px`). Add or remove that space between the blocks of text, not only
+at the bottom of the artwork, and save over the file: the app reloads it and confirms when the height fits. It
+only shows when the change is up to a quarter of the height.
+
 ### Motion blur
 
 The **Motion blur** switch, on the Speed page, starts off. On, it mimics a film camera with a 180°
@@ -146,6 +151,14 @@ does not place the file in Resolve.
 It usually takes much less time than creating the file. You can skip it (the file stays) or switch it off in
 **Output → Advanced → Check the file**. With motion blur, it measures from each frame to the next.
 
+### Several versions
+
+In **Output → Versions**, click **Add a version** to create the same artwork in other formats or frame rates in
+one go (for example, 24 and 25 fps, or 4K and 2K). Each version is a file of its own, made one after the other,
+at the best speed for it, or with the same fixed duration. If you picked a speed by hand, the others use the one
+that reads most like it. Movement, stops, holds and motion blur are the same, and the preview shows the main one.
+If you cancel halfway, the versions already done stay.
+
 ## In DaVinci Resolve
 
 With **File and Resolve timeline**, the app creates the file and places it on the open timeline, at the
@@ -155,6 +168,11 @@ Creator** folder. Nothing is installed in Resolve.
 - **It works only with DaVinci Resolve Studio** (the free version does not allow external scripting),
   open and with external scripting on: **Preferences → System → General → External scripting using:
   Local**. With the free version, use **File only** and import the .mov.
+- **Creating again:** if the credits are already on the open timeline, the app asks whether to **update the
+  clip** in place (its track, position and grade stay; its length follows the file) or put them on a new track.
+  A clip trimmed by hand, on a locked track or with no room to grow is not updated: the credits go on a new
+  track.
+- With several versions, only the main one goes to Resolve.
 - **Use the Resolve timeline** reads the format and frame rate of the open timeline. If they don't match
   the app's, it warns you before creating.
 
@@ -172,6 +190,9 @@ Design; ProRes is a trademark of Apple. The ProRes file is written by FFmpeg.
 - 1 px horizontal strokes (thin serifs, hairlines) twinkle as they roll when the material is interlaced or
   the film is shown smaller (a 4K DCP on a 2K projector). The app warns you when it opens the artwork and
   gives the row of the first one; at 2 px or more it does not happen.
+- Very small type is hard to read even in a slow roll. The app measures the lines of text and warns you when
+  several are under 1.4% of the frame height (about 16 px in HD), with the position of the first one. It is an
+  estimate: logos, unusual typefaces and staggered columns can mislead it.
 - A transparent background (PNG, TIFF or PSD) puts the credits over the picture; a single-colour background
   (black or any other), over that colour.
 - **Last-minute corrections:** save the artwork over itself, with the same name. The app notices, reloads it and

@@ -1,13 +1,13 @@
 [
   {
     "name": "Rolling Creator",
-    "version": "2026.12.24.2",
-    "short": "2026.12.24-2",
+    "version": "2026.12.25",
+    "short": "2026.12.25",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.24-2/rolling-creator-2026.12.24-2.dmg",
-    "length": 2738269,
-    "signature": "sVdAai1xWVj2rWvM4TDtearwVB1J7JczmaWJabftzF0Rg/s7PUFIBnJR0ASk4DpPz6acWn9HS0h4R0BygFW8Ag==",
-    "notes": "<ul>\n<li>**Pausa curta:** quando a arte para na tela por menos de 1 segundo, o app avisa ao lado do campo, porque não dá tempo de ler. É só um aviso, não muda o vídeo</li>\n<li>**Barra de baixo:** mudar uma opção depois de gerar volta para &quot;Vai gerar…&quot;; antes continuava em &quot;Pronto&quot;</li>\n<li>**Arte salva por cima:** PSD e JPEG ainda sendo gravados esperam ficar completos. Se a arte nova não abre, o app avisa e mantém a anterior</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***Short hold:** when the artwork stops on screen for less than 1 second, the app says so next to the field, since there is no time to read it. It is only a warning and does not change the video*</li>\n<li>***Bottom bar:** changing an option after rendering goes back to what will be made; before, it kept saying it was done*</li>\n<li>***Artwork saved again:** PSD and JPEG files still being written wait until they are complete. If the new artwork does not open, the app says so and keeps the previous one*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 24 Dec 2026 11:16:16 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.25/rolling-creator-2026.12.25.dmg",
+    "length": 2802176,
+    "signature": "/vunQq+DrM1cjV7LxzC3Tls4rcfZxmgxtBmmR/vIuw7Hu5Xdy6uqQ8NUtlTYqSh5msnFTkntJVr3+7z0nEfGDg==",
+    "notes": "<ul>\n<li>**Várias versões**: gere a mesma arte em outros formatos e frame rates de uma vez, cada uma conferida.</li>\n<li>**Resolve**: se os créditos já estão na timeline aberta, o app pergunta se você quer atualizar o clipe no lugar. A trilha, a posição e a cor continuam.</li>\n<li>**Tempo fixo**: o app diz quanto mudar na altura da arte para fechar no tempo exato, com velocidade inteira e sem sobra.</li>\n<li>Aviso quando a arte tem várias linhas de letra pequena demais para o quadro.</li>\n</ul>\n<ul>\n<li>*__Several versions__: create the same artwork in other formats and frame rates in one go, each one checked.*</li>\n<li>*__Resolve__: if the credits are already on the open timeline, the app asks whether to update the clip in place. Its track, position and grade stay.*</li>\n<li>*__Fixed duration__: the app says how much to change the artwork&#x27;s height to fill the exact time, at a whole speed with nothing left over.*</li>\n<li>*A warning when the artwork has several lines of type too small for the frame.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Fri, 25 Dec 2026 10:43:12 +0000"
   }
 ]

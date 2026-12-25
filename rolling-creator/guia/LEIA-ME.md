@@ -84,6 +84,11 @@ Digite a duração que os créditos precisam ter (`4:00`, `00:04:00:00` ou `240s
 - **Passos alternados:** alterna dois passos (por exemplo, 6 e 7 px) para ocupar quase todo o tempo.
   Fica quase liso, mas não tão perfeito quanto uma velocidade inteira.
 
+Embaixo, o app diz quanto mudar na **altura da arte** para fechar no tempo exato com velocidade inteira, sem
+sobra (por exemplo, `+212 px`). Some ou tire esse espaço entre os blocos de texto, não só no pé da arte, e
+salve por cima: o app recarrega e confirma quando a altura fecha. Só aparece quando a mudança é de até um
+quarto da altura.
+
 ### Motion blur
 
 O interruptor **Motion blur**, na página Velocidade, vem desligado. Ligado, ele imita uma câmera de
@@ -145,6 +150,14 @@ app diz quantos, onde está o primeiro e quantos pixels ele errou, e não põe o
 Costuma levar bem menos tempo que gerar. Dá para pular (o arquivo fica) ou desligar em
 **Destino → Avançado → Conferir o arquivo**. Com motion blur, a medida é de um frame para o seguinte.
 
+### Várias versões
+
+Em **Destino → Versões**, clique em **Adicionar versão** para gerar a mesma arte em outros formatos ou frame
+rates de uma vez (por exemplo, 24 e 25 fps, ou 4K e 2K). Cada versão sai num arquivo, uma depois da outra, com a
+melhor velocidade para ela, ou com o mesmo tempo fixo. Se você escolheu uma velocidade à mão, as outras usam a
+que dá a leitura mais parecida. Movimento, paradas, pausas e motion blur são os mesmos, e a prévia mostra a
+principal. Se você cancelar no meio, as versões prontas ficam.
+
 ## No DaVinci Resolve
 
 Com **Arquivo e timeline do Resolve**, o app gera o arquivo e o coloca na timeline aberta, no ponto da
@@ -154,6 +167,11 @@ agulha, numa trilha nova chamada **Créditos**. O arquivo também entra no Media
 - **Só funciona com o DaVinci Resolve Studio** (a versão gratuita não aceita scripting externo), aberto e
   com o scripting externo ligado: **Preferências → Sistema → Geral → Scripting externo: Local**. Com a
   versão gratuita, use **Só o arquivo** e importe o .mov.
+- **Gerar de novo:** se os créditos já estão na timeline aberta, o app pergunta se você quer **atualizar o
+  clipe** no mesmo lugar (a trilha, a posição e a cor aplicada nele continuam; a duração acompanha o arquivo)
+  ou pôr numa trilha nova. Um clipe cortado à mão, numa trilha travada ou sem espaço para crescer não é
+  atualizado: os créditos entram numa trilha nova.
+- Com várias versões, só a principal vai para o Resolve.
 - **Usar a timeline do Resolve** lê o formato e o frame rate da timeline aberta. Se não baterem com os
   do app, ele avisa antes de gerar.
 
@@ -171,6 +189,9 @@ marca da Apple. O arquivo ProRes é gravado pelo FFmpeg.
 - Traços de 1 px na horizontal (serifas finas, fios) cintilam na rolagem quando o material é entrelaçado
   ou quando o filme é exibido reduzido (um DCP 4K num projetor 2K). O app avisa ao abrir a arte e diz a
   linha do primeiro; com 2 px ou mais não acontece.
+- Letra muito pequena fica difícil de ler mesmo na rolagem lenta. O app mede as linhas de texto e avisa quando
+  várias têm menos de 1,4 % da altura do quadro (cerca de 16 px em HD), com a posição da primeira. É uma
+  estimativa: logos, fontes incomuns e colunas desencontradas podem enganar a medida.
 - Fundo transparente (PNG, TIFF ou PSD) deixa os créditos sobre o vídeo; fundo de uma cor só (preto ou
   outra), sobre essa cor.
 - **Correções de última hora:** salve a arte por cima, com o mesmo nome. O app percebe, recarrega e mantém

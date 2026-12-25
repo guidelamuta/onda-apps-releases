@@ -1,5 +1,16 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- **Várias versões**: gere a mesma arte em outros formatos e frame rates de uma vez, cada uma conferida.
+- **Resolve**: se os créditos já estão na timeline aberta, o app pergunta se você quer atualizar o clipe no lugar. A trilha, a posição e a cor continuam.
+- **Tempo fixo**: o app diz quanto mudar na altura da arte para fechar no tempo exato, com velocidade inteira e sem sobra.
+- Aviso quando a arte tem várias linhas de letra pequena demais para o quadro.
+- *__Several versions__: create the same artwork in other formats and frame rates in one go, each one checked.*
+- *__Resolve__: if the credits are already on the open timeline, the app asks whether to update the clip in place. Its track, position and grade stay.*
+- *__Fixed duration__: the app says how much to change the artwork's height to fill the exact time, at a whole speed with nothing left over.*
+- *A warning when the artwork has several lines of type too small for the frame.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **Pausa curta:** quando a arte para na tela por menos de 1 segundo, o app avisa ao lado do campo, porque não dá tempo de ler. É só um aviso, não muda o vídeo
