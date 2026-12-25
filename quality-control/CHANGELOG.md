@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.24-4 — 2026-12-24
+
+- IMF com o Photon: os erros dele entram no relatório só com a mensagem, sem o texto técnico do Java, sem o caminho da pasta do Mac e sem repetição.
+- Os guias dizem qual versão do Photon usar e onde pôr os arquivos dele. O Photon e o Java são opcionais e não vêm no app.
+- Quarta versão do dia; o resto é igual à 2026.12.24-3.
+- *IMF with Photon: its errors go into the report as the message only, without Java's technical text, the Mac's folder path or repeats.*
+- *The guides say which Photon version to use and where to put its files. Photon and Java are optional and don't come with the app.*
+- *Fourth release of the day; everything else is the same as 2026.12.24-3.*
+
 ## 2026.12.24-3 — 2026-12-24
 
 - **Cor do DCP contra o master:** acusa DCP sem a conversão para XYZ, com níveis errados, com gama fora do normal ou com a cor diferente da do master
