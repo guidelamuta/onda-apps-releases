@@ -1,5 +1,25 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.25-4 — 2026-12-25
+
+- **Assinatura de KDM, CPL e PKL**: o app agora confere cada arquivo na forma de assinatura que ele declara. Quando não conhece a forma, avisa que a assinatura não foi conferida por inteiro, em vez de dizer que o conteúdo foi alterado.
+- *__KDM, CPL and PKL signature__: the app now checks each file using the form of signature it declares. When it does not know the form, it warns that the signature was not fully checked instead of saying the content was changed.*
+- Da 2026.12.25-3 / *From 2026.12.25-3*:
+- **KDM**: corrigido um alarme falso. KDMs íntegras podiam aparecer como “o conteúdo foi alterado depois de assinado (o digest não confere)”. KDMs alteradas de verdade continuam acusadas. Se uma KDM recebeu esse erro numa versão anterior, confira de novo.
+- *__KDM__: fixed a false alarm. Intact KDMs could be reported as changed after signing (digest mismatch). KDMs that were really altered are still reported. If a KDM got this error in an earlier version, check it again.*
+- Da 2026.12.25-2 / *From 2026.12.25-2*:
+- **Conferir cópia**: a pasta solta em cima de um campo entra nele, e trocar uma pasta apaga o resultado anterior.
+- *__Verify copy__: a folder dropped on a field goes into it, and changing a folder clears the previous result.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- **Conferir cópia** (⌘3): compara a pasta original com a cópia no HD de entrega, byte a byte, e grava um comprovante em PDF com o hash de cada arquivo. Só lê: nada muda nas duas pastas.
+- **O que corrigir (e como)**: quando há erro ou aviso, o relatório começa pelos problemas, do mais grave para o menos grave, com o conserto em linguagem simples.
+- **Tarjas na imagem** (informativo): mede a parte do quadro que tem imagem e compara com o nome do DCP e com o CPL.
+- **Conteúdo dos canais** (informativo): canais com o mesmo som, L e R com a fase invertida, som agudo no LFE e voz fora do canal central.
+- *__Verify copy__ (⌘3): compares the original folder with the copy on the delivery drive, byte by byte, and writes a PDF receipt with the hash of each file. It only reads: nothing changes in either folder.*
+- *__What to fix (and how)__: when there is an error or a warning, the report starts with the problems, from most to least serious, with the fix in simple language.*
+- *__Black bars in the picture__ (informative): measures the part of the frame that has picture and compares it with the DCP name and the CPL.*
+- *__Channel content__ (informative): channels with the same sound, L and R with inverted phase, high-pitched sound in the LFE and voice outside the center channel.*
+
 ## 2026.12.25-3 — 2026-12-25
 
 - **KDM**: corrigido um alarme falso. KDMs íntegras podiam aparecer como “o conteúdo foi alterado depois de assinado (o digest não confere)”. KDMs alteradas de verdade continuam acusadas. Se uma KDM recebeu esse erro numa versão anterior, confira de novo.
