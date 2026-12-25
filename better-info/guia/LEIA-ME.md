@@ -10,8 +10,8 @@ exato (23,976 = 24000/1001), varredura, amostragem, cor (Rec.709, Rec.2020 PQ…
 o mapa de áudio canal por canal e as legendas. Embaixo de tudo continua o MediaInfo completo, campo por
 campo, e o texto clássico para copiar.
 
-Ele também lê vários arquivos de uma vez numa tabela, compara arquivos lado a lado, mede o
-loudness (EBU R128) e salva a ficha em PDF, HTML, CSV, JSON ou texto.
+Ele também lê vários arquivos de uma vez numa tabela, trata uma sequência de imagens (DPX, EXR, TIFF…) como um
+item só, compara arquivos lado a lado, mede o loudness (EBU R128), calcula checksum e salva a ficha em PDF, HTML, CSV, JSON ou texto.
 
 ---
 
@@ -75,6 +75,19 @@ barra lateral (⌘1 a ⌘4), na ordem do trabalho:
 
 **Salvar relatório…** (⌘↩), no canto de baixo, salva o PDF de qualquer página.
 
+## Sequências de imagens
+
+Uma pasta com quadros numerados (DPX, EXR, TIFF, JPEG 2000, PNG ou JPEG) entra como **uma linha só**, com o nome
+`cena_[0086400-0086423].dpx`: tamanho e duração da sequência inteira, e um aviso com os números que **faltam** no meio e
+com os quadros vazios (0 bytes). Bastam 5 imagens numeradas (12 em PNG e JPEG, para não confundir com fotos). Uma imagem
+aberta sozinha continua sendo uma imagem.
+
+- **Frame rate:** se os arquivos informam, vale o deles. Se não, escolha na Ficha (ou no botão direito da lista, para
+  várias de uma vez); a última escolha vale para as próximas. A duração conta só os quadros que existem.
+- **Timecode:** aparece quando está gravado nos quadros DPX ou EXR.
+- **Separar as imagens**, na Ficha, põe cada imagem numa linha, para quando não são quadros de um filme.
+- A Árvore e o Texto mostram o primeiro quadro.
+
 ## Botão direito no Finder
 
 Com o app em **Applications**, clique com o botão direito num vídeo (ou numa pasta) no Finder e escolha
@@ -95,14 +108,24 @@ mostra, em timecode do próprio arquivo:
 - **Imagem entra** e **Imagem sai**: o primeiro e o último quadro com imagem (depois do preto da cabeça e
   antes do preto do rabo);
 - **Preto no meio**: quadros pretos dentro do programa, a partir de 1 quadro (⚠︎);
-- **Silêncio**: trechos com todas as faixas abaixo de −60 dBFS por meio segundo ou mais.
+- **Silêncio**: trechos com todas as faixas abaixo de −60 dBFS por meio segundo ou mais;
+- **Área útil**: o tamanho da imagem sem as barras pretas, como “1920 × 804 · 2,39:1”, e a largura de cada barra. Se o
+  filme muda de formato no meio, mostra também o outro tamanho.
 
 O resultado entra no relatório (PDF, HTML, JSON) e pode virar coluna da tabela e do CSV.
+
+## Checksum
+
+**Calcular checksum** (⇧⌘K, ou **Calcular** no cartão Checksum) lê o arquivo inteiro e dá o **MD5** e o **SHA-256**: duas
+cópias idênticas têm os mesmos códigos. Em **Comparar**, o botão **Calcular checksum** diz se o conteúdo dos arquivos é
+idêntico. Os códigos entram no relatório e podem ser colunas da tabela e do CSV. Numa sequência de imagens, valem para
+todos os quadros juntos, em ordem. Em DCP e IMF, abra os arquivos MXF do pacote.
 
 ## Medições guardadas
 
 O loudness e o preto e silêncio ficam guardados: ao abrir o mesmo arquivo de novo, o resultado já aparece, com
 a data da medição. Mudar o arquivo de pasta não perde nada; se ele for salvo de novo ou renomeado, é preciso medir outra vez.
+O checksum também fica guardado, mas só para o arquivo naquele lugar: uma cópia em outra pasta ou disco é sempre lida.
 
 ## Pelo Terminal
 

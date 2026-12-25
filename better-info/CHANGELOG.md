@@ -1,5 +1,16 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- **Sequência de imagens** (DPX, EXR, TIFF, JPEG 2000, PNG, JPEG): a pasta de quadros numerados vira uma linha só, com o tamanho e a duração da sequência inteira. Avisa quais quadros faltam e quais estão vazios; o frame rate pode ser escolhido quando os arquivos não informam.
+- **Checksum**: MD5 e SHA-256 na Ficha, na tabela, no CSV e no relatório. Em **Comparar**, diz se o conteúdo dos arquivos é idêntico.
+- **Área útil** em Preto e silêncio: o tamanho da imagem sem as barras pretas (“1920 × 804 · 2,39:1”), a largura de cada barra e se o filme muda de formato no meio.
+- Abrir pastas grandes não prende mais a janela.
+- *__Image sequences__ (DPX, EXR, TIFF, JPEG 2000, PNG, JPEG): a folder of numbered frames becomes a single row, with the size and duration of the whole sequence. It warns which frames are missing or empty; the frame rate can be chosen when the files don't tell it.*
+- *__Checksum__: MD5 and SHA-256 on the Sheet, in the table, the CSV and the report. __Compare__ tells whether the files' content is identical.*
+- *__Picture area__ in Black and silence: the size of the picture without the black bars (“1920 × 804 · 2.39:1”), the width of each bar and whether the film changes format midway.*
+- *Opening large folders no longer blocks the window.*
+
 ## 2026.12.25 — 2026-12-25
 
 - DCP: some o falso aviso de áudio atrasado que aparecia quando a imagem e o som tinham timecodes internos diferentes. O sincronismo vem da CPL.

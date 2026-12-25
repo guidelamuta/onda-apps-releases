@@ -4,25 +4,27 @@
     <title>BetterInfo</title>
     <language>pt-BR</language>
     <item>
-      <title>BetterInfo 2026.12.25</title>
-      <pubDate>Fri, 25 Dec 2026 05:18:55 +0000</pubDate>
-      <sparkle:version>2026.12.25</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
+      <title>BetterInfo 2026.12.25-2</title>
+      <pubDate>Fri, 25 Dec 2026 13:13:14 +0000</pubDate>
+      <sparkle:version>2026.12.25.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>DCP: some o falso aviso de áudio atrasado que aparecia quando a imagem e o som tinham timecodes internos diferentes. O sincronismo vem da CPL.</li>
-<li>DCP: os canais de audiodescrição (VI-N) e de som para deficientes auditivos (HI) aparecem com nome, não mais com um código.</li>
-<li>DCP: closed caption aparece com esse nome, com o idioma e sem o código SMPTE.</li>
-<li>Ficha: áudio com mais de 8 canais cabe no cartão, em linhas de 8; antes o cartão saía da janela.</li>
+<li>**Sequência de imagens** (DPX, EXR, TIFF, JPEG 2000, PNG, JPEG): a pasta de quadros numerados vira uma linha só, com o tamanho e a duração da sequência inteira. Avisa quais quadros faltam e quais estão vazios; o frame rate pode ser escolhido quando os arquivos não informam.</li>
+<li>**Checksum**: MD5 e SHA-256 na Ficha, na tabela, no CSV e no relatório. Em **Comparar**, diz se o conteúdo dos arquivos é idêntico.</li>
+<li>**Área útil** em Preto e silêncio: o tamanho da imagem sem as barras pretas (“1920 × 804 · 2,39:1”), a largura de cada barra e se o filme muda de formato no meio.</li>
+<li>Abrir pastas grandes não prende mais a janela.</li>
 </ul>
-<p>*- DCP: no more false warning of delayed audio when picture and sound carried different internal timecodes. Sync comes from the CPL.*</p>
-<p>*- DCP: the visually impaired narration (VI-N) and hearing impaired (HI) channels are shown by name, no longer as a code.*</p>
-<p>*- DCP: closed captions are shown under that name, with their language and without the SMPTE code.*</p>
-<p>*- Sheet: audio with more than 8 channels fits its card, in rows of 8; before, the card ran out of the window.*</p>
+<ul>
+<li>*__Image sequences__ (DPX, EXR, TIFF, JPEG 2000, PNG, JPEG): a folder of numbered frames becomes a single row, with the size and duration of the whole sequence. It warns which frames are missing or empty; the frame rate can be chosen when the files don&#x27;t tell it.*</li>
+<li>*__Checksum__: MD5 and SHA-256 on the Sheet, in the table, the CSV and the report. __Compare__ tells whether the files&#x27; content is identical.*</li>
+<li>*__Picture area__ in Black and silence: the size of the picture without the black bars (“1920 × 804 · 2.39:1”), the width of each bar and whether the film changes format midway.*</li>
+<li>*Opening large folders no longer blocks the window.*</li>
+</ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.25/better-info-2026.12.25.dmg" length="7252327" type="application/octet-stream"
-                 sparkle:edSignature="J+/pVxtGzOKWX7xMT7vBjoVjTiSGEKKMHtw24ozVbbjIIq9qzgjSG14eUyu3SJ7+4X+pNfWyzxiVvBK+G2goCg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.25-2/better-info-2026.12.25-2.dmg" length="7368629" type="application/octet-stream"
+                 sparkle:edSignature="VtmoXspjGFfFn7N6IzrPtGksTFGU5PHTvuz48hnlnDNcwXxQfI57flS3R55K8ARI4vGWE78YtBBC0d5AgXUECg=="/>
     </item>
   </channel>
 </rss>

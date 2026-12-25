@@ -10,8 +10,8 @@ frame rate (23.976 = 24000/1001), scan, sampling, colour (Rec.709, Rec.2020 PQ�
 the audio map channel by channel, and the subtitles. Underneath it all, the complete MediaInfo is still
 there, field by field, along with the classic text to copy.
 
-It also reads many files at once into a table, compares files side by side, measures
-loudness (EBU R128) and saves the report as PDF, HTML, CSV, JSON or text.
+It also reads many files at once into a table, treats an image sequence (DPX, EXR, TIFF…) as one item, compares files
+side by side, measures loudness (EBU R128), calculates checksums and saves the report as PDF, HTML, CSV, JSON or text.
 
 ---
 
@@ -73,6 +73,19 @@ in work order:
 
 **Save report…** (⌘↩), at the bottom, saves the PDF from any page.
 
+## Image sequences
+
+A folder of numbered frames (DPX, EXR, TIFF, JPEG 2000, PNG or JPEG) comes in as **a single row**, named
+`scene_[0086400-0086423].dpx`: size and duration of the whole sequence, and a warning with the numbers **missing** in the
+middle and with empty frames (0 bytes). Five numbered images are enough (12 for PNG and JPEG, so photos are not mistaken
+for one). An image opened alone is still an image.
+
+- **Frame rate:** when the files tell it, theirs is used. When they don't, choose it on the Sheet (or by right-clicking
+  the list, for several at once); the last choice is used for the next ones. The duration counts only the frames that exist.
+- **Timecode:** shown when it is written in the DPX or EXR frames.
+- **Separate the images**, on the Sheet, puts each image on its own row, for when they are not frames of a film.
+- Tree and Text show the first frame.
+
 ## Right-click in Finder
 
 With the app in **Applications**, right-click a video (or a folder) in Finder and choose **Quick Actions →
@@ -94,14 +107,24 @@ and shows, in the file's own timecode:
 - **Picture in** and **Picture out**: the first and last frame with picture (after the black at the head and
   before the black at the tail);
 - **Black inside**: black frames inside the programme, from 1 frame (⚠︎);
-- **Silence**: stretches with every track below −60 dBFS for half a second or more.
+- **Silence**: stretches with every track below −60 dBFS for half a second or more;
+- **Picture area**: the size of the picture without the black bars, like “1920 × 804 · 2.39:1”, and the width of each
+  bar. If the film changes format midway, the other size is shown too.
 
 The result goes into the report (PDF, HTML, JSON) and can be a column of the table and the CSV.
+
+## Checksum
+
+**Calculate checksum** (⇧⌘K, or **Calculate** on the Checksum card) reads the whole file and gives its **MD5** and
+**SHA-256**: two identical copies have the same codes. In **Compare**, the **Calculate checksum** button tells whether the
+files' content is identical. The codes go into the report and can be columns of the table and the CSV. For an image
+sequence they cover all the frames together, in order. For DCP and IMF, open the package's MXF files.
 
 ## Saved measurements
 
 Loudness and black and silence are kept: open the same file again and the result is already there, with the date
 it was measured. Moving the file to another folder loses nothing; if it is saved again or renamed, measure it once more.
+The checksum is kept too, but only for the file in that place: a copy in another folder or disk is always read.
 
 ## From Terminal
 
