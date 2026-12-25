@@ -65,7 +65,7 @@ Importa o XML gerado no projeto aberto do DaVinci Resolve, já com as configura�
 - **Projeto em outro FPS:** o Resolve não deixa mudar o FPS de um projeto com timelines, e a montagem sairia errada. O app pergunta se pode criar um projeto novo com o nome da timeline (salva o atual antes).
 - **Mídia sem acesso:** o Resolve descarta, na importação por script, os clipes cuja mídia não existe (eles não ficam offline). Por isso o app lista as mídias que faltam e pergunta antes:
   - **Procurar numa pasta…** procura os arquivos pelo nome, nas subpastas também. Com dois de mesmo nome (o C0001.MP4 de cada cartão), fica o que está nas mesmas pastas de cima que o original (cartão, rolo). Duas cópias iguais do mesmo arquivo (mesmo tamanho e conteúdo) valem qualquer uma; arquivos diferentes sem como saber qual é o certo não são religados, e o registro avisa. O XML gerado não muda: o Resolve recebe uma cópia com os caminhos achados.
-  - Projeto juntado pelo **Project Manager** do Premiere: as cópias recortadas ganham outro nome (`X.mov.mov`, `X.mov_001.mov`) e outro TC, e a busca pelo nome não as acha (o registro avisa quando acha só essas cópias). Converta de novo com a **Pasta das brutas** apontando para a pasta do collect: ela liga cada clipe à cópia certa pelo TC.
+  - Projeto juntado pelo **Project Manager** do Premiere: as cópias recortadas ganham outro nome (`X.mov.mov`, `X.mov_001.mov`) e outro TC, e a busca pelo nome não as acha. Quando a busca só encontra essas cópias, o app oferece **Converter de novo e abrir**: põe a pasta como **Pasta das brutas**, converte de novo (ela liga cada clipe à cópia certa pelo TC) e abre no Resolve.
   - **Importar sem eles:** esses clipes ficam de fora, e o registro diz quais.
 - **Renderizando:** se o Resolve estiver renderizando, o app não mexe em nada e pede para tentar depois.
 - **Projeto nunca salvo** (o “Untitled Project” do Resolve recém-aberto): o app importa, mas não salva (o Resolve pediria um nome numa janela); o registro lembra de salvar.
@@ -73,11 +73,12 @@ Importa o XML gerado no projeto aberto do DaVinci Resolve, já com as configura�
 Depois de importar, o app ainda:
 
 - **Liga o flip e o frame blending** nos clipes que pedem (o XML não leva o flip). Isso vale também para o flip que a conferência achou no export.
+- **Troca as transições que o XML não leva:** Push, Slide (e Split) e Morph Cut vão no XML como Cross Dissolve e, depois de importar, viram Push, Slide, Split e Smooth Cut do Resolve, com a mesma duração e o mesmo lugar em relação ao corte. A direção é a padrão do Resolve: confira no Inspector. O Zoom não tem equivalente no Resolve e continua como Cross Dissolve.
 - **Põe marcadores coloridos** na timeline:
   - **vermelho:** a imagem não bate com o export;
   - **amarelo:** item para conferir;
   - **roxo:** título ou gerador;
-  - **ciano:** transição aproximada (Push, Slide, Zoom e Morph Cut viram Cross Dissolve).
+  - **ciano:** transição aproximada (Zoom e outras sem equivalente viram Cross Dissolve; Push, Slide e Morph Cut só quando o Resolve não aceitou a troca).
   
   Um marcador da montagem original não é trocado: o novo vai para o quadro seguinte.
 - **Põe Pixel Aspect Ratio 1.33** nas mídias HDV 24p (.m2t), que o Resolve lê como 1.778 (imagem achatada).
@@ -272,7 +273,7 @@ Tudo abaixo foi conferido no Resolve 21.1, quadro a quadro, com mídia de teste 
 | Clipe do Premiere em reverso: os ticks vêm contados a partir do fim da mídia. | A origem começa em duração − 1 − ticks e desce. Conferido contra o export do Premiere. |
 | Sequência aninhada usada em mais de um lugar: o XML repete a mesma sequência, e o reenquadramento e as correções do Premiere eram aplicados uma vez por uso (escala × 4 em vez de × 2 ao ir para UHD). | Cada sequência aninhada é ajustada uma vez só. |
 | Mídia coletada pelo Project Manager do Premiere (“Collect Files”/“Consolidate”): cópias aparadas com nomes `nome.mov.mov`, `nome.mov_001.mov`…, cada uma com o seu timecode. Nem o XML nem o .drt acham. | Com a Pasta das brutas apontada para a pasta coletada, cada clipe vai para a cópia que cobre o seu trecho pelo timecode, e a origem é recalculada (num caso real, 178 clipes online no Resolve). |
-| HDV 24p (.m2t, pulldown 2:3 em 60i): o Resolve lê a 29,97, conta 2 quadros a mais no início, mostra o TC como 00:00:00:00 e lê o pixel aspect como 1.778 (imagem achatada a 75%). | A origem vai +2 e o TC é ajustado; o relatório pede para pôr Pixel Aspect Ratio = 1.33 nessas mídias (Clip Attributes), que o XML não leva. Conferido contra o export: quadro exato, correlação 0,999–1,0. |
+| HDV 24p (.m2t, pulldown 2:3 em 60i): o Resolve lê a 29,97, conta 2 quadros a mais no início, mostra o TC como 00:00:00:00 e lê o pixel aspect como 1.778 (imagem achatada a 75%). | A origem vai +2 e o TC é ajustado. O XML não leva o Pixel Aspect Ratio: o **Abrir no Resolve** põe 1.33 nessas mídias sozinho; importando o XML à mão, ponha em Clip Attributes (o relatório lembra). Conferido contra o export: quadro exato, correlação 0,999–1,0. |
 | Escala não uniforme do Premiere (Scale Width ≠ Height) vem como o efeito “Distort” (aspect) e era ignorada; HDV tratado como pixel quadrado e esticado à mão (133,33% × 100%) saía com zoom de 33%. | O aspect vira escala não uniforme; quando a proporção da escala é o pixel aspect da mídia, ela volta a 100% × 100%. |
 
 Já chegam certos: velocidade constante, rampa, reverso, congelado, keyframes de escala e posição, posição, rotação, âncora, crop, opacidade e dissolves.
@@ -287,7 +288,7 @@ Já chegam certos: velocidade constante, rampa, reverso, congelado, keyframes de
 - **Final Cut**: multicam usa o ângulo ativo, e compound clips vão como sequência aninhada.
 - **Vídeo de iPhone**: a origem é corrigida com um deslocamento por clipe. Num clipe muito longo de taxa variável, o meio e a ponta podem diferir 1 quadro entre si; a conferência com o export aponta se sobrar algum.
 - **Posição do Premiere com mídia de outra resolução**: a conversão pelo tamanho da mídia foi medida num clipe encaixado (Scale to Frame Size). Clipe em pixel nativo com posição ainda não foi conferido; a conferência com o export mostra se bate.
-- **Rampas suaves (bezier)** são amostradas quadro a quadro. A curva fica igual, mas o Resolve mostra muitos pontos.
+- **Rampas suaves (bezier)** são amostradas quadro a quadro. A curva fica igual, mas o Resolve mostra muitos pontos. Tirar pontos não vale: o Resolve escolhe o quadro da mídia por centésimos de quadro, e uma curva com menos pontos (a menos de 1/20 de quadro da original) já mostrou outro quadro num caso de teste.
 
 Para calibrar o que ainda é aproximado, o mais útil é exportar uma sequência curta de teste em cada programa e comparar com o original:
 - **Premiere:** uma rampa com bezier, um "Scale to Frame Size", um flip, um Dip to White e um Morph Cut.

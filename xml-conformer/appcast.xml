@@ -4,25 +4,23 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 2026.12.24-2</title>
-      <pubDate>Thu, 24 Dec 2026 11:16:31 +0000</pubDate>
-      <sparkle:version>2026.12.24.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.24-2</sparkle:shortVersionString>
+      <title>XML Conformer 2026.12.25</title>
+      <pubDate>Fri, 25 Dec 2026 10:45:09 +0000</pubDate>
+      <sparkle:version>2026.12.25</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Procurar numa pasta:** duas cópias iguais do mesmo arquivo não contam mais como dúvida; o app usa uma delas</li>
-<li>**Cópias do Project Manager do Premiere:** quando só elas existem na pasta, o registro explica como converter de novo com a Pasta das brutas, que escolhe a cópia certa pelo timecode</li>
-<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>
+<li>**Abrir no Resolve**: Push, Slide, Split e Morph Cut, que o XML só leva como Cross Dissolve, viram a transição equivalente do Resolve depois de importar. Se o Resolve recusar, fica o Cross Dissolve com um marcador ciano.</li>
+<li>**Projetos do Project Manager**: quando as mídias que faltam só existem como cópias recortadas, o app oferece converter de novo com a pasta certa e abrir no Resolve.</li>
 </ul>
 <ul>
-<li>***Search a Folder:** two identical copies of the same file no longer count as a doubt; the app uses one of them*</li>
-<li>***Copies made by Premiere&#x27;s Project Manager:** when only those exist in the folder, the log explains how to convert again with the Originals folder, which picks the right copy by timecode*</li>
-<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>
+<li>*__Open in Resolve__: Push, Slide, Split and Morph Cut, which the XML only carries as Cross Dissolve, become Resolve&#x27;s matching transition after the import. If Resolve refuses, the Cross Dissolve stays with a cyan marker.*</li>
+<li>*__Project Manager projects__: when the missing media only exists as trimmed copies, the app offers to convert again with the right folder and open it in Resolve.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.24-2/xml-conformer-2026.12.24-2.dmg" length="17804499" type="application/octet-stream"
-                 sparkle:edSignature="6EI4avxtPrDqOUbQk/+OA6s7sErE5lLQicQwtq4/9at6AnfiY2mhsTBYr1hzloTUBs7sMss6iBMiRA1w9Y9jDA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.25/xml-conformer-2026.12.25.dmg" length="17809542" type="application/octet-stream"
+                 sparkle:edSignature="nG1ME3ISUAFcFcmNjfGrhxVEhHoaLbMaxPfGobhH23d4jaYcgqLQtwynGLCA9VAFYZsCYKDT9AfsQ2zmkj4kAw=="/>
     </item>
   </channel>
 </rss>

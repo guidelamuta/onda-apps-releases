@@ -1,5 +1,12 @@
 # XML Conformer — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- **Abrir no Resolve**: Push, Slide, Split e Morph Cut, que o XML só leva como Cross Dissolve, viram a transição equivalente do Resolve depois de importar. Se o Resolve recusar, fica o Cross Dissolve com um marcador ciano.
+- **Projetos do Project Manager**: quando as mídias que faltam só existem como cópias recortadas, o app oferece converter de novo com a pasta certa e abrir no Resolve.
+- *__Open in Resolve__: Push, Slide, Split and Morph Cut, which the XML only carries as Cross Dissolve, become Resolve's matching transition after the import. If Resolve refuses, the Cross Dissolve stays with a cyan marker.*
+- *__Project Manager projects__: when the missing media only exists as trimmed copies, the app offers to convert again with the right folder and open it in Resolve.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **Procurar numa pasta:** duas cópias iguais do mesmo arquivo não contam mais como dúvida; o app usa uma delas

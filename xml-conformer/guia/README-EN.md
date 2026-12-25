@@ -67,7 +67,7 @@ Imports the generated XML into the open DaVinci Resolve project with the right s
 - **Project at another FPS:** Resolve can't change the FPS of a project that has timelines, and the edit would come out wrong. The app asks to create a new project named after the timeline (saving the current one first).
 - **Media not reachable:** when importing by script, Resolve drops clips whose media doesn't exist (they don't come in offline). So the app lists the missing media and asks first:
   - **Search a Folder…** looks for the files by name, in subfolders too. With two of the same name (the C0001.MP4 on every card), it keeps the one in the same parent folders as the original (card, reel). Two identical copies of the same file (same size and content) are both fine; different files with no way to tell which is right are not relinked, and the log says so. The generated XML doesn't change: Resolve gets a copy with the paths found.
-  - Project gathered by Premiere's **Project Manager**: the trimmed copies get another name (`X.mov.mov`, `X.mov_001.mov`) and another TC, and a search by name can't find them (the log says so when it finds only those copies). Convert again with the **Originals folder** pointing to the collect folder: it links each clip to the right copy by TC.
+  - Project gathered by Premiere's **Project Manager**: the trimmed copies get another name (`X.mov.mov`, `X.mov_001.mov`) and another TC, and a search by name can't find them. When the search finds only those copies, the app offers **Convert again and open**: it sets the folder as the **Originals folder**, converts again (linking each clip to the right copy by TC) and opens it in Resolve.
   - **Import without them:** those clips are left out, and the log names them.
 - **Rendering:** if Resolve is rendering, the app touches nothing and asks you to try later.
 - **Project never saved** (the “Untitled Project” of a freshly opened Resolve): the app imports but doesn't save (Resolve would ask for a name in a window); the log reminds you to save.
@@ -79,9 +79,10 @@ After importing, the app also:
   - **red:** the image doesn't match the export;
   - **yellow:** item to check;
   - **purple:** title or generator;
-  - **cyan:** approximated transition (Push, Slide, Zoom and Morph Cut become Cross Dissolve).
+  - **cyan:** approximated transition (Zoom and others with no equivalent become Cross Dissolve; Push, Slide and Morph Cut only when Resolve refused the swap).
   
   A marker from the original edit is not replaced: the new one goes on the next frame.
+- **Swaps the transitions the XML can't carry:** Push, Slide (and Split) and Morph Cut go in the XML as Cross Dissolve and, after the import, become Resolve's Push, Slide, Split and Smooth Cut, with the same duration and the same place relative to the cut. The direction is Resolve's default: check it in the Inspector. Zoom has no Resolve equivalent and stays a Cross Dissolve.
 - **Sets Pixel Aspect Ratio 1.33** on HDV 24p media (.m2t), which Resolve reads as 1.778 (squashed image).
 - **Checks the source** of each clip in Resolve. A clip that came in at the wrong frame gets a red marker. Media that Resolve reads at another FPS (HDV 24p comes in at 29.97) is left out of this check.
 
@@ -152,7 +153,7 @@ Checked in Resolve frame by frame with test media that has the frame number in t
 - **Titles, graphics and effects** (Essential Graphics, Lumetri, plug-ins) do not carry over: each one becomes a marker and a report line.
 - **Avid:** FrameFlex/Reformat and Resize/PIP/3D Warp are converted approximately; the blanking mask and SubCap subtitles come in as warnings.
 - **Final Cut:** multicam uses the active angle; compound clips go as nested sequences.
-- **Smooth (bezier) ramps** are sampled frame by frame.
+- **Smooth (bezier) ramps** are sampled frame by frame. The curve is the same, but Resolve shows many points. Removing points isn't worth it: Resolve picks the media frame by hundredths of a frame, and a curve with fewer points (within 1/20 of a frame of the original) already showed another frame in a test.
 
 ## Command line
 
