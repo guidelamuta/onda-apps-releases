@@ -1,13 +1,13 @@
 [
   {
     "name": "BetterInfo",
-    "version": "2026.12.24.2",
-    "short": "2026.12.24-2",
+    "version": "2026.12.25",
+    "short": "2026.12.25",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.24-2/better-info-2026.12.24-2.dmg",
-    "length": 7250032,
-    "signature": "osQShWEGIU+LluIv5/hE8U/PVrY6tYUsy0gAhh50ROAGkwnGVSINp5JlG2CCjwwwyoVUmhbxQVMsbXJo/YjHDw==",
-    "notes": "<ul>\n<li>**DCP e IMF com vários rolos:** aparecem como um programa só, com a duração certa. Antes cada rolo virava outro vídeo, e a duração era a do rolo mais longo</li>\n<li>**Ficha:** diz quantos rolos ou segmentos há e avisa se eles não forem iguais entre si</li>\n<li>**Tabela:** ⇧ + clique parte sempre da última linha clicada, como no Finder</li>\n<li>Esta é a **2026.12.24-2**, a segunda de 24 de dezembro de 2026.</li>\n</ul>\n<ul>\n<li>***DCPs and IMFs with several reels:** they show as one programme, with the right length. Before, each reel became another video, and the length was that of the longest reel*</li>\n<li>***Sheet:** says how many reels or segments there are and warns when they are not all alike*</li>\n<li>***Table:** ⇧-click always starts from the last row clicked, as in Finder*</li>\n<li>*This is **2026.12.24-2**, the second one from December 24, 2026.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Thu, 24 Dec 2026 11:17:59 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.25/better-info-2026.12.25.dmg",
+    "length": 7252327,
+    "signature": "J+/pVxtGzOKWX7xMT7vBjoVjTiSGEKKMHtw24ozVbbjIIq9qzgjSG14eUyu3SJ7+4X+pNfWyzxiVvBK+G2goCg==",
+    "notes": "<ul>\n<li>DCP: some o falso aviso de áudio atrasado que aparecia quando a imagem e o som tinham timecodes internos diferentes. O sincronismo vem da CPL.</li>\n<li>DCP: os canais de audiodescrição (VI-N) e de som para deficientes auditivos (HI) aparecem com nome, não mais com um código.</li>\n<li>DCP: closed caption aparece com esse nome, com o idioma e sem o código SMPTE.</li>\n<li>Ficha: áudio com mais de 8 canais cabe no cartão, em linhas de 8; antes o cartão saía da janela.</li>\n</ul>\n<p>*- DCP: no more false warning of delayed audio when picture and sound carried different internal timecodes. Sync comes from the CPL.*</p>\n<p>*- DCP: the visually impaired narration (VI-N) and hearing impaired (HI) channels are shown by name, no longer as a code.*</p>\n<p>*- DCP: closed captions are shown under that name, with their language and without the SMPTE code.*</p>\n<p>*- Sheet: audio with more than 8 channels fits its card, in rows of 8; before, the card ran out of the window.*</p>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Fri, 25 Dec 2026 05:18:55 +0000"
   }
 ]

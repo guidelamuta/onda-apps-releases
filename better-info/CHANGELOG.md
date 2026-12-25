@@ -1,5 +1,16 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- DCP: some o falso aviso de áudio atrasado que aparecia quando a imagem e o som tinham timecodes internos diferentes. O sincronismo vem da CPL.
+- DCP: os canais de audiodescrição (VI-N) e de som para deficientes auditivos (HI) aparecem com nome, não mais com um código.
+- DCP: closed caption aparece com esse nome, com o idioma e sem o código SMPTE.
+- Ficha: áudio com mais de 8 canais cabe no cartão, em linhas de 8; antes o cartão saía da janela.
+- - DCP: no more false warning of delayed audio when picture and sound carried different internal timecodes. Sync comes from the CPL.*
+- - DCP: the visually impaired narration (VI-N) and hearing impaired (HI) channels are shown by name, no longer as a code.*
+- - DCP: closed captions are shown under that name, with their language and without the SMPTE code.*
+- - Sheet: audio with more than 8 channels fits its card, in rows of 8; before, the card ran out of the window.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - **DCP e IMF com vários rolos:** aparecem como um programa só, com a duração certa. Antes cada rolo virava outro vídeo, e a duração era a do rolo mais longo
