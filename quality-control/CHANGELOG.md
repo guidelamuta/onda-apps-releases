@@ -1,5 +1,16 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- **Loudness do Atmos**: o app mede o ADM (WAV) num render 5.1 aproximado, com margem de ±1 LU. É uma estimativa e nunca vira Erro: confirme no Dolby Atmos Renderer.
+- **PSE**: agora pega vermelho saturado escuro piscando.
+- **Ampliação**: acha mais masters ampliados de uma resolução menor.
+- Correção: a leitura de texto na imagem e o player usam muito menos memória em filmes longos.
+- *__Atmos loudness__: the app measures the ADM (WAV) on an approximate 5.1 render, with a ±1 LU margin. It is an estimate and never an Error: confirm it in the Dolby Atmos Renderer.*
+- *__PSE__: now catches flashing dark saturated red.*
+- *__Upscaling__: finds more masters upscaled from a lower resolution.*
+- *Fix: on-screen text reading and the player use much less memory on long films.*
+
 ## 2026.12.24-4 — 2026-12-24
 
 - IMF com o Photon: os erros dele entram no relatório só com a mensagem, sem o texto técnico do Java, sem o caminho da pasta do Mac e sem repetição.

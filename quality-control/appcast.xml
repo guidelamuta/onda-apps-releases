@@ -4,25 +4,27 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.24-4</title>
-      <pubDate>Fri, 25 Dec 2026 01:48:45 +0000</pubDate>
-      <sparkle:version>2026.12.24.4</sparkle:version>
-      <sparkle:shortVersionString>2026.12.24-4</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.25</title>
+      <pubDate>Fri, 25 Dec 2026 10:54:30 +0000</pubDate>
+      <sparkle:version>2026.12.25</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>IMF com o Photon: os erros dele entram no relatório só com a mensagem, sem o texto técnico do Java, sem o caminho da pasta do Mac e sem repetição.</li>
-<li>Os guias dizem qual versão do Photon usar e onde pôr os arquivos dele. O Photon e o Java são opcionais e não vêm no app.</li>
-<li>Quarta versão do dia; o resto é igual à 2026.12.24-3.</li>
+<li>**Loudness do Atmos**: o app mede o ADM (WAV) num render 5.1 aproximado, com margem de ±1 LU. É uma estimativa e nunca vira Erro: confirme no Dolby Atmos Renderer.</li>
+<li>**PSE**: agora pega vermelho saturado escuro piscando.</li>
+<li>**Ampliação**: acha mais masters ampliados de uma resolução menor.</li>
+<li>Correção: a leitura de texto na imagem e o player usam muito menos memória em filmes longos.</li>
 </ul>
 <ul>
-<li>*IMF with Photon: its errors go into the report as the message only, without Java&#x27;s technical text, the Mac&#x27;s folder path or repeats.*</li>
-<li>*The guides say which Photon version to use and where to put its files. Photon and Java are optional and don&#x27;t come with the app.*</li>
-<li>*Fourth release of the day; everything else is the same as 2026.12.24-3.*</li>
+<li>*__Atmos loudness__: the app measures the ADM (WAV) on an approximate 5.1 render, with a ±1 LU margin. It is an estimate and never an Error: confirm it in the Dolby Atmos Renderer.*</li>
+<li>*__PSE__: now catches flashing dark saturated red.*</li>
+<li>*__Upscaling__: finds more masters upscaled from a lower resolution.*</li>
+<li>*Fix: on-screen text reading and the player use much less memory on long films.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.24-4/quality-control-2026.12.24-4.dmg" length="20385055" type="application/octet-stream"
-                 sparkle:edSignature="a9EN3wm2Xsi8/UB2f49tAf7x5fVPk6eIGmRVF4xTvx4HhewEhL7tGPAAZs4EzvhRFh0QwsuCLgAvV+2XH2fuBA=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.25/quality-control-2026.12.25.dmg" length="20420269" type="application/octet-stream"
+                 sparkle:edSignature="xbjybjeFmc60Qt2ZyyDpPTvteQUBkep2qFOOYluwfF2s3u8iSXw3yLpI6ANt5vQBfYyidGzDWC+GG34b/2XNAQ=="/>
     </item>
   </channel>
 </rss>
