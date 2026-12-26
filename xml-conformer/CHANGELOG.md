@@ -1,5 +1,29 @@
 # XML Conformer — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- Dois arquivos ou sequências com o mesmo nome não se sobrescrevem mais: o segundo sai como “nome 2”. O arquivo original nunca é regravado.
+- **Final Cut**: clipes sincronizados entram só no trecho usado; multicam com vários clipes, som de outro ângulo e áudio destacado saem certos. O que não dá para converter aparece no relatório, em vez de sumir.
+- **AAF**: clipes de mesmo nome em cartões diferentes não se misturam, e o som medido em amostras sai na posição certa.
+- Timecode drop frame certo em EDL, .drt, projeto do Premiere e brutas.
+- Velocidade em sequência aninhada agora gera aviso para refazer no Resolve.
+- “Converter de novo e abrir” não muda mais a sua Pasta das brutas, e as predefinições não se perdem se o arquivo de preferências faltar.
+- Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.
+- Cancelar ou fechar o app encerra todos os programas auxiliares, e trabalhos longos usam menos memória.
+- *Two files or sequences with the same name no longer overwrite each other: the second is saved as “name 2”. The original file is never overwritten.*
+- *__Final Cut__: synchronized clips bring in only the part used; multicams spanning several clips, sound from another angle and detached audio come out right. Items that can't be converted are listed in the report instead of disappearing.*
+- *__AAF__: clips with the same name on different cards are no longer mixed up, and sound measured in samples lands in the right place.*
+- *Correct drop-frame timecode in EDL, .drt, Premiere projects and camera originals.*
+- *Speed changes on nested sequences now give a warning to redo them in Resolve.*
+- *“Convert again and open” no longer changes your Originals folder, and presets are kept if the preferences file is missing.*
+- *Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*
+- *Cancelling or closing the app stops all helper programs, and long jobs use less memory.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- **Abrir no Resolve**: Push, Slide, Split e Morph Cut, que o XML só leva como Cross Dissolve, viram a transição equivalente do Resolve depois de importar. Se o Resolve recusar, fica o Cross Dissolve com um marcador ciano.
+- **Projetos do Project Manager**: quando as mídias que faltam só existem como cópias recortadas, o app oferece converter de novo com a pasta certa e abrir no Resolve.
+- *__Open in Resolve__: Push, Slide, Split and Morph Cut, which the XML only carries as Cross Dissolve, become Resolve's matching transition after the import. If Resolve refuses, the Cross Dissolve stays with a cyan marker.*
+- *__Project Manager projects__: when the missing media only exists as trimmed copies, the app offers to convert again with the right folder and open it in Resolve.*
+
 ## 2026.12.25 — 2026-12-25
 
 - **Abrir no Resolve**: Push, Slide, Split e Morph Cut, que o XML só leva como Cross Dissolve, viram a transição equivalente do Resolve depois de importar. Se o Resolve recusar, fica o Cross Dissolve com um marcador ciano.

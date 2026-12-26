@@ -54,6 +54,7 @@ whether to install it; it updates itself and opens again. To check right away: m
 3. Click **Convert** (⌘↩). The footer shows the step, the percentage and the time left, and the Dock icon shows the percentage (and a ✓ if it ends with the app in the background). During the conversion the button becomes **Cancel** (⌘.): it stops right away, ends the running ffmpeg processes and keeps what was already written (the timeline in progress is not written). Next to the source (or in the chosen folder) you get:
    - `<name>_RESOLVE.xml`, the file to import into Resolve;
    - `<name>_RESOLVE_relatorio.html` / `.json` / `.txt`, with the project settings, the import step-by-step and the list of what to check.
+   If two files in the queue (or two sequences) have the same name and the same output folder, the second one is saved as `<name> 2_RESOLVE…`.
 
    The footer's **Open** button goes to the report, the XML in Finder or the output folder. With BetterInfo installed, **Show the media in BetterInfo** (on the result page) opens the technical sheet of each media file of the timeline (above 20 files it asks first).
 4. Click **Open in Resolve** (⇧⌘R, also in the footer, the Result page and the row's context menu), or do it by hand following the report's step-by-step: project settings and then File > Import > Timeline.
@@ -152,7 +153,8 @@ Checked in Resolve frame by frame with test media that has the frame number in t
 
 - **Titles, graphics and effects** (Essential Graphics, Lumetri, plug-ins) do not carry over: each one becomes a marker and a report line.
 - **Avid:** FrameFlex/Reformat and Resize/PIP/3D Warp are converted approximately; the blanking mask and SubCap subtitles come in as warnings.
-- **Final Cut:** multicam uses the active angle; compound clips go as nested sequences.
+- **Final Cut:** multicam uses the active angle (picture and sound); compound clips go as nested sequences.
+- **Speed on a nested sequence or compound clip** does not go through the XML: the clip goes at 100% with a warning, to redo in Resolve.
 - **Smooth (bezier) ramps** are sampled frame by frame. The curve is the same, but Resolve shows many points. Removing points isn't worth it: Resolve picks the media frame by hundredths of a frame, and a curve with fewer points (within 1/20 of a frame of the original) already showed another frame in a test.
 
 ## Command line

@@ -4,12 +4,33 @@
     <title>XML Conformer</title>
     <language>pt-BR</language>
     <item>
-      <title>XML Conformer 2026.12.25</title>
-      <pubDate>Fri, 25 Dec 2026 10:45:09 +0000</pubDate>
-      <sparkle:version>2026.12.25</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
+      <title>XML Conformer 2026.12.25-2</title>
+      <pubDate>Sat, 26 Dec 2026 00:13:18 +0000</pubDate>
+      <sparkle:version>2026.12.25.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
+<li>Dois arquivos ou sequências com o mesmo nome não se sobrescrevem mais: o segundo sai como “nome 2”. O arquivo original nunca é regravado.</li>
+<li>**Final Cut**: clipes sincronizados entram só no trecho usado; multicam com vários clipes, som de outro ângulo e áudio destacado saem certos. O que não dá para converter aparece no relatório, em vez de sumir.</li>
+<li>**AAF**: clipes de mesmo nome em cartões diferentes não se misturam, e o som medido em amostras sai na posição certa.</li>
+<li>Timecode drop frame certo em EDL, .drt, projeto do Premiere e brutas.</li>
+<li>Velocidade em sequência aninhada agora gera aviso para refazer no Resolve.</li>
+<li>“Converter de novo e abrir” não muda mais a sua Pasta das brutas, e as predefinições não se perdem se o arquivo de preferências faltar.</li>
+<li>Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.</li>
+<li>Cancelar ou fechar o app encerra todos os programas auxiliares, e trabalhos longos usam menos memória.</li>
+</ul>
+<ul>
+<li>*Two files or sequences with the same name no longer overwrite each other: the second is saved as “name 2”. The original file is never overwritten.*</li>
+<li>*__Final Cut__: synchronized clips bring in only the part used; multicams spanning several clips, sound from another angle and detached audio come out right. Items that can&#x27;t be converted are listed in the report instead of disappearing.*</li>
+<li>*__AAF__: clips with the same name on different cards are no longer mixed up, and sound measured in samples lands in the right place.*</li>
+<li>*Correct drop-frame timecode in EDL, .drt, Premiere projects and camera originals.*</li>
+<li>*Speed changes on nested sequences now give a warning to redo them in Resolve.*</li>
+<li>*“Convert again and open” no longer changes your Originals folder, and presets are kept if the preferences file is missing.*</li>
+<li>*Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*</li>
+<li>*Cancelling or closing the app stops all helper programs, and long jobs use less memory.*</li>
+</ul>
+<p>Da 2026.12.25 / *From 2026.12.25*:</p>
+<ul>
 <li>**Abrir no Resolve**: Push, Slide, Split e Morph Cut, que o XML só leva como Cross Dissolve, viram a transição equivalente do Resolve depois de importar. Se o Resolve recusar, fica o Cross Dissolve com um marcador ciano.</li>
 <li>**Projetos do Project Manager**: quando as mídias que faltam só existem como cópias recortadas, o app oferece converter de novo com a pasta certa e abrir no Resolve.</li>
 </ul>
@@ -19,8 +40,8 @@
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.25/xml-conformer-2026.12.25.dmg" length="17809542" type="application/octet-stream"
-                 sparkle:edSignature="nG1ME3ISUAFcFcmNjfGrhxVEhHoaLbMaxPfGobhH23d4jaYcgqLQtwynGLCA9VAFYZsCYKDT9AfsQ2zmkj4kAw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.25-2/xml-conformer-2026.12.25-2.dmg" length="17851663" type="application/octet-stream"
+                 sparkle:edSignature="yWw45iA+zS+64pA97mr+A/x/fCFgQEVYJXNVshbyedAxG6NtBZWZOSKgIkGiw9Su5H2oFOGuXbF25df/jnkQDQ=="/>
     </item>
   </channel>
 </rss>

@@ -53,6 +53,7 @@ pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: me
 3. Clique em **Converter** (⌘↩). O rodapé mostra a etapa, a porcentagem e o tempo que falta, e o ícone do Dock mostra a porcentagem (e um ✓ se terminar com o app em segundo plano). Durante a conversão o botão vira **Cancelar** (⌘.): para na hora, encerra os ffmpeg em andamento e mantém o que já foi gravado (a timeline em andamento não é gravada). Ao lado da origem (ou na pasta escolhida) aparecem:
    - `<nome>_RESOLVE.xml`, que é o arquivo a importar no Resolve;
    - `<nome>_RESOLVE_relatorio.html` / `.json` / `.txt`, com as configurações do projeto, o passo a passo da importação e a lista do que conferir.
+   Se dois arquivos da fila (ou duas sequências) têm o mesmo nome e a mesma pasta de saída, o segundo sai como `<nome> 2_RESOLVE…`.
    Ao terminar, o rodapé oferece o próximo passo: **Abrir no Resolve**, **Abrir relatório** e **Mostrar no Finder**. Com o BetterInfo instalado, **Ver as mídias no BetterInfo** abre a ficha técnica de cada mídia da timeline (acima de 20 arquivos, pergunta antes). Se der erro, o Registro abre sozinho, rolado até o erro. Uma resolução ou janela digitada errada aparece em laranja embaixo do campo, antes de converter.
 4. Clique em **Abrir no Resolve** (⇧⌘R, também no rodapé, na página Resultado e no menu de contexto da linha), ou faça à mão seguindo o passo a passo do relatório: configurações do projeto e depois File > Import > Timeline.
 
@@ -285,7 +286,8 @@ Já chegam certos: velocidade constante, rampa, reverso, congelado, keyframes de
   - O FrameFlex/Reformat e o Resize/PIP/3D Warp são convertidos por aproximação, porque as unidades do Avid não são documentadas. Esses clipes aparecem em "Itens para conferir".
   - A máscara (blanking) e as legendas SubCap entram como aviso: use Output Blanking no Resolve e exporte as legendas à parte.
   - Mídia gerenciada (MXF): o relink pelos originais de câmera é feito pelo nome de fita/clipe e pelo timecode.
-- **Final Cut**: multicam usa o ângulo ativo, e compound clips vão como sequência aninhada.
+- **Final Cut**: multicam usa o ângulo ativo (de imagem e de som), e compound clips vão como sequência aninhada.
+- **Velocidade em sequência aninhada ou compound clip** não passa no XML: o clipe vai a 100% com aviso, para refazer no Resolve.
 - **Vídeo de iPhone**: a origem é corrigida com um deslocamento por clipe. Num clipe muito longo de taxa variável, o meio e a ponta podem diferir 1 quadro entre si; a conferência com o export aponta se sobrar algum.
 - **Posição do Premiere com mídia de outra resolução**: a conversão pelo tamanho da mídia foi medida num clipe encaixado (Scale to Frame Size). Clipe em pixel nativo com posição ainda não foi conferido; a conferência com o export mostra se bate.
 - **Rampas suaves (bezier)** são amostradas quadro a quadro. A curva fica igual, mas o Resolve mostra muitos pontos. Tirar pontos não vale: o Resolve escolhe o quadro da mídia por centésimos de quadro, e uma curva com menos pontos (a menos de 1/20 de quadro da original) já mostrou outro quadro num caso de teste.
