@@ -4,12 +4,29 @@
     <title>Rolling Creator</title>
     <language>pt-BR</language>
     <item>
-      <title>Rolling Creator 2026.12.25</title>
-      <pubDate>Fri, 25 Dec 2026 10:43:12 +0000</pubDate>
-      <sparkle:version>2026.12.25</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
+      <title>Rolling Creator 2026.12.25-2</title>
+      <pubDate>Sat, 26 Dec 2026 00:08:30 +0000</pubDate>
+      <sparkle:version>2026.12.25.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
+<li>Se a arte for salva durante a geração, o app para e avisa, sem misturar duas artes.</li>
+<li>Tempo fixo com quadros (4:00:24) agora vale também nas versões de outro frame rate.</li>
+<li>Mudar opções durante a geração não afeta as versões seguintes, e cancelar não esconde mais o problema de uma versão pronta.</li>
+<li>**Resolve**: o app diz por que usou uma trilha nova e avisa quando a duração do clipe não foi ajustada.</li>
+<li>Aviso quando a arte é alta demais para gerar.</li>
+<li>Fechar o app durante a geração não deixa arquivo pela metade.</li>
+</ul>
+<ul>
+<li>*If the artwork is saved while creating, the app stops and tells you, never mixing two artworks.*</li>
+<li>*A fixed length with frames (4:00:24) now also works in versions at another frame rate.*</li>
+<li>*Changing options while creating no longer affects the next versions, and cancelling no longer hides a finished version&#x27;s problem.*</li>
+<li>*__Resolve__: the app says why it used a new track and warns when a clip&#x27;s length was not adjusted.*</li>
+<li>*A warning when the artwork is too tall to create.*</li>
+<li>*Quitting while creating leaves no half-made file.*</li>
+</ul>
+<p>Da 2026.12.25 / *From 2026.12.25*:</p>
+<ul>
 <li>**Várias versões**: gere a mesma arte em outros formatos e frame rates de uma vez, cada uma conferida.</li>
 <li>**Resolve**: se os créditos já estão na timeline aberta, o app pergunta se você quer atualizar o clipe no lugar. A trilha, a posição e a cor continuam.</li>
 <li>**Tempo fixo**: o app diz quanto mudar na altura da arte para fechar no tempo exato, com velocidade inteira e sem sobra.</li>
@@ -23,8 +40,8 @@
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.25/rolling-creator-2026.12.25.dmg" length="2802176" type="application/octet-stream"
-                 sparkle:edSignature="/vunQq+DrM1cjV7LxzC3Tls4rcfZxmgxtBmmR/vIuw7Hu5Xdy6uqQ8NUtlTYqSh5msnFTkntJVr3+7z0nEfGDg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.25-2/rolling-creator-2026.12.25-2.dmg" length="2833789" type="application/octet-stream"
+                 sparkle:edSignature="3in55QTZR8dkVYEThdA1B7hHTnRfQj5IEQ9To4Z9geN42QHQ7cBfeuLll1nlG85rp0GBFeMHEihL+Uvfm7CpDA=="/>
     </item>
   </channel>
 </rss>

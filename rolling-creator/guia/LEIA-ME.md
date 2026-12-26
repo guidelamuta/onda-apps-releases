@@ -154,9 +154,10 @@ Costuma levar bem menos tempo que gerar. Dá para pular (o arquivo fica) ou desl
 
 Em **Destino → Versões**, clique em **Adicionar versão** para gerar a mesma arte em outros formatos ou frame
 rates de uma vez (por exemplo, 24 e 25 fps, ou 4K e 2K). Cada versão sai num arquivo, uma depois da outra, com a
-melhor velocidade para ela, ou com o mesmo tempo fixo. Se você escolheu uma velocidade à mão, as outras usam a
+melhor velocidade para ela, ou com o mesmo tempo fixo (4:00 a 24 fps continuam 4:00 a 25). Se você escolheu uma velocidade à mão, as outras usam a
 que dá a leitura mais parecida. Movimento, paradas, pausas e motion blur são os mesmos, e a prévia mostra a
-principal. Se você cancelar no meio, as versões prontas ficam.
+principal. Se você cancelar no meio, as versões prontas ficam. Se a arte for salva de novo no meio, o app para e avisa,
+para não misturar duas artes.
 
 ## No DaVinci Resolve
 
@@ -170,7 +171,8 @@ agulha, numa trilha nova chamada **Créditos**. O arquivo também entra no Media
 - **Gerar de novo:** se os créditos já estão na timeline aberta, o app pergunta se você quer **atualizar o
   clipe** no mesmo lugar (a trilha, a posição e a cor aplicada nele continuam; a duração acompanha o arquivo)
   ou pôr numa trilha nova. Um clipe cortado à mão, numa trilha travada ou sem espaço para crescer não é
-  atualizado: os créditos entram numa trilha nova.
+  atualizado: os créditos entram numa trilha nova, e o app diz por quê. Em outras timelines que usam o mesmo arquivo,
+  a imagem muda, mas a duração do clipe não: confira nelas.
 - Com várias versões, só a principal vai para o Resolve.
 - **Usar a timeline do Resolve** lê o formato e o frame rate da timeline aberta. Se não baterem com os
   do app, ele avisa antes de gerar.

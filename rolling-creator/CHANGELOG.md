@@ -1,5 +1,29 @@
 # Rolling Creator — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- Se a arte for salva durante a geração, o app para e avisa, sem misturar duas artes.
+- Tempo fixo com quadros (4:00:24) agora vale também nas versões de outro frame rate.
+- Mudar opções durante a geração não afeta as versões seguintes, e cancelar não esconde mais o problema de uma versão pronta.
+- **Resolve**: o app diz por que usou uma trilha nova e avisa quando a duração do clipe não foi ajustada.
+- Aviso quando a arte é alta demais para gerar.
+- Fechar o app durante a geração não deixa arquivo pela metade.
+- *If the artwork is saved while creating, the app stops and tells you, never mixing two artworks.*
+- *A fixed length with frames (4:00:24) now also works in versions at another frame rate.*
+- *Changing options while creating no longer affects the next versions, and cancelling no longer hides a finished version's problem.*
+- *__Resolve__: the app says why it used a new track and warns when a clip's length was not adjusted.*
+- *A warning when the artwork is too tall to create.*
+- *Quitting while creating leaves no half-made file.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- **Várias versões**: gere a mesma arte em outros formatos e frame rates de uma vez, cada uma conferida.
+- **Resolve**: se os créditos já estão na timeline aberta, o app pergunta se você quer atualizar o clipe no lugar. A trilha, a posição e a cor continuam.
+- **Tempo fixo**: o app diz quanto mudar na altura da arte para fechar no tempo exato, com velocidade inteira e sem sobra.
+- Aviso quando a arte tem várias linhas de letra pequena demais para o quadro.
+- *__Several versions__: create the same artwork in other formats and frame rates in one go, each one checked.*
+- *__Resolve__: if the credits are already on the open timeline, the app asks whether to update the clip in place. Its track, position and grade stay.*
+- *__Fixed duration__: the app says how much to change the artwork's height to fill the exact time, at a whole speed with nothing left over.*
+- *A warning when the artwork has several lines of type too small for the frame.*
+
 ## 2026.12.25 — 2026-12-25
 
 - **Várias versões**: gere a mesma arte em outros formatos e frame rates de uma vez, cada uma conferida.

@@ -155,9 +155,10 @@ It usually takes much less time than creating the file. You can skip it (the fil
 
 In **Output → Versions**, click **Add a version** to create the same artwork in other formats or frame rates in
 one go (for example, 24 and 25 fps, or 4K and 2K). Each version is a file of its own, made one after the other,
-at the best speed for it, or with the same fixed duration. If you picked a speed by hand, the others use the one
+at the best speed for it, or with the same fixed duration (4:00 at 24 fps is still 4:00 at 25). If you picked a speed by hand, the others use the one
 that reads most like it. Movement, stops, holds and motion blur are the same, and the preview shows the main one.
-If you cancel halfway, the versions already done stay.
+If you cancel halfway, the versions already done stay. If the artwork is saved again midway, the app stops and tells
+you, so two artworks are never mixed.
 
 ## In DaVinci Resolve
 
@@ -171,7 +172,8 @@ Creator** folder. Nothing is installed in Resolve.
 - **Creating again:** if the credits are already on the open timeline, the app asks whether to **update the
   clip** in place (its track, position and grade stay; its length follows the file) or put them on a new track.
   A clip trimmed by hand, on a locked track or with no room to grow is not updated: the credits go on a new
-  track.
+  track, and the app says why. On other timelines that use the same file the picture changes, but the clip's length does
+  not: check them.
 - With several versions, only the main one goes to Resolve.
 - **Use the Resolve timeline** reads the format and frame rate of the open timeline. If they don't match
   the app's, it warns you before creating.
