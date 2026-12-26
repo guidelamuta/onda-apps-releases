@@ -46,8 +46,9 @@ antigo; clique em **Instalar** para atualizar só o plugin.
 3. Rode o app de novo sempre que sair uma versão nova do Player — ou ligue **Avisar quando sair
    uma versão nova do Player**, que verifica o site a cada 6 horas.
 
-Depois de instalar, o app abre o Player escondido por alguns segundos para conferir que ele abre e
-que o plugin carregou. Se o Player não abrir neste Mac, o app avisa na hora.
+Antes de trocar o Player, o app abre o novo escondido por alguns segundos para conferir que ele abre e
+que o plugin carregou. Se ele não abrir neste Mac, nada é trocado: o Player que você já tinha continua no
+lugar. Se uma instalação anterior ficou pela metade, o app avisa, e **Instalar** ou **Restaurar** conserta.
 
 Para voltar ao Player original, use **Restaurar o Player original**.
 
@@ -70,7 +71,9 @@ No DCP-o-matic 2 Player, abra o menu **Acessibilidade**:
   da janela de Libras), para ver se o canal tem som mesmo com a audiodescrição desligada;
 - **Deficiência auditiva (HI):** desligado (⌥⌘7), mixado ao som do filme (⌥⌘8) ou só a trilha HI (⌥⌘9).
 
-A audiodescrição e o HI ficam como você deixou da última vez que usou o Player.
+A audiodescrição e o HI ficam como você deixou da última vez que usou o Player. Exceção: se o DCP não
+informa quais são os canais, "só a audiodescrição" e "só a trilha HI" voltam como mixado, para o filme não
+ficar mudo; escolha de novo no menu se quiser.
 
 O menu Acessibilidade segue o idioma do próprio Player. DCPs criptografados funcionam depois que a
 KDM é carregada no Player.

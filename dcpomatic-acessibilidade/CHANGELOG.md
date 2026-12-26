@@ -1,5 +1,25 @@
 # DCP-o-matic Player Patcher — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- Instalar, atualizar e restaurar ficaram mais seguros: o Player só é trocado depois de testado. Se algo falhar ou você cancelar antes da troca, o anterior continua no lugar.
+- O app reconhece e conserta um Player que ficou pela metade.
+- **Libras**: a imagem certa aparece logo ao entrar num novo rolo, acompanha sem atraso ao arrastar o tempo, e trechos com intérprete parado em fundo escuro não são mais tratados como vazios.
+- A navegação volta a funcionar depois de carregar a KDM.
+- “Só a audiodescrição” lembrada não deixa mais mudo um filme que não informa os canais.
+- Corrigida uma possível queda ao fechar o Player.
+- *Installing, updating and restoring are safer: the Player is replaced only after it is tested. If something fails or you cancel before the swap, the previous one stays in place.*
+- *The app detects and repairs a Player left half installed.*
+- *__Sign language__: the right video shows as soon as a new reel starts, keeps up when you drag the timeline, and parts with a still interpreter on a dark background are no longer treated as empty.*
+- *Navigation works again after the KDM is loaded.*
+- *A remembered “audio description only” no longer mutes a film that doesn't identify its channels.*
+- *Fixed a possible crash when quitting the Player.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- No Player, o menu Acessibilidade ganhou **Tamanho da janela de Libras** (1/4, 1/3 ou 1/2 da altura da tela) e **Primeiro trecho com Libras** (⌥⌘↑) e **Último trecho com Libras** (⌥⌘↓).
+- O Player agora abre como você o deixou: a audiodescrição e o HI no mesmo modo, e a janela de Libras aberta se ela estava aberta.
+- In the Player, the Accessibility menu gains **Sign language window size** (1/4, 1/3 or 1/2 of the screen height) and **First part with sign language** (⌥⌘↑) and **Last part with sign language** (⌥⌘↓).
+- The Player now opens the way you left it: audio description and HI in the same mode, and the sign language window open if it was open.
+
 ## 2026.12.25 — 2026-12-25
 
 - No Player, o menu Acessibilidade ganhou **Tamanho da janela de Libras** (1/4, 1/3 ou 1/2 da altura da tela) e **Primeiro trecho com Libras** (⌥⌘↑) e **Último trecho com Libras** (⌥⌘↓).

@@ -45,8 +45,10 @@ date; click **Install** to update just the plugin.
 3. Run the app again whenever a new Player version comes out — or turn on **Notify me when a new
    Player version comes out**, which checks the site every 6 hours.
 
-After installing, the app opens the Player hidden for a few seconds to check that it opens and that
-the plugin loaded. If the Player doesn't open on this Mac, the app tells you right away.
+Before replacing the Player, the app opens the new one hidden for a few seconds to check that it opens
+and that the plugin loaded. If it doesn't open on this Mac, nothing is replaced: the Player you already had
+stays in place. If an earlier installation was left half done, the app tells you, and **Install** or
+**Restore** repairs it.
 
 To go back to the original Player, use **Restore the original Player**.
 
@@ -69,7 +71,9 @@ In the DCP-o-matic 2 Player, open the **Accessibility** menu:
   bottom of the sign language window), to see whether the channel has sound even with audio description off;
 - **Hearing impaired (HI):** off (⌥⌘7), mixed with the film sound (⌥⌘8) or the HI track only (⌥⌘9).
 
-Audio description and HI stay as you left them the last time you used the Player.
+Audio description and HI stay as you left them the last time you used the Player. One exception: if the DCP
+doesn't say which channels are which, "audio description only" and "HI track only" come back as mixed, so the
+film isn't silent; choose it again in the menu if you want.
 
 The Accessibility menu follows the Player's own language. Encrypted DCPs work once the KDM is
 loaded in the Player.
