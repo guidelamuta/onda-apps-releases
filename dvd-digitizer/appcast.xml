@@ -4,12 +4,33 @@
     <title>DVD Digitizer</title>
     <language>pt-BR</language>
     <item>
-      <title>DVD Digitizer 2026.12.25</title>
-      <pubDate>Fri, 25 Dec 2026 10:35:31 +0000</pubDate>
-      <sparkle:version>2026.12.25</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
+      <title>DVD Digitizer 2026.12.25-2</title>
+      <pubDate>Sat, 26 Dec 2026 00:22:27 +0000</pubDate>
+      <sparkle:version>2026.12.25.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
+<li>**Discos riscados**: imagem e som continuam em sincronia depois do trecho ruim, e o aviso volta nas próximas conversões do mesmo disco. Se você converteu um disco riscado numa versão anterior, confira a sincronia.</li>
+<li>**Filmes NTSC** gravados em 24 quadros com marcação de pulldown saem em 23,976, sem quadros repetidos. Títulos NTSC “progressivos” pedem nova análise.</li>
+<li>Nenhum trecho fica de fora quando o disco tem partes sem capítulo.</li>
+<li>Capítulos separados podem ser juntados num arquivo só, sem imagem congelada, e os tempos de títulos e capítulos NTSC foram corrigidos.</li>
+<li>Cópia incompleta do disco é recusada com um aviso claro.</li>
+<li>**Salvar imagem do disco**: o cancelamento responde em trechos danificados, e a cópia desiste depois de 1 hora de tentativas.</li>
+<li>Cancelar não deixa arquivos soltos, e o app só diz que a qualidade está sem alertas quando ela foi conferida em todos os arquivos.</li>
+<li>Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.</li>
+</ul>
+<ul>
+<li>*__Scratched discs__: picture and sound stay in sync after the damaged part, and the warning returns in later conversions of the same disc. If you converted a scratched disc with an earlier version, check the sync.*</li>
+<li>*__NTSC films__ stored as 24 frames with pulldown flags come out at 23.976, with no repeated frames. “Progressive” NTSC titles need a new analysis.*</li>
+<li>*Nothing is left out when a disc has parts without a chapter.*</li>
+<li>*Separate chapters can be joined in one file without a frozen picture, and NTSC title and chapter times were corrected.*</li>
+<li>*An incomplete disc copy is refused with a clear message.*</li>
+<li>*__Save Disc Image__: cancel responds in damaged areas, and the copy gives up after 1 hour of tries.*</li>
+<li>*Cancelling leaves no stray files, and the app only says the quality check is clean when it ran on every file.*</li>
+<li>*Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*</li>
+</ul>
+<p>Da 2026.12.25 / *From 2026.12.25*:</p>
+<ul>
 <li>**Imagem do disco (.iso)**: Arquivo → Salvar imagem do disco copia o DVD do drive inteiro, com menus e extras, com um SHA-256 ao lado. Os setores ilegíveis ficam listados num arquivo de texto.</li>
 <li>**Legenda oculta (CC)**: o app acha a legenda da &quot;linha 21&quot; dos DVDs NTSC e a coloca no arquivo ou num .srt, sem reconhecimento de texto.</li>
 <li>**Legendas forçadas**: as trilhas que o disco marca como forçadas saem marcadas no MP4 e no MKV. **Falas forçadas à parte** separa as falas forçadas de uma trilha mista.</li>
@@ -25,8 +46,8 @@
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.25/dvd-digitizer-2026.12.25.dmg" length="3482150" type="application/octet-stream"
-                 sparkle:edSignature="7OS9cAPLA5Q8h6m0CoAaR45UoDOcQsEtuMbKNgcTAfEZQy0pblOrGKLlH/1wKr4Egl2AQ0H1ofCvqd8TGFJzAQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/t-dvd-digitizer-v2026.12.25-2/dvd-digitizer-2026.12.25-2.dmg" length="3532448" type="application/octet-stream"
+                 sparkle:edSignature="MfiXh4V56WdViNWcbQqGcU8qnUKt9MTjbnh3ZNWMoqYfPD8RaJBBOTqoJ9E6IjxhA6SJZe2V/Xmh1P8Pm9tYAA=="/>
     </item>
   </channel>
 </rss>

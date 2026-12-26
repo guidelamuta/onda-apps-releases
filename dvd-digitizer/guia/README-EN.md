@@ -102,6 +102,7 @@ The analysis (whole title, or 24 stretches of 10 s in Fast mode) measures every 
 | Content | Output |
 |---|---|
 | Film with 3:2 pulldown (NTSC) | Inverse telecine → 23.976p |
+| Progressive film with pulldown flags only (NTSC) | Original frames → 23.976p |
 | Interlaced video NTSC / PAL | Deinterlaced at double rate → 59.94p / 50p |
 | Progressive | No processing (29.97 / 25) |
 | Field-shifted progressive (PAL) | Fields matched → 25p |
@@ -167,8 +168,8 @@ extras and the file system: the most faithful preservation copy, which opens in 
 VLC or in any DVD program. A `.sha256` comes beside it for checking later
 (`shasum -a 256 -c "disc.iso.sha256"`). A scratched disc is read carefully, as in a conversion: what
 stays unreadable becomes zeros, and those sectors are listed in a `… .unreadable.txt` beside it. If
-almost nothing can be read (copy protection the Mac cannot open, or a badly damaged disc), the copy
-stops and no image is saved. It is offered only for a disc in the drive; a VIDEO_TS folder or an
+almost nothing can be read (copy protection the Mac cannot open, or a badly damaged disc), or
+if the tries on damaged parts pass 1 hour, the copy stops and no image is saved. It is offered only for a disc in the drive; a VIDEO_TS folder or an
 image already are files.
 
 ## Black bars
@@ -298,8 +299,10 @@ GPL/LGPL parts is published beside it, on the same downloads page (`dvd-engines-
 
 If a stretch can't be read, the app tries again, sector by sector. What still can't be read is filled
 with blank, so the rest of the title comes out whole. The conversion ends with a warning, and the log
-says near which time each unreadable stretch is and how long it is. At those points the picture and
-sound jump or freeze for a moment.
+says near which time each unreadable stretch is and how long it is. At those points the last
+good picture stays on screen and the sound may drop out; after them, picture and sound go on in sync.
+The list is kept with the local copy: the warning comes back in later conversions and, with the disc
+in the drive, the app tries again to read only what was missing.
 
 ## Speed
 

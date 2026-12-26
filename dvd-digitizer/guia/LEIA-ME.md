@@ -106,6 +106,7 @@ A análise (título inteiro, ou 24 trechos de 10 s no modo rápido) mede em cada
 | Conteúdo | Saída |
 |---|---|
 | Filme com pulldown 3:2 (NTSC) | Inverse telecine → 23,976p |
+| Filme progressivo com pulldown só marcado (NTSC) | Quadros originais → 23,976p |
 | Vídeo entrelaçado NTSC / PAL | Desentrelaçado em double rate → 59,94p / 50p |
 | Progressivo | Sem processamento (29,97 / 25) |
 | Progressivo com campos deslocados (PAL) | Campos casados → 25p |
@@ -171,8 +172,8 @@ menus, extras e o sistema de arquivos: a cópia de preservação mais fiel, que 
 no VLC ou em qualquer programa de DVD. Ao lado sai um `.sha256` para conferir depois
 (`shasum -a 256 -c "disco.iso.sha256"`). Um disco riscado é lido com cuidado, como na conversão: o
 que fica ilegível vira zeros e a lista desses setores sai num `… .unreadable.txt` ao lado. Se quase
-nada puder ser lido (proteção contra cópia que o Mac não abre, ou um disco muito danificado), a
-cópia para e nenhuma imagem é salva. Só aparece para um disco no drive; uma pasta VIDEO_TS ou uma
+nada puder ser lido (proteção contra cópia que o Mac não abre, ou um disco muito danificado),
+ou se as tentativas nas partes danificadas passarem de 1 hora, a cópia para e nenhuma imagem é salva. Só aparece para um disco no drive; uma pasta VIDEO_TS ou uma
 imagem já são arquivos.
 
 ## Faixas pretas
@@ -306,8 +307,10 @@ partes GPL/LGPL está publicado ao lado dele, na mesma página de downloads (`dv
 
 Se um trecho não pode ser lido, o app tenta de novo, setor por setor. O que continua ilegível é
 preenchido com vazio, para o resto do título sair inteiro. A conversão termina com aviso, e o
-registro diz perto de que tempo fica cada trecho ilegível e o tamanho dele. Nesses pontos a imagem
-e o som pulam ou congelam por um instante.
+registro diz perto de que tempo fica cada trecho ilegível e o tamanho dele. Nesses pontos a última
+imagem boa fica parada e o som pode falhar; depois deles, imagem e som seguem em sincronia. A lista
+fica guardada com a cópia local: o aviso volta nas próximas conversões e, com o disco no drive, o app
+tenta ler de novo só o que faltou.
 
 ## Velocidade
 

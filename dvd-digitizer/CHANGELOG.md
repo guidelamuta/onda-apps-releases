@@ -1,5 +1,35 @@
 # DVD Digitizer — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- **Discos riscados**: imagem e som continuam em sincronia depois do trecho ruim, e o aviso volta nas próximas conversões do mesmo disco. Se você converteu um disco riscado numa versão anterior, confira a sincronia.
+- **Filmes NTSC** gravados em 24 quadros com marcação de pulldown saem em 23,976, sem quadros repetidos. Títulos NTSC “progressivos” pedem nova análise.
+- Nenhum trecho fica de fora quando o disco tem partes sem capítulo.
+- Capítulos separados podem ser juntados num arquivo só, sem imagem congelada, e os tempos de títulos e capítulos NTSC foram corrigidos.
+- Cópia incompleta do disco é recusada com um aviso claro.
+- **Salvar imagem do disco**: o cancelamento responde em trechos danificados, e a cópia desiste depois de 1 hora de tentativas.
+- Cancelar não deixa arquivos soltos, e o app só diz que a qualidade está sem alertas quando ela foi conferida em todos os arquivos.
+- Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.
+- *__Scratched discs__: picture and sound stay in sync after the damaged part, and the warning returns in later conversions of the same disc. If you converted a scratched disc with an earlier version, check the sync.*
+- *__NTSC films__ stored as 24 frames with pulldown flags come out at 23.976, with no repeated frames. “Progressive” NTSC titles need a new analysis.*
+- *Nothing is left out when a disc has parts without a chapter.*
+- *Separate chapters can be joined in one file without a frozen picture, and NTSC title and chapter times were corrected.*
+- *An incomplete disc copy is refused with a clear message.*
+- *__Save Disc Image__: cancel responds in damaged areas, and the copy gives up after 1 hour of tries.*
+- *Cancelling leaves no stray files, and the app only says the quality check is clean when it ran on every file.*
+- *Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- **Imagem do disco (.iso)**: Arquivo → Salvar imagem do disco copia o DVD do drive inteiro, com menus e extras, com um SHA-256 ao lado. Os setores ilegíveis ficam listados num arquivo de texto.
+- **Legenda oculta (CC)**: o app acha a legenda da "linha 21" dos DVDs NTSC e a coloca no arquivo ou num .srt, sem reconhecimento de texto.
+- **Legendas forçadas**: as trilhas que o disco marca como forçadas saem marcadas no MP4 e no MKV. **Falas forçadas à parte** separa as falas forçadas de uma trilha mista.
+- O Finder oferece "Abrir com" também para .img, .cdr e .udf.
+- Correção: conversões e masters grandes usam muito menos memória, principalmente ao calcular o SHA-256.
+- *__Disc image (.iso)__: File → Save Disc Image copies the whole DVD in the drive, menus and extras included, with a SHA-256 beside it. Unreadable sectors are listed in a text file.*
+- *__Closed captions (CC)__: the app finds the "line 21" captions of NTSC DVDs and puts them in the file or in an .srt, with no text recognition.*
+- *__Forced subtitles__: tracks the disc marks as forced come out flagged in MP4 and MKV. __Forced lines apart__ separates the forced lines of a mixed track.*
+- *The Finder also offers "Open With" for .img, .cdr and .udf.*
+- *Fix: large conversions and masters use much less memory, mainly when computing the SHA-256.*
+
 ## 2026.12.25 — 2026-12-25
 
 - **Imagem do disco (.iso)**: Arquivo → Salvar imagem do disco copia o DVD do drive inteiro, com menus e extras, com um SHA-256 ao lado. Os setores ilegíveis ficam listados num arquivo de texto.
