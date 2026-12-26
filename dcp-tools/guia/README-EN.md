@@ -139,7 +139,8 @@ Point it at the subtitle, choose the output format and the app:
 - snaps times to the film's frame grid;
 - enforces a minimum duration and a minimum gap between subtitles;
 - never lets two subtitles be on screen at once;
-- makes sure no subtitle starts before 4 s (only the early ones move);
+- makes sure no subtitle starts before 4 s (only the early ones move or get shorter; if they don't fit
+  before the next one, the report says which others were delayed);
 - **enforces** the line limits: a line that doesn't fit becomes two consecutive subtitles, with
   the time shared, keeping italics, bold and colour;
 - flags (or extends) subtitles that are too fast to read.
@@ -150,7 +151,9 @@ Output: the XML plus a text report listing **everything** that was changed and w
 and colour), `.scc` (Scenarist, US TV CEA-608, with accented characters), `.stl` (EBU, European TV)
 and another DCP's subtitle XML (SMPTE or Interop), to rewrite it within the standard. TV subtitles
 that start at 01:00:00:00 (or 10:00:00:00) are brought back to the film's zero, and the report
-says so. Image (PNG) subtitles in Interop XML are left out: only text is read.
+says so; in `.stl`, the programme start written in the file is what counts. Subtitles the original places
+at the top, center or side (DCP XML, `{\an8}` in `.srt`/`.ass`) stay there unless you choose another
+position on the page; closed captions don't use position. Image (PNG) subtitles in Interop XML are left out: only text is read.
 
 - **Output format:** *SMPTE ST 428-7:2014* for current DCPs; *2010* or *Interop* only if the lab asks.
 - **Subtitle type:** regular subtitle, *Open Caption* (on screen for everyone) or *Closed

@@ -142,7 +142,8 @@ Você aponta a legenda, escolhe o formato de saída e o app:
 - encaixa os tempos na grade de quadros do filme;
 - garante uma duração mínima e uma folga mínima entre legendas;
 - nunca deixa duas legendas na tela ao mesmo tempo;
-- garante que nenhuma legenda comece antes de 4 s (só as do começo são movidas);
+- garante que nenhuma legenda comece antes de 4 s (só as do começo são movidas ou encurtadas; se não
+  couberem antes da seguinte, o relatório diz quais outras atrasaram);
 - **garante** os limites de linha: se uma fala não cabe, ela vira duas legendas seguidas, com o
   tempo repartido, mantendo itálico, negrito e cor;
 - avisa (ou estica o tempo) quando a legenda está rápida demais para ler.
@@ -153,7 +154,9 @@ No fim sai o XML e um relatório em texto listando **tudo** o que foi mexido e o
 negrito e cor), `.scc` (Scenarist, CEA-608 de TV americana, com os acentos do português), `.stl`
 (EBU, de TV europeia) e o XML de legenda de outro DCP (SMPTE ou Interop), para regravar dentro da
 norma. Legendas de TV que começam em 01:00:00:00 (ou 10:00:00:00) são trazidas para o zero do filme,
-e o relatório avisa. Legendas em imagem (PNG) de XML Interop ficam de fora: só o texto é lido.
+e o relatório avisa; no `.stl`, vale o início do programa escrito no arquivo. Legendas que o original põe
+no topo, no centro ou de lado (XML de DCP, `{\an8}` do `.srt`/`.ass`) continuam lá, a não ser que você
+escolha outra posição na página; closed caption não usa posição. Legendas em imagem (PNG) de XML Interop ficam de fora: só o texto é lido.
 
 - **Formato de saída:** *SMPTE ST 428-7:2014* para DCPs de hoje; *2010* ou *Interop* só se o
   laboratório pedir.

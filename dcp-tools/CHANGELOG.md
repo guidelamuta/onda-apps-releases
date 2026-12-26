@@ -1,5 +1,31 @@
 # DCP Tools — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- **Libras**: vídeo de celular gravado em pé e vídeo de pixel não quadrado saem na proporção certa. Sem forçar 24 fps, a janela não escorrega mais em relação ao filme.
+- **Libras e audiodescrição**: arquivo cortado ou incompleto é recusado com uma mensagem clara, em vez de gerar um WAV mais curto. Cancelar não estraga mais o arquivo anterior.
+- **Legendas**: as que estavam no topo, no centro ou de lado continuam lá, e o itálico vale em todas as linhas.
+- **Legendas**: o ajuste dos 4 segundos iniciais não empurra mais as que já estavam certas. Se não couber, o relatório diz quais mudaram.
+- **.stl e .scc**: início do programa mais confiável, com aviso para conferir a sincronia.
+- **Verificar** avisa quando a Libras acaba antes do WAV, **Conferir** vai ao ponto certo da legenda, e refazer o closed caption pergunta antes de substituir os rolos.
+- Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.
+- Cancelar ou fechar o app encerra todos os programas auxiliares, e trabalhos longos usam menos memória.
+- *__Sign language__: portrait phone video and non-square-pixel video keep the right proportions. Without forcing 24 fps, the window no longer drifts against the film.*
+- *__Sign language and audio description__: truncated or incomplete files are refused with a clear message instead of producing a shorter WAV. Cancelling no longer damages the previous file.*
+- *__Subtitles__ placed at the top, center or side stay there, and italics apply to every line.*
+- *__Subtitles__: the 4-second opening rule no longer pushes the ones that were already right. If they don't fit, the report says which ones changed.*
+- *__.stl and .scc__: more reliable programme start, with a warning to check the sync.*
+- *__Verify__ warns when the sign language ends before the WAV, __Check__ jumps to the exact subtitle start, and redoing closed captions asks before replacing the reels.*
+- *Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*
+- *Cancelling or closing the app stops all helper programs, and long jobs use less memory.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- **Conferir**: avisa quando a Libras tem duração diferente do filme ou quando há legendas depois do fim dele, sinais de outra versão do corte.
+- **Anterior** e **Próxima** levam ao começo da legenda de antes ou de depois.
+- **Teclado no player**: espaço toca e pausa, as setas andam um quadro e, com ⇧, um segundo.
+- *__Check__: warns when the sign language video runs a different length from the film, or when subtitles start after it ends, signs of another cut.*
+- *__Previous__ and __Next__ jump to the start of the subtitle before or after.*
+- *__Player keyboard__: space plays and pauses, the arrows move one frame and, with ⇧, one second.*
+
 ## 2026.12.25 — 2026-12-25
 
 - **Conferir**: avisa quando a Libras tem duração diferente do filme ou quando há legendas depois do fim dele, sinais de outra versão do corte.

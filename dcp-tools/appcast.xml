@@ -4,12 +4,33 @@
     <title>DCP Tools</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Tools 2026.12.25</title>
-      <pubDate>Fri, 25 Dec 2026 10:46:03 +0000</pubDate>
-      <sparkle:version>2026.12.25</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
+      <title>DCP Tools 2026.12.25-2</title>
+      <pubDate>Sat, 26 Dec 2026 00:12:23 +0000</pubDate>
+      <sparkle:version>2026.12.25.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
+<li>**Libras**: vídeo de celular gravado em pé e vídeo de pixel não quadrado saem na proporção certa. Sem forçar 24 fps, a janela não escorrega mais em relação ao filme.</li>
+<li>**Libras e audiodescrição**: arquivo cortado ou incompleto é recusado com uma mensagem clara, em vez de gerar um WAV mais curto. Cancelar não estraga mais o arquivo anterior.</li>
+<li>**Legendas**: as que estavam no topo, no centro ou de lado continuam lá, e o itálico vale em todas as linhas.</li>
+<li>**Legendas**: o ajuste dos 4 segundos iniciais não empurra mais as que já estavam certas. Se não couber, o relatório diz quais mudaram.</li>
+<li>**.stl e .scc**: início do programa mais confiável, com aviso para conferir a sincronia.</li>
+<li>**Verificar** avisa quando a Libras acaba antes do WAV, **Conferir** vai ao ponto certo da legenda, e refazer o closed caption pergunta antes de substituir os rolos.</li>
+<li>Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.</li>
+<li>Cancelar ou fechar o app encerra todos os programas auxiliares, e trabalhos longos usam menos memória.</li>
+</ul>
+<ul>
+<li>*__Sign language__: portrait phone video and non-square-pixel video keep the right proportions. Without forcing 24 fps, the window no longer drifts against the film.*</li>
+<li>*__Sign language and audio description__: truncated or incomplete files are refused with a clear message instead of producing a shorter WAV. Cancelling no longer damages the previous file.*</li>
+<li>*__Subtitles__ placed at the top, center or side stay there, and italics apply to every line.*</li>
+<li>*__Subtitles__: the 4-second opening rule no longer pushes the ones that were already right. If they don&#x27;t fit, the report says which ones changed.*</li>
+<li>*__.stl and .scc__: more reliable programme start, with a warning to check the sync.*</li>
+<li>*__Verify__ warns when the sign language ends before the WAV, __Check__ jumps to the exact subtitle start, and redoing closed captions asks before replacing the reels.*</li>
+<li>*Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*</li>
+<li>*Cancelling or closing the app stops all helper programs, and long jobs use less memory.*</li>
+</ul>
+<p>Da 2026.12.25 / *From 2026.12.25*:</p>
+<ul>
 <li>**Conferir**: avisa quando a Libras tem duração diferente do filme ou quando há legendas depois do fim dele, sinais de outra versão do corte.</li>
 <li>**Anterior** e **Próxima** levam ao começo da legenda de antes ou de depois.</li>
 <li>**Teclado no player**: espaço toca e pausa, as setas andam um quadro e, com ⇧, um segundo.</li>
@@ -21,8 +42,8 @@
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.25/dcp-tools-2026.12.25.dmg" length="12591712" type="application/octet-stream"
-                 sparkle:edSignature="Xbh5HX+OkTuMIlLGOhueC+tqJiDdyj2k6+aALw8QmXWvoC1qQlfS45TUK4vRyKoWAsrutgvBv5LYl7nQRXcEDw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/z-dcp-tools-v2026.12.25-2/dcp-tools-2026.12.25-2.dmg" length="12626074" type="application/octet-stream"
+                 sparkle:edSignature="ar/BSHRGAfQ8avBogwkKM3KT15LvhmjsegwQ38KUrzruFm9537gJ7bG029km9OYdoGUe/enLK9nmUCvcNwDoBg=="/>
     </item>
   </channel>
 </rss>
