@@ -1,5 +1,41 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- **Quadro exato**: ir para um TC ou abrir um achado mostra o quadro certo, também em 29,97 e 59,94, e a imagem da nota é a do quadro na tela.
+- **Decisões protegidas**: se o qc.json não puder ser lido, o app avisa, não grava por cima nem gera relatório sem as decisões. “Voltar ao automático” não apaga mais a conferência visual nem os valores editados, que acompanham arquivos renomeados e novas rodadas.
+- **Hash da entrega**: o arquivo de hash que veio com a entrega nunca é trocado, e o app avisa se não bate. **Conferir a cópia** lê mais formatos (SHA-256, listas do Windows) e diz o que não conseguiu ler.
+- **Corrigir tags** mantém as legendas e recusa a cópia se alguma faixa se perderia. Cancelar a correção de loudness não deixa arquivo pela metade.
+- **Relatórios**: o certificado lista só o que foi conferido, notas longas saem inteiras no PDF e os quadros são da versão atual do arquivo.
+- **DCP com vários rolos**: mede o primeiro e avisa que os outros não foram medidos.
+- Vídeos de até 1 minuto alinham certo com o master, ou o app diz que não deu. Arquivo que acaba antes do que deveria e imagem parada até o fim agora aparecem.
+- Atmos em WAV float é medido corretamente, o silêncio do filme é encontrado mesmo com Libras no canal 15, e WebVTT sem hora e TTML em timecode saem com o tempo certo.
+- Leitura ou medida que falha gera aviso e é refeita na próxima análise, em vez de contar como conferida.
+- O app pergunta antes de fechar durante relatórios, cópias e troca de tags.
+- Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.
+- Cancelar ou fechar o app encerra todos os programas auxiliares, e trabalhos longos usam menos memória.
+- *__Exact frame__: going to a TC or opening a finding shows the right frame, including 29.97 and 59.94, and the note's image is the frame on screen.*
+- *__Protected decisions__: if qc.json can't be read, the app warns you, never overwrites it and makes no report without your decisions. “Back to automatic” no longer erases the visual check or edited values, which also follow renamed files and new rounds.*
+- *__Delivery hashes__: a hash file that came with the delivery is never replaced, and a mismatch gives a warning. __Check the copy__ reads more formats (SHA-256, Windows lists) and says what it couldn't read.*
+- *__Fixing tags__ keeps subtitles and refuses the copy if any track would be lost. Cancelling a loudness fix leaves no partial file.*
+- *__Reports__: the certificate lists only what was checked, long notes print in full and frames come from the current file version.*
+- *__DCPs with several reels__: measures the first reel and tells you the others were not measured.*
+- *Videos up to 1 minute align correctly with the master, or the app says they can't be aligned. Files that end early and a picture still until the end now show.*
+- *Atmos in float WAV is measured correctly, film silence is found even with sign language on channel 15, and WebVTT without hours and timecode-based TTML get the right timing.*
+- *A reading or measurement that fails gives a warning and is redone in the next analysis, instead of counting as checked.*
+- *The app asks before closing during reports, copies and tag changes.*
+- *Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*
+- *Cancelling or closing the app stops all helper programs, and long jobs use less memory.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- **Loudness do Atmos**: o app mede o ADM (WAV) num render 5.1 aproximado, com margem de ±1 LU. É uma estimativa e nunca vira Erro: confirme no Dolby Atmos Renderer.
+- **PSE**: agora pega vermelho saturado escuro piscando.
+- **Ampliação**: acha mais masters ampliados de uma resolução menor.
+- Correção: a leitura de texto na imagem e o player usam muito menos memória em filmes longos.
+- *__Atmos loudness__: the app measures the ADM (WAV) on an approximate 5.1 render, with a ±1 LU margin. It is an estimate and never an Error: confirm it in the Dolby Atmos Renderer.*
+- *__PSE__: now catches flashing dark saturated red.*
+- *__Upscaling__: finds more masters upscaled from a lower resolution.*
+- *Fix: on-screen text reading and the player use much less memory on long films.*
+
 ## 2026.12.25 — 2026-12-25
 
 - **Loudness do Atmos**: o app mede o ADM (WAV) num render 5.1 aproximado, com margem de ±1 LU. É uma estimativa e nunca vira Erro: confirme no Dolby Atmos Renderer.
