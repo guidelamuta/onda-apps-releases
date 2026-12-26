@@ -84,7 +84,7 @@ aberta sozinha continua sendo uma imagem.
 
 - **Frame rate:** se os arquivos informam, vale o deles. Se não, escolha na Ficha (ou no botão direito da lista, para
   várias de uma vez); a última escolha vale para as próximas. A duração conta só os quadros que existem.
-- **Timecode:** aparece quando está gravado nos quadros DPX ou EXR.
+- **Timecode:** aparece quando está gravado nos quadros DPX ou EXR. Os quadros que faltam contam no timecode dos quadros e do preto.
 - **Separar as imagens**, na Ficha, põe cada imagem numa linha, para quando não são quadros de um filme.
 - A Árvore e o Texto mostram o primeiro quadro.
 
@@ -106,11 +106,14 @@ separadas (2 ou 6), o app mede também o programa junto, como estéreo ou 5.1 (L
 **Procurar preto e silêncio** (⌘B, ou **Analisar** no cartão Preto e silêncio) passa o arquivo pelo FFmpeg e
 mostra, em timecode do próprio arquivo:
 - **Imagem entra** e **Imagem sai**: o primeiro e o último quadro com imagem (depois do preto da cabeça e
-  antes do preto do rabo);
+  antes do preto do rabo). Um quadro de sobra antes ou depois do preto conta como imagem;
 - **Preto no meio**: quadros pretos dentro do programa, a partir de 1 quadro (⚠︎);
 - **Silêncio**: trechos com todas as faixas abaixo de −60 dBFS por meio segundo ou mais;
 - **Área útil**: o tamanho da imagem sem as barras pretas, como “1920 × 804 · 2,39:1”, e a largura de cada barra. Se o
   filme muda de formato no meio, mostra também o outro tamanho.
+
+Se o arquivo acaba antes da duração que ele informa (cópia cortada ou arquivo danificado), aparece **Análise parcial**, com
+o ponto até onde foi lido. O loudness avisa do mesmo jeito.
 
 O resultado entra no relatório (PDF, HTML, JSON) e pode virar coluna da tabela e do CSV.
 
@@ -125,6 +128,7 @@ todos os quadros juntos, em ordem. Em DCP e IMF, abra os arquivos MXF do pacote.
 
 O loudness e o preto e silêncio ficam guardados: ao abrir o mesmo arquivo de novo, o resultado já aparece, com
 a data da medição. Mudar o arquivo de pasta não perde nada; se ele for salvo de novo ou renomeado, é preciso medir outra vez.
+Para reler um arquivo que mudou e já está na lista, abra-o de novo.
 O checksum também fica guardado, mas só para o arquivo naquele lugar: uma cópia em outra pasta ou disco é sempre lida.
 
 ## Pelo Terminal

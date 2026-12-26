@@ -82,7 +82,7 @@ for one). An image opened alone is still an image.
 
 - **Frame rate:** when the files tell it, theirs is used. When they don't, choose it on the Sheet (or by right-clicking
   the list, for several at once); the last choice is used for the next ones. The duration counts only the frames that exist.
-- **Timecode:** shown when it is written in the DPX or EXR frames.
+- **Timecode:** shown when it is written in the DPX or EXR frames. Missing frames count in the timecode of frames and black.
 - **Separate the images**, on the Sheet, puts each image on its own row, for when they are not frames of a film.
 - Tree and Text show the first frame.
 
@@ -105,11 +105,14 @@ as separate mono tracks (2 or 6), the app also measures the programme together, 
 **Find black and silence** (⌘B, or **Analyse** on the Black and silence card) runs the file through FFmpeg
 and shows, in the file's own timecode:
 - **Picture in** and **Picture out**: the first and last frame with picture (after the black at the head and
-  before the black at the tail);
+  before the black at the tail). A leftover frame before or after the black counts as picture;
 - **Black inside**: black frames inside the programme, from 1 frame (⚠︎);
 - **Silence**: stretches with every track below −60 dBFS for half a second or more;
 - **Picture area**: the size of the picture without the black bars, like “1920 × 804 · 2.39:1”, and the width of each
   bar. If the film changes format midway, the other size is shown too.
+
+If the file ends before the length it declares (a cut copy or a damaged file), **Partial analysis** appears, with the point
+it was read up to. Loudness warns the same way.
 
 The result goes into the report (PDF, HTML, JSON) and can be a column of the table and the CSV.
 
@@ -124,6 +127,7 @@ sequence they cover all the frames together, in order. For DCP and IMF, open the
 
 Loudness and black and silence are kept: open the same file again and the result is already there, with the date
 it was measured. Moving the file to another folder loses nothing; if it is saved again or renamed, measure it once more.
+To read again a file that changed and is already in the list, open it again.
 The checksum is kept too, but only for the file in that place: a copy in another folder or disk is always read.
 
 ## From Terminal

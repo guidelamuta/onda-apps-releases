@@ -1,5 +1,40 @@
 # BetterInfo — histórico de versões / version history
 
+## 2026.12.25-3 — 2026-12-25
+
+- **Arquivo cortado ou danificado**: preto, silêncio e loudness avisam até onde o arquivo foi lido.
+- Um quadro de sobra antes ou depois do preto agora aparece, e também um último quadro preto.
+- Som mais longo que a imagem não atrapalha mais o “Imagem sai”.
+- **Sequências**: quadros vazios não param a análise, e os que faltam contam no timecode.
+- MOV entrelaçado não recebe mais o aviso de arquivo para internet.
+- Abrir de novo um arquivo que mudou faz o app relê-lo.
+- Os resultados guardados de preto e silêncio precisam ser analisados de novo.
+- *__Cut or damaged file__: black, silence and loudness say how far the file was read.*
+- *A leftover frame before or after black now shows, and so does a single black last frame.*
+- *Sound longer than the picture no longer affects “Picture out”.*
+- *__Sequences__: empty frames don't stop the analysis, and missing ones count in the timecode.*
+- *Interlaced MOVs no longer get the web-file warning.*
+- *Opening a changed file again re-reads it.*
+- *Saved black and silence results must be analysed again.*
+- Da 2026.12.25-2 / *From 2026.12.25-2*:
+- **Sequência de imagens** (DPX, EXR, TIFF, JPEG 2000, PNG, JPEG): a pasta de quadros numerados vira uma linha só, com o tamanho e a duração da sequência inteira. Avisa quais quadros faltam e quais estão vazios; o frame rate pode ser escolhido quando os arquivos não informam.
+- **Checksum**: MD5 e SHA-256 na Ficha, na tabela, no CSV e no relatório. Em **Comparar**, diz se o conteúdo dos arquivos é idêntico.
+- **Área útil** em Preto e silêncio: o tamanho da imagem sem as barras pretas (“1920 × 804 · 2,39:1”), a largura de cada barra e se o filme muda de formato no meio.
+- Abrir pastas grandes não prende mais a janela.
+- *__Image sequences__ (DPX, EXR, TIFF, JPEG 2000, PNG, JPEG): a folder of numbered frames becomes a single row, with the size and duration of the whole sequence. It warns which frames are missing or empty; the frame rate can be chosen when the files don't tell it.*
+- *__Checksum__: MD5 and SHA-256 on the Sheet, in the table, the CSV and the report. __Compare__ tells whether the files' content is identical.*
+- *__Picture area__ in Black and silence: the size of the picture without the black bars (“1920 × 804 · 2.39:1”), the width of each bar and whether the film changes format midway.*
+- *Opening large folders no longer blocks the window.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- DCP: some o falso aviso de áudio atrasado que aparecia quando a imagem e o som tinham timecodes internos diferentes. O sincronismo vem da CPL.
+- DCP: os canais de audiodescrição (VI-N) e de som para deficientes auditivos (HI) aparecem com nome, não mais com um código.
+- DCP: closed caption aparece com esse nome, com o idioma e sem o código SMPTE.
+- Ficha: áudio com mais de 8 canais cabe no cartão, em linhas de 8; antes o cartão saía da janela.
+- - DCP: no more false warning of delayed audio when picture and sound carried different internal timecodes. Sync comes from the CPL.*
+- - DCP: the visually impaired narration (VI-N) and hearing impaired (HI) channels are shown by name, no longer as a code.*
+- - DCP: closed captions are shown under that name, with their language and without the SMPTE code.*
+- - Sheet: audio with more than 8 channels fits its card, in rows of 8; before, the card ran out of the window.*
+
 ## 2026.12.25-2 — 2026-12-25
 
 - **Sequência de imagens** (DPX, EXR, TIFF, JPEG 2000, PNG, JPEG): a pasta de quadros numerados vira uma linha só, com o tamanho e a duração da sequência inteira. Avisa quais quadros faltam e quais estão vazios; o frame rate pode ser escolhido quando os arquivos não informam.
