@@ -118,6 +118,11 @@ QC Validator, but the file keeps its old name in Applications. If you like, rena
    **Copy message** (next to the filters) copies ready-made text for e-mail or WhatsApp with everything marked Fix
    (a request to correct) or Tell client (a notice), in Portuguese or English, by file, with TC and your note.
    The note goes as you wrote it, untranslated.
+   **Client notes…** (in the summary, next to History…) reads the list of comments the client sent and puts each one at its timecode,
+   as a note: Resolve (EDL), Premiere and Avid (TXT) markers, Frame.io CSV, a spreadsheet (CSV or XLSX, with a timecode
+   column and a comment column) or text, DOCX and PDF where the line starts with the time. The app works out whether the
+   list counts from the file's timecode, from zero or from another whole hour and says which; check the list, untick what
+   you don't want and import. Times outside the file are shown apart and left out.
 5. **Review (⌘4):** the player opens paused on the finding's file and frame; when you play, the section loops, starting 2 s early.
    Review, decide and move to the next with ⌥→. Press **M** to note what only eyes and ears catch:
    the note is tied to the TC (or to the section between I and O), with the frame, and joins the
@@ -259,7 +264,7 @@ at the same bitrate, one more generation of loss). The copy goes to `_QC/copias/
 name (e.g. `_-27LUFS`), and is measured again before it counts; the original is not touched. Targets measured on
 dialogue only (Netflix, Disney 5.1) are left out: the whole-programme reading can't set the gain.
 
-## Fix levels, gamut, pixel aspect and field order
+## Fix levels, gamut, pixel aspect, field order and subtitle timing
 
 Findings with a mechanical fix get the **wand** button, which makes a corrected copy in `_QC/copias/` (the
 original is not touched):
@@ -274,6 +279,10 @@ original is not touched):
 - **Non-square pixels** in a standard frame size (MOV and MP4) and **field order** tagged wrong (ProRes in MOV):
   only the tag changes, with no re-encode (suffix `_TAG`), and the copy is read back before it counts. In H.264 the
   field order lives in the video itself and can't be changed without re-encoding.
+- **Out-of-sync subtitles** (SRT and WebVTT): fixed delay, subtitles made for another frame rate and stretches out of
+  place, using what the analysis measured from the speech. Only the times change: text, numbering, italics and position
+  stay as they are, and the copy (suffix `_CORRIGIDA`) comes out in UTF-8, also for subtitles in another encoding. The
+  measurement is accurate to ±0.5 s: in the window you can adjust the shift and turn a stretch off before making it. Check the copy in the player.
 
 ## Reports
 
@@ -289,6 +298,8 @@ Everything goes to `_QC/relatorios/`, in English or Portuguese (independent of t
   *Timeline › Import › Timeline Markers from EDL*), Premiere (XML: *File › Import*) and Avid (TXT:
   *Markers › Import*).
 - **Client report** (PDF): only the points marked Tell client, with TC, note and frame.
+- **Correction request** (PDF): only the points marked Fix, grouped by file, with TC, note and frame, to send to whoever
+  will correct them. The other findings and the delivery's counts don't appear.
 - **Technical validation certificate** (PDF): only when the delivery is validated. Lists the files
   with MD5, the notes reported to the client, what was checked (only what ran in this analysis) and what was not. It is **verifiable**: it
   carries the delivery fingerprint (SHA-256 of the MD5 manifest of every file) and a QR with title, date, number
@@ -420,7 +431,7 @@ certifications required by regulation.
 | Subtitles across versions | full and partial (forced) subtitles swapped between files in the same language (an Error only when the names say both; a Warning otherwise; the gap must be 60 s and 20 subtitles), and numbers, dates and times that differ between languages at the same moment |
 | Broadcast MXF | with the "Broadcast MXF" preset option: XDCAM HD422 50 (MXF OP1a, MPEG-2 4:2:2 at 50 Mb/s long GOP, 1920×1080 or 1280×720, 24-bit 48 kHz PCM in up to 8 mono tracks, timecode) or AS-11 UK DPP. AS-11 metadata is read from any MXF that has it: shim, titles and parts (Info); a missing required field, parts not numbered 1 to N, a part total or duration that doesn't add up, captions flagged but missing (or the other way round) are Errors; a primary language different from the name is a Warning |
 | DCP (bitrate) | picture bitrate peak above 250 Mbit/s (error) or between 230 and 250 Mbit/s (warning, as in DCP Validator) |
-| DCP | Interop, encryption, non-DCI container, DCP Validator report missing, older or for another CPL (different UUID in the JSON), the report's result (With errors becomes an error), subtitles by the ISDCF name (lowercase = burned into the picture, uppercase = track in the CPL), 5.1 channels vs the master, AD on channel 8 and sign language on channel 15 (named and carrying signal), AD level vs the delivered WAV. In a DCP with several reels only one reel's picture and sound are measured (the first), and the report says so |
+| DCP | Interop, encryption, non-DCI container, DCP Validator report missing, older or for another CPL (different UUID in the JSON), the report's result (With errors becomes an error), subtitles by the ISDCF name (lowercase = burned into the picture, uppercase = track in the CPL), 5.1 channels vs the master, AD on channel 8 and sign language on channel 15 (named and carrying signal), AD level vs the delivered WAV. In a DCP with several reels, the picture and sound of every reel are measured, and play in the player, as one film; if a reel's file is missing (supplemental DCP) or a reel has another format, only one is measured, and the report says which and why.|
 | DCP (subtitles and CCAP) | subtitles and CCAP inside the DCP (Interop or SMPTE, per reel) against the delivery SRT in the same language (CCAP against the SDH): fixed shift, missing or extra events and different text are Error; in or out more than 1 frame apart is Attention; encrypted subtitles are not checked (Info) |
 | Other frame rate (24 ↔ 25) | a 25 fps version of a 24 or 23.976 master joins its family by frame count. Speed-up (same frames) is Info; keeping the length (repeated frames) is Attention; sound not sped up is Error; sped-up sound without pitch correction (+0.71 semitone) is Attention, preserved pitch is Info; the version SRT with an event off the master SRT frame is Attention, and no own SRT is Info |
 | 2.0 × 5.1 | every 2.0 track in the family (in videos and separate WAVs; M&E, AD and sign language left out) against the folded-down 5.1, on the waveform: a channel with inverted phase, L and R swapped, centre dialogue missing and an offset 2.0 are Error; a correct Lo/Ro or Lt/Rt downmix and a separate stereo mix are Info |

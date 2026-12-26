@@ -1,5 +1,16 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.26 — 2026-12-26
+
+- **DCP com vários rolos**: a imagem e o som de todos os rolos são medidos e tocam no player como um filme só. Se falta o arquivo de um rolo ou ele tem outro formato, só um é medido e o app avisa.
+- **Notas do cliente**: importe a lista de comentários (marcadores do Resolve, Premiere e Avid, CSV do Frame.io, planilha, texto, DOCX ou PDF) e cada nota vai para o seu timecode.
+- **Pedido de correção (PDF)**: só os pontos marcados como Arrumar, por arquivo, com TC, nota e frame, para mandar a quem vai corrigir.
+- **Legenda fora de sincronia (SRT e WebVTT)**: o botão da varinha gera uma cópia com os tempos corrigidos; texto, itálico e posição não mudam. Confira a cópia no player.
+- *__DCPs with several reels__: the picture and sound of every reel are measured and play in the player as one film. If a reel's file is missing or has another format, only one is measured and the app says so.*
+- *__Client notes__: import the list of comments (Resolve, Premiere and Avid markers, Frame.io CSV, spreadsheet, text, DOCX or PDF) and each note goes to its timecode.*
+- *__Correction request (PDF)__: only the points marked Fix, by file, with TC, note and frame, to send to whoever will correct them.*
+- *__Out-of-sync subtitles (SRT and WebVTT)__: the wand button makes a copy with corrected times; text, italics and position don't change. Check the copy in the player.*
+
 ## 2026.12.25-2 — 2026-12-25
 
 - **Quadro exato**: ir para um TC ou abrir um achado mostra o quadro certo, também em 29,97 e 59,94, e a imagem da nota é a do quadro na tela.

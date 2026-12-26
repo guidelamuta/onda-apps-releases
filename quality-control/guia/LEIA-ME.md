@@ -118,6 +118,11 @@ Finder para **QC Validator**: os ajustes e as atualizações continuam funcionan
    **Copiar mensagem** (ao lado dos filtros) copia um texto pronto para e-mail ou WhatsApp com o que está como
    Arrumar (pedido de correção) ou Informar (aviso), em português ou inglês, por arquivo, com TC e a sua nota.
    A nota sai como você escreveu, sem tradução.
+   **Notas do cliente…** (no resumo, ao lado de Histórico…) lê a lista de comentários que o cliente mandou e põe cada um no seu TC,
+   como nota: marcadores do Resolve (EDL), do Premiere e do Avid (TXT), CSV do Frame.io, planilha (CSV ou XLSX, com uma
+   coluna de timecode e outra de comentário) ou texto, DOCX e PDF em que a linha começa com o tempo. O app descobre se
+   a lista conta do TC do arquivo, do zero ou de outra hora cheia e diz qual foi; confira a lista, desmarque o que não
+   quer e importe. Tempo fora do arquivo aparece à parte e não entra.
 5. **Revisão (⌘4):** o player abre pausado no arquivo e no frame do achado; ao tocar, o trecho fica em laço, começando 2 s antes.
    Revise, decida e passe ao próximo com ⌥→. Aperte **M** para anotar o que só o olho e o ouvido
    pegam: a nota fica presa ao TC (ou ao trecho entre I e O), com o frame, e entra na lista de achados.
@@ -259,7 +264,7 @@ perda). A cópia vai para `_QC/copias/` (fora da entrega, para a próxima leitur
 o original não é tocado. Alvos medidos só no diálogo (Netflix, Disney 5.1) ficam de fora: a medição do programa
 inteiro não serve para calcular o ganho.
 
-## Corrigir níveis, gamut, proporção de pixel e ordem de campo
+## Corrigir níveis, gamut, proporção de pixel, ordem de campo e tempo da legenda
 
 Os achados que têm conserto mecânico ganham o botão da **varinha**, que gera uma cópia corrigida em `_QC/copias/`
 (o original não é tocado):
@@ -273,6 +278,10 @@ Os achados que têm conserto mecânico ganham o botão da **varinha**, que gera 
 - **Pixel não quadrado** num quadro de tamanho padrão (MOV e MP4) e **ordem de campo** marcada errada (ProRes em
   MOV): só a tag muda, sem recodificar (sufixo `_TAG`), e a cópia é lida de volta antes de valer. Em H.264 a ordem
   de campo fica no próprio vídeo e não dá para trocar sem recodificar.
+- **Legenda fora de sincronia** (SRT e WebVTT): atraso fixo, legenda feita para outro frame rate e trechos fora do
+  lugar, com o que a análise mediu pela fala. Só os tempos mudam: texto, numeração, itálico e posição ficam como estão, e a
+  cópia (sufixo `_CORRIGIDA`) sai em UTF-8, também para a legenda em outra codificação. A medida tem precisão de
+  ±0,5 s: na janela dá para acertar o deslocamento e desligar um trecho antes de gerar. Confira a cópia no player.
 
 ## Relatórios
 
@@ -288,6 +297,8 @@ Tudo vai para `_QC/relatorios/`, em português ou em inglês (independente do id
   Importar › Marcadores da timeline*), o Premiere (XML: *Arquivo › Importar*) e o Avid (TXT: *Marcadores ›
   Importar*).
 - **Relatório para o cliente** (PDF): só os pontos marcados como Informar, com TC, nota e frame.
+- **Pedido de correção** (PDF): só os pontos marcados como Arrumar, agrupados por arquivo, com TC, nota e frame, para
+  mandar a quem vai corrigir. Os outros achados e as contagens da entrega não aparecem.
 - **Certificado de validação técnica** (PDF): só quando a entrega está validada. Lista os arquivos
   com MD5, as observações informadas ao cliente, o que foi conferido (só o que rodou nesta análise) e o que ficou de fora. É
   **verificável**: traz a impressão digital da entrega (SHA-256 do manifesto MD5 de todos os arquivos) e um QR
@@ -415,7 +426,7 @@ exigidos por norma.
 | Legendas entre versões | legenda completa × parcial (forçada) trocadas entre arquivos do mesmo idioma (Erro só quando os nomes dizem as duas coisas; Atenção no resto; a diferença precisa ser de 60 s e 20 legendas), e números, datas e horas diferentes entre idiomas no mesmo instante |
 | MXF de TV | com a opção de preset "MXF de TV": XDCAM HD422 50 (MXF OP1a, MPEG-2 4:2:2 a 50 Mb/s com GOP longo, 1920×1080 ou 1280×720, som PCM 24 bits 48 kHz em até 8 trilhas mono, timecode) ou AS-11 UK DPP. Os metadados AS-11 são lidos de qualquer MXF que os tenha: shim, títulos e partes (Info); campo obrigatório faltando, partes fora de 1 a N, total de partes ou duração diferente da soma, closed caption marcado e ausente (ou o contrário) são Erro; idioma principal diferente do nome é Atenção |
 | DCP (bitrate) | pico de bitrate de imagem acima de 250 Mbit/s (erro) ou entre 230 e 250 Mbit/s (atenção, como no DCP Validator) |
-| DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente, mais antigo ou de outro CPL (UUID diferente no JSON), resultado do relatório (Com erros vira erro), legenda pelo nome ISDCF (minúscula = queimada na imagem, maiúscula = faixa no CPL), canais 5.1 contra o master, AD no canal 8 e Libras no canal 15 (nomeados e com sinal), nível da AD contra o WAV entregue. Num DCP em rolos só a imagem e o som de um rolo são medidos (o 1º), e o relatório avisa |
+| DCP | Interop, criptografia, contêiner fora do DCI, relatório do DCP Validator ausente, mais antigo ou de outro CPL (UUID diferente no JSON), resultado do relatório (Com erros vira erro), legenda pelo nome ISDCF (minúscula = queimada na imagem, maiúscula = faixa no CPL), canais 5.1 contra o master, AD no canal 8 e Libras no canal 15 (nomeados e com sinal), nível da AD contra o WAV entregue. Num DCP em rolos, a imagem e o som de todos os rolos são medidos e tocam no player como um filme só; se falta o arquivo de um rolo (DCP suplementar) ou um rolo tem outro formato, só um é medido, e o relatório avisa qual e por quê.|
 | DCP (legenda e CCAP) | legenda e CCAP de dentro do DCP (Interop ou SMPTE, por rolo) contra a SRT do mesmo idioma da entrega (CCAP contra a LSE/SDH): deslocamento fixo, eventos faltando ou sobrando e texto diferente são Erro; entrada ou saída diferente em mais de 1 quadro é Atenção; legenda criptografada fica sem conferir (Info) |
 | Outro frame rate (24 ↔ 25) | versão em 25 fps de um master 24 ou 23,976 entra na família dele pela contagem de quadros. Aceleração (mesmos quadros) é Info; mantendo a duração (quadros repetidos) é Atenção; som não acelerado é Erro; tom do som acelerado sem correção (+0,71 semitom) é Atenção, tom preservado é Info; SRT da versão com evento fora do quadro da SRT do master é Atenção, e sem SRT própria, Info |
 | 2.0 × 5.1 | cada faixa 2.0 da família (nos vídeos e em WAV separado; M&E, AD e Libras ficam de fora) contra o 5.1 reduzido, na forma de onda: canal com fase invertida, L e R trocados, diálogo do central faltando e 2.0 deslocado são Erro; downmix Lo/Ro ou Lt/Rt certo e mixagem estéreo própria são Info |
