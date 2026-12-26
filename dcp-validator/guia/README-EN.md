@@ -152,6 +152,8 @@ each file, next to the original folder (or in *Save to*). It only reads: nothing
 - For the copy you can choose the **whole drive**: the app uses the folder with the same name inside it.
 - The result is *Identical*, *Different* (with the list of what is missing, extra or changed) or *Identical,
   with a note*, when the copy is right but the original itself no longer matches the hash in the PKL.
+- **Shortcuts (links)** are not followed: if a folder is only a shortcut, or if the file in the copy is a
+  shortcut to the original itself, the result is *Not fully verified*. A missing empty folder is only mentioned.
 - **Before verifying, eject the drive and plug it in again.** Right after copying, the Mac may answer with
   what is still in memory, not with what was written to the disk.
 - The receipt shows only the names of the folders and disks, not the full path.

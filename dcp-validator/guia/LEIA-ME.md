@@ -156,6 +156,8 @@ de cada arquivo, ao lado da pasta original (ou em *Salvar em*). Ele só lê: nad
 - Na cópia, dá para apontar o **HD inteiro**: o app usa a pasta de mesmo nome dentro dele.
 - O resultado é *Idêntica*, *Diferente* (com a lista do que falta, sobra ou mudou) ou *Idêntica, com
   ressalva*, quando a cópia está certa, mas o próprio original já não confere com o hash do PKL.
+- **Atalhos (links)** não são seguidos: se uma pasta é só um atalho, ou se o arquivo da cópia é um atalho
+  para o próprio original, o resultado é *Não conferida por inteiro*. Pasta vazia que faltou é só citada.
 - **Antes de conferir, ejete o HD e ligue de novo.** Logo depois de copiar, o Mac pode responder com o
   que ainda está na memória, e não com o que foi gravado no disco.
 - O comprovante mostra só o nome das pastas e dos discos, sem o caminho completo.

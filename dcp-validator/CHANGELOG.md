@@ -1,5 +1,44 @@
 # DCP Validator — histórico de versões / version history
 
+## 2026.12.25-5 — 2026-12-25
+
+- Acusa imagem, som ou legenda criptografados sem a chave no CPL, e o contrário.
+- Confere o tamanho da imagem em todos os rolos, não só no primeiro, e reconhece pela própria imagem se o DCP é 2D ou 3D.
+- **Conferir cópia**: atalhos (links) não contam mais como cópia idêntica.
+- Arquivo do DCP que ficou fora do PKL agora é erro, em vez de o pacote ser tratado como VF.
+- O PDF sai mesmo com listas de erros muito longas, e um formato que falha não impede os outros.
+- O que não pôde ser conferido não aparece mais como OK.
+- Menos alarmes falsos: nomes com acento, XML com aspas simples e legendas em vietnamita, hindi ou esloveno.
+- Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.
+- Cancelar ou fechar o app encerra todos os programas auxiliares, e trabalhos longos usam menos memória.
+- *Reports encrypted picture, sound or subtitles with no key in the CPL, and the opposite.*
+- *Checks the picture size in every reel, not only the first, and detects 2D or 3D from the picture itself.*
+- *__Verify copy__: shortcuts (links) no longer count as an identical copy.*
+- *A DCP file missing from the PKL is now an error, instead of the package being treated as a VF.*
+- *The PDF is created even with very long error lists, and one failing format no longer blocks the others.*
+- *Anything that could not be checked is no longer shown as OK.*
+- *Fewer false alarms: accented file names, XML with single quotes, and Vietnamese, Hindi or Slovenian subtitles.*
+- *Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*
+- *Cancelling or closing the app stops all helper programs, and long jobs use less memory.*
+- Da 2026.12.25-4 / *From 2026.12.25-4*:
+- **Assinatura de KDM, CPL e PKL**: o app agora confere cada arquivo na forma de assinatura que ele declara. Quando não conhece a forma, avisa que a assinatura não foi conferida por inteiro, em vez de dizer que o conteúdo foi alterado.
+- *__KDM, CPL and PKL signature__: the app now checks each file using the form of signature it declares. When it does not know the form, it warns that the signature was not fully checked instead of saying the content was changed.*
+- Da 2026.12.25-3 / *From 2026.12.25-3*:
+- **KDM**: corrigido um alarme falso. KDMs íntegras podiam aparecer como “o conteúdo foi alterado depois de assinado (o digest não confere)”. KDMs alteradas de verdade continuam acusadas. Se uma KDM recebeu esse erro numa versão anterior, confira de novo.
+- *__KDM__: fixed a false alarm. Intact KDMs could be reported as changed after signing (digest mismatch). KDMs that were really altered are still reported. If a KDM got this error in an earlier version, check it again.*
+- Da 2026.12.25-2 / *From 2026.12.25-2*:
+- **Conferir cópia**: a pasta solta em cima de um campo entra nele, e trocar uma pasta apaga o resultado anterior.
+- *__Verify copy__: a folder dropped on a field goes into it, and changing a folder clears the previous result.*
+- Da 2026.12.25 / *From 2026.12.25*:
+- **Conferir cópia** (⌘3): compara a pasta original com a cópia no HD de entrega, byte a byte, e grava um comprovante em PDF com o hash de cada arquivo. Só lê: nada muda nas duas pastas.
+- **O que corrigir (e como)**: quando há erro ou aviso, o relatório começa pelos problemas, do mais grave para o menos grave, com o conserto em linguagem simples.
+- **Tarjas na imagem** (informativo): mede a parte do quadro que tem imagem e compara com o nome do DCP e com o CPL.
+- **Conteúdo dos canais** (informativo): canais com o mesmo som, L e R com a fase invertida, som agudo no LFE e voz fora do canal central.
+- *__Verify copy__ (⌘3): compares the original folder with the copy on the delivery drive, byte by byte, and writes a PDF receipt with the hash of each file. It only reads: nothing changes in either folder.*
+- *__What to fix (and how)__: when there is an error or a warning, the report starts with the problems, from most to least serious, with the fix in simple language.*
+- *__Black bars in the picture__ (informative): measures the part of the frame that has picture and compares it with the DCP name and the CPL.*
+- *__Channel content__ (informative): channels with the same sound, L and R with inverted phase, high-pitched sound in the LFE and voice outside the center channel.*
+
 ## 2026.12.25-4 — 2026-12-25
 
 - **Assinatura de KDM, CPL e PKL**: o app agora confere cada arquivo na forma de assinatura que ele declara. Quando não conhece a forma, avisa que a assinatura não foi conferida por inteiro, em vez de dizer que o conteúdo foi alterado.

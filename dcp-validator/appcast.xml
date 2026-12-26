@@ -4,12 +4,35 @@
     <title>DCP Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>DCP Validator 2026.12.25-4</title>
-      <pubDate>Fri, 25 Dec 2026 19:16:41 +0000</pubDate>
-      <sparkle:version>2026.12.25.4</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25-4</sparkle:shortVersionString>
+      <title>DCP Validator 2026.12.25-5</title>
+      <pubDate>Sat, 26 Dec 2026 00:12:02 +0000</pubDate>
+      <sparkle:version>2026.12.25.5</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25-5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
+<li>Acusa imagem, som ou legenda criptografados sem a chave no CPL, e o contrário.</li>
+<li>Confere o tamanho da imagem em todos os rolos, não só no primeiro, e reconhece pela própria imagem se o DCP é 2D ou 3D.</li>
+<li>**Conferir cópia**: atalhos (links) não contam mais como cópia idêntica.</li>
+<li>Arquivo do DCP que ficou fora do PKL agora é erro, em vez de o pacote ser tratado como VF.</li>
+<li>O PDF sai mesmo com listas de erros muito longas, e um formato que falha não impede os outros.</li>
+<li>O que não pôde ser conferido não aparece mais como OK.</li>
+<li>Menos alarmes falsos: nomes com acento, XML com aspas simples e legendas em vietnamita, hindi ou esloveno.</li>
+<li>Salvar ou apagar uma predefinição não remove mais arquivos que você colocou ou editou na pasta Presets. A predefinição apagada no app vai para o Lixo, e duas com nomes parecidos (“A/B” e “A-B”) não se substituem mais.</li>
+<li>Cancelar ou fechar o app encerra todos os programas auxiliares, e trabalhos longos usam menos memória.</li>
+</ul>
+<ul>
+<li>*Reports encrypted picture, sound or subtitles with no key in the CPL, and the opposite.*</li>
+<li>*Checks the picture size in every reel, not only the first, and detects 2D or 3D from the picture itself.*</li>
+<li>*__Verify copy__: shortcuts (links) no longer count as an identical copy.*</li>
+<li>*A DCP file missing from the PKL is now an error, instead of the package being treated as a VF.*</li>
+<li>*The PDF is created even with very long error lists, and one failing format no longer blocks the others.*</li>
+<li>*Anything that could not be checked is no longer shown as OK.*</li>
+<li>*Fewer false alarms: accented file names, XML with single quotes, and Vietnamese, Hindi or Slovenian subtitles.*</li>
+<li>*Saving or deleting a preset no longer removes files you added or edited in the Presets folder. Presets deleted in the app go to the Trash, and two with similar names (“A/B” and “A-B”) no longer replace each other.*</li>
+<li>*Cancelling or closing the app stops all helper programs, and long jobs use less memory.*</li>
+</ul>
+<p>Da 2026.12.25-4 / *From 2026.12.25-4*:</p>
+<ul>
 <li>**Assinatura de KDM, CPL e PKL**: o app agora confere cada arquivo na forma de assinatura que ele declara. Quando não conhece a forma, avisa que a assinatura não foi conferida por inteiro, em vez de dizer que o conteúdo foi alterado.</li>
 </ul>
 <ul>
@@ -44,8 +67,8 @@
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.25-4/dcp-validator-2026.12.25-4.dmg" length="32371976" type="application/octet-stream"
-                 sparkle:edSignature="qeqmZmZ4QibmAB5E8Vi1fKZZ9d8v3BdezJrAWQ5vQsCg0qyeLvOR8j5aEHnd3YpYYYzCeFnXJUHpAMZzGVIqAw=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/x-dcp-validator-v2026.12.25-5/dcp-validator-2026.12.25-5.dmg" length="32394422" type="application/octet-stream"
+                 sparkle:edSignature="k1F5YRlKStfx8TpbK0JokQAGAYU9IRTzapU3FHhK9gCbPxSJyIFNB8kPb35PIevcB/1pA1BV7NIp5p0aIZilCQ=="/>
     </item>
   </channel>
 </rss>
