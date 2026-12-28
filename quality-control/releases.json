@@ -1,0 +1,13 @@
+[
+  {
+    "name": "QC Validator",
+    "version": "2026.12.28.3",
+    "short": "2026.12.28-3",
+    "minos": "13.0",
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.28-3/quality-control-2026.12.28-3.dmg",
+    "length": 20796881,
+    "signature": "pFmKlY/3wX9m81qOJjnTD0AzT3PxBgin6wRmI4cLsPsgmLcveyrGAMTaxR5hC6BM3IfL8Nk6yk8b/lGUv9WEDA==",
+    "notes": "<ul>\n<li>**PSE, perto do limite**: aviso novo (Atenção) para flashes de luz ou de vermelho que ficam logo abaixo do limite, porque o laudo oficial pode reprovar. A procura também não perde mais o vermelho misturado com o que está em volta.</li>\n<li>**Legenda queimada numa versão sem legenda**: o app agora lê o texto antes de acusar. Imagem mais clara na parte de baixo, como fogo, reflexo ou efeito refeito, não vira mais Erro.</li>\n<li>**Atraso de dublagem**: também é achado quando a transcrição junta várias falas num trecho só.</li>\n</ul>\n<ul>\n<li>*__PSE, close to the limit__: new Warning for light or red flashes just under the limit, since the official report may fail them. The search also no longer misses red mixed with what is around it.*</li>\n<li>*__Burned-in subtitles in a version without subtitles__: the app now reads the text before reporting. A brighter bottom of the picture, such as fire, a reflection or a redone effect, is no longer an Error.*</li>\n<li>*__Late dub__: also found when the transcription joins several lines in one section.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Mon, 28 Dec 2026 15:38:53 +0000"
+  }
+]

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>QC Validator</title>
+    <language>pt-BR</language>
+    <item>
+      <title>QC Validator 2026.12.28-3</title>
+      <pubDate>Mon, 28 Dec 2026 15:38:53 +0000</pubDate>
+      <sparkle:version>2026.12.28.3</sparkle:version>
+      <sparkle:shortVersionString>2026.12.28-3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>**PSE, perto do limite**: aviso novo (Atenção) para flashes de luz ou de vermelho que ficam logo abaixo do limite, porque o laudo oficial pode reprovar. A procura também não perde mais o vermelho misturado com o que está em volta.</li>
+<li>**Legenda queimada numa versão sem legenda**: o app agora lê o texto antes de acusar. Imagem mais clara na parte de baixo, como fogo, reflexo ou efeito refeito, não vira mais Erro.</li>
+<li>**Atraso de dublagem**: também é achado quando a transcrição junta várias falas num trecho só.</li>
+</ul>
+<ul>
+<li>*__PSE, close to the limit__: new Warning for light or red flashes just under the limit, since the official report may fail them. The search also no longer misses red mixed with what is around it.*</li>
+<li>*__Burned-in subtitles in a version without subtitles__: the app now reads the text before reporting. A brighter bottom of the picture, such as fire, a reflection or a redone effect, is no longer an Error.*</li>
+<li>*__Late dub__: also found when the transcription joins several lines in one section.*</li>
+</ul>
+<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
+<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.28-3/quality-control-2026.12.28-3.dmg" length="20796881" type="application/octet-stream"
+                 sparkle:edSignature="pFmKlY/3wX9m81qOJjnTD0AzT3PxBgin6wRmI4cLsPsgmLcveyrGAMTaxR5hC6BM3IfL8Nk6yk8b/lGUv9WEDA=="/>
+    </item>
+  </channel>
+</rss>

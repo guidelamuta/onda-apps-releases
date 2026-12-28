@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Como abrir um app não verificado / How to open an unverified app
+    url: https://github.com/guidelamuta/onda-apps-releases#instalar
+    about: O macOS bloqueia na primeira abertura; veja como liberar / macOS blocks the first launch; see how to allow it

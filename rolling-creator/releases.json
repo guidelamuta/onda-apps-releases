@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Rolling Creator",
+    "version": "2026.12.27",
+    "short": "2026.12.27",
+    "minos": "13.0",
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/q-rolling-creator-v2026.12.27/rolling-creator-2026.12.27.dmg",
+    "length": 2838242,
+    "signature": "qNRaFuPZnI0e0mvojHjZRzP++yXXk17SsDHb7gFuj3051CMxUseshTvFVQNrBODrQwHhNATKLnpBsljFHLRoBw==",
+    "notes": "<ul>\n<li>**PSD danificado:** o app agora avisa quando a imagem de um PSD está cortada ou danificada e, quando dá, diz a partir de que linha. O aviso aparece ao abrir a arte, ao recarregar e no fim da geração. Antes, um arquivo assim abria sem erro, e os créditos podiam sair errados ou incompletos.</li>\n<li>O aviso não impede de gerar o arquivo. PSB e PSD com compactação ZIP não são conferidos.</li>\n</ul>\n<ul>\n<li>*__Damaged PSD:__ the app now warns you when the image in a PSD is cut short or damaged and, when it can, says from which row. The warning shows when the artwork is opened, when it is read again and once the file is made. Before, such a file opened without an error, and the credits could come out wrong or incomplete.*</li>\n<li>*The warning doesn&#x27;t stop you from creating the file. PSB files and PSDs with ZIP packing are not checked.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Sun, 27 Dec 2026 17:20:03 +0000"
+  }
+]

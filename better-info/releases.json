@@ -1,0 +1,13 @@
+[
+  {
+    "name": "BetterInfo",
+    "version": "2026.12.27",
+    "short": "2026.12.27",
+    "minos": "13.0",
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/zz-better-info-v2026.12.27/better-info-2026.12.27.dmg",
+    "length": 7416202,
+    "signature": "Hwzi4PoCqY590pc46E5LHWWwDgLAfbP3rIgP7aaXCgm42RGSAIW8s15Q61HViTpbdAQvUcoQE7Wv8UxPSVtrBw==",
+    "notes": "<ul>\n<li>**Preto e silêncio:** letreiros, logos, créditos e cenas escuras não contam mais como preto. Agora só é preto o quadro sem nada aceso, também em sequências EXR.</li>\n<li>O preto dos arquivos já analisados é medido de novo na próxima análise. Loudness e checksum guardados continuam valendo.</li>\n<li>Sair do app no meio de uma medição encerra também o FFmpeg, que antes continuava rodando até o fim do filme.</li>\n</ul>\n<ul>\n<li>*__Black and silence:__ titles, logos, credits and dark scenes no longer count as black. Only a frame with nothing lit is black now, in EXR sequences too.*</li>\n<li>*The black of files analysed before is measured again in the next analysis. Saved loudness and checksums still hold.*</li>\n<li>*Quitting the app in the middle of a measurement also stops FFmpeg, which used to keep running to the end of the film.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Sun, 27 Dec 2026 17:29:43 +0000"
+  }
+]

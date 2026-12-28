@@ -1,0 +1,13 @@
+[
+  {
+    "name": "XML Conformer",
+    "version": "2026.12.28",
+    "short": "2026.12.28",
+    "minos": "14.0",
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/r-xml-conformer-v2026.12.28/xml-conformer-2026.12.28.dmg",
+    "length": 17854373,
+    "signature": "bqcSJrmnhWI9dXHEvi6IYoG9p3okTvvAD5oJFACxQ9HH9HEy3zMcW7qpyldp3rL1Cjd0Yj/XtBWeWpdNXZVyBQ==",
+    "notes": "<ul>\n<li>Guia revisto: exemplos mais curtos. A conversão não mudou.</li>\n</ul>\n<ul>\n<li>*Guide revised: shorter examples. The conversion did not change.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Mon, 28 Dec 2026 23:30:56 +0000"
+  }
+]
