@@ -1,5 +1,16 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.29 — 2026-12-29
+
+- **Leitura de texto na tela**: se o leitor parar no meio, com o Mac muito carregado, o app tenta de novo e, se não conseguir, avisa que não mediu. Antes, nomes dos créditos podiam aparecer como removidos.
+- **Listas em grego ou hebraico**: lista de créditos ou de cartelas só nessas escritas sai como Atenção, dizendo que não foi conferida. Antes, não havia aviso.
+- **Legenda que falta numa versão com par de línguas**: em PT-JA, por exemplo, é sempre Erro, mesmo que o título do filme comece com uma palavra igual à língua.
+- **Título que começa com um código de língua**: EN_Passant_PT-BR é lido como português.
+- *__On-screen text reading__: if the reader stops midway on a very busy Mac, the app tries again and, if that fails, says it was not measured. Before, names in the credits could show up as removed.*
+- *__Lists in Greek or Hebrew__: a credits or cards list written only in those scripts now gives a Warning that it was not checked. Before, there was no notice.*
+- *__Missing subtitles in a version with a language pair__: PT-JA, for instance, is always an Error, even when the film title starts with a word that matches the language.*
+- *__Title that starts with a language code__: EN_Passant_PT-BR is read as Portuguese.*
+
 ## 2026.12.28-4 — 2026-12-28
 
 - **Legenda queimada em outros alfabetos**: o app compara o texto lido na imagem com a SRT também em russo, ucraniano, japonês, chinês, coreano, árabe, tailandês e hindi. Grego e hebraico o macOS não lê, e o app avisa que não conferiu.
