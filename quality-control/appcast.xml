@@ -4,27 +4,31 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.29</title>
-      <pubDate>Tue, 29 Dec 2026 13:30:40 +0000</pubDate>
-      <sparkle:version>2026.12.29</sparkle:version>
-      <sparkle:shortVersionString>2026.12.29</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.29-2</title>
+      <pubDate>Tue, 29 Dec 2026 15:19:29 +0000</pubDate>
+      <sparkle:version>2026.12.29.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.29-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Leitura de texto na tela**: se o leitor parar no meio, com o Mac muito carregado, o app tenta de novo e, se não conseguir, avisa que não mediu. Antes, nomes dos créditos podiam aparecer como removidos.</li>
-<li>**Listas em grego ou hebraico**: lista de créditos ou de cartelas só nessas escritas sai como Atenção, dizendo que não foi conferida. Antes, não havia aviso.</li>
-<li>**Legenda que falta numa versão com par de línguas**: em PT-JA, por exemplo, é sempre Erro, mesmo que o título do filme comece com uma palavra igual à língua.</li>
-<li>**Título que começa com um código de língua**: EN_Passant_PT-BR é lido como português.</li>
+<li>**Tempos da fala**: cada fala volta ao ponto do filme em que foi dita, mesmo quando a transcrição junta várias. Com isso, o app acha atrasos e falas sem legenda que antes passavam em filmes com muitas pausas. Cada filme é ouvido de novo na primeira análise.</li>
+<li>**Atraso da legenda**: a medida é afinada pelo início das falas, e o aviso começa em 0,4 s.</li>
+<li>**Fala sem legenda**: encostar na legenda da fala vizinha não conta mais como ter legenda.</li>
+<li>**Aviso novo**: quando o app ouve poucas falas para uma legenda cheia, ele diz que quase não houve comparação.</li>
+<li>**Textos na tela**: se a leitura do filme parar no meio, ela é refeita; se falhar, sai como não medida.</li>
+<li>O loudness medido só onde há fala pode mudar um pouco, porque o silêncio deixou de contar como fala.</li>
 </ul>
 <ul>
-<li>*__On-screen text reading__: if the reader stops midway on a very busy Mac, the app tries again and, if that fails, says it was not measured. Before, names in the credits could show up as removed.*</li>
-<li>*__Lists in Greek or Hebrew__: a credits or cards list written only in those scripts now gives a Warning that it was not checked. Before, there was no notice.*</li>
-<li>*__Missing subtitles in a version with a language pair__: PT-JA, for instance, is always an Error, even when the film title starts with a word that matches the language.*</li>
-<li>*__Title that starts with a language code__: EN_Passant_PT-BR is read as Portuguese.*</li>
+<li>*__Speech timing__: each line goes back to the point in the film where it was said, even when the transcription joins several. The app now finds delays and lines without subtitles that it used to miss in films with many pauses. Each film is listened to again in the first analysis.*</li>
+<li>*__Subtitle delay__: the measurement is refined with the start of each line, and the notice starts at 0.4 s.*</li>
+<li>*__Lines without a subtitle__: touching the subtitle of the next line no longer counts as having one.*</li>
+<li>*__New notice__: when the app hears few lines for a full subtitle file, it says that there was almost no comparison.*</li>
+<li>*__On-screen text__: if reading the film stops midway, it is done again; if that fails, it is shown as not measured.*</li>
+<li>*Loudness measured only where there is speech may change a little, since silence no longer counts as speech.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.29/quality-control-2026.12.29.dmg" length="20903313" type="application/octet-stream"
-                 sparkle:edSignature="ChcA2iDDnEpfiLsH5F2anC8Sncs7JJuZ+cPcdVTagPcIxOzfDPFAsf3HGTTUl/y7jIfrFXd5SBLPuWtczsghBg=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.29-2/quality-control-2026.12.29-2.dmg" length="20911516" type="application/octet-stream"
+                 sparkle:edSignature="g4gYbwFRiLImLqViV296qTzVpeDqzpuy3XdmcQu5ZRagarLzHgLYwMlWyA/KRbFWF74ZvVPwo2k5HnvmtJ/oAw=="/>
     </item>
   </channel>
 </rss>

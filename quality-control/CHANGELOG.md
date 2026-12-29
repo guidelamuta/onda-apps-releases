@@ -1,5 +1,20 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.29-2 — 2026-12-29
+
+- **Tempos da fala**: cada fala volta ao ponto do filme em que foi dita, mesmo quando a transcrição junta várias. Com isso, o app acha atrasos e falas sem legenda que antes passavam em filmes com muitas pausas. Cada filme é ouvido de novo na primeira análise.
+- **Atraso da legenda**: a medida é afinada pelo início das falas, e o aviso começa em 0,4 s.
+- **Fala sem legenda**: encostar na legenda da fala vizinha não conta mais como ter legenda.
+- **Aviso novo**: quando o app ouve poucas falas para uma legenda cheia, ele diz que quase não houve comparação.
+- **Textos na tela**: se a leitura do filme parar no meio, ela é refeita; se falhar, sai como não medida.
+- O loudness medido só onde há fala pode mudar um pouco, porque o silêncio deixou de contar como fala.
+- *__Speech timing__: each line goes back to the point in the film where it was said, even when the transcription joins several. The app now finds delays and lines without subtitles that it used to miss in films with many pauses. Each film is listened to again in the first analysis.*
+- *__Subtitle delay__: the measurement is refined with the start of each line, and the notice starts at 0.4 s.*
+- *__Lines without a subtitle__: touching the subtitle of the next line no longer counts as having one.*
+- *__New notice__: when the app hears few lines for a full subtitle file, it says that there was almost no comparison.*
+- *__On-screen text__: if reading the film stops midway, it is done again; if that fails, it is shown as not measured.*
+- *Loudness measured only where there is speech may change a little, since silence no longer counts as speech.*
+
 ## 2026.12.29 — 2026-12-29
 
 - **Leitura de texto na tela**: se o leitor parar no meio, com o Mac muito carregado, o app tenta de novo e, se não conseguir, avisa que não mediu. Antes, nomes dos créditos podiam aparecer como removidos.
