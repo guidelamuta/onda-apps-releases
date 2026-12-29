@@ -1,5 +1,28 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.28-4 — 2026-12-28
+
+- **Legenda queimada em outros alfabetos**: o app compara o texto lido na imagem com a SRT também em russo, ucraniano, japonês, chinês, coreano, árabe, tailandês e hindi. Grego e hebraico o macOS não lê, e o app avisa que não conferiu.
+- **Limites de leitura por língua**: japonês, chinês, coreano, tailandês e hindi têm seus próprios limites de caracteres por segundo e por linha, também na legenda para surdos.
+- **SRT em codificação antiga**: fora de UTF-8, o app usa a codificação da língua que está no nome do arquivo, como Big5, Shift JIS ou a do Windows em russo.
+- **EN-UK no nome**: sem legenda na imagem, sai como Atenção, porque UK pode ser ucraniano ou Reino Unido.
+- Na primeira análise de uma entrega antiga, os textos da imagem são lidos de novo.
+- **Certificado**: volta a ser gerado no app instalado; na versão anterior, falhava.
+- **Língua no nome do arquivo**: palavras do título como "de", "da", "no" e "ar" não são mais lidas como língua. Se a sua matriz já estava confirmada com essas versões na linha errada, elas passam para a linha certa e podem mostrar versões faltando: confira a matriz.
+- **PDF em outros alfabetos**: japonês, chinês, coreano, tailandês, hindi, árabe, hebraico, georgiano e armênio saem certos nos relatórios.
+- **Loudness de MP4 com timecode**: a cópia corrigida é criada e mantém o timecode.
+- **Planilha de versões**: aceita o idioma por extenso, como "Português".
+- *__Burned-in subtitles in other alphabets__: the app now also compares the text read in the picture with the SRT in Russian, Ukrainian, Japanese, Chinese, Korean, Arabic, Thai and Hindi. macOS can't read Greek or Hebrew, and the app says the text was not checked.*
+- *__Reading limits per language__: Japanese, Chinese, Korean, Thai and Hindi have their own limits for characters per second and per line, also in subtitles for the deaf.*
+- *__SRT in an old encoding__: outside UTF-8, the app uses the encoding of the language in the file name, such as Big5, Shift JIS or the Windows one for Russian.*
+- *__EN-UK in the name__: with no subtitles in the picture it is a Warning, since UK can mean Ukrainian or United Kingdom.*
+- *The first analysis of an old delivery reads the picture text again.*
+- *__Certificate__: it is created again in the installed app; in the previous version it failed.*
+- *__Language in the file name__: title words such as "de", "da", "no" and "ar" are no longer read as a language. If your matrix was already confirmed with those versions on the wrong row, they move to the right one and may show missing versions: check the matrix.*
+- *__PDF in other alphabets__: Japanese, Chinese, Korean, Thai, Hindi, Arabic, Hebrew, Georgian and Armenian come out right in the reports.*
+- *__Loudness of MP4 with timecode__: the corrected copy is created and keeps the timecode.*
+- *__Version sheet__: the language can be written in full, such as "Português".*
+
 ## 2026.12.28-3 — 2026-12-28
 
 - **PSE, perto do limite**: aviso novo (Atenção) para flashes de luz ou de vermelho que ficam logo abaixo do limite, porque o laudo oficial pode reprovar. A procura também não perde mais o vermelho misturado com o que está em volta.
