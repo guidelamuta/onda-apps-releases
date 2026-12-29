@@ -1,5 +1,12 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.29-3 — 2026-12-29
+
+- **Fala em japonês, chinês, tailandês e coreano**: a checagem de fala sem legenda ficou mais precisa. As falas separadas por uma pausa são divididas no lugar certo, palavras em letra latina no meio da frase não se partem, e falas de duas letras passam a contar.
+- Cada filme é ouvido de novo na primeira análise com esta versão.
+- *__Speech in Japanese, Chinese, Thai and Korean__: the check for lines without a subtitle is more precise. Lines separated by a pause are split in the right place, words in Latin letters inside a sentence stay whole, and two-character lines now count.*
+- *Each film is listened to again in the first analysis with this version.*
+
 ## 2026.12.29-2 — 2026-12-29
 
 - **Tempos da fala**: cada fala volta ao ponto do filme em que foi dita, mesmo quando a transcrição junta várias. Com isso, o app acha atrasos e falas sem legenda que antes passavam em filmes com muitas pausas. Cada filme é ouvido de novo na primeira análise.
