@@ -1,13 +1,13 @@
 [
   {
     "name": "QC Validator",
-    "version": "2026.12.29.3",
-    "short": "2026.12.29-3",
+    "version": "2026.12.30",
+    "short": "2026.12.30",
     "minos": "13.0",
-    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.29-3/quality-control-2026.12.29-3.dmg",
-    "length": 20912883,
-    "signature": "A3FRSN5G6oE2B8BhMYdFIuZKkGAF6SCAx0NplT5xU+S6Ic7WQ4FjLRqG2+YohC25UbqF3i0X9fkmDqg/qjd5AQ==",
-    "notes": "<ul>\n<li>**Fala em japonês, chinês, tailandês e coreano**: a checagem de fala sem legenda ficou mais precisa. As falas separadas por uma pausa são divididas no lugar certo, palavras em letra latina no meio da frase não se partem, e falas de duas letras passam a contar.</li>\n<li>Cada filme é ouvido de novo na primeira análise com esta versão.</li>\n</ul>\n<ul>\n<li>*__Speech in Japanese, Chinese, Thai and Korean__: the check for lines without a subtitle is more precise. Lines separated by a pause are split in the right place, words in Latin letters inside a sentence stay whole, and two-character lines now count.*</li>\n<li>*Each film is listened to again in the first analysis with this version.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
-    "date": "Tue, 29 Dec 2026 20:28:57 +0000"
+    "url": "https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.30/quality-control-2026.12.30.dmg",
+    "length": 20910428,
+    "signature": "IqAzO89Jt0koe1vNt/mhTevrYC7Ny8NDvzsWxLunuZPXyYlQQbZwPLr7nQyZbJAMlOMvX3FF5ML+qzUKzZrZCw==",
+    "notes": "<ul>\n<li>**Fala em outra língua**: o app agora reconhece também uma fala sozinha em outra língua no meio do filme, a partir de 1,2 s.</li>\n<li>**Falas que só a legenda forçada traduz**: saem num aviso só, em vez de um &quot;Fala sem legenda&quot; para cada uma.</li>\n<li>Cada filme é ouvido de novo na primeira análise com esta versão, e a etapa que confere a língua das falas ficou um pouco mais longa.</li>\n</ul>\n<ul>\n<li>*__Speech in another language__: the app now also recognises a single line in another language in the middle of the film, from 1.2 s.*</li>\n<li>*__Lines that only the forced subtitle translates__: they come out as one notice, instead of one &quot;Speech without a subtitle&quot; for each.*</li>\n<li>*Each film is listened to again in the first analysis with this version, and the step that checks the language of each line takes a little longer.*</li>\n</ul>\n<p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>\n<p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>",
+    "date": "Wed, 30 Dec 2026 11:50:39 +0000"
   }
 ]

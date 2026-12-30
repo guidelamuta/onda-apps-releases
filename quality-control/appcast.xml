@@ -4,23 +4,25 @@
     <title>QC Validator</title>
     <language>pt-BR</language>
     <item>
-      <title>QC Validator 2026.12.29-3</title>
-      <pubDate>Tue, 29 Dec 2026 20:28:57 +0000</pubDate>
-      <sparkle:version>2026.12.29.3</sparkle:version>
-      <sparkle:shortVersionString>2026.12.29-3</sparkle:shortVersionString>
+      <title>QC Validator 2026.12.30</title>
+      <pubDate>Wed, 30 Dec 2026 11:50:39 +0000</pubDate>
+      <sparkle:version>2026.12.30</sparkle:version>
+      <sparkle:shortVersionString>2026.12.30</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>**Fala em japonês, chinês, tailandês e coreano**: a checagem de fala sem legenda ficou mais precisa. As falas separadas por uma pausa são divididas no lugar certo, palavras em letra latina no meio da frase não se partem, e falas de duas letras passam a contar.</li>
-<li>Cada filme é ouvido de novo na primeira análise com esta versão.</li>
+<li>**Fala em outra língua**: o app agora reconhece também uma fala sozinha em outra língua no meio do filme, a partir de 1,2 s.</li>
+<li>**Falas que só a legenda forçada traduz**: saem num aviso só, em vez de um &quot;Fala sem legenda&quot; para cada uma.</li>
+<li>Cada filme é ouvido de novo na primeira análise com esta versão, e a etapa que confere a língua das falas ficou um pouco mais longa.</li>
 </ul>
 <ul>
-<li>*__Speech in Japanese, Chinese, Thai and Korean__: the check for lines without a subtitle is more precise. Lines separated by a pause are split in the right place, words in Latin letters inside a sentence stay whole, and two-character lines now count.*</li>
-<li>*Each film is listened to again in the first analysis with this version.*</li>
+<li>*__Speech in another language__: the app now also recognises a single line in another language in the middle of the film, from 1.2 s.*</li>
+<li>*__Lines that only the forced subtitle translates__: they come out as one notice, instead of one &quot;Speech without a subtitle&quot; for each.*</li>
+<li>*Each film is listened to again in the first analysis with this version, and the step that checks the language of each line takes a little longer.*</li>
 </ul>
 <p>**Primeira abertura / First launch:** o macOS bloqueia apps não verificados pela Apple; veja como liberar (uma vez só) / macOS blocks apps not verified by Apple; see how to allow it (only once): https://github.com/guidelamuta/onda-apps-releases#instalar</p>
 <p>**Apoie / Support:** gostou do app? Apoie o desenvolvimento com um café / like the app? Support its development with a coffee: https://buymeacoffee.com/guidelamuta</p>]]></description>
-      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.29-3/quality-control-2026.12.29-3.dmg" length="20912883" type="application/octet-stream"
-                 sparkle:edSignature="A3FRSN5G6oE2B8BhMYdFIuZKkGAF6SCAx0NplT5xU+S6Ic7WQ4FjLRqG2+YohC25UbqF3i0X9fkmDqg/qjd5AQ=="/>
+      <enclosure url="https://github.com/guidelamuta/onda-apps-releases/releases/download/s-quality-control-v2026.12.30/quality-control-2026.12.30.dmg" length="20910428" type="application/octet-stream"
+                 sparkle:edSignature="IqAzO89Jt0koe1vNt/mhTevrYC7Ny8NDvzsWxLunuZPXyYlQQbZwPLr7nQyZbJAMlOMvX3FF5ML+qzUKzZrZCw=="/>
     </item>
   </channel>
 </rss>

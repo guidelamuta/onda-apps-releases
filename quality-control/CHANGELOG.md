@@ -1,5 +1,14 @@
 # QC Validator — histórico de versões / version history
 
+## 2026.12.30 — 2026-12-30
+
+- **Fala em outra língua**: o app agora reconhece também uma fala sozinha em outra língua no meio do filme, a partir de 1,2 s.
+- **Falas que só a legenda forçada traduz**: saem num aviso só, em vez de um "Fala sem legenda" para cada uma.
+- Cada filme é ouvido de novo na primeira análise com esta versão, e a etapa que confere a língua das falas ficou um pouco mais longa.
+- *__Speech in another language__: the app now also recognises a single line in another language in the middle of the film, from 1.2 s.*
+- *__Lines that only the forced subtitle translates__: they come out as one notice, instead of one "Speech without a subtitle" for each.*
+- *Each film is listened to again in the first analysis with this version, and the step that checks the language of each line takes a little longer.*
+
 ## 2026.12.29-3 — 2026-12-29
 
 - **Fala em japonês, chinês, tailandês e coreano**: a checagem de fala sem legenda ficou mais precisa. As falas separadas por uma pausa são divididas no lugar certo, palavras em letra latina no meio da frase não se partem, e falas de duas letras passam a contar.
